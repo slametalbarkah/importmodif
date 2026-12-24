@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime, parsedate_to_datetime
 
-# --- KONFIGURASI PATH & DOMAIN OTOMATIS ---
+# --- KONFIGURASI PATH, TIMEZONE & DOMAIN OTOMATIS ---
 DB_PATH = "database.sqlite"
 RSS_FILE = "rss_list.txt"
 KEYWORDS_FILE = "keywords.txt"
@@ -30,8 +30,15 @@ MAX_DB_ARTICLES = 10000
 DEFAULT_BATCH_SIZE = int(os.environ.get("BATCH_SIZE", "500"))
 MAX_RUNTIME_MINUTES = int(os.environ.get("MAX_RUNTIME_MINUTES", "320"))
 SCRAPE_RESERVE_MINUTES = int(os.environ.get("SCRAPE_RESERVE_MINUTES", "20"))
-MIN_PUBLISH_DATE = os.environ.get("MIN_PUBLISH_DATE", "2026-11-01").strip()
+
+# Timezone lokal (default WIB = UTC+7) & filter berita 1 jam terakhir hari ini
+LOCAL_TZ_OFFSET_HOURS = int(os.environ.get("TZ_OFFSET_HOURS", "7"))
+LOCAL_TZ = timezone(timedelta(hours=LOCAL_TZ_OFFSET_HOURS))
+ONLY_TODAY = os.environ.get("ONLY_TODAY", "1").strip() == "1"
+MIN_PUBLISH_DATE = os.environ.get("MIN_PUBLISH_DATE", "").strip()
 MAX_ARTICLE_AGE_HOURS = float(os.environ.get("MAX_ARTICLE_AGE_HOURS", "1"))
+DB_RETENTION_HOURS = float(os.environ.get("DB_RETENTION_HOURS", "24"))
+NEWS_SITEMAP_HOURS = float(os.environ.get("NEWS_SITEMAP_HOURS", "1"))
 DEFAULT_PLACEHOLDER_IMG = "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"
 
 DB_LOCK = threading.Lock()
@@ -103,6 +110,12 @@ STOP_WORDS = {
     'out', 'about', 'into', 'over', 'after', 'more', 'your', 'you', 'all'
 }
 
+ENGLISH_DISTINCTIVE_STOPWORDS = {
+    'the', 'and', 'of', 'to', 'is', 'that', 'for', 'with', 'are', 'was',
+    'from', 'this', 'have', 'has', 'had', 'they', 'their', 'which', 'will',
+    'would', 'been', 'were', 'said', 'about', 'into', 'could', 'than', 'other'
+}
+
 ADSTERRA_CODE = """
 <div style="text-align:center; margin:20px 0;">
     <script type="text/javascript">
@@ -117,6 +130,92 @@ ADSTERRA_CODE = """
     <script type="text/javascript" src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js"></script>
 </div>
 """
+
+
+# --- HELPER TIMEZONE & WAKTU KONSISTEN (UTC & LOKAL) ---
+
+def now_utc():
+    return datetime.now(timezone.utc)
+
+
+def now_local():
+    return datetime.now(LOCAL_TZ)
+
+
+def parse_to_utc(raw_dt):
+    """Parse ISO-8601, RFC-2822, atau struct_time feedparser ke datetime UTC-aware."""
+    if raw_dt is None:
+        return None
+    if isinstance(raw_dt, datetime):
+        return raw_dt.replace(tzinfo=timezone.utc) if raw_dt.tzinfo is None else raw_dt.astimezone(timezone.utc)
+    if isinstance(raw_dt, time.struct_time) or (isinstance(raw_dt, tuple) and len(raw_dt) >= 6):
+        try:
+            return datetime(*raw_dt[:6], tzinfo=timezone.utc)
+        except Exception:
+            return None
+
+    raw = str(raw_dt).strip()
+    if not raw:
+        return None
+
+    for parser in (
+        lambda s: datetime.fromisoformat(s.replace("Z", "+00:00")),
+        parsedate_to_datetime,
+    ):
+        try:
+            dt = parser(raw)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            else:
+                dt = dt.astimezone(timezone.utc)
+            return dt
+        except Exception:
+            pass
+
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(raw[:19], fmt).replace(tzinfo=timezone.utc)
+        except Exception:
+            pass
+    return None
+
+
+def format_iso_local(dt_or_str=None):
+    """Format datetime ke ISO-8601 dengan offset timezone lokal eksplisit (mis. +07:00)."""
+    dt = parse_to_utc(dt_or_str) if dt_or_str is not None else now_utc()
+    if dt is None:
+        dt = now_utc()
+    return dt.astimezone(LOCAL_TZ).isoformat(timespec="seconds")
+
+
+def format_iso_utc_z(dt_or_str=None):
+    """Format datetime ke ISO-8601 UTC berakhiran Z."""
+    dt = parse_to_utc(dt_or_str) if dt_or_str is not None else now_utc()
+    if dt is None:
+        dt = now_utc()
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def format_relative_age(dt_or_str):
+    """Menghasilkan label tanggal-jam lokal + usia relatif dalam bahasa Inggris."""
+    dt = parse_to_utc(dt_or_str)
+    if dt is None:
+        return "-", "-", ""
+    local_dt = dt.astimezone(LOCAL_TZ)
+    diff_sec = max(0, int((now_utc() - dt).total_seconds()))
+    if diff_sec < 60:
+        rel = "Just now"
+    elif diff_sec < 3600:
+        mins = diff_sec // 60
+        rel = f"{mins} min ago" if mins == 1 else f"{mins} mins ago"
+    elif diff_sec < 86400:
+        hrs = diff_sec // 3600
+        rel = f"{hrs} hour ago" if hrs == 1 else f"{hrs} hours ago"
+    else:
+        days = diff_sec // 86400
+        rel = f"{days} day ago" if days == 1 else f"{days} days ago"
+    date_label = local_dt.strftime("%d %b %Y, %H:%M")
+    return date_label, rel, local_dt.isoformat(timespec="seconds")
 
 
 def create_slug(title, artikel_id):
@@ -159,8 +258,8 @@ def apply_synonym_spin(text):
 
 
 def paraphrase_title(title):
-    if not title or title == 'Tanpa Judul':
-        return title
+    if not title or title in ('No Title', 'Untitled Article', 'Tanpa Judul'):
+        return 'Untitled Article'
     spun_title = apply_synonym_spin(title.strip())
     prefixes = ["Latest Update: ", "Tech Report: ", "Industry News: ", "Breaking: "]
     if random.random() < 0.30 and not any(spun_title.startswith(p) for p in prefixes):
@@ -360,7 +459,7 @@ def extract_trending_topics(chunk, top_n=10):
 
 
 def generate_breaking_ticker(chunk, limit=6):
-    latest = sorted(chunk, key=lambda x: x[0], reverse=True)[:limit]
+    latest = chunk[:limit]
     if not latest:
         return ""
     links = "".join([
@@ -438,10 +537,15 @@ def get_related_articles_links(current_id, current_title, all_rows, limit=4, is_
     """
 
 
-def generate_news_schema(chunk, page_url):
+def generate_news_schema(chunk, page_url, page_title="Global News Desk - Interactive News Portal (Latest Updates)"):
+    now_iso = format_iso_local(now_local())
+    latest_pub_iso = format_iso_local(chunk[0][4]) if chunk and chunk[0][4] else now_iso
+
     item_list = []
     for idx, item in enumerate(chunk[:20], 1):
-        artikel_id, judul, _, gambar, tanggal_publish, _, _ = item
+        artikel_id, judul, _, gambar, tanggal_publish, tanggal_update, _ = item
+        pub_iso = format_iso_local(tanggal_publish) if tanggal_publish else now_iso
+        mod_iso = format_iso_local(tanggal_update or tanggal_publish) if (tanggal_update or tanggal_publish) else now_iso
         entry = {
             "@type": "ListItem",
             "position": idx,
@@ -449,8 +553,9 @@ def generate_news_schema(chunk, page_url):
                 "@type": "NewsArticle",
                 "headline": judul[:110],
                 "url": get_article_abs_url(judul, artikel_id),
-                "datePublished": tanggal_publish or datetime.now().isoformat(),
-                "dateModified": tanggal_publish or datetime.now().isoformat(),
+                "datePublished": pub_iso,
+                "dateModified": mod_iso,
+                "inLanguage": "en",
                 "author": {"@type": "Person", "name": "Global News Desk Editor"},
                 "publisher": {
                     "@type": "NewsMediaOrganization",
@@ -462,6 +567,17 @@ def generate_news_schema(chunk, page_url):
         }
         item_list.append(entry)
 
+    collection_page_schema = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": page_title,
+        "url": page_url,
+        "datePublished": latest_pub_iso,
+        "dateModified": now_iso,
+        "inLanguage": "en",
+        "isPartOf": {"@type": "WebSite", "url": f"{BASE_URL}/", "name": "Global News Desk"}
+    }
+
     breadcrumb = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -471,12 +587,16 @@ def generate_news_schema(chunk, page_url):
         ]
     }
 
-    itemListSchema = {
+    item_list_schema = {
         "@context": "https://schema.org",
         "@type": "ItemList",
         "itemListElement": item_list
     }
-    return f'<script type="application/ld+json">{json.dumps(itemListSchema, ensure_ascii=False)}</script>\n<script type="application/ld+json">{json.dumps(breadcrumb, ensure_ascii=False)}</script>'
+    return (
+        f'<script type="application/ld+json">{json.dumps(collection_page_schema, ensure_ascii=False)}</script>\n'
+        f'<script type="application/ld+json">{json.dumps(item_list_schema, ensure_ascii=False)}</script>\n'
+        f'<script type="application/ld+json">{json.dumps(breadcrumb, ensure_ascii=False)}</script>'
+    )
 
 
 def generate_json_api_export(rows):
@@ -496,7 +616,9 @@ def generate_json_api_export(rows):
             "category": detect_category(judul),
             "sentiment": detect_sentiment(judul),
             "source": extract_source_domain(link),
-            "published": tanggal_publish,
+            "published": format_iso_local(tanggal_publish) if tanggal_publish else format_iso_local(),
+            "updated": format_iso_local(tanggal_update or tanggal_publish) if (tanggal_update or tanggal_publish) else format_iso_local(),
+            "language": "en",
             "snippet": plain_text[:200]
         })
     with open(os.path.join(api_dir, "articles.json"), "w", encoding="utf-8") as f:
@@ -505,32 +627,37 @@ def generate_json_api_export(rows):
 
 def generate_rss_feeds_per_category(rows):
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    now_rfc = format_datetime(datetime.now())
+    now_rfc = format_datetime(now_local())
 
-    latest_rows = sorted(rows, key=lambda x: x[0], reverse=True)[:30]
+    latest_rows = rows[:30]
     items_xml = []
     for row in latest_rows:
-        artikel_id, judul, konten, _, _, _, _ = row
+        artikel_id, judul, konten, _, tanggal_publish, _, _ = row
         soup = BeautifulSoup(konten, 'html.parser')
         desc = soup.get_text(" ", strip=True)[:280]
-        safe_title = judul.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-        safe_desc = desc.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-        item_url = get_article_abs_url(judul, artikel_id)
+        safe_title = xml_escape(judul)
+        safe_desc = xml_escape(desc)
+        item_url = xml_escape(get_article_abs_url(judul, artikel_id))
+        pub_dt = (parse_to_utc(tanggal_publish) or now_utc()).astimezone(LOCAL_TZ)
+        pub_rfc = format_datetime(pub_dt)
         items_xml.append(f"""
         <item>
             <title>{safe_title}</title>
             <link>{item_url}</link>
             <guid>{item_url}</guid>
+            <pubDate>{pub_rfc}</pubDate>
             <description>{safe_desc}...</description>
         </item>""")
 
     main_rss = f"""<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
 <channel>
-    <title>Portal Berita Interaktif - Latest News Feed</title>
+    <title>Global News Desk - Latest English News Feed</title>
     <link>{BASE_URL}/</link>
-    <description>Daily curated technology, automotive, and business news.</description>
+    <description>Hourly curated English technology, automotive, and business news.</description>
+    <language>en-us</language>
     <lastBuildDate>{now_rfc}</lastBuildDate>
+    <pubDate>{now_rfc}</pubDate>
     {''.join(items_xml)}
 </channel>
 </rss>"""
@@ -544,17 +671,20 @@ def generate_rss_feeds_per_category(rows):
             continue
         cat_items = []
         for row in cat_rows:
-            artikel_id, judul, konten, _, _, _, _ = row
+            artikel_id, judul, konten, _, tanggal_publish, _, _ = row
             soup = BeautifulSoup(konten, 'html.parser')
             desc = soup.get_text(" ", strip=True)[:280]
-            safe_title = judul.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-            safe_desc = desc.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-            item_url = get_article_abs_url(judul, artikel_id)
+            safe_title = xml_escape(judul)
+            safe_desc = xml_escape(desc)
+            item_url = xml_escape(get_article_abs_url(judul, artikel_id))
+            pub_dt = (parse_to_utc(tanggal_publish) or now_utc()).astimezone(LOCAL_TZ)
+            pub_rfc = format_datetime(pub_dt)
             cat_items.append(f"""
             <item>
                 <title>{safe_title}</title>
                 <link>{item_url}</link>
                 <guid>{item_url}</guid>
+                <pubDate>{pub_rfc}</pubDate>
                 <description>{safe_desc}...</description>
             </item>""")
 
@@ -562,10 +692,12 @@ def generate_rss_feeds_per_category(rows):
         cat_rss = f"""<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
 <channel>
-    <title>Portal Berita - {cat}</title>
+    <title>Global News Desk - {cat}</title>
     <link>{BASE_URL}/</link>
-    <description>Curated news feed for {cat}.</description>
+    <description>Curated English news feed for {cat}.</description>
+    <language>en-us</language>
     <lastBuildDate>{now_rfc}</lastBuildDate>
+    <pubDate>{now_rfc}</pubDate>
     {''.join(cat_items)}
 </channel>
 </rss>"""
@@ -649,7 +781,7 @@ def export_backend_reports(total_baru, total_duplikat):
         db_bytes = enforce_sqlite_size_limit(DB_PATH, max_mb=45)
 
         report = {
-            "lastBuild": datetime.now().isoformat(),
+            "lastBuild": format_iso_local(now_local()),
             "totalNewArticles": total_baru,
             "totalDuplicates": total_duplikat,
             "totalDatabaseArticles": count_database_articles(DB_PATH),
@@ -660,8 +792,8 @@ def export_backend_reports(total_baru, total_duplikat):
             json.dump(report, f, indent=2)
 
         manifest = {
-            "name": "Portal Berita Interaktif Pro",
-            "short_name": "SmartReader",
+            "name": "Global News Desk - Interactive News Portal",
+            "short_name": "GlobalNews",
             "start_url": "index.html",
             "display": "standalone",
             "background_color": "#0f172a",
@@ -685,6 +817,55 @@ def fetch_feed_safely(feed_url, timeout=12):
         return None
 
 
+def extract_publish_date_from_soup(soup):
+    """Ekstrak tanggal & jam terbit akurat dari meta tag, JSON-LD, atau elemen <time>."""
+    meta_props = [
+        'article:published_time', 'og:published_time', 'article:modified_time',
+        'og:updated_time', 'datePublished', 'publishdate', 'pubdate',
+        'sailthru.date', 'DC.date.issued', 'date'
+    ]
+    for prop in meta_props:
+        meta = (
+            soup.find('meta', property=prop)
+            or soup.find('meta', attrs={'name': prop})
+            or soup.find('meta', attrs={'itemprop': prop})
+        )
+        if meta and meta.get('content'):
+            val = meta['content'].strip()
+            if parse_to_utc(val) is not None:
+                return val
+
+    for script in soup.find_all('script', type='application/ld+json'):
+        try:
+            raw_json = script.string or script.get_text()
+            if not raw_json:
+                continue
+            data = json.loads(raw_json)
+            stack = data if isinstance(data, list) else [data]
+            for obj in stack:
+                if not isinstance(obj, dict):
+                    continue
+                for key in ('datePublished', 'dateModified', 'dateCreated'):
+                    if obj.get(key) and parse_to_utc(obj[key]) is not None:
+                        return str(obj[key]).strip()
+                graph = obj.get('@graph')
+                if isinstance(graph, list):
+                    for node in graph:
+                        if isinstance(node, dict):
+                            for key in ('datePublished', 'dateModified'):
+                                if node.get(key) and parse_to_utc(node[key]) is not None:
+                                    return str(node[key]).strip()
+        except Exception:
+            pass
+
+    time_tag = soup.find('time', attrs={'datetime': True})
+    if time_tag and time_tag.get('datetime'):
+        val = time_tag['datetime'].strip()
+        if parse_to_utc(val) is not None:
+            return val
+    return None
+
+
 def extract_full_content(url):
     try:
         response = requests.get(url, headers=HEADERS, timeout=10)
@@ -699,12 +880,7 @@ def extract_full_content(url):
             image_url = og_image['content']
         image_url = validate_image_url(image_url)
 
-        tanggal = None
-        for meta_prop in ['article:published_time', 'article:modified_time', 'datePublished', 'date']:
-            meta = soup.find('meta', property=meta_prop) or soup.find('meta', attrs={'name': meta_prop})
-            if meta and meta.get('content'):
-                tanggal = meta['content']
-                break
+        tanggal = extract_publish_date_from_soup(soup)
 
         for element in soup(["script", "style", "nav", "footer", "header", "aside"]):
             element.decompose()
@@ -775,50 +951,65 @@ def match_keyword(title, content_text, kw_bundle):
     return None
 
 
-def is_published_since(date_str=None, entry=None, min_date_str=MIN_PUBLISH_DATE, max_age_hours=MAX_ARTICLE_AGE_HOURS, require_date=False):
-    """Memastikan artikel terbit dalam max_age_hours terakhir (default: 1 jam) atau >= min_date_str (UTC-aware)."""
+def is_published_since(date_str=None, entry=None, min_date_str=MIN_PUBLISH_DATE, max_age_hours=MAX_ARTICLE_AGE_HOURS, require_date=False, only_today=ONLY_TODAY):
+    """Memastikan artikel terbit dalam max_age_hours terakhir (default: 1 jam) dan hari ini (zona lokal)."""
+    current_utc = now_utc()
+    today_local = current_utc.astimezone(LOCAL_TZ).date()
+
     cutoff_utc = None
     if max_age_hours and max_age_hours > 0:
-        cutoff_utc = datetime.now(timezone.utc) - timedelta(hours=float(max_age_hours))
+        cutoff_utc = current_utc - timedelta(hours=float(max_age_hours))
     elif min_date_str:
         try:
-            cutoff_utc = datetime.fromisoformat(min_date_str[:10]).replace(tzinfo=timezone.utc)
+            cutoff_utc = datetime.fromisoformat(min_date_str[:10]).replace(tzinfo=LOCAL_TZ).astimezone(timezone.utc)
         except Exception:
             return True
-    else:
-        return True
 
     candidates = []
     if date_str:
-        candidates.append(str(date_str).strip())
+        candidates.append(date_str)
     if entry is not None:
         for key in ("published_parsed", "updated_parsed"):
-            tp = entry.get(key)
-            if tp:
-                try:
-                    return datetime(*tp[:6], tzinfo=timezone.utc) >= cutoff_utc
-                except Exception:
-                    pass
+            if entry.get(key):
+                candidates.append(entry.get(key))
         for key in ("published", "updated"):
-            val = entry.get(key)
-            if val:
-                candidates.append(str(val).strip())
+            if entry.get(key):
+                candidates.append(entry.get(key))
 
+    parsed_dt = None
     for raw in candidates:
-        for parser in (
-            lambda s: datetime.fromisoformat(s.replace("Z", "+00:00")),
-            parsedate_to_datetime,
-        ):
-            try:
-                dt = parser(raw)
-                if dt.tzinfo is None:
-                    dt = dt.replace(tzinfo=timezone.utc)
-                else:
-                    dt = dt.astimezone(timezone.utc)
-                return dt >= cutoff_utc
-            except Exception:
-                pass
-    return False if require_date else True
+        dt = parse_to_utc(raw)
+        if dt is not None:
+            parsed_dt = dt
+            break
+
+    if parsed_dt is None:
+        return False if require_date else True
+
+    if parsed_dt > current_utc + timedelta(minutes=15):
+        return False
+    if cutoff_utc and parsed_dt < cutoff_utc:
+        return False
+    if only_today and parsed_dt.astimezone(LOCAL_TZ).date() != today_local:
+        return False
+    return True
+
+
+def resolve_entry_publish_iso(date_str, entry):
+    """Mengambil timestamp terbit yang tervalidasi dan mengubahnya ke ISO-8601 lokal ber-timezone."""
+    candidates = [date_str]
+    if entry is not None:
+        candidates.extend([
+            entry.get("published_parsed"),
+            entry.get("updated_parsed"),
+            entry.get("published"),
+            entry.get("updated"),
+        ])
+    for raw in candidates:
+        dt = parse_to_utc(raw)
+        if dt is not None:
+            return dt.astimezone(LOCAL_TZ).isoformat(timespec="seconds")
+    return format_iso_local(now_local())
 
 
 def process_single_feed(feed_url, kw_bundle=None, shared_titles=None, shared_hashes=None, shared_links=None, scrape_deadline=None):
@@ -896,14 +1087,9 @@ def process_single_feed(feed_url, kw_bundle=None, shared_titles=None, shared_has
             print(f"[*] Paraphrasing (EN) [KW: {matched_kw or 'ALL'}]: {judul[:45]}...")
             full_text_html = sanitize_html_content(local_paraphrase(full_text_html))
 
-            if not tanggal:
-                published_parsed = entry.get('published_parsed')
-                if published_parsed:
-                    tanggal = datetime(*published_parsed[:6]).isoformat()
-                else:
-                    tanggal = datetime.now().isoformat()
-            tanggal_update = datetime.now().isoformat()
-            img_tag = f'<div style="text-align:center; margin-bottom:20px;"><img src="{image_url}" alt="{judul}" style="max-width:100%; height:auto; border-radius:8px;" loading="lazy"></div>' if image_url else ""
+            tanggal_iso = resolve_entry_publish_iso(tanggal, entry)
+            tanggal_update = format_iso_local(now_local())
+            img_tag = f'<div style="text-align:center; margin-bottom:20px;"><img src="{image_url}" alt="{escape_html_text(judul)}" style="max-width:100%; height:auto; border-radius:8px;" loading="lazy"></div>' if image_url else ""
             konten_lengkap = f"""
             {img_tag}
             {ADSTERRA_CODE}
@@ -923,7 +1109,7 @@ def process_single_feed(feed_url, kw_bundle=None, shared_titles=None, shared_has
                 try:
                     cursor.execute(
                         "INSERT INTO artikel (link, judul, konten, gambar, tanggal_publish, tanggal_update) VALUES (?, ?, ?, ?, ?, ?)",
-                        (link, judul, konten_lengkap, image_url, tanggal, tanggal_update)
+                        (link, judul, konten_lengkap, image_url, tanggal_iso, tanggal_update)
                     )
                     conn.commit()
                     baru += 1
@@ -977,18 +1163,19 @@ def generate_standalone_article_pages(rows, related_index=None):
         )
         prev_next_nav = build_prev_next_navigation_html(idx_row, rows, is_inside_subdir=True)
 
-        try:
-            tgl_pub = datetime.fromisoformat(tanggal_publish.replace('Z', '+00:00')).strftime('%d %b %Y') if tanggal_publish else '-'
-        except Exception:
-            tgl_pub = tanggal_publish[:10] if tanggal_publish else '-'
+        pub_iso = format_iso_local(tanggal_publish) if tanggal_publish else format_iso_local()
+        mod_iso = format_iso_local(tanggal_update or tanggal_publish) if (tanggal_update or tanggal_publish) else pub_iso
+        tgl_pub_label, rel_age, pub_dt_attr = format_relative_age(pub_iso)
+        rel_badge = f" ({rel_age})" if rel_age else ""
 
         article_schema = {
             "@context": "https://schema.org",
             "@type": "NewsArticle",
             "headline": judul[:110],
             "image": [img_thumb],
-            "datePublished": tanggal_publish or datetime.now().isoformat(),
-            "dateModified": tanggal_update or datetime.now().isoformat(),
+            "datePublished": pub_iso,
+            "dateModified": mod_iso,
+            "inLanguage": "en",
             "author": {"@type": "Person", "name": "Global News Desk Editor"},
             "publisher": {
                 "@type": "NewsMediaOrganization",
@@ -1000,7 +1187,7 @@ def generate_standalone_article_pages(rows, related_index=None):
 
         breadcrumb_schema_tag = generate_article_breadcrumb_jsonld(judul, category, abs_url)
         faq_schema_tag = generate_faq_schema_jsonld(judul, konten)
-        entity_meta_tags = generate_entity_and_topic_meta_tags(category, tanggal_publish, tanggal_update)
+        entity_meta_tags = generate_entity_and_topic_meta_tags(category, pub_iso, mod_iso)
         konten_with_toc = build_contextual_internal_anchors(
             konten_with_toc, artikel_id, judul, rows, related_index=related_index, max_links=2
         )
@@ -1010,16 +1197,20 @@ def generate_standalone_article_pages(rows, related_index=None):
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{safe_title}</title>
     <meta name="description" content="{clean_desc}">
     {meta_keywords_tag}
     <link rel="canonical" href="{abs_url}">
+    <meta property="og:locale" content="en_US">
     <meta property="og:title" content="{safe_title}">
     <meta property="og:description" content="{clean_desc}">
     <meta property="og:image" content="{img_thumb}">
     <meta property="og:url" content="{abs_url}">
     <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="{mod_iso}">
+    <meta name="pubdate" content="{pub_iso}">
     <script type="application/ld+json">{json.dumps(article_schema, ensure_ascii=False)}</script>
     {breadcrumb_schema_tag}
     {faq_schema_tag}
@@ -1123,7 +1314,7 @@ def generate_standalone_article_pages(rows, related_index=None):
             </div>
         </div>
         <h1>{judul}</h1>
-        <div class="meta-line">🌐 Source: <strong>{source_name}</strong> &bull; 📅 {tgl_pub} &bull; ⏱️ {read_mins} min read ({word_count} words, {depth_tier}, {difficulty_badge})</div>
+        <div class="meta-line">🌐 Source: <strong>{source_name}</strong> &bull; 📅 <time datetime="{pub_dt_attr or pub_iso}">{tgl_pub_label}{rel_badge}</time> &bull; ⏱️ {read_mins} min read ({word_count} words, {depth_tier}, {difficulty_badge})</div>
         <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
             <a href="https://api.whatsapp.com/send?text={safe_title}%20{abs_url}" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
             <a href="https://twitter.com/intent/tweet?text={safe_title}&url={abs_url}" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
@@ -1184,6 +1375,7 @@ def generate_category_pages(rows):
         grouped[detect_category(row[1])].append(row)
 
     category_urls = []
+    now_iso = format_iso_local(now_local())
     for category, cat_rows in grouped.items():
         filename = get_category_filename(category)
         filepath = os.path.join(OUTPUT_DIR, filename)
@@ -1194,10 +1386,11 @@ def generate_category_pages(rows):
             artikel_id, judul, _, gambar, tanggal_publish, _, link = item
             rel_url = get_article_rel_url(judul, artikel_id)
             source_name = extract_source_domain(link)
-            tgl_pub = tanggal_publish[:10] if tanggal_publish else '-'
+            tgl_pub_label, rel_age, _ = format_relative_age(tanggal_publish)
+            rel_badge = f" ({rel_age})" if rel_age else ""
             cards_html.append(f"""
             <article style="background:var(--card-bg); border:1px solid var(--border); border-radius:10px; padding:16px;">
-                <div style="font-size:12px; color:var(--text-muted); margin-bottom:6px;">🌐 {source_name} &bull; 📅 {tgl_pub}</div>
+                <div style="font-size:12px; color:var(--text-muted); margin-bottom:6px;">🌐 {source_name} &bull; 📅 {tgl_pub_label}{rel_badge}</div>
                 <h2 style="margin:0; font-size:17px; line-height:1.4;"><a href="{rel_url}" style="color:var(--text-main); text-decoration:none;">#{artikel_id}. {judul}</a></h2>
             </article>""")
 
@@ -1205,9 +1398,11 @@ def generate_category_pages(rows):
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{category} - Portal Berita Interaktif</title>
-    <meta name="description" content="Latest curated news in {category} ({len(cat_rows)} articles).">
+    <title>{category} - Interactive News Portal</title>
+    <meta name="description" content="Latest curated English news in {category} ({len(cat_rows)} articles).">
+    <meta property="og:updated_time" content="{now_iso}">
     <link rel="canonical" href="{BASE_URL}/{filename}">
     <style>
         :root {{ --bg-color:#f8fafc; --card-bg:#ffffff; --text-main:#1e293b; --text-muted:#64748b; --border:#e2e8f0; --primary:#2563eb; }}
@@ -1225,6 +1420,7 @@ def generate_category_pages(rows):
     </div>
 </body>
 </html>"""
+        html_cat = apply_shared_page_theme_and_footer(html_cat)
         with open(filepath, "w", encoding="utf-8") as f:
             f.write(html_cat)
 
@@ -1238,8 +1434,9 @@ def generate_404_page():
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404 - Page Not Found | Portal Berita</title>
+    <title>404 - Page Not Found | Global News Desk</title>
     <style>
         body {{ font-family:'Segoe UI',sans-serif; background:#0f172a; color:#f1f5f9; display:flex; align-items:center; justify-content:center; min-height:100vh; margin:0; padding:20px; text-align:center; }}
         .box {{ max-width:460px; background:#1e293b; padding:36px; border-radius:14px; box-shadow:0 10px 25px rgba(0,0,0,0.3); }}
@@ -1259,37 +1456,46 @@ def generate_404_page():
     return filepath
 
 
+def sort_rows_by_newest_publish(rows):
+    """Mengurutkan baris artikel berdasarkan waktu publish terbaru (UTC), lalu ID terbesar."""
+    return sorted(
+        rows,
+        key=lambda r: (parse_to_utc(r[4]) or datetime.min.replace(tzinfo=timezone.utc), r[0]),
+        reverse=True,
+    )
+
+
 def generate_sitemap_and_robots(total_baru, total_duplikat, total_pages, single_article_urls, category_urls=None):
     conn = sqlite3.connect(DB_PATH, timeout=30)
     cursor = conn.cursor()
     cursor.execute("SELECT id, judul, konten, gambar, tanggal_publish, tanggal_update, link FROM artikel ORDER BY id DESC")
-    articles = cursor.fetchall()
+    articles = sort_rows_by_newest_publish(cursor.fetchall())
     conn.close()
 
-    today = datetime.now().strftime('%Y-%m-%d')
+    now_iso = format_iso_local(now_local())
     sitemap_path = os.path.join(OUTPUT_DIR, "sitemap.xml")
     xml_parts = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-        f'  <url><loc>{BASE_URL}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>',
-        f'  <url><loc>{BASE_URL}/index.html</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>',
-        f'  <url><loc>{BASE_URL}/archive.html</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>',
-        f'  <url><loc>{BASE_URL}/feed.xml</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>'
+        f'  <url><loc>{BASE_URL}/</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>',
+        f'  <url><loc>{BASE_URL}/index.html</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>',
+        f'  <url><loc>{BASE_URL}/archive.html</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>',
+        f'  <url><loc>{BASE_URL}/feed.xml</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>'
     ]
 
     for p in range(2, total_pages + 1):
         xml_parts.append(
-            f'  <url><loc>{BASE_URL}/page{p}.html</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>'
+            f'  <url><loc>{BASE_URL}/page{p}.html</loc><lastmod>{now_iso}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>'
         )
 
     for cat_url in (category_urls or []):
         xml_parts.append(
-            f'  <url><loc>{cat_url}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>'
+            f'  <url><loc>{cat_url}</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>'
         )
 
     for art_url in single_article_urls:
         xml_parts.append(
-            f'  <url><loc>{art_url}</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>'
+            f'  <url><loc>{art_url}</loc><lastmod>{now_iso}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>'
         )
 
     xml_parts.append('</urlset>')
@@ -1328,7 +1534,7 @@ def export_paginated_files():
     conn = sqlite3.connect(DB_PATH, timeout=30)
     cursor = conn.cursor()
     cursor.execute("SELECT id, judul, konten, gambar, tanggal_publish, tanggal_update, link FROM artikel ORDER BY id DESC")
-    rows = cursor.fetchall()
+    rows = sort_rows_by_newest_publish(cursor.fetchall())
     conn.close()
 
     if not rows:
@@ -1350,6 +1556,10 @@ def export_paginated_files():
         c = detect_category(row[1])
         cat_counts[c] = cat_counts.get(c, 0) + 1
 
+    now_dt_local = now_local()
+    now_iso = format_iso_local(now_dt_local)
+    now_display = now_dt_local.strftime("%d %b %Y, %H:%M")
+
     for page_idx in range(total_pages):
         page_num = page_idx + 1
         filename = "index.html" if page_num == 1 else f"page{page_num}.html"
@@ -1361,9 +1571,10 @@ def export_paginated_files():
         output_file = os.path.join(OUTPUT_DIR, filename)
         page_url = f"{BASE_URL}/{filename}"
         sample_titles = ", ".join([row[1][:50] for row in chunk[:5]])
-        meta_desc = f"Interactive news catalog: {sample_titles}. Daily updates with reliable information."[:160]
+        meta_desc = f"Updated today ({now_display}): {sample_titles}. Hourly English breaking news & article catalog."[:160]
+        latest_item_iso = format_iso_local(chunk[0][4]) if chunk and chunk[0][4] else now_iso
 
-        schema_script = generate_news_schema(chunk, page_url)
+        schema_script = generate_news_schema(chunk, page_url, page_title=f"Global News Desk - {part_name}")
         if page_num == 1:
             schema_script += "\n    " + generate_website_searchaction_jsonld() + "\n    " + generate_organization_jsonld()
         ticker_html = generate_breaking_ticker(chunk, limit=6)
@@ -1389,9 +1600,20 @@ def export_paginated_files():
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portal Berita Interaktif - {part_name}</title>
-    <meta name="description" content="{meta_desc}">
+    <title>Interactive News Portal - {part_name}</title>
+    <meta name="description" content="{escape_html_text(meta_desc)}">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Interactive News Portal - {part_name}">
+    <meta property="og:description" content="{escape_html_text(meta_desc)}">
+    <meta property="og:url" content="{page_url}">
+    <meta property="og:updated_time" content="{now_iso}">
+    <meta property="article:published_time" content="{latest_item_iso}">
+    <meta property="article:modified_time" content="{now_iso}">
+    <meta name="pubdate" content="{latest_item_iso}">
+    <meta name="lastmod" content="{now_iso}">
     <link rel="manifest" href="manifest.json">
     <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="feed.xml">
     {schema_script}
@@ -1526,7 +1748,7 @@ def export_paginated_files():
         {ticker_html}
         <div class="header-box">
             <div class="top-controls">
-                <span id="streakBadge" style="font-size:12px; font-weight:700; color:var(--primary); background:var(--badge-bg); padding:6px 10px; border-radius:8px;">🔥 Streak: 1 Days</span>
+                <span id="streakBadge" style="font-size:12px; font-weight:700; color:var(--primary); background:var(--badge-bg); padding:6px 10px; border-radius:8px;">🔥 Streak: 1 Day</span>
                 <button class="ctrl-btn" onclick="openAnalyticsModal()">📊 Analytics</button>
                 <button class="ctrl-btn" onclick="openRandomArticle()">🎲 Surprise Me</button>
                 <button class="ctrl-btn" onclick="exportHistoryJSON()">💾 Export History</button>
@@ -1534,8 +1756,10 @@ def export_paginated_files():
                 <a href="feed.xml" target="_blank" class="ctrl-btn" style="text-decoration:none;">📡 RSS</a>
                 <button class="ctrl-btn" id="themeBtn" onclick="cycleThemeMode()">🌙 Theme</button>
             </div>
-            <h1>Interactive News & Article Catalog - {part_name}</h1>
-            <p style="color:var(--text-muted); margin:0;">Page {page_num} of {total_pages} • Total {total_articles} articles available in the daily news directory.</p>
+            <h1>Interactive News &amp; Article Catalog - {part_name}</h1>
+            <p style="color:var(--text-muted); margin:0;">
+                <time datetime="{now_iso}">Updated today: {now_display}</time> • Page {page_num} of {total_pages} • Total {total_articles} English articles available in the daily news directory.
+            </p>
             <div class="search-row">
                 <input type="text" id="searchInput" placeholder="Search title, keyword, or source:name..." onkeyup="filterArticles()">
                 <button class="mic-btn" onclick="startVoiceSearch()" title="Search by voice">🎙️</button>
@@ -1569,16 +1793,15 @@ def export_paginated_files():
             depth_tier = get_depth_tier(word_count)
             difficulty_badge = estimate_reading_difficulty(word_count, sentence_count)
 
-            try:
-                tgl_pub = datetime.fromisoformat(tanggal_publish.replace('Z', '+00:00')).strftime('%d %b %Y') if tanggal_publish else '-'
-            except Exception:
-                tgl_pub = tanggal_publish[:10] if tanggal_publish else '-'
+            tgl_pub_label, rel_age, pub_dt_attr = format_relative_age(tanggal_publish)
+            rel_badge = f" ({rel_age})" if rel_age else ""
+            year_only = pub_dt_attr[:4] if pub_dt_attr else str(now_dt_local.year)
 
             html_parts.append(f"""
-            <div class="article-card" id="artikel-{artikel_id}" data-id="{artikel_id}" data-url="{rel_article_url}" data-title="{judul.lower()}" data-raw-title="{safe_title}" data-category="{category}" data-sentiment="{sentiment}" data-source="{source_name.lower()}" data-source-label="{source_name}" data-date="{tgl_pub}" data-readmins="{read_mins}">
+            <div class="article-card" id="artikel-{artikel_id}" data-id="{artikel_id}" data-url="{rel_article_url}" data-title="{escape_html_text(judul.lower())}" data-raw-title="{escape_html_text(safe_title)}" data-category="{category}" data-sentiment="{sentiment}" data-source="{source_name.lower()}" data-source-label="{source_name}" data-date="{year_only}" data-readmins="{read_mins}">
                 <div>
                     <a href="{rel_article_url}" style="text-decoration:none;">
-                        <img src="{img_thumb}" alt="{safe_title}" loading="lazy">
+                        <img src="{img_thumb}" alt="{escape_html_text(safe_title)}" loading="lazy">
                     </a>
                     <div class="badge-row">
                         <div>
@@ -1588,10 +1811,10 @@ def export_paginated_files():
                         <span class="source-badge">🌐 {source_name}</span>
                     </div>
                     <h2><a href="{rel_article_url}">#{artikel_id}. {judul}</a></h2>
-                    <div class="article-meta">📅 {tgl_pub} • ⏱️ {read_mins}m • {depth_tier} ({word_count} w, {difficulty_badge})</div>
+                    <div class="article-meta">📅 <time datetime="{pub_dt_attr or now_iso}">{tgl_pub_label}{rel_badge}</time> • ⏱️ {read_mins}m • {depth_tier} ({word_count} w, {difficulty_badge})</div>
                 </div>
                 <div class="card-actions">
-                    <a class="btn" href="{rel_article_url}">📖 Baca</a>
+                    <a class="btn" href="{rel_article_url}">📖 Read</a>
                     <button class="btn" style="background:#334155;" onclick="openModal({artikel_id})">👁️ Quick</button>
                     <button class="btn btn-save" id="save-btn-{artikel_id}" onclick="toggleBookmark({artikel_id})">🔖 Save</button>
                     <button class="btn btn-share" onclick="copyShareLink('{rel_article_url}', this)">🔗 Share</button>
@@ -1643,7 +1866,7 @@ def export_paginated_files():
             <div id="analyticsContent" style="margin: 20px 0; font-size: 15px; line-height: 1.8;">
                 <p><b>Total Articles Read:</b> <span id="statReadCount">0</span></p>
                 <p><b>Total Saved Bookmarks:</b> <span id="statSavedCount">0</span></p>
-                <p><b>Reading Streak:</b> <span id="statStreak">1</span> Days</p>
+                <p><b>Reading Streak:</b> <span id="statStreak">1 Day</span></p>
             </div>
             <button class="ctrl-btn" onclick="closeAnalyticsModal()" style="width:100%; padding: 10px;">Close</button>
         </div>
@@ -1689,9 +1912,10 @@ def export_paginated_files():
             a.click();
         }}
         function openAnalyticsModal() {{
+            let streak = parseInt(localStorage.getItem('readerStreak') || '1');
             document.getElementById('statReadCount').innerText = getHistoryIds().length;
             document.getElementById('statSavedCount').innerText = getSavedIds().length;
-            document.getElementById('statStreak').innerText = localStorage.getItem('readerStreak') || '1';
+            document.getElementById('statStreak').innerText = `${{streak}} ${{streak === 1 ? 'Day' : 'Days'}}`;
             document.getElementById('analyticsModal').style.display = 'flex';
         }}
         function closeAnalyticsModal() {{ document.getElementById('analyticsModal').style.display = 'none'; }}
@@ -1733,7 +1957,7 @@ def export_paginated_files():
                 localStorage.setItem('readerStreak', streak);
             }}
             let badge = document.getElementById('streakBadge');
-            if (badge) badge.innerText = `🔥 Streak: ${{streak}} Days`;
+            if (badge) badge.innerText = `🔥 Streak: ${{streak}} ${{streak === 1 ? 'Day' : 'Days'}}`;
         }}
         function syncBookmarkUI() {{
             let saved = getSavedIds();
@@ -1927,7 +2151,8 @@ def export_paginated_files():
             let sent = card.getAttribute('data-sentiment') || '';
             let src = card.getAttribute('data-source-label') || 'News Source';
             let tgl = card.getAttribute('data-date') || '-';
-            let readMins = card.getAttribute('data-readmins') || '2';
+            let readMins = parseInt(card.getAttribute('data-readmins') || '2');
+            let minLabel = readMins === 1 ? 'min' : 'mins';
 
             activeReadingId = id;
             recordClick(id);
@@ -1969,7 +2194,7 @@ def export_paginated_files():
                             <textarea id="notes-${{id}}" placeholder="Write personal notes or highlight article text here..." style="width: 100%; height: 60px; background: transparent; border: none; color: var(--text-main); resize: vertical; outline: none; font-family: inherit;" oninput="savePersonalNote(${{id}})"></textarea>
                         </div>
                         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-                            <div id="timeRemaining-${{id}}" style="font-size:12px; font-weight:600; color:var(--primary);">⏱️ ~${{readMins}} mins left to finish</div>
+                            <div id="timeRemaining-${{id}}" style="font-size:12px; font-weight:600; color:var(--primary);">⏱️ ~${{readMins}} ${{minLabel}} left to finish</div>
                             <div id="readPct-${{id}}" style="font-size:12px; font-weight:700; color:var(--text-muted);">📖 0% read</div>
                         </div>
                         <hr style="border:0; border-top:1px solid var(--border); margin:15px 0;">
@@ -2016,7 +2241,8 @@ def export_paginated_files():
                     let totalWords = matchW ? parseInt(matchW[1]) : 250;
                     let remainingWords = Math.max(10, Math.round(totalWords * (1 - (scrollTop / (scrollHeight || 1)))));
                     let remainingMin = Math.max(1, Math.ceil(remainingWords / currentWpm));
-                    timeEl.innerText = `⏱️ ~${{remainingMin}} mins left (${{currentWpm}} WPM)`;
+                    let minWord = remainingMin === 1 ? 'min' : 'mins';
+                    timeEl.innerText = `⏱️ ~${{remainingMin}} ${{minWord}} left (${{currentWpm}} WPM)`;
                 }}
                 if (pctEl) pctEl.innerText = `📖 ${{pct}}% read`;
             }}
@@ -2081,6 +2307,7 @@ def export_paginated_files():
             let text = el.innerText.replace(/Read original article.*/g, '').replace(/Quick Jump:.*/g, '').trim();
             if (window.speechSynthesis.speaking) {{ window.speechSynthesis.cancel(); btn.innerText = '🔊 Listen'; return; }}
             let utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
             utterance.onend = () => {{ btn.innerText = '🔊 Listen'; }};
             window.speechSynthesis.speak(utterance);
             btn.innerText = '⏹️ Stop Audio';
@@ -2126,6 +2353,8 @@ def export_paginated_files():
         full_page_html = inject_prev_next_pagination_links(full_page_html, page_num, total_pages)
         full_page_html = defer_non_critical_scripts(full_page_html)
         full_page_html = add_image_dimensions_and_decoding(full_page_html)
+        full_page_html = inject_pre_connect_hints(full_page_html)
+        full_page_html = generate_security_headers_meta(full_page_html)
         with open(output_file, "w", encoding="utf-8") as f:
             f.write(full_page_html)
 
@@ -2155,7 +2384,7 @@ def save_checkpoint(last_index, total_feeds):
     data = {
         "last_index": last_index,
         "total_feeds": total_feeds,
-        "updated_at": datetime.now().isoformat()
+        "updated_at": format_iso_local(now_local())
     }
     with open(CHECKPOINT_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
@@ -2197,7 +2426,7 @@ def log_dead_feed(feed_url, reason="Empty or Error"):
     """Mencatat RSS feed yang mati/error ke dead_feeds.log agar mudah dievaluasi."""
     try:
         with open("dead_feeds.log", "a", encoding="utf-8") as f:
-            f.write(f"[{datetime.now().isoformat()}] {feed_url} -> {reason}\n")
+            f.write(f"[{format_iso_local(now_local())}] {feed_url} -> {reason}\n")
     except Exception:
         pass
 
@@ -2251,7 +2480,7 @@ def generate_category_stats_summary(rows):
         cat_counter[detect_category(row[1])] += 1
         source_counter[extract_source_domain(row[6])] += 1
     stats = {
-        "generated_at": datetime.now().isoformat(),
+        "generated_at": format_iso_local(now_local()),
         "total_articles": len(rows),
         "by_category": dict(cat_counter),
         "top_sources": dict(source_counter.most_common(15))
@@ -2383,7 +2612,7 @@ def reset_checkpoint_if_completed(total_feeds):
 
 
 def ping_indexnow(urls, indexnow_key=None):
-    """Mengirim URL artikel terbaru ke IndexNow API jika INDEXNOW_KEY tersedia."""
+    """Mengirim URL artikel terbaru & homepage ke IndexNow API jika INDEXNOW_KEY tersedia."""
     key = indexnow_key or os.environ.get("INDEXNOW_KEY", "").strip()
     if not key or not urls:
         return False
@@ -2392,7 +2621,7 @@ def ping_indexnow(urls, indexnow_key=None):
         payload = {
             "host": host,
             "key": key,
-            "urlList": list(urls)[:1000],
+            "urlList": deduplicate_urls_preserve_order(list(urls))[:1000],
         }
         resp = requests.post("https://api.indexnow.org/indexnow", json=payload, timeout=10)
         return resp.status_code in (200, 202)
@@ -2412,24 +2641,44 @@ def compute_content_hash(text_html):
     return hashlib.sha256(normalized.encode("utf-8")).hexdigest()
 
 
-def filter_stale_articles(rows, max_age_days=365):
-    """3. Menyaring artikel agar hanya mempertahankan artikel dalam rentang `max_age_days` hari terakhir."""
-    if max_age_days <= 0:
+def filter_stale_articles(rows, max_age_hours=DB_RETENTION_HOURS):
+    """3. Menyaring artikel agar hanya mempertahankan artikel dalam rentang `max_age_hours` jam terakhir (UTC-aware)."""
+    if not max_age_hours or max_age_hours <= 0:
         return list(rows)
-    cutoff = datetime.now() - timedelta(days=max_age_days)
+    cutoff = now_utc() - timedelta(hours=float(max_age_hours))
     kept = []
     for row in rows:
         raw_date = row[4] if len(row) > 4 else None
-        if not raw_date:
-            kept.append(row)
-            continue
-        try:
-            dt = datetime.fromisoformat(str(raw_date).replace("Z", "+00:00")).replace(tzinfo=None)
-            if dt >= cutoff:
-                kept.append(row)
-        except Exception:
+        dt = parse_to_utc(raw_date)
+        if dt is None or dt >= cutoff:
             kept.append(row)
     return kept
+
+
+def purge_stale_articles_by_age(db_path=DB_PATH, max_age_hours=DB_RETENTION_HOURS, min_keep=20):
+    """Membersihkan artikel kedaluwarsa di SQLite sambil menjaga minimal `min_keep` artikel terbaru agar portal tidak kosong."""
+    if not max_age_hours or max_age_hours <= 0 or not os.path.exists(db_path):
+        return 0
+    try:
+        cutoff = now_utc() - timedelta(hours=float(max_age_hours))
+        conn = sqlite3.connect(db_path, timeout=30)
+        cur = conn.cursor()
+        cur.execute("SELECT id, tanggal_publish FROM artikel ORDER BY id DESC")
+        all_items = cur.fetchall()
+        stale_ids = []
+        for idx, (aid, tgl_pub) in enumerate(all_items):
+            if idx < min_keep:
+                continue
+            dt = parse_to_utc(tgl_pub)
+            if dt is not None and dt < cutoff:
+                stale_ids.append((aid,))
+        if stale_ids:
+            cur.executemany("DELETE FROM artikel WHERE id = ?", stale_ids)
+            conn.commit()
+        conn.close()
+        return len(stale_ids)
+    except Exception:
+        return 0
 
 
 def summarize_feed_domains(rss_urls, top_n=10):
@@ -2473,7 +2722,7 @@ def build_search_index_json(rows, limit=1000):
             "url": get_article_rel_url(judul, artikel_id),
             "category": detect_category(judul),
             "source": extract_source_domain(link),
-            "published": (tanggal_publish or "")[:10],
+            "published": format_iso_local(tanggal_publish) if tanggal_publish else "",
         })
     out_path = os.path.join(api_dir, "search_index.json")
     with open(out_path, "w", encoding="utf-8") as f:
@@ -2485,7 +2734,7 @@ def generate_json_feed(rows, limit=30):
     """7. Membuat feed.json berstandar JSON Feed 1.1 sebagai pelengkap feed.xml."""
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     items = []
-    for row in sorted(rows, key=lambda x: x[0], reverse=True)[:limit]:
+    for row in list(rows)[:limit]:
         artikel_id, judul, konten, gambar, tanggal_publish, _, _ = row
         plain = BeautifulSoup(konten, "html.parser").get_text(" ", strip=True)
         items.append({
@@ -2494,12 +2743,13 @@ def generate_json_feed(rows, limit=30):
             "title": judul,
             "content_text": plain[:500],
             "image": validate_image_url(gambar),
-            "date_published": tanggal_publish or datetime.now().isoformat(),
+            "date_published": format_iso_local(tanggal_publish) if tanggal_publish else format_iso_local(),
+            "language": "en",
             "tags": [detect_category(judul)],
         })
     feed_payload = {
         "version": "https://jsonfeed.org/version/1.1",
-        "title": "Portal Berita Interaktif - JSON Feed",
+        "title": "Global News Desk - English JSON Feed",
         "home_page_url": f"{BASE_URL}/",
         "feed_url": f"{BASE_URL}/feed.json",
         "items": items,
@@ -2515,8 +2765,8 @@ def generate_archive_index_page(rows):
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     grouped = defaultdict(list)
     for row in rows:
-        raw_date = str(row[4] or "")
-        month_key = raw_date[:7] if re.match(r'^\d{4}-\d{2}', raw_date) else "Undated"
+        dt = parse_to_utc(row[4])
+        month_key = dt.astimezone(LOCAL_TZ).strftime("%Y-%m") if dt else "Undated"
         grouped[month_key].append(row)
 
     sections = []
@@ -2532,8 +2782,9 @@ def generate_archive_index_page(rows):
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>News Archive | Portal Berita Interaktif</title>
+    <title>News Archive | Interactive News Portal</title>
     <link rel="canonical" href="{BASE_URL}/archive.html">
     <style>
         :root {{ --bg-color:#f8fafc; --text-main:#1e293b; --primary:#2563eb; }}
@@ -2546,6 +2797,7 @@ def generate_archive_index_page(rows):
     {''.join(sections) if sections else '<p>No archived articles yet.</p>'}
 </body>
 </html>"""
+    html_archive = apply_shared_page_theme_and_footer(html_archive)
     out_path = os.path.join(OUTPUT_DIR, "archive.html")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(html_archive)
@@ -2558,10 +2810,11 @@ def generate_humans_txt():
     out_path = os.path.join(OUTPUT_DIR, "humans.txt")
     content = (
         "/* TEAM */\n"
-        "Site: Portal Berita Interaktif\n"
+        "Site: Global News Desk - Interactive News Portal\n"
         f"URL: {BASE_URL}\n"
         "\n/* SITE */\n"
-        f"Last update: {datetime.now().strftime('%Y-%m-%d')}\n"
+        f"Last update: {format_iso_local(now_local())}\n"
+        "Language: English\n"
         "Standards: HTML5, CSS3, RSS 2.0, JSON Feed 1.1\n"
         "Generator: Python RSS Static Portal Builder\n"
     )
@@ -2580,7 +2833,6 @@ def write_cname_if_configured(custom_domain=None):
     with open(cname_path, "w", encoding="utf-8") as f:
         f.write(domain + "\n")
     return cname_path
-
 
 
 def normalize_feed_url(url):
@@ -2691,7 +2943,7 @@ def export_opml_subscriptions(rss_urls, output_path=None, max_items=5000):
     opml_xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<opml version="2.0">\n'
-        "  <head><title>Portal Berita RSS Feeds</title></head>\n"
+        "  <head><title>Global News Desk RSS Feeds</title></head>\n"
         "  <body>\n"
         + "\n".join(outlines)
         + ("\n" if outlines else "")
@@ -2703,16 +2955,16 @@ def export_opml_subscriptions(rss_urls, output_path=None, max_items=5000):
 
 
 def generate_sitemap_index(page_sitemaps, output_path=None):
-    """9. Membuat sitemapindex.xml jika situs memiliki banyak file sitemap terpisah."""
+    """9. Membuat sitemapindex.xml dengan lastmod timestamp lengkap agar Google langsung mengenali pembaruan per jam."""
     target = output_path or os.path.join(OUTPUT_DIR, "sitemapindex.xml")
     folder = os.path.dirname(target)
     if folder:
         os.makedirs(folder, exist_ok=True)
-    today = datetime.now().strftime("%Y-%m-%d")
+    now_iso = format_iso_local(now_local())
     entries = []
     for sm in page_sitemaps:
         loc = sm if str(sm).startswith("http") else f"{BASE_URL}/{str(sm).lstrip('/')}"
-        entries.append(f"  <sitemap><loc>{xml_escape(loc)}</loc><lastmod>{today}</lastmod></sitemap>")
+        entries.append(f"  <sitemap><loc>{xml_escape(loc)}</loc><lastmod>{now_iso}</lastmod></sitemap>")
     xml_doc = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -2731,47 +2983,49 @@ def append_build_history_log(metrics_dict, log_path=None):
     folder = os.path.dirname(target)
     if folder:
         os.makedirs(folder, exist_ok=True)
-    record = {"timestamp": datetime.now().isoformat(), **(metrics_dict or {})}
+    record = {"timestamp": format_iso_local(now_local()), **(metrics_dict or {})}
     with open(target, "a", encoding="utf-8") as f:
         f.write(json.dumps(record, ensure_ascii=False) + "\n")
     return target
 
 
-
 # --- 10 FAST-INDEXING & CRAWL ACCELERATION FUNCTIONS ---
 
-def generate_google_news_sitemap(rows, hours=48):
-    """1. Membuat news-sitemap.xml khusus artikel terbaru (48 jam) dengan skema Google News."""
+def generate_google_news_sitemap(rows, hours=NEWS_SITEMAP_HOURS):
+    """1. Membuat news-sitemap.xml khusus artikel terbaru (default 1 jam, fallback 48 jam) dengan skema Google News."""
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    cutoff = datetime.now() - timedelta(hours=hours)
-    recent_items = []
-    for row in rows:
-        artikel_id, judul, _, _, tanggal_publish, _, _ = row
-        pub_dt = None
-        if tanggal_publish:
-            try:
-                pub_dt = datetime.fromisoformat(str(tanggal_publish).replace("Z", "+00:00")).replace(tzinfo=None)
-            except Exception:
-                pub_dt = None
-        if pub_dt is None or pub_dt >= cutoff:
-            pub_iso = (pub_dt or datetime.now()).strftime("%Y-%m-%dT%H:%M:%SZ")
-            loc = xml_escape(get_article_abs_url(judul, artikel_id))
-            title_esc = xml_escape(str(judul)[:110])
-            recent_items.append(
-                f"  <url>\n"
-                f"    <loc>{loc}</loc>\n"
-                f"    <news:news>\n"
-                f"      <news:publication>\n"
-                f"        <news:name>Global News Desk</news:name>\n"
-                f"        <news:language>en</news:language>\n"
-                f"      </news:publication>\n"
-                f"      <news:publication_date>{pub_iso}</news:publication_date>\n"
-                f"      <news:title>{title_esc}</news:title>\n"
-                f"    </news:news>\n"
-                f"  </url>"
-            )
-        if len(recent_items) >= 1000:
-            break
+    current_utc = now_utc()
+    cutoff = current_utc - timedelta(hours=float(hours))
+
+    def _collect(cutoff_dt):
+        collected = []
+        for row in rows:
+            artikel_id, judul, _, _, tanggal_publish, _, _ = row
+            pub_dt = parse_to_utc(tanggal_publish)
+            if pub_dt is not None and pub_dt >= cutoff_dt:
+                pub_iso = pub_dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                loc = xml_escape(get_article_abs_url(judul, artikel_id))
+                title_esc = xml_escape(str(judul)[:110])
+                collected.append(
+                    f"  <url>\n"
+                    f"    <loc>{loc}</loc>\n"
+                    f"    <news:news>\n"
+                    f"      <news:publication>\n"
+                    f"        <news:name>Global News Desk</news:name>\n"
+                    f"        <news:language>en</news:language>\n"
+                    f"      </news:publication>\n"
+                    f"      <news:publication_date>{pub_iso}</news:publication_date>\n"
+                    f"      <news:title>{title_esc}</news:title>\n"
+                    f"    </news:news>\n"
+                    f"  </url>"
+                )
+            if len(collected) >= 1000:
+                break
+        return collected
+
+    recent_items = _collect(cutoff)
+    if not recent_items:
+        recent_items = _collect(current_utc - timedelta(hours=48))
 
     xml_out = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -2843,17 +3097,19 @@ def generate_html_sitemap_page(rows, limit=1500):
     for row in list(rows)[:limit]:
         aid, judul, _, _, tgl, _, _ = row
         rel_url = get_article_rel_url(judul, aid)
-        date_str = (tgl or "")[:10]
+        date_str, rel_age, _ = format_relative_age(tgl)
+        rel_suffix = f" - {rel_age}" if rel_age else ""
         links_html.append(
-            f'<li><span style="color:#64748b;font-size:12px;">[{escape_html_text(date_str)}]</span> '
+            f'<li><span style="color:#64748b;font-size:12px;">[{escape_html_text(date_str + rel_suffix)}]</span> '
             f'<a href="{rel_url}">#{aid}. {escape_html_text(judul)}</a></li>'
         )
     html_doc = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML Sitemap - All Articles | Portal Berita Interaktif</title>
+    <title>HTML Sitemap - All Articles | Interactive News Portal</title>
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="{BASE_URL}/sitemap.html">
     <style>
@@ -2934,14 +3190,14 @@ def generate_llms_txt(rows, limit=200):
     """8. Membuat llms.txt standar di root situs untuk pengindeksan cepat oleh AI Search (Perplexity/ChatGPT/AI Overviews)."""
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     lines = [
-        "# Portal Berita Interaktif",
-        f"> Curated daily technology, hardware, EV, gadgets, and business news directory ({BASE_URL}).",
+        "# Global News Desk - Interactive News Portal",
+        f"> Hourly curated English technology, hardware, EV, gadgets, and business news directory ({BASE_URL}).",
         "",
         "## Core Endpoints",
         f"- [Home Catalog]({BASE_URL}/index.html): Latest interactive news catalog",
         f"- [HTML Sitemap]({BASE_URL}/sitemap.html): Full flat directory of articles",
         f"- [XML Sitemap]({BASE_URL}/sitemapindex.xml): Master sitemap index",
-        f"- [News Sitemap]({BASE_URL}/news-sitemap.xml): Last 48 hours news feed",
+        f"- [News Sitemap]({BASE_URL}/news-sitemap.xml): Last 1 hour / latest news feed",
         f"- [RSS Feed]({BASE_URL}/feed.xml): Main RSS 2.0 syndication",
         f"- [JSON Feed]({BASE_URL}/feed.json): JSON Feed 1.1 endpoint",
         "",
@@ -2950,7 +3206,7 @@ def generate_llms_txt(rows, limit=200):
     for row in list(rows)[:limit]:
         aid, judul, _, _, tgl, _, _ = row
         abs_url = get_article_abs_url(judul, aid)
-        date_part = f" ({tgl[:10]})" if tgl else ""
+        date_part = f" ({format_iso_local(tgl)})" if tgl else ""
         lines.append(f"- [{judul}]({abs_url}){date_part}")
 
     out_path = os.path.join(OUTPUT_DIR, "llms.txt")
@@ -3000,18 +3256,21 @@ def build_pillar_topic_hubs(rows, min_articles=5, max_hubs=25):
             aid, judul, _, _, tgl, _, link = r
             rel_url = get_article_rel_url(judul, aid)
             src_name = extract_source_domain(link)
+            tgl_label, rel_age, _ = format_relative_age(tgl)
+            rel_suffix = f" ({rel_age})" if rel_age else ""
             list_items.append(
                 f'<li style="margin-bottom:8px;"><a href="{rel_url}" style="color:#2563eb;text-decoration:none;font-weight:600;">#{aid}. {escape_html_text(judul)}</a> '
-                f'<span style="color:#64748b;font-size:12px;">({escape_html_text(src_name)} &bull; {escape_html_text((tgl or "")[:10])})</span></li>'
+                f'<span style="color:#64748b;font-size:12px;">({escape_html_text(src_name)} &bull; {escape_html_text(tgl_label + rel_suffix)})</span></li>'
             )
 
         hub_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Topic Hub: {escape_html_text(kw.title())} ({len(items)} Articles) | Portal Berita</title>
-    <meta name="description" content="Complete coverage and latest news updates about {escape_html_text(kw)}.">
+    <title>Topic Hub: {escape_html_text(kw.title())} ({len(items)} Articles) | Global News Desk</title>
+    <meta name="description" content="Complete coverage and latest English news updates about {escape_html_text(kw)}.">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="{hub_url}">
     <style>
@@ -3021,10 +3280,11 @@ def build_pillar_topic_hubs(rows, min_articles=5, max_hubs=25):
 <body>
     <p><a href="index.html" style="color:#2563eb;font-weight:700;text-decoration:none;">&larr; Home</a> &bull; <a href="sitemap.html" style="color:#2563eb;text-decoration:none;">All Topics &amp; Links</a></p>
     <h1>🏷️ Topic Cluster: {escape_html_text(kw.title())}</h1>
-    <p style="color:#64748b;">Showing {len(list_items)} curated articles covering <strong>{escape_html_text(kw)}</strong>.</p>
+    <p style="color:#64748b;">Showing {len(list_items)} curated English articles covering <strong>{escape_html_text(kw)}</strong>.</p>
     <ul style="padding-left:20px;">{''.join(list_items)}</ul>
 </body>
 </html>"""
+        hub_html = apply_shared_page_theme_and_footer(hub_html)
         with open(filepath, "w", encoding="utf-8") as f:
             f.write(hub_html)
 
@@ -3114,7 +3374,7 @@ def generate_eeat_trust_pages():
     pages = {
         "about.html": (
             "About Global News Desk",
-            "Global News Desk curates and summarizes daily technology, hardware, EV, and business updates from reputable public sources."
+            "Global News Desk curates and summarizes hourly English technology, hardware, EV, and business updates from reputable public sources."
         ),
         "editorial-policy.html": (
             "Editorial Policy & Corrections",
@@ -3129,8 +3389,9 @@ def generate_eeat_trust_pages():
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{heading} | Portal Berita Interaktif</title>
+    <title>{heading} | Interactive News Portal</title>
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="{url}">
 </head>
@@ -3152,11 +3413,11 @@ def append_extra_urls_to_sitemap(extra_urls, sitemap_filename="sitemap.xml"):
         return 0
     with open(sitemap_path, "r", encoding="utf-8") as f:
         xml_text = f.read()
-    today = datetime.now().strftime("%Y-%m-%d")
+    now_iso = format_iso_local(now_local())
     added = []
     for u in extra_urls:
         if u and u not in xml_text:
-            added.append(f'  <url><loc>{xml_escape(u)}</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>')
+            added.append(f'  <url><loc>{xml_escape(u)}</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>0.7</priority></url>')
     if not added:
         return 0
     xml_text = xml_text.replace("</urlset>", "\n".join(added) + "\n</urlset>", 1)
@@ -3166,15 +3427,16 @@ def append_extra_urls_to_sitemap(extra_urls, sitemap_filename="sitemap.xml"):
 
 
 def generate_accurate_article_lastmod(tanggal_update, tanggal_publish):
-    """8. Mengambil tanggal asli artikel untuk <lastmod> sitemap (Google mengabaikan lastmod jika semua disamakan hari ini)."""
-    raw = str(tanggal_update or tanggal_publish or "")
-    if re.match(r"^\d{4}-\d{2}-\d{2}", raw):
-        return raw[:10]
-    return datetime.now().strftime("%Y-%m-%d")
+    """8. Mengambil timestamp W3C Datetime penuh asli artikel (termasuk jam & timezone) untuk <lastmod> sitemap."""
+    raw = tanggal_update or tanggal_publish
+    dt = parse_to_utc(raw)
+    if dt is not None:
+        return dt.astimezone(LOCAL_TZ).isoformat(timespec="seconds")
+    return format_iso_local(now_local())
 
 
 def generate_firebase_headers_config(output_path="firebase_seo_headers_snippet.json"):
-    """9. Membuat snippet header cache & X-Robots-Tag untuk Firebase Hosting agar crawling lebih cepat & hemat bandwidth."""
+    """9. Membuat snippet header cache pendek (15 menit) & X-Robots-Tag untuk Firebase Hosting agar update per jam cepat terbaca."""
     config = {
         "hosting": {
             "cleanUrls": True,
@@ -3183,13 +3445,13 @@ def generate_firebase_headers_config(output_path="firebase_seo_headers_snippet.j
                 {
                     "source": "**/*.html",
                     "headers": [
-                        {"key": "Cache-Control", "value": "public, max-age=3600, must-revalidate"},
+                        {"key": "Cache-Control", "value": "public, max-age=900, must-revalidate"},
                         {"key": "X-Robots-Tag", "value": "index, follow, max-image-preview:large"}
                     ]
                 },
                 {
-                    "source": "**/{sitemap*.xml,feed.xml,robots.txt}",
-                    "headers": [{"key": "Cache-Control", "value": "public, max-age=900"}]
+                    "source": "**/{sitemap*.xml,feed.xml,atom.xml,robots.txt}",
+                    "headers": [{"key": "Cache-Control", "value": "public, max-age=300"}]
                 }
             ]
         }
@@ -3215,7 +3477,7 @@ def ping_google_indexing_api(urls, service_account_file=None):
         creds.refresh(GoogleAuthRequest())
         headers = {"Authorization": f"Bearer {creds.token}", "Content-Type": "application/json"}
         sent = 0
-        for u in list(urls)[:100]:
+        for u in deduplicate_urls_preserve_order(list(urls))[:100]:
             r = requests.post(
                 "https://indexing.googleapis.com/v3/urlNotifications:publish",
                 headers=headers,
@@ -3258,8 +3520,9 @@ def generate_website_searchaction_jsonld():
     schema = {
         "@context": "https://schema.org",
         "@type": "WebSite",
-        "name": "Global News Desk - Portal Berita Interaktif",
+        "name": "Global News Desk - Interactive News Portal",
         "url": f"{BASE_URL}/",
+        "inLanguage": "en",
         "potentialAction": {
             "@type": "SearchAction",
             "target": f"{BASE_URL}/index.html?q={{search_term_string}}",
@@ -3294,7 +3557,7 @@ def inject_prev_next_pagination_links(html_content, page_num, total_pages):
         tags.append(f'<link rel="prev" href="{BASE_URL}/{prev_file}">')
         tags.append('<meta name="robots" content="noindex, follow">')
     else:
-        tags.append('<meta name="robots" content="index, follow, max-image-preview:large">')
+        tags.append('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">')
     if page_num < total_pages:
         tags.append(f'<link rel="next" href="{BASE_URL}/page{page_num + 1}.html">')
     return html_content.replace("</head>", "    " + "\n    ".join(tags) + "\n</head>", 1)
@@ -3313,8 +3576,8 @@ def strip_excessive_ads_from_short_articles(html_content, word_count, min_words_
 
 def generate_entity_and_topic_meta_tags(category, tanggal_publish, tanggal_update):
     """7. Menambahkan meta OpenGraph article:section & timestamp agar parser Google Discover lebih akurat."""
-    pub = escape_html_text(tanggal_publish or datetime.now().isoformat())
-    mod = escape_html_text(tanggal_update or tanggal_publish or datetime.now().isoformat())
+    pub = escape_html_text(format_iso_local(tanggal_publish) if tanggal_publish else format_iso_local())
+    mod = escape_html_text(format_iso_local(tanggal_update or tanggal_publish) if (tanggal_update or tanggal_publish) else format_iso_local())
     cat = escape_html_text(category or "General")
     return (
         f'<meta property="article:section" content="{cat}">\n'
@@ -3380,7 +3643,7 @@ def generate_security_and_ads_txt_files():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     well_known = os.path.join(OUTPUT_DIR, ".well-known")
     os.makedirs(well_known, exist_ok=True)
-    expires = (datetime.now() + timedelta(days=365)).strftime("%Y-%m-%dT00:00:00Z")
+    expires = (now_utc() + timedelta(days=365)).strftime("%Y-%m-%dT00:00:00Z")
     sec_txt = (
         f"Contact: mailto:admin@{urlparse(BASE_URL).netloc or 'example.com'}\n"
         f"Expires: {expires}\n"
@@ -3451,7 +3714,6 @@ def generate_default_favicon_ico():
     ico_path = os.path.join(OUTPUT_DIR, "favicon.ico")
     if os.path.exists(ico_path) and os.path.getsize(ico_path) > 0:
         return ico_path
-    # Minimal valid 1x1 RGBA ICO binary
     ico_bytes = (
         b"\x00\x00\x01\x00\x01\x00\x01\x01\x00\x00\x01\x00\x20\x00"
         b"\x30\x00\x00\x00\x16\x00\x00\x00\x28\x00\x00\x00\x01\x00"
@@ -3474,10 +3736,10 @@ def generate_nojekyll_and_cache_headers():
     headers_path = os.path.join(OUTPUT_DIR, "_headers")
     headers_content = (
         "/*.html\n"
-        "  Cache-Control: public, max-age=3600, must-revalidate\n"
+        "  Cache-Control: public, max-age=900, must-revalidate\n"
         "  X-Robots-Tag: index, follow, max-image-preview:large\n"
         "/sitemap*.xml\n"
-        "  Cache-Control: public, max-age=900\n"
+        "  Cache-Control: public, max-age=300\n"
     )
     with open(headers_path, "w", encoding="utf-8") as f:
         f.write(headers_content)
@@ -3515,15 +3777,15 @@ def build_rss_entry_summary_fallback_guard(html_content):
 
 
 def generate_atom_feed(rows, limit=30):
-    """8. Membuat atom.xml berstandar Atom 1.0 sebagai pelengkap feed.xml dan feed.json."""
+    """8. Membuat atom.xml berstandar Atom 1.0 dengan timestamp UTC akurat sebagai pelengkap feed.xml dan feed.json."""
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    now_iso = datetime.now().strftime("%Y-%m-%dT%H:%M:%SZ")
+    now_iso = format_iso_utc_z(now_utc())
     entries = []
-    for row in sorted(rows, key=lambda x: x[0], reverse=True)[:limit]:
+    for row in list(rows)[:limit]:
         aid, judul, konten, _, tgl_pub, tgl_upd, _ = row
         abs_url = xml_escape(get_article_abs_url(judul, aid))
         summary = xml_escape(BeautifulSoup(konten, "html.parser").get_text(" ", strip=True)[:280])
-        upd_iso = f"{str(tgl_upd or tgl_pub or now_iso)[:19]}Z" if re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}", str(tgl_upd or tgl_pub or "")) else now_iso
+        upd_iso = format_iso_utc_z(tgl_upd or tgl_pub)
         entries.append(
             f"  <entry>\n"
             f"    <title>{xml_escape(judul)}</title>\n"
@@ -3535,7 +3797,7 @@ def generate_atom_feed(rows, limit=30):
         )
     atom_xml = (
         '<?xml version="1.0" encoding="utf-8"?>\n'
-        '<feed xmlns="http://www.w3.org/2005/Atom">\n'
+        '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">\n'
         '  <title>Global News Desk - Atom Feed</title>\n'
         f'  <link href="{xml_escape(BASE_URL)}/atom.xml" rel="self"/>\n'
         f'  <link href="{xml_escape(BASE_URL)}/"/>\n'
@@ -3566,11 +3828,17 @@ def remove_noindex_urls_from_sitemap(sitemap_filename="sitemap.xml"):
 
 
 def sync_lastmod_dates_in_sitemap(rows, sitemap_filename="sitemap.xml"):
-    """10. Mengganti <lastmod> tiap artikel di sitemap.xml dengan tanggal asli artikel agar sinyal freshness akurat."""
+    """10. Mengganti <lastmod> tiap artikel & homepage di sitemap.xml dengan timestamp lengkap agar sinyal freshness akurat."""
     sitemap_path = os.path.join(OUTPUT_DIR, sitemap_filename)
     if not rows or not os.path.exists(sitemap_path):
         return 0
-    url_to_date = {}
+    now_iso = format_iso_local(now_local())
+    url_to_date = {
+        f"{BASE_URL}/": now_iso,
+        f"{BASE_URL}/index.html": now_iso,
+        f"{BASE_URL}/feed.xml": now_iso,
+        f"{BASE_URL}/archive.html": now_iso,
+    }
     for row in rows:
         aid, judul, _, _, tgl_pub, tgl_upd, _ = row
         url_to_date[get_article_abs_url(judul, aid)] = generate_accurate_article_lastmod(tgl_upd, tgl_pub)
@@ -3606,13 +3874,19 @@ def has_minimum_paragraph_structure(html_content, min_paragraphs=4):
     return len(valid_paras) >= int(min_paragraphs)
 
 
-def filter_non_english_gibberish(html_content, min_ascii_ratio=0.80):
-    """2. Menyaring teks rusak/karakter aneh dengan memastikan mayoritas karakter adalah ASCII wajar."""
+def filter_non_english_gibberish(html_content, min_ascii_ratio=0.80, min_en_stopword_ratio=0.06):
+    """2. Memastikan teks bersih (ASCII >= 80%) dan benar-benar berbahasa Inggris (bukan Indonesia/Spanyol/Prancis/Jerman)."""
     plain = BeautifulSoup(str(html_content or ""), "html.parser").get_text(" ", strip=True)
     if len(plain) < 50:
         return False
     ascii_chars = sum(1 for ch in plain if 32 <= ord(ch) <= 126)
-    return (ascii_chars / len(plain)) >= min_ascii_ratio
+    if (ascii_chars / len(plain)) < min_ascii_ratio:
+        return False
+    words = re.findall(r"\b[a-z]+\b", plain.lower())
+    if len(words) < 30:
+        return False
+    en_hits = sum(1 for w in words if w in ENGLISH_DISTINCTIVE_STOPWORDS)
+    return (en_hits / len(words)) >= min_en_stopword_ratio
 
 
 def calculate_reading_engagement_score(word_count, paragraph_count=4, has_image=True):
@@ -3704,7 +3978,7 @@ def build_rss_health_summary_json(total_feeds, new_articles, duplicates, dead_lo
         except Exception:
             dead_count = 0
     payload = {
-        "updated_at": datetime.now().isoformat(),
+        "updated_at": format_iso_local(now_local()),
         "total_feeds": int(total_feeds),
         "new_articles": int(new_articles),
         "duplicates": int(duplicates),
@@ -3784,6 +4058,7 @@ def scrape_massive_rss(batch_size=DEFAULT_BATCH_SIZE):
     shared_links = load_existing_links_set(DB_PATH)
 
     print(f"[*] Target Domain Otomatis : {BASE_URL}")
+    print(f"[*] Filter Usia Artikel    : Maks {MAX_ARTICLE_AGE_HOURS} jam | Hanya Hari Ini: {ONLY_TODAY} (UTC{LOCAL_TZ_OFFSET_HOURS:+d}) | Bahasa: English Only")
     print(f"[*] Total RSS Dibaca       : {total_clean_rss}")
     print(f"[*] Memproses Batch RSS    : urutan {start_idx + 1} s/d {end_idx} ({len(batch_urls)} feed)")
     print(f"[*] Batas Waktu Aman       : {MAX_RUNTIME_MINUTES} menit (cadangan build+push {SCRAPE_RESERVE_MINUTES} menit)\n")
@@ -3834,6 +4109,14 @@ def scrape_massive_rss(batch_size=DEFAULT_BATCH_SIZE):
     print(f" - Duplikat/Eksis: {total_duplikat}")
     print("=" * 45)
 
+    purged_dups = purge_duplicate_articles_in_db(DB_PATH)
+    if purged_dups:
+        print(f"🧹 Menghapus {purged_dups} duplikat judul di database")
+
+    purged_stale = purge_stale_articles_by_age(DB_PATH, max_age_hours=DB_RETENTION_HOURS, min_keep=20)
+    if purged_stale:
+        print(f"🧹 Menghapus {purged_stale} artikel kedaluwarsa (> {DB_RETENTION_HOURS} jam)")
+
     purged_old = purge_old_articles_from_db(DB_PATH, keep_latest=MAX_DB_ARTICLES)
     if purged_old:
         print(f"🧹 Menghapus {purged_old} artikel lama melebihi batas {MAX_DB_ARTICLES}")
@@ -3844,7 +4127,7 @@ def scrape_massive_rss(batch_size=DEFAULT_BATCH_SIZE):
     conn = sqlite3.connect(DB_PATH, timeout=30)
     cur = conn.cursor()
     cur.execute("SELECT id, judul, konten, gambar, tanggal_publish, tanggal_update, link FROM artikel ORDER BY id DESC")
-    all_rows = cur.fetchall()
+    all_rows = sort_rows_by_newest_publish(cur.fetchall())
     conn.close()
 
     removed_orphans = cleanup_orphan_html_files([r[0] for r in all_rows])
@@ -3858,7 +4141,7 @@ def scrape_massive_rss(batch_size=DEFAULT_BATCH_SIZE):
 
     export_opml_subscriptions(all_rss_urls)
     generate_atom_feed(all_rows)
-    generate_google_news_sitemap(all_rows, hours=48)
+    generate_google_news_sitemap(all_rows, hours=NEWS_SITEMAP_HOURS)
     generate_image_sitemap(all_rows)
     generate_html_sitemap_page(all_rows)
     hub_urls = build_pillar_topic_hubs(all_rows, min_articles=5, max_hubs=25)
@@ -3874,9 +4157,12 @@ def scrape_massive_rss(batch_size=DEFAULT_BATCH_SIZE):
     generate_llms_txt(all_rows)
     generate_indexnow_key_file()
     generate_sitemap_index(["sitemap.xml", "news-sitemap.xml", "image-sitemap.xml"])
+
+    homepage_and_new_urls = [f"{BASE_URL}/", f"{BASE_URL}/index.html"] + single_article_urls[:100] + hub_urls[:25]
     ping_websub_hub(f"{BASE_URL}/feed.xml")
-    ping_indexnow(single_article_urls[:100] + hub_urls[:25])
-    ping_google_indexing_api(single_article_urls[:50])
+    ping_indexnow(homepage_and_new_urls)
+    ping_google_indexing_api([f"{BASE_URL}/", f"{BASE_URL}/index.html"] + single_article_urls[:50])
+
     prune_dead_feeds_log()
     build_rss_health_summary_json(total_clean_rss, total_baru, total_duplikat)
     repo_mb = enforce_repo_total_size_budget(max_total_mb=450)
