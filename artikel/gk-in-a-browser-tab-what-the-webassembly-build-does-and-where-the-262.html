@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gk in a browser tab: what the WebAssembly build does, and where the binary still wins</title>
+    <meta name="description" content="Recent findings suggest that grainneukeln (gk) turns a sound into grains and stitches them back into a newly introduced track that keeps the pulse. Earlier">
+    <meta name="keywords" content="browser, webassembly, build, does, where, binary">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/gk-in-a-browser-tab-what-the-webassembly-build-does-and-where-the-262.html">
+    <meta property="og:title" content="gk in a browser tab: what the WebAssembly build does, and where the binary still wins">
+    <meta property="og:description" content="Recent findings suggest that grainneukeln (gk) turns a sound into grains and stitches them back into a newly introduced track that keeps the pulse. Earlier">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyjthq5g3vmv1efxd9n0y.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/gk-in-a-browser-tab-what-the-webassembly-build-does-and-where-the-262.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "gk in a browser tab: what the WebAssembly build does, and where the binary still wins", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyjthq5g3vmv1efxd9n0y.png"], "datePublished": "2026-12-24T22:29:11", "dateModified": "2026-12-24T22:32:07.163801", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/gk-in-a-browser-tab-what-the-webassembly-build-does-and-where-the-262.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "gk in a browser tab: what the WebAssembly build does, and where the binary still wins", "item": "https://slametalbarkah.github.io/importmodif/artikel/gk-in-a-browser-tab-what-the-webassembly-build-does-and-where-the-262.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding gk in a browser tab: what the WebAssembly build does, and where the binary still?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that grainneukeln (gk) turns a sound into grains and stitches them back into a newly introduced track that keeps the pulse. Earlier this month it became one Rust program, and it has a second shape: the same instrument compiled to WebAssembly and served as a static page at gen"}}, {"@type": "Question", "name": "What are the key details about gk in a browser tab: what the WebAssembly build does, and where the binary still?", "acceptedAnswer": {"@type": "Answer", "text": "That paragraph needs the rest of the story, because the browser build makes a few deliberate substitutions. The source for everything below is the project's web/README.md and its release workflow, as they stood on 24 December 2026."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-24T22:29:11">
+    <meta property="article:modified_time" content="2026-12-24T22:32:07.163801">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="gk in a browser tab: what the WebAssembly build does, and where the binary still wins">
+    <meta name="twitter:description" content="Recent findings suggest that grainneukeln (gk) turns a sound into grains and stitches them back into a newly introduced track that keeps the pulse. Earlier">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyjthq5g3vmv1efxd9n0y.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>gk in a browser tab: what the WebAssembly build does, and where the binary still wins</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 24 Dec 2026 &bull; ⏱️ 3 min read (515 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=gk in a browser tab: what the WebAssembly build does, and where the binary still wins%20https://slametalbarkah.github.io/importmodif/artikel/gk-in-a-browser-tab-what-the-webassembly-build-does-and-where-the-262.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=gk in a browser tab: what the WebAssembly build does, and where the binary still wins&url=https://slametalbarkah.github.io/importmodif/artikel/gk-in-a-browser-tab-what-the-webassembly-build-does-and-where-the-262.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that grainneukeln (gk) turns a sound into grains and stitches them back into a newly introduced track that keeps the pulse.</li><li style='margin-bottom:6px;'>That paragraph needs the rest of the story, because the browser build makes a few deliberate substitutions.</li><li style='margin-bottom:6px;'>Recent findings suggest that drop a video and the page shows which grain you are hearing: the picture follows the edit list while the take plays, a timeline strip shows one bar per grain, and clicking a bar plays from there.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-262"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-262"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-262"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="gk in a browser tab: what the WebAssembly build does, and where the binary still wins" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyjthq5g3vmv1efxd9n0y.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-262">Recent findings suggest that grainneukeln (gk) turns a sound into grains and stitches them back into a newly introduced track that keeps the pulse. Earlier this month it became one Rust program, and it has a second shape: the same instrument compiled to WebAssembly and served as a static page at genaforvena.github.io/grainneukeln. Open the tab, drop a file, write a script, press Run. There is nothing to install and nothing is uploaded — the page decodes, analyses and renders in your own browser, with no file I/O and no server-side processing.</p>
+<p>That paragraph needs the rest of the story, because the browser build makes a few deliberate substitutions. The source for everything below is the project's web/README.md and its release workflow, as they stood on 24 December 2026.</p>
+<p>Recent findings suggest that drop a video and the page shows which grain you are hearing: the picture follows the edit list while the take plays, a timeline strip shows one bar per grain, and clicking a bar plays from there. Forward grains play normally; reversed grains step backwards frame by frame, because a video element cannot play in reverse. When the take is longer than the clip, the picture wraps and loops instead of freezing on the last frame. There is no muxed video export — downloads stay WAV, grain log and script, as with the binary.</p>
+<p>Link input is careful about what a static page can and cannot do. A direct http(s) media URL that allows browser CORS (an archive.org file, for example) is fetched in the page and becomes the source. YouTube and any host that refuses browser CORS need a grabber endpoint, configured once as ?grabber=https://host/grab and remembered in localStorage. The page POSTs {"url": ...} and expects the media bytes back with a Content-Type, plus an optional URL-encoded X-Gk-Filename header. A non-2xx reply or a JSON {error} is shown as a plain note. With no grabber configured, or when the grabber refuses, the page names the link and the reason and tells you to download the file and drop it — no silent fallback.</p>
+<p id="sec-mid-262">That grabber is deployed outside the repository on purpose: anything using yt-dlp or ffmpeg stays out of the CC0 codebase, which carries only the page's side of the protocol. The GitHub Pages build ships with no grabber of its own.</p>
+<p>For a local copy, build the module and serve the folder:.</p>
+<p>Recent findings suggest that the Pages workflow runs exactly that build, then three node checks — the page's state helpers, the operator cards, and the generated examples and explainer — and deploys web/ on every push that touches it. On 24 December the page and its wasm module were served from the Pages URL, the three checks passed in a checkout of the public tip, and the web tree matched master.</p>
+<p id="sec-end-262">Sources indicate that if you only want to try gk on a file you own without installing anything, the tab is the shortest path. If you need a recording, the library mixer, or a long session, download the binary from the releases page.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="types-of-ai-agents-and-how-to-build-one-in-python-265.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Types of AI Agents and How to Build One in Python</a></li><li><a href="investor-alert-pomerantz-law-firm-reminds-investors-with-losses-o-188.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Build-A-Bear Workshop, Inc. of Class Action Lawsuit and Upcoming Deadlines - BBW</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/ilya_mozerov_867dbdd91feb/gk-in-a-browser-tab-what-the-webassembly-build-does-and-where-the-binary-still-wins-1n2p" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="obfuscate-dapper-records-without-breaking-binding-263.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #263. Obfuscate Dapper records without breaking binding</a></div>
+        <div><a href="obfuscate-durable-functions-without-breaking-replay-261.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #261. Obfuscate Durable Functions without breaking replay &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="types-of-ai-agents-and-how-to-build-one-in-python-265.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265. Types of AI Agents and How to Build One in Python
+        </a>
+        
+        <a href="breaking-nvidia-just-flagged-a-newly-introduced-risk-for-the-ai-b-219.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219. Breaking: Nvidia Just Flagged a Newly introduced Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.
+        </a>
+        
+        <a href="tech-report-attacker-holds-talks-with-liverpool-about-january-mov-200.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #200. Tech Report: Attacker holds talks with Liverpool about January move, does not even want to return to current club after winter break
+        </a>
+        
+        <a href="investor-alert-pomerantz-law-firm-reminds-investors-with-losses-o-188.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #188. INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Build-A-Bear Workshop, Inc. of Class Action Lawsuit and Upcoming Deadlines - BBW
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="small-businesses-struggle-with-transactions-as-moneris-outage-dra-277.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #277. Small businesses struggle with transactions as Moneris outage drags on</a></li><li style="margin-bottom:5px;"><a href="muddled-government-messaging-leads-to-christmas-bank-run-how-larg-276.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #276. Muddled government messaging leads to Christmas bank run; how large families make it work in Canada; and more</a></li><li style="margin-bottom:5px;"><a href="health-canada-investigating-london-ont-peptide-store-after-agency-275.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #275. Health Canada investigating London, Ont., peptide store after agency claims claims of a raid are false</a></li><li style="margin-bottom:5px;"><a href="canadian-doctors-release-fresh-guidelines-for-prevention-of-long--274.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #274. Canadian doctors release fresh guidelines for prevention of long COVID</a></li><li style="margin-bottom:5px;"><a href="breaking-quantum-x-labs-inc-qxl-stock-surge-15-as-gyroscope-devel-273.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #273. Breaking: Quantum X Labs Inc. (QXL) Stock: Surge 15% as Gyroscope Development Expands</a></li><li style="margin-bottom:5px;"><a href="europe-esma-crowdfunding-report-indicates-little-growth-272.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #272. Europe: ESMA Crowdfunding Report Indicates Little Growth</a></li><li style="margin-bottom:5px;"><a href="ai-cyberattacks-trigger-unprecedented-surge-in-cloudflare-emergen-271.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #271. AI Cyberattacks Trigger Unprecedented Surge in Cloudflare Emergency Response Calls</a></li><li style="margin-bottom:5px;"><a href="tech-report-cyber-threats-force-asian-banks-to-cancel-it-workers--270.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #270. Tech Report: Cyber Threats Force Asian Banks to Cancel IT Workers’ Holiday Breaks</a></li><li style="margin-bottom:5px;"><a href="breaking-il-papa-alla-messa-della-notte-di-natale-servire-lumanit-269.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #269. Breaking: Il Papa alla Messa della Notte di Natale: &quot;Servire l&#x27;umanità dove è ferita e umiliata&quot;</a></li><li style="margin-bottom:5px;"><a href="il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanit-dove-fe-268.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #268. Il Papa alla messa di Natale a San Pietro: &#x27;Servire l&#x27;umanità dove è ferita e umiliata&#x27;</a></li><li style="margin-bottom:5px;"><a href="tech-report-obfuscate-akkanet-without-breaking-messaging-267.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #267. Tech Report: Obfuscate Akka.NET without breaking messaging</a></li><li style="margin-bottom:5px;"><a href="detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #266. Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

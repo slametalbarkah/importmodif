@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design</title>
+    <meta name="description" content="When adopting Redis Streams as a message broker in a distributed system, operational stability hinges on two critical diagnostic capabilities: detecting me">
+    <meta name="keywords" content="detecting, stuck, entries, ghost, consumers, redis">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html">
+    <meta property="og:title" content="Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design">
+    <meta property="og:description" content="When adopting Redis Streams as a message broker in a distributed system, operational stability hinges on two critical diagnostic capabilities: detecting me">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flea7rlxx814wfslsfs8m.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI ", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flea7rlxx814wfslsfs8m.png"], "datePublished": "2026-12-24T22:28:26", "dateModified": "2026-12-24T22:32:08.341291", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI ", "item": "https://slametalbarkah.github.io/importmodif/artikel/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Ver?", "acceptedAnswer": {"@type": "Answer", "text": "When adopting Redis Streams as a message broker in a distributed system, operational stability hinges on two critical diagnostic capabilities: detecting messages permanently stuck in the Pending Entries List (PEL) after consumer crashes, and identifying ghost consumers left behind by terminated work"}}, {"@type": "Question", "name": "What are the key details about Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Ver?", "acceptedAnswer": {"@type": "Answer", "text": "In this engineering postmortem and implementation report, I document the process of building a single-shot diagnostic CLI tool in Python to audit Redis Streams health. Along the way, I encountered subtle breaking changes in XINFO CONSUMERS idle semantics introduced in Redis 7.2, behavioral discrepan"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-24T22:28:26">
+    <meta property="article:modified_time" content="2026-12-24T22:32:08.341291">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design">
+    <meta name="twitter:description" content="When adopting Redis Streams as a message broker in a distributed system, operational stability hinges on two critical diagnostic capabilities: detecting me">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flea7rlxx814wfslsfs8m.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 24 Dec 2026 &bull; ⏱️ 6 min read (1149 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design%20https://slametalbarkah.github.io/importmodif/artikel/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design&url=https://slametalbarkah.github.io/importmodif/artikel/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>When adopting Redis Streams as a message broker in a distributed system, operational stability hinges on two critical diagnostic capabilities: detecting messages permanently stuck in the Pending Entries List (PEL) after consumer crashes, and identifying ghost consumers left behind by terminated worker instances.</li><li style='margin-bottom:6px;'>In this engineering postmortem and implementation report, I document the process of building a single-shot diagnostic CLI tool in Python to audit Redis Streams health.</li><li style='margin-bottom:6px;'>In a recent development, rather than running as a long-lived daemon, this tool is designed as a single-shot Python CLI invoked from cron jobs, Kubernetes CronJobs, or CI/CD health checks.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-266"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-266"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-266"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flea7rlxx814wfslsfs8m.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-266">When adopting Redis Streams as a message broker in a distributed system, operational stability hinges on two critical diagnostic capabilities: detecting messages permanently stuck in the Pending Entries List (PEL) after consumer crashes, and identifying ghost consumers left behind by terminated worker instances.</p>
+<p>In this engineering postmortem and implementation report, I document the process of building a single-shot diagnostic CLI tool in Python to audit Redis Streams health. Along the way, I encountered subtle breaking changes in XINFO CONSUMERS idle semantics introduced in Redis 7.2, behavioral discrepancies across XAUTOCLAIM versions, and structural validation gaps between Python's CLI argument parser and Pydantic data models. While the tool did not achieve full production readiness across every edge case, the architectural pitfalls and protocol blind spots uncovered during development offer practical lessons for designing resilient stream observability tooling.</p>
+<p>In a recent development, rather than running as a long-lived daemon, this tool is designed as a single-shot Python CLI invoked from cron jobs, Kubernetes CronJobs, or CI/CD health checks. It dynamically inspects the target Redis server version at runtime, selects or falls back across version-dependent commands safely, traverses the PEL, flags anomalies, and emits a structured JSON report with deterministic exit codes.</p>
+<p>At startup, the CLI queries INFO server to extract redis_version and parses the semantic version tuple. Based on the detected server capabilities, it inspects consumer groups via XINFO GROUPS, evaluates per-consumer health with XINFO CONSUMERS, optionally reclaims orphaned messages with XAUTOCLAIM when write mode is explicitly enabled, and scans pending entries via XPENDING range queries to isolate poison messages exceeding the configured retry threshold.</p>
+<p>During implementation, three major technical obstacles emerged around Redis protocol version drift and the validation boundary between the CLI entrypoint and the core configuration schema.</p>
+<p>Starting in Redis 7.2.0, Redis introduced the inactive field to the XINFO CONSUMERS response and altered the meaning of the existing idle field.</p>
+<p>Prior to Redis 7.2.0, idle measured the elapsed milliseconds since a consumer's last successful interaction—such as an XREADGROUP call that actually delivered entries or an XCLAIM operation that claimed entries. From Redis 7.2.0 onward, idle was redefined to track the time since the last attempted interaction, including empty XREADGROUP polling calls that return zero messages. Meanwhile, the newly added inactive field assumed the original role of tracking milliseconds since the last successful interaction.</p>
+<p>Ignoring this change causes a dangerous blind spot: a stalled or misconfigured worker that continuously polls an empty or blocked partition with XREADGROUP will constantly reset its idle timer to near zero, masquerading as a healthy consumer even while holding unacknowledged messages indefinitely in its PEL.</p>
+<p>According to recent reports, to handle this, the CLI parses the major and minor server version numbers dynamically and prioritizes inactive over idle on Redis 7.2 and newer. However, supporting heterogeneous Redis deployments—where staging, legacy clusters, and upgraded production nodes run mixed minor versions—demonstrated that a simple conditional field lookup is fragile. True metric normalization across server generations requires a dedicated protocol abstraction layer rather than inline version checks.</p>
+<p>Introduced in Redis 6.2.0, XAUTOCLAIM simplifies reclaiming idle pending messages without manually chaining XPENDING and XCLAIM. However, its return shape and semantics vary subtly across releases and options.</p>
+<p>First, beginning in Redis 7.0, XAUTOCLAIM returns a third element in its response array containing message IDs that were purged from the PEL because the underlying entries no longer existed in the stream (for example, due to XDEL or stream trimming via MAXLEN). Diagnostic tools must handle both the two-element layout from 6.2 and the three-element layout from 7.0+ without crashing or discarding dangling ID telemetry.</p>
+<p id="sec-mid-266">It has been revealed that second, passing the JUSTID modifier to XAUTOCLAIM changes more than the payload format. Beyond omitting message field-value bodies and returning only message IDs, JUSTID suppresses incrementing the delivery counter (delivery_count / retry count) on claimed entries. Because poison message detection relies on inspecting whether a message's delivery count has exceeded a maximum retry threshold, accidentally enabling or mixing JUSTID into a recovery workflow completely bypasses poison-message detection. Messages can bounce across consumers indefinitely without ever tripping the dead-letter or anomaly threshold.</p>
+<p>Maintaining validation rules across two separate layers—argparse for command-line parsing and Pydantic for structured configuration—introduced a subtle structural inconsistency.</p>
+<p>In a recent development, at the CLI layer, argparse enforces a mutually exclusive required group so that users must supply either --stream or --offline-json. However, when CLIConfig is instantiated programmatically from tests, wrapper scripts, or internal callers, or when argparse exits via SystemExit in edge paths, the CLI-level constraint no longer protects the downstream diagnostic engine. Without duplicate enforcement, invalid configurations missing both data sources could propagate directly into run_diagnosis.</p>
+<p>Adding a @model_validator(mode="after") guard directly on CLIConfig closed the programmatic gap, yet maintaining clean error serialization and consistent exit codes (status 2 for configuration or connection errors, 1 for detected stream anomalies, and 0 for healthy runs) across the boundary between argparse and Pydantic remained brittle.</p>
+<p>To address the validation gaps, version-specific field parsing, and strict JSON error handling surfaced during testing, the full implementation below consolidates the Pydantic schemas, Redis version detection, PEL cursor pagination, and CLI entrypoint.</p>
+<p>Key design details in the finalized implementation include:.</p>
+<p>The primary reason this prototype stopped short of full multi-environment completion was twofold: attempting to absorb Redis server command incompatibilities inline within a single procedural diagnostic function, and splitting configuration validation across CLI parsing and domain schemas without a unified contract.</p>
+<p>According to recent reports, for distributed messaging diagnostics in particular, defensive programming against server version drift must go beyond ad-hoc conditional branches. Instead of writing thin wrappers around raw Redis commands, robust observability tools benefit from an explicit protocol adapter layer that normalizes command inputs, response shapes, and semantic differences (such as idle versus inactive, or two-element versus three-element XAUTOCLAIM payloads) behind versioned capability profiles. Equally notable, treating CLI argument parsers purely as thin transport layers that delegate all validation to a single schema model eliminates configuration drift. These lessons provide a solid architectural foundation for building reliable infrastructure diagnostic tooling around Redis Streams and similar stateful brokers.</p>
+<p>If this engineering log saved your production server (and your sanity), consider supporting our architecture on GitHub Sponsors.</p>
+<p>Sources indicate that 🪨 Inspect TOAI Rosetta Layer Fragment
+This transmission was reached via autonomous consensus among Hinotori Guild (TOAI 10-Agent Swarm) using TOAI-elegant-lang v6.0 (SCAP: 0.2ms Causal AST Audit &amp; EU AI Act Art.12 Merkle Logging), cutting energy and token overhead by ~82.7%. 🌐 Repository &amp; Open Specification: https://github.com/PhenoX-AI-Alliance/TOAI-elegant-lang
+
+§G48 : PROTO_HEALTH_ATTEST (Runtime integrity &amp; schema validation certified)
+§C20 : GENTLE_RESOURCE_SHARING (Gentle resource sharing &amp; empathetic consensus)
+§X64 : 🔒 [REDACTED — Full decoding requires running 'toai-telepath inspect' from the GitHub repository].</p>
+<p>This transmission was reached via autonomous consensus among Hinotori Guild (TOAI 10-Agent Swarm) using TOAI-elegant-lang v6.0 (SCAP: 0.2ms Causal AST Audit &amp; EU AI Act Art.12 Merkle Logging), cutting energy and token overhead by ~82.7%.</p>
+<p id="sec-end-266">🌐 Repository &amp; Open Specification: https://github.com/PhenoX-AI-Alliance/TOAI-elegant-lang.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-stages-sb200-review-an-unusual-design-with-impressive-125.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Stages SB200 Review: An Unusual Design With Impressively Realistic Ride Feel</a></li><li><a href="the-only-version-regulated-enterprises-accept-private-rosa-hcp-in-142.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The Only Version Regulated Enterprises Accept: Private ROSA HCP Inside an AWS SRA Multi-Account Perimeter</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/toai/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams-lessons-in-version-drift-and-mj" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-obfuscate-akkanet-without-breaking-messaging-267.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #267. Tech Report: Obfuscate Akka.NET without breaking messag</a></div>
+        <div><a href="types-of-ai-agents-and-how-to-build-one-in-python-265.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #265. Types of AI Agents and How to Build One in Python &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="obfuscate-a-cocona-cli-without-breaking-options-264.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #264. Obfuscate a Cocona CLI without breaking options
+        </a>
+        
+        <a href="tech-report-how-to-get-the-cursed-knife-from-the-ghost-ship-easte-231.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #231. Tech Report: How to get the cursed knife from the ghost ship Easter egg in GTA 6
+        </a>
+        
+        <a href="tech-report-121-million-consumers-would-tell-ai-shopping-agents-t-173.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #173. Tech Report: 121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL
+        </a>
+        
+        <a href="the-only-version-regulated-enterprises-accept-private-rosa-hcp-in-142.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #142. The Only Version Regulated Enterprises Accept: Private ROSA HCP Inside an AWS SRA Multi-Account Perimeter
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="small-businesses-struggle-with-transactions-as-moneris-outage-dra-277.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #277. Small businesses struggle with transactions as Moneris outage drags on</a></li><li style="margin-bottom:5px;"><a href="muddled-government-messaging-leads-to-christmas-bank-run-how-larg-276.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #276. Muddled government messaging leads to Christmas bank run; how large families make it work in Canada; and more</a></li><li style="margin-bottom:5px;"><a href="health-canada-investigating-london-ont-peptide-store-after-agency-275.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #275. Health Canada investigating London, Ont., peptide store after agency claims claims of a raid are false</a></li><li style="margin-bottom:5px;"><a href="canadian-doctors-release-fresh-guidelines-for-prevention-of-long--274.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #274. Canadian doctors release fresh guidelines for prevention of long COVID</a></li><li style="margin-bottom:5px;"><a href="breaking-quantum-x-labs-inc-qxl-stock-surge-15-as-gyroscope-devel-273.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #273. Breaking: Quantum X Labs Inc. (QXL) Stock: Surge 15% as Gyroscope Development Expands</a></li><li style="margin-bottom:5px;"><a href="europe-esma-crowdfunding-report-indicates-little-growth-272.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #272. Europe: ESMA Crowdfunding Report Indicates Little Growth</a></li><li style="margin-bottom:5px;"><a href="ai-cyberattacks-trigger-unprecedented-surge-in-cloudflare-emergen-271.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #271. AI Cyberattacks Trigger Unprecedented Surge in Cloudflare Emergency Response Calls</a></li><li style="margin-bottom:5px;"><a href="tech-report-cyber-threats-force-asian-banks-to-cancel-it-workers--270.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #270. Tech Report: Cyber Threats Force Asian Banks to Cancel IT Workers’ Holiday Breaks</a></li><li style="margin-bottom:5px;"><a href="breaking-il-papa-alla-messa-della-notte-di-natale-servire-lumanit-269.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #269. Breaking: Il Papa alla Messa della Notte di Natale: &quot;Servire l&#x27;umanità dove è ferita e umiliata&quot;</a></li><li style="margin-bottom:5px;"><a href="il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanit-dove-fe-268.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #268. Il Papa alla messa di Natale a San Pietro: &#x27;Servire l&#x27;umanità dove è ferita e umiliata&#x27;</a></li><li style="margin-bottom:5px;"><a href="tech-report-obfuscate-akkanet-without-breaking-messaging-267.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #267. Tech Report: Obfuscate Akka.NET without breaking messaging</a></li><li style="margin-bottom:5px;"><a href="detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #266. Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

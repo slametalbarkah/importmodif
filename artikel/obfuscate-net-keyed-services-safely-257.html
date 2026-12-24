@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obfuscate .NET keyed services safely</title>
+    <meta name="description" content="Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now regis">
+    <meta name="keywords" content="obfuscate, keyed, services, safely">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html">
+    <meta property="og:title" content="Obfuscate .NET keyed services safely">
+    <meta property="og:description" content="Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now regis">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fow08sy3z7k6vgooh1x94.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Obfuscate .NET keyed services safely", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fow08sy3z7k6vgooh1x94.png"], "datePublished": "2026-12-24T22:30:00", "dateModified": "2026-12-24T22:32:05.844332", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Obfuscate .NET keyed services safely", "item": "https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Obfuscate .NET keyed services safely?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now register two implementations of the same interface under different keys — AddKeyedSingleton(\"primary\") and AddKeyedSingleton(\"backup\") — and resolve t"}}, {"@type": "Question", "name": "What are the key details about Obfuscate .NET keyed services safely?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that it does, and the reason is worth stating precisely because it is the opposite of the assembly-scanning case, where a name match quietly empties out. The thing keyed DI resolves by is the key, and the key is data, not a name. A string key is a literal that renaming has no"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-24T22:30:00">
+    <meta property="article:modified_time" content="2026-12-24T22:32:05.844332">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Obfuscate .NET keyed services safely">
+    <meta name="twitter:description" content="Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now regis">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fow08sy3z7k6vgooh1x94.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Obfuscate .NET keyed services safely</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 24 Dec 2026 &bull; ⏱️ 6 min read (1228 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Obfuscate .NET keyed services safely%20https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Obfuscate .NET keyed services safely&url=https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry.</li><li style='margin-bottom:6px;'>Recent findings suggest that it does, and the reason is worth stating precisely because it is the opposite of the assembly-scanning case, where a name match quietly empties out.</li><li style='margin-bottom:6px;'>It has been revealed that A keyed registration binds a triple: a service type, a key, and an implementation type.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-257"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-257"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-257"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Obfuscate .NET keyed services safely" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fow08sy3z7k6vgooh1x94.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-257">Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now register two implementations of the same interface under different keys — AddKeyedSingleton("primary") and AddKeyedSingleton("backup") — and resolve them by key. Renaming obfuscation exists to turn EmailNotifier into a. So does the resolution still find the right implementation once every type in the assembly has been renamed?</p>
+<p>Recent findings suggest that it does, and the reason is worth stating precisely because it is the opposite of the assembly-scanning case, where a name match quietly empties out. The thing keyed DI resolves by is the key, and the key is data, not a name. A string key is a literal that renaming has no reason to touch. This post shows, in IL, exactly what survives and what the one dangerous pattern is.</p>
+<p>It has been revealed that A keyed registration binds a triple: a service type, a key, and an implementation type. Resolution asks the container for (service type, key) and gets back the implementation. So the question splits cleanly. The service type is almost always an interface — INotifier — that you keep anyway because it is your own public contract or the thing you inject. The implementation type — EmailNotifier — is exactly what you want renamed, and nothing resolves it by name. That leaves the key as the only identity that has to survive the rename intact. What is a key made of, in the metadata, and does renaming disturb it?</p>
+<p>Here is the whole surface — two keyed registrations, one attribute-injected consumer, one explicit resolution:.</p>
+<p>It has been revealed that compile that in Release and disassemble it. The registration side is a plain string constant pushed onto the stack:.</p>
+<p>The resolution side is the same — the key is an ldstr, pushed as the object serviceKey argument:.</p>
+<p>Those ldstr operands live in the user-string heap. Renaming operates on the type and member tables — it rewrites EmailNotifier, Dispatcher, method and field names — and has no reason to rewrite a string literal, because a literal is not an identifier that anything resolves against. So "primary" and "backup" come through untouched.</p>
+<p>In a recent development, the attribute injection is the half people assume is fragile, and it is the most airtight of all. [FromKeyedServices("primary")] does not store a reference to anything renameable; it stores the literal as bytes in the custom-attribute blob on the constructor parameter:.</p>
+<p>Decode that blob: 01 00 is the attribute prolog, 0e is the string type tag, 07 is the length, and 70 72 69 6d 61 72 79 is the ASCII for p-r-i-m-a-r-y. The key is literally spelled out in the metadata as seven bytes. There is no type token, no name reference — nothing a rename pass walks. The registration pushes "primary" as a constant, the injection point carries "primary" as bytes, and they match for the same reason two copies of the same literal always match.</p>
+<p>Keyed DI resolves by (service type, key). The key constant and the interface survive renaming; only the implementation type name changes — and nothing resolves that by name.</p>
+<p id="sec-mid-257">Recent findings suggest that because the key is data, the config is the permissive one. Hand Nebula the whole application namespace and let every implementation type rename:.</p>
+<p>It has been revealed that one point deserves a second look: encryptStrings. Encrypting user strings does not break keyed DI, because string encryption preserves the value — it stores the bytes encrypted and decrypts them to the identical string at run time before anything compares them. The key "primary" is still "primary" when the container does the lookup; it simply is not sitting in the heap as cleartext for someone reading the file. Encryption changes where and how the value lives, not what it equals. The attribute blob is a separate metadata structure and is not an encryptable user string at all, so the two halves stay in agreement. KeyedService.AnyKey registrations behave the same way — the sentinel is a value compared with Equals, and renaming never touches a value.</p>
+<p>Everything above holds as long as the key is a literal you both register and resolve with. The break appears the moment a key is derived from a name at run time, because then two different names are in play and renaming moves only one of them.</p>
+<p>Consider keying by a type name:.</p>
+<p>It has been revealed that nameof(EmailNotifier) is folded by the compiler into a constant before the obfuscator runs. In IL it is nothing but:.</p>
+<p>So the registration key is frozen to the original spelling, "EmailNotifier", and survives renaming unchanged — which sounds reassuring until you look at the resolution. instance.GetType().Name is not a constant; it reads the live metadata at run time, and renaming has changed that to "a". Now the registration holds "EmailNotifier" and the resolution computes "a", the lookup misses, and GetKeyedService returns null. The compile-time-frozen key and the runtime-reflected key have diverged. The build is green; the failure is a null at the resolution site.</p>
+<p>Enum keys have the same shape, one layer down. Register with an enum and the key is the boxed value:.</p>
+<p>According to recent reports, that 0 is the underlying integer, and it is identical before and after renaming, so AddKeyedSingleton(JobKind.Email) paired with GetKeyedService(JobKind.Email) is perfectly rename-safe — both sides box the same integer. The trap is any code that round-trips the key through the member name: Enum.Parse(name) to build a key, or someKind.ToString() to match one. Renaming changes enum member names like any other member, so JobKind.Email.ToString() no longer yields "Email", and a key assembled from that string stops matching one registered from the value. The integer survives; the name does not.</p>
+<p>Sources indicate that the same lesson reaches the attribute-driven case from the assembly-scanning post. An app that scans for a custom [ServiceKey("...")] attribute to build keyed registrations is fine as far as the attribute's string goes — that blob survives exactly like [FromKeyedServices]. But if the scan also folds the type name into the key — $"{t.Name}:{attr.Key}" — it has reintroduced a renameable name into the key, and the resolver that recomputes t.Name at run time will miss. The attribute string is data; the type name next to it is not.</p>
+<p id="sec-end-257">Industry observers note that keyed DI resolves by the pair (service type, key), and in the common case both halves are rename-proof for free: the service type is an interface you keep, and the key is a literal that compiles to an ldstr constant and is stored in the [FromKeyedServices] blob as plain bytes — neither of which a rename pass touches. Implementation types rename freely because nothing resolves them by name. The single rule to carry away is that a key must be a value both sides share, never a name computed at run time: nameof/typeof(T).Name freeze the old spelling into a constant while GetType().Name reads the new one, and an enum round-tripped through .ToString() loses its member name even though its integer is intact. Key off stable literals or integers and keyed DI needs nothing on the keep-list; only when a type or enum name becomes a key do you keep that type or key off the value instead. Download Nebula.NET and let the implementations behind your keys disappear while the keys keep resolving.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-obfuscate-akkanet-without-breaking-messaging-267.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Obfuscate Akka.NET without breaking messaging</a></li><li><a href="obfuscate-a-cocona-cli-without-breaking-options-264.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Obfuscate a Cocona CLI without breaking options</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/zero_heartbeat_06a3625d7a/obfuscate-net-keyed-services-safely-2d4" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #258. Tech Report: My LLM acceptor approved five versions of </a></div>
+        <div><a href="marcus-cd-review-its-no-penalty-cd-suits-a-lump-sum-you-might-nee-256.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #256. Marcus CD Review – Its No-Penalty CD Suits a Lump Sum Y &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-obfuscate-akkanet-without-breaking-messaging-267.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #267. Tech Report: Obfuscate Akka.NET without breaking messaging
+        </a>
+        
+        <a href="obfuscate-a-cocona-cli-without-breaking-options-264.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #264. Obfuscate a Cocona CLI without breaking options
+        </a>
+        
+        <a href="obfuscate-dapper-records-without-breaking-binding-263.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #263. Obfuscate Dapper records without breaking binding
+        </a>
+        
+        <a href="obfuscate-durable-functions-without-breaking-replay-261.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #261. Obfuscate Durable Functions without breaking replay
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="small-businesses-struggle-with-transactions-as-moneris-outage-dra-277.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #277. Small businesses struggle with transactions as Moneris outage drags on</a></li><li style="margin-bottom:5px;"><a href="muddled-government-messaging-leads-to-christmas-bank-run-how-larg-276.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #276. Muddled government messaging leads to Christmas bank run; how large families make it work in Canada; and more</a></li><li style="margin-bottom:5px;"><a href="health-canada-investigating-london-ont-peptide-store-after-agency-275.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #275. Health Canada investigating London, Ont., peptide store after agency claims claims of a raid are false</a></li><li style="margin-bottom:5px;"><a href="canadian-doctors-release-fresh-guidelines-for-prevention-of-long--274.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #274. Canadian doctors release fresh guidelines for prevention of long COVID</a></li><li style="margin-bottom:5px;"><a href="breaking-quantum-x-labs-inc-qxl-stock-surge-15-as-gyroscope-devel-273.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #273. Breaking: Quantum X Labs Inc. (QXL) Stock: Surge 15% as Gyroscope Development Expands</a></li><li style="margin-bottom:5px;"><a href="europe-esma-crowdfunding-report-indicates-little-growth-272.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #272. Europe: ESMA Crowdfunding Report Indicates Little Growth</a></li><li style="margin-bottom:5px;"><a href="ai-cyberattacks-trigger-unprecedented-surge-in-cloudflare-emergen-271.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #271. AI Cyberattacks Trigger Unprecedented Surge in Cloudflare Emergency Response Calls</a></li><li style="margin-bottom:5px;"><a href="tech-report-cyber-threats-force-asian-banks-to-cancel-it-workers--270.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #270. Tech Report: Cyber Threats Force Asian Banks to Cancel IT Workers’ Holiday Breaks</a></li><li style="margin-bottom:5px;"><a href="breaking-il-papa-alla-messa-della-notte-di-natale-servire-lumanit-269.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #269. Breaking: Il Papa alla Messa della Notte di Natale: &quot;Servire l&#x27;umanità dove è ferita e umiliata&quot;</a></li><li style="margin-bottom:5px;"><a href="il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanit-dove-fe-268.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #268. Il Papa alla messa di Natale a San Pietro: &#x27;Servire l&#x27;umanità dove è ferita e umiliata&#x27;</a></li><li style="margin-bottom:5px;"><a href="tech-report-obfuscate-akkanet-without-breaking-messaging-267.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #267. Tech Report: Obfuscate Akka.NET without breaking messaging</a></li><li style="margin-bottom:5px;"><a href="detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #266. Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
