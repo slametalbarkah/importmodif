@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-24T15:05:53.326465",
+  "total_articles": 196,
+  "by_category": {
+    "General": 135,
+    "Business & Policy": 25,
+    "AI & Tech": 21,
+    "Hardware & Chips": 6,
+    "Gadgets": 6,
+    "EV & Auto": 3
+  },
+  "top_sources": {
+    "Prnewswire": 18,
+    "Fool": 12,
+    "Co": 12,
+    "Screenrant": 9,
+    "Tomshw": 8,
+    "Dev": 8,
+    "Tomshardware": 5,
+    "Moneycrashers": 5,
+    "Thenextweb": 5,
+    "Seekingalpha": 4,
+    "Ilfattoquotidiano": 4,
+    "Football365": 4,
+    "Zerohedge": 3,
+    "Bnnbloomberg": 3,
+    "Punto-informatico": 3
+  }
+}
