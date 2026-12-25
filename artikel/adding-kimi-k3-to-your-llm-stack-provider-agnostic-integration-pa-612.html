@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns</title>
+    <meta name="description" content="Originally published on the Eden AI blog. Sources indicate that kimi K3 is Moonshot AI's most capable model. It has 2.8 trillion total parameters but only ">
+    <meta name="keywords" content="adding, kimi, stack, provider, agnostic, integration">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-pa-612.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns">
+    <meta property="og:description" content="Originally published on the Eden AI blog. Sources indicate that kimi K3 is Moonshot AI's most capable model. It has 2.8 trillion total parameters but only ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.prod.website-files.com%2F61e7d259b7746e3f63f0b6be%2F6b11c507d6e3a081897cde4c_6b11c4eebcfa23cf86884625_adding-kimi-k3-to-your-llm-stack-provider-agnostic-integrati-9b7688-w1600.webp">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-pa-612.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T01:23:23+07:00">
+    <meta name="pubdate" content="2026-12-26T01:21:28+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.prod.website-files.com%2F61e7d259b7746e3f63f0b6be%2F6b11c507d6e3a081897cde4c_6b11c4eebcfa23cf86884625_adding-kimi-k3-to-your-llm-stack-provider-agnostic-integrati-9b7688-w1600.webp"], "datePublished": "2026-12-26T01:21:28+07:00", "dateModified": "2026-12-26T01:23:23+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-pa-612.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/importmodif/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns", "item": "https://slametalbarkah.github.io/importmodif/artikel/adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-pa-612.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that kimi K3 is Moonshot AI's most capable model. It has 2.8 trillion total parameters but only activates 104 billion per request thanks to its MoE (Mixture of Experts) architecture. It supports a 1-million-token context window, native vision, and reasoning modes. Adding it to a mul"}}, {"@type": "Question", "name": "What are the key details about Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that when a frontier open-weight model releases, teams face a choice. Wait for your current provider to add support, or integrate a new provider and accept the operational overhead. Kimi K3 makes this choice easier because it is available through multiple hosted providers from day o"}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-26T01:21:28+07:00">
+    <meta property="article:modified_time" content="2026-12-26T01:23:23+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns">
+    <meta name="twitter:description" content="Originally published on the Eden AI blog. Sources indicate that kimi K3 is Moonshot AI's most capable model. It has 2.8 trillion total parameters but only ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.prod.website-files.com%2F61e7d259b7746e3f63f0b6be%2F6b11c507d6e3a081897cde4c_6b11c4eebcfa23cf86884625_adding-kimi-k3-to-your-llm-stack-provider-agnostic-integrati-9b7688-w1600.webp">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-26T01:21:28+07:00">26 Dec 2026, 01:21 (3 mins ago)</time> &bull; ⏱️ 6 min read (1296 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns%20https://slametalbarkah.github.io/importmodif/artikel/adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-pa-612.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns&url=https://slametalbarkah.github.io/importmodif/artikel/adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-pa-612.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that kimi K3 is Moonshot AI's most capable model.</li><li style='margin-bottom:6px;'>Sources indicate that when a frontier open-weight model releases, teams face a choice.</li><li style='margin-bottom:6px;'>Industry observers note that the model competes directly with Claude Sonnet 5 and GPT-5.5 on coding and reasoning benchmarks.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-612"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-612"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-612"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.prod.website-files.com%2F61e7d259b7746e3f63f0b6be%2F6b11c507d6e3a081897cde4c_6b11c4eebcfa23cf86884625_adding-kimi-k3-to-your-llm-stack-provider-agnostic-integrati-9b7688-w1600.webp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-612">Originally published on the Eden AI blog.</p>
+<p>Sources indicate that kimi K3 is Moonshot AI's most capable model. It has 2.8 trillion total parameters but only activates 104 billion per request thanks to its MoE (Mixture of Experts) architecture. It supports a 1-million-token context window, native vision, and reasoning modes. Adding it to a multi-model stack requires provider-agnostic patterns that let you switch backends without rewriting your application.</p>
+<p>Sources indicate that when a frontier open-weight model releases, teams face a choice. Wait for your current provider to add support, or integrate a new provider and accept the operational overhead. Kimi K3 makes this choice easier because it is available through multiple hosted providers from day one.</p>
+<p>Industry observers note that the model competes directly with Claude Sonnet 5 and GPT-5.5 on coding and reasoning benchmarks. Its 1M-token context window means you can process entire codebases or long documents without chunking. And because the weights are open (Modified MIT license), hosting costs will drop as more providers add support.</p>
+<p>Whether you add Kimi K3, a new Anthropic release, or any future model, these four patterns keep your stack flexible.</p>
+<p>The simplest pattern is a wrapper that accepts a standard input format (messages array) and routes it to any provider. Your application code never talks to a specific vendor's SDK directly.</p>
+<p>This pattern means adding Kimi K3 requires zero code changes. You just pass a different model string.</p>
+<p>Recent findings suggest that production systems cannot rely on a single provider. When one goes down or rate-limits you, the request should automatically try the next. The Eden AI API supports this through the fallbacks parameter.</p>
+<p>In a recent development, if Moonshot's endpoint returns a 5xx error or times out, the request automatically retries with Anthropic, then OpenAI. Your application code stays the same.</p>
+<p>Recent findings suggest that not every request needs the most capable model. Simple tasks like classification or entity extraction can use cheaper models. Reserve Kimi K3 for complex reasoning, long-context analysis, or coding tasks.</p>
+<p>A routing function looks at the task type and picks the cheapest model that can handle it:.</p>
+<p>In a recent development, before you shift production traffic to a latest model, test it on your actual data. Log per-task success rate, latency, and cost for each model. A model that tops public benchmarks may underperform on your specific use case.</p>
+<p id="sec-mid-612">Run a simple evaluation: send 100 real requests to each model, compare outputs against a reference, and measure time-to-first-token. This takes an afternoon and prevents costly surprises.</p>
+<p>Recent findings suggest that kimi K3's weights are open, which means you can self-host. But the hardware requirements are significant for a 2.8T-parameter MoE model.</p>
+<p>It has been revealed that self-hosting a single replica of Kimi K3 requires approximately 8x NVIDIA H100 GPUs (80GB each) for inference, plus additional capacity for batching. At current prices, that is roughly $2M in hardware or $15-25K/month in cloud GPU rental.</p>
+<p>For most teams, hosted API access through Moonshot, Fireworks AI, Nebius, or Together AI is the practical choice. You pay per token, avoid hardware management, and get automatic scaling.</p>
+<p>It has been revealed that the break-even point where self-hosting becomes cheaper than API access is around 50 million tokens per day. Below that volume, hosted access wins on both cost and operational simplicity.</p>
+<p>Sources indicate that eden AI provides a single API endpoint that routes requests to any of the 80+ providers in its catalog. You get one API key, one billing account, and consistent request/response shapes regardless of which model serves the request.</p>
+<p>For Kimi K3 specifically, Eden AI offers four provider options (moonshot, fireworks_ai, nebius, together_ai). If one provider has an outage, your fallback chain moves to the next without any code changes.</p>
+<p>Login to the platform to test it yourself.</p>
+<p>Industry observers note that adding Kimi K3 to your LLM stack does not require rewriting your application. Provider-agnostic patterns let you integrate any new model behind the same interface. Fallback chains protect against outages. Cost-aware routing ensures you only pay for the capability each request needs.</p>
+<p>The key principle is to treat model providers like any other external dependency. Wrap them behind an interface, test before migrating traffic, and always have a fallback ready.</p>
+<p>Login to the platform to test it yourself.</p>
+<p>What is Kimi K3?Kimi K3 is a 2.8-trillion-parameter Mixture of Experts (MoE) model from Moonshot AI. It activates 104 billion parameters per request, supports a 1-million-token context window, and has native vision capabilities. It was released on July 16, 2026.How much does Kimi K3 cost via API?Official pricing from Moonshot is $3 per million input tokens and $15 per million output tokens. Cache hits cost $0.30 per million tokens. Pricing through third-party providers like Fireworks AI or Together AI may differ.Can I self-host Kimi K3?Yes, the weights are available on Hugging Face under a Modified MIT license. However, self-hosting requires approximately 8x NVIDIA H100 GPUs (about $2M in hardware or $15-25K/month in cloud rental). Most teams use hosted API access instead.What is a provider-agnostic integration pattern?A provider-agnostic pattern means your application code talks to a unified interface rather than a specific vendor's SDK. You swap models by changing a string (like "moonshot/kimi-k3" to "anthropic/claude-sonnet-5") without modifying any other code. Eden AI's /v3/chat/completions endpoint supports this natively.How does Kimi K3 compare to Claude Sonnet 5?Both models compete on coding and reasoning benchmarks. Kimi K3 has a larger context window (1M vs 200K tokens) and is open-weight. Claude Sonnet 5 has faster time-to-first-token for shorter prompts. Pricing is similar at $3/M input tokens for both.Which providers offer Kimi K3 API access?Through Eden AI, Kimi K3 is available via Moonshot (native), Fireworks AI, Nebius, and Together AI. Each provider may have different latency, pricing, and regional availability. Using multiple providers with fallback chains gives you reliability without vendor lock-in. {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Kimi K3?", "acceptedAnswer": {"@type": "Answer", "text": "Kimi K3 is a 2.8-trillion-parameter Mixture of Experts (MoE) model from Moonshot AI. It activates 104 billion parameters per request, supports a 1-million-token context window, and has native vision capabilities. It was released on July 16, 2026."}}, {"@type": "Question", "name": "How much does Kimi K3 cost via API?", "acceptedAnswer": {"@type": "Answer", "text": "Official pricing from Moonshot is $3 per million input tokens and $15 per million output tokens. Cache hits cost $0.30 per million tokens. Pricing through third-party providers like Fireworks AI or Together AI may differ."}}, {"@type": "Question", "name": "Can I self-host Kimi K3?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the weights are available on Hugging Face under a Modified MIT license. However, self-hosting requires approximately 8x NVIDIA H100 GPUs (about $2M in hardware or $15-25K/month in cloud rental). Most teams use hosted API access instead."}}, {"@type": "Question", "name": "What is a provider-agnostic integration pattern?", "acceptedAnswer": {"@type": "Answer", "text": "A provider-agnostic pattern means your application code talks to a unified interface rather than a specific vendor's SDK. You swap models by changing a string (like \"moonshot/kimi-k3\" to \"anthropic/claude-sonnet-5\") without modifying any other code. Eden AI's /v3/chat/completions endpoint supports this natively."}}, {"@type": "Question", "name": "How does Kimi K3 compare to Claude Sonnet 5?", "acceptedAnswer": {"@type": "Answer", "text": "Both models compete on coding and reasoning benchmarks. Kimi K3 has a larger context window (1M vs 200K tokens) and is open-weight. Claude Sonnet 5 has faster time-to-first-token for shorter prompts. Pricing is similar at $3/M input tokens for both."}}, {"@type": "Question", "name": "Which providers offer Kimi K3 API access?", "acceptedAnswer": {"@type": "Answer", "text": "Through Eden AI, Kimi K3 is available via Moonshot (native), Fireworks AI, Nebius, and Together AI. Each provider may have different latency, pricing, and regional availability. Using multiple providers with fallback chains gives you reliability without vendor lock-in."}}]}.</p>
+<p id="sec-end-612">This article was originally published on the Eden AI blog.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-add-a-prompt-injection-preflight-to-an-llm-request-wi-428.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Add a Prompt-Injection Preflight to an LLM Request with Sentinel Shield</a></li><li><a href="tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: My LLM acceptor approved five versions of my fix. At least three had a clear regression</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/tahazemmouri/adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-patterns-279i" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-the-last-great-cosmic-firework-of-the-milky-way-may-h-603.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #603. Tech Report: The Last Great Cosmic Firework of the Milk</a></div>
+        <div><a href="factory-and-warehouse-permits-in-france-by-dpartement-from-open-d-613.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #613. Factory and warehouse permits in France by département, &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-add-a-prompt-injection-preflight-to-an-llm-request-wi-428.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #428. Tech Report: Add a Prompt-Injection Preflight to an LLM Request with Sentinel Shield
+        </a>
+        
+        <a href="tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #258. Tech Report: My LLM acceptor approved five versions of my fix. At least three had a clear regression
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-the-last-great-cosmic-firework-of-the-milky-way-may-h-603.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #603. Tech Report: The Last Great Cosmic Firework of the Milky Way May Have Left Behind a Stunning Secret</a></li><li style="margin-bottom:5px;"><a href="adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-pa-612.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #612. Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns</a></li><li style="margin-bottom:5px;"><a href="factory-and-warehouse-permits-in-france-by-dpartement-from-open-d-613.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #613. Factory and warehouse permits in France by département, from open data</a></li><li style="margin-bottom:5px;"><a href="optimizing-450-silent-html5-canvas-studios-for-60fps-low-battery--614.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #614. Optimizing 450 Silent HTML5 Canvas Studios for 60FPS &amp; Low Battery in Pure Vanilla JS</a></li><li style="margin-bottom:5px;"><a href="leonardo-dicaprio-breaking-his-sequels-rule-after-35-years-means--574.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #574. Leonardo DiCaprio Breaking His Sequels Rule After 35 Years Means His Upcoming Crime Movie Must Be A Masterpiece</a></li><li style="margin-bottom:5px;"><a href="i-pre-filled-every-submission-form-now-waiting-is-the-only-step-l-615.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #615. I Pre-Filled Every Submission Form. Now Waiting Is the Only Step Left.</a></li><li style="margin-bottom:5px;"><a href="industry-news-building-brickpop-a-lazy-loaded-threejs-brick-studi-617.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #617. Industry News: Building BrickPop: A Lazy-Loaded Three.js Brick Studio with .ldr/.io Exports (Part 2)</a></li><li style="margin-bottom:5px;"><a href="which-google-account-should-own-your-gemini-api-key-616.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #616. Which Google Account Should Own Your Gemini API Key?</a></li><li style="margin-bottom:5px;"><a href="mortgage-origination-fees-are-negotiable-ask-your-lender-to-match-604.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #604. Mortgage Origination Fees Are Negotiable – Ask Your Lender to Match a Lower Quote</a></li><li style="margin-bottom:5px;"><a href="latest-update-a-refund-draft-scored-0941-why-would-we-still-put-i-618.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #618. Latest Update: A refund draft scored 0.941. Why would we still put it on hold?</a></li><li style="margin-bottom:5px;"><a href="pwabuilder-and-runfulltrust-what-to-write-when-partner-center-ask-619.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #619. PWABuilder and runFullTrust: what to write when Partner Center asks &quot;Why do you need the runFullTrust capability&quot;</a></li><li style="margin-bottom:5px;"><a href="openai-daybreak-blue-still-refuses-to-solve-a-trivial-xor-challen-621.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #621. OpenAI Daybreak Blue still refuses to solve a trivial XOR challenge</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
