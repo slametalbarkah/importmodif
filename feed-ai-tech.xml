@@ -5,9 +5,23 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:24:54 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 01:24:54 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:32:57 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 05:32:57 +0700</pubDate>
     
+            <item>
+                <title>Breaking: Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-polling-uk-government-tenders-in-python-with-zero-api-ke-669.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-polling-uk-government-tenders-in-python-with-zero-api-ke-669.html</guid>
+                <pubDate>Sat, 26 Dec 2026 05:22:06 +0700</pubDate>
+                <description>UK public procurement publishes two free JSON APIs under the Open Government Licence v3.0: Find a Tender Service (FTS) and Contracts Finder. Neither requires an API key, an account, or a scraping proxy. Both implement the Open Contracting Data Standard (OCDS 1.1). If you build so...</description>
+            </item>
+            <item>
+                <title>HBO's 36-Episode Series About AI Made The Scariest Predictions In Sci-Fi</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--657.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--657.html</guid>
+                <pubDate>Sat, 26 Dec 2026 04:45:18 +0700</pubDate>
+                <description>Recent findings suggest that as we are living in the age of AI, there is a sci-fi TV show on HBO that has become even more timely, as it makes some of the scariest predictions related to the genre, AI, and where the world could end up in the future. With several streaming service...</description>
+            </item>
             <item>
                 <title>Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-pa-612.html</link>
@@ -98,20 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-salesforce-agentforce-explained-ai-agents-that-mana-539.html</guid>
                 <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
                 <description>It has been revealed that the SDR agent replies to your lead at 2 AM. Sales Coach role-plays objections against the live deal data in your CRM. Salesforce runs 32,000 conversations a week with 83% resolution on its own product. Here is how it actually works. It's 2 AM, and your b...</description>
-            </item>
-            <item>
-                <title>Tech Report: AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-ai-lab-crams-an-entire-text-to-speech-ai-into-a-2795--538.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-ai-lab-crams-an-entire-text-to-speech-ai-into-a-2795--538.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Industry observers note that ampixa Labs, a small AI team based in Nepal, fit an entire text-to-speech (TTS) model into one QR code. Scanning the QR code opens a web page that can speak text with no model download needed. The model, called sanoTTS — “sano” is Nepali for “small” —...</description>
-            </item>
-            <item>
-                <title>All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/all-seos-want-for-christmas-6-more-things-from-google-via-sejourn-523.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/all-seos-want-for-christmas-6-more-things-from-google-via-sejourn-523.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Industry observers note that at the end of our Thanksgiving article, we asked Google for one thing and gave it until next Thanksgiving. We wanted Search Console to count the clicks from Google’s AI features separately from the rest of our clicks. Five days later, Search Console s...</description>
             </item>
 </channel>
 </rss>
