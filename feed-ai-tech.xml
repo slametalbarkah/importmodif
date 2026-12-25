@@ -5,9 +5,23 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:32:57 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 05:32:57 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:45:54 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 06:45:54 +0700</pubDate>
     
+            <item>
+                <title>KaliGPT an agentic AI for offensive security workflows</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/kaligpt-an-agentic-ai-for-offensive-security-workflows-715.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/kaligpt-an-agentic-ai-for-offensive-security-workflows-715.html</guid>
+                <pubDate>Sat, 26 Dec 2026 06:41:06 +0700</pubDate>
+                <description>KaliGPT hit 870 stars on GitHub this week. It is a Python project that wraps an agentic loop around Gemini, ChatGPT, Ollama, and OpenRouter models. The goal is simple. It wants to make offensive security workflows faster and more accessible for ethical hackers and students. Indus...</description>
+            </item>
+            <item>
+                <title>Industry News: 2026 was the year AI pace-quitting became a thing</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-2026-was-the-year-ai-pace-quitting-became-a-thing-673.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-2026-was-the-year-ai-pace-quitting-became-a-thing-673.html</guid>
+                <pubDate>Sat, 26 Dec 2026 06:25:29 +0700</pubDate>
+                <description>According to recent reports, in 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out h...</description>
+            </item>
             <item>
                 <title>Breaking: Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-polling-uk-government-tenders-in-python-with-zero-api-ke-669.html</link>
@@ -98,20 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-openai-aims-its-own-retail-spaces-for-its-devices-j-581.html</guid>
                 <pubDate>Sat, 26 Dec 2026 00:28:54 +0700</pubDate>
                 <description>Sam Altman at OpenAI DevDay in San Francisco, 29 September 2026. OpenAI plans to sell its hardware in retail spaces of its own, as well as through other retailers, two of its job listings show. Customers would try a device there, buy it, and get support for it. Recent findings su...</description>
-            </item>
-            <item>
-                <title>Anthropic Delays Its Next Model Six Weeks After Claude Cracks Post-Quantum Math</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/anthropic-delays-its-next-model-six-weeks-after-claude-cracks-pos-541.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/anthropic-delays-its-next-model-six-weeks-after-claude-cracks-pos-541.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Frontier AI labs rarely give rivals a free head start when model releases sit only months apart. Yet over the first two days of December 2026, Anthropic landed in the center of two interlocking stories about AI capability outrunning safeguards: CEO Dario Amodei pushed back the te...</description>
-            </item>
-            <item>
-                <title>Latest Update: Salesforce Agentforce explained: AI agents that manage your sales conversations</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-salesforce-agentforce-explained-ai-agents-that-mana-539.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-salesforce-agentforce-explained-ai-agents-that-mana-539.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>It has been revealed that the SDR agent replies to your lead at 2 AM. Sales Coach role-plays objections against the live deal data in your CRM. Salesforce runs 32,000 conversations a week with 83% resolution on its own product. Here is how it actually works. It's 2 AM, and your b...</description>
             </item>
 </channel>
 </rss>

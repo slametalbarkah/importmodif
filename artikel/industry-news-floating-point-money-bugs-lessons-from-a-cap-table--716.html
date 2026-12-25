@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit</title>
+    <meta name="description" content="In a recent development, at 11:40 PM on a Thursday, an external financial auditor pinged our Slack channel during a live pre-investment due diligence windo">
+    <meta name="keywords" content="industry, floating, point, money, bugs, lessons">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-floating-point-money-bugs-lessons-from-a-cap-table--716.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit">
+    <meta property="og:description" content="In a recent development, at 11:40 PM on a Thursday, an external financial auditor pinged our Slack channel during a live pre-investment due diligence windo">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.catpasswd.com%2Fimages%2F7gHYgFVe19RHjoBgTC6T_fTwNj8%3D%2F86%2Fwidth-1200%2F50de5a84-69d1-4354-8119-c6f837145a6d.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/industry-news-floating-point-money-bugs-lessons-from-a-cap-table--716.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T06:44:24+07:00">
+    <meta name="pubdate" content="2026-12-26T06:36:30+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.catpasswd.com%2Fimages%2F7gHYgFVe19RHjoBgTC6T_fTwNj8%3D%2F86%2Fwidth-1200%2F50de5a84-69d1-4354-8119-c6f837145a6d.jpg"], "datePublished": "2026-12-26T06:36:30+07:00", "dateModified": "2026-12-26T06:44:24+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-floating-point-money-bugs-lessons-from-a-cap-table--716.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit", "item": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-floating-point-money-bugs-lessons-from-a-cap-table--716.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, at 11:40 PM on a Thursday, an external financial auditor pinged our Slack channel during a live pre-investment due diligence window because our cap-table ledger didn't reconcile by $0.04. I had spent three years swearing I would never ship floating-point money bugs to produc"}}, {"@type": "Question", "name": "What are the key details about Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that floating-point numbers fail in financial calculations because IEEE 754 double-precision (binary64) stores numbers in base-2 scientific notation rather than base-10. Just as 1/3 repeats infinitely in base-10 (0.3333...), simple currency decimals like 0.1, 0.01, and 19.99 "}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T06:36:30+07:00">
+    <meta property="article:modified_time" content="2026-12-26T06:44:24+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit">
+    <meta name="twitter:description" content="In a recent development, at 11:40 PM on a Thursday, an external financial auditor pinged our Slack channel during a live pre-investment due diligence windo">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.catpasswd.com%2Fimages%2F7gHYgFVe19RHjoBgTC6T_fTwNj8%3D%2F86%2Fwidth-1200%2F50de5a84-69d1-4354-8119-c6f837145a6d.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-26T06:36:30+07:00">26 Dec 2026, 06:36 (9 mins ago)</time> &bull; ⏱️ 5 min read (962 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit%20https://slametalbarkah.github.io/importmodif/artikel/industry-news-floating-point-money-bugs-lessons-from-a-cap-table--716.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit&url=https://slametalbarkah.github.io/importmodif/artikel/industry-news-floating-point-money-bugs-lessons-from-a-cap-table--716.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, at 11:40 PM on a Thursday, an external financial auditor pinged our Slack channel during a live pre-investment due diligence window because our cap-table ledger didn't reconcile by $0.04.</li><li style='margin-bottom:6px;'>Industry observers note that floating-point numbers fail in financial calculations because IEEE 754 double-precision (binary64) stores numbers in base-2 scientific notation rather than base-10.</li><li style='margin-bottom:6px;'>In a recent development, most developers know 0.1 + 0.2 !== 0.3 as a quirky interview trivia question.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-716"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-716"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-716"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.catpasswd.com%2Fimages%2F7gHYgFVe19RHjoBgTC6T_fTwNj8%3D%2F86%2Fwidth-1200%2F50de5a84-69d1-4354-8119-c6f837145a6d.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-716">In a recent development, at 11:40 PM on a Thursday, an external financial auditor pinged our Slack channel during a live pre-investment due diligence window because our cap-table ledger didn't reconcile by $0.04. I had spent three years swearing I would never ship floating-point money bugs to production, yet there I was, staring at a 50-million-unit equity subscription split into a 0.01 face value and a 13.51 securities premium that refused to add up.</p>
+<p>Industry observers note that floating-point numbers fail in financial calculations because IEEE 754 double-precision (binary64) stores numbers in base-2 scientific notation rather than base-10. Just as 1/3 repeats infinitely in base-10 (0.3333...), simple currency decimals like 0.1, 0.01, and 19.99 repeat infinitely in base-2 and must be truncated to fit into 53 bits of significand precision.</p>
+<p>In a recent development, most developers know 0.1 + 0.2 !== 0.3 as a quirky interview trivia question. In production, though, the real killers aren't simple additions—they are unit conversions and naive rounding calls that quietly lop off a cent.</p>
+<p>It has been revealed that here's the catch: these errors almost never show up in unit tests written with clean round numbers like 100.00 or 25.50 (because 0.5, 0.25, and 0.125 are exact negative powers of two). They only surface when real deal terms hit your database—like an problem price of 13.52 split into a 0.01 nominal face value and a 13.51 securities premium.</p>
+<p>In a recent development, our cap-table audit failed because three small shortcuts compounded across the stack: an ORM mapper cast PostgreSQL NUMERIC strings into JavaScript Number floats, a helper converted decimals to minor units using Math.floor(value * 100), and our export script rounded pro-rata tranche rows independently with .toFixed(2). Individually, each bug looked harmless in isolation; together, they created a reconciliation mismatch on the exact PDF disclosure summary our legal team needed to sign off on.</p>
+<p>Let's look at the actual math from an equity subscription structure similar to what broke our ledger:.</p>
+<p>Since you cannot allot 0.852071 of a statutory equity share under most corporate filings, you allot 3,698,224 whole shares and account for the exact leftover balance (11.52) as an unallocated refund or adjustment.</p>
+<p>Now watch what happens when you add milestone-based tranches, convertible loan conversions, and pro-rata splits across multiple investors using floats:.</p>
+<p>Once we ripped out every floating-point operation and rewrote the core allotment calculator using BigInt minor units, the entire reconciliation became deterministic:.</p>
+<p>Notice there isn't a single Number, parseFloat, or Math.floor anywhere in that calculation. Every minor unit is accounted for—including the 11.52 remainder.</p>
+<p>To eliminate floating-point money bugs across a full-stack system, you must treat fixed-point precision as an end-to-end contract spanning your database schema, wire serialization, and application runtime. Fixing the database alone fails the instant JSON parsing or an ORM mapper casts a decimal string back into a binary float.</p>
+<p id="sec-mid-716">Here is how the three common storage strategies stack up in real production systems:.</p>
+<p>Use NUMERIC(18, 4) (or higher precision if you handle fractional crypto or micro-pricing) and add database-level CHECK constraints so bad math can never land on disk.</p>
+<p>That second CHECK constraint would have caught our audit bug on the very first staging run instead of at 11:40 PM before closing.</p>
+<p>JSON does not distinguish between integers, floats, and fixed-point decimals—every numeric literal in JSON gets parsed into an IEEE 754 double by JSON.parse() in JavaScript and json.loads() in Python (unless you pass a custom parse_float hook).</p>
+<p>Always send monetary values and share prices as strings paired with explicit currency or scale metadata:.</p>
+<p>For batch reconciliation jobs, CSV/PDF report verification, and pro-rata distribution checks, Python's standard library decimal module is battle-tested and gives you explicit control over rounding modes like ROUND_HALF_EVEN (banker's rounding):.</p>
+<p>In practice, passing Decimal("13.52") (from a string) instead of Decimal(13.52) (from a float) is critical—calling Decimal(13.52) in Python faithfully preserves the float's binary error (13.51999999999999957367...).</p>
+<p>A production-safe financial math workflow relies on automated guardrails rather than developer discipline, because tired engineers will eventually slip a Number() cast into a PR under deadline pressure. After our cap-table incident, we baked six non-negotiable rules into our repository templates and CI pipeline.</p>
+<p>According to recent reports, no—BIGINT minor units are faster for aggregation and work great for single-currency ledgers, but they break down when your system handles sub-cent pricing (like $0.0025 per API call), foreign exchange rates, or currencies with different minor-unit scales (such as JPY with 0 decimals or KWD with 3 decimals). For most web applications, PostgreSQL NUMERIC(18, 4) paired with an explicit currency code is safer and easier to evolve.</p>
+<p>In a recent development, the pg driver returns NUMERIC and BIGINT values as strings by default because JavaScript's Number type is an IEEE 754 64-bit float with only 53 bits of safe integer precision (Number.MAX_SAFE_INTEGER is 9,007,199,254,740,991) and no exact base-10 decimal representation. Automatically parsing them into JS numbers would silently corrupt large IDs and exact financial figures before your code even ran.</p>
+<p>Industry observers note that for general accounting, interest, and tax calculations, ROUND_HALF_EVEN (banker's rounding) is the standard because it rounds .5 ties to the nearest even digit, eliminating the systematic upward bias caused by ROUND_HALF_UP over millions of transactions. For statutory whole-share allotments where fractional shares aren't permitted, you typically floor (ROUND_DOWN) the share count and book the exact leftover currency balance to a separate refund or adjustment account.</p>
+<p id="sec-end-716">Getting humbled by a four-cent discrepancy right before an audit deadline cured me of ever trusting "just this one quick float conversion" again. How do you handle monetary precision and penny-remainder splits in your stack—do you stick to integer minor units everywhere, enforce strict Decimal wrappers, or have a favorite war story where IEEE 754 bit you in production? Drop your setup (or battle scars) in the comments.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="audit-a-grant-snapshot-for-keys-the-editor-normalizes-away-670.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Audit a Grant Snapshot for Keys the Editor Normalizes Away</a></li><li><a href="this-equal-weight-sp-500-etf-received-165-billion-of-newly-introd-680.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">This Equal-Weight S&amp;P 500 ETF Received $16.5 Billion of Newly introduced Investor Money in 2026. Should You Buy It in 2027?</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/_2d088e5c30395460d5475/floating-point-money-bugs-lessons-from-a-cap-table-audit-32f4" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="kaligpt-an-agentic-ai-for-offensive-security-workflows-715.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #715. KaliGPT an agentic AI for offensive security workflows</a></div>
+        <div><a href="latest-update-cowboys-coach-brian-schottenheimer-denies-team-left-678.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #678. Latest Update: Cowboys coach Brian Schottenheimer denie &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="the-nft-market-cap-is-worth-11b-now-cryptopunks-leads-with-a-41-s-703.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #703. The NFT market cap is worth $1.1B now – CryptoPunks leads with a 41% share
+        </a>
+        
+        <a href="industry-news-3-best-movies-on-prime-video-to-watch-this-weekend--697.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #697. Industry News: 3 Best Movies on Prime Video To Watch This Weekend (Dec 26-27)
+        </a>
+        
+        <a href="industry-news-jk-rowling-responds-to-comments-about-hbos-harry-po-687.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #687. Industry News: J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast
+        </a>
+        
+        <a href="industry-news-not-eli-lilly-not-novo-nordisk-this-could-be-the-bi-684.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #684. Industry News: Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="i-built-a-free-tool-that-reveals-which-affiliate-programs-your-co-710.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #710. I Built a Free Tool That Reveals Which Affiliate Programs Your Competitors Promote</a></li><li style="margin-bottom:5px;"><a href="building-an-operating-system-for-trucking-from-the-dispatch-desk--711.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #711. Building an Operating System for Trucking from the Dispatch Desk Up</a></li><li style="margin-bottom:5px;"><a href="indexnow-for-astro-sites-submit-only-changed-pages-from-the-sitem-712.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #712. IndexNow for Astro Sites: Submit Only Changed Pages From the Sitemap</a></li><li style="margin-bottom:5px;"><a href="your-flight-tracker-app-is-50000-strangers-antennas-in-a-trench-c-713.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #713. Your Flight Tracker App Is 50,000 Strangers&#x27; Antennas in a Trench Coat</a></li><li style="margin-bottom:5px;"><a href="the-mail-tray-that-became-the-process-714.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #714. The mail tray that became the process.</a></li><li style="margin-bottom:5px;"><a href="kaligpt-an-agentic-ai-for-offensive-security-workflows-715.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #715. KaliGPT an agentic AI for offensive security workflows</a></li><li style="margin-bottom:5px;"><a href="industry-news-floating-point-money-bugs-lessons-from-a-cap-table--716.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #716. Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit</a></li><li style="margin-bottom:5px;"><a href="latest-update-cowboys-coach-brian-schottenheimer-denies-team-left-678.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #678. Latest Update: Cowboys coach Brian Schottenheimer denies team left game plan on bench before Frisco Bowl, claims it was just scout team cards</a></li><li style="margin-bottom:5px;"><a href="jk-rowling-officially-delivers-her-verdict-on-hbos-harry-potter-s-689.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #689. J.K. Rowling Officially Delivers Her Verdict on HBO’s ‘Harry Potter’ Series</a></li><li style="margin-bottom:5px;"><a href="tech-report-from-abercrombie-to-zappos-these-boxing-day-sales-off-686.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #686. Tech Report: From Abercrombie to Zappos, These Boxing Day Sales Offer Up to 75% Off Online</a></li><li style="margin-bottom:5px;"><a href="kpop-demon-hunters-all-3-members-of-huntrix-ranked-by-power-694.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #694. KPop Demon Hunters: All 3 Members Of Huntrix, Ranked By Power</a></li><li style="margin-bottom:5px;"><a href="jumanji-open-worlds-missing-next-level-character-explained-by-dir-692.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #692. Jumanji: Open World’s Missing Next Level Character Explained By Director</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
