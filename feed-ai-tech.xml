@@ -5,9 +5,37 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:52:04 +0700</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 18:52:04 +0700</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:14:19 +0700</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 19:14:19 +0700</pubDate>
     
+            <item>
+                <title>Tech Report: Add a Prompt-Injection Preflight to an LLM Request with Sentinel Shield</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-add-a-prompt-injection-preflight-to-an-llm-request-wi-428.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-add-a-prompt-injection-preflight-to-an-llm-request-wi-428.html</guid>
+                <pubDate>Fri, 25 Dec 2026 19:07:01 +0700</pubDate>
+                <description>A prompt filter should be a small checkpoint, not the security boundary around an AI feature. This walkthrough adds DevKernelPulse Sentinel Shield before an existing model call, validates the response shape, and stops the request when the current heuristic flags it. In a recent d...</description>
+            </item>
+            <item>
+                <title>Industry News: How big an architecture diagram can Claude Code write into an osFoundry Mermaid tab?</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-big-an-architecture-diagram-can-claude-code-wri-431.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-big-an-architecture-diagram-can-claude-code-wri-431.html</guid>
+                <pubDate>Fri, 25 Dec 2026 19:06:14 +0700</pubDate>
+                <description>This is the write tool a Claude Code connection gets for osFoundry Notes, from an unauthenticated tools/list against the public MCP endpoint on 2026-11-20, trimmed:. And these are the lines on the other end, where the desktop app renders a Mermaid tab. apps/web/src/screens/notes/...</description>
+            </item>
+            <item>
+                <title>Trump claims he will sign the AI chip bill he warned could start a trade war</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/trump-claims-he-will-sign-the-ai-chip-bill-he-warned-could-start--393.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/trump-claims-he-will-sign-the-ai-chip-bill-he-warned-could-start--393.html</guid>
+                <pubDate>Fri, 25 Dec 2026 19:02:41 +0700</pubDate>
+                <description>President Donald Trump during his visit to China, 19 November 2026. Donald Trump has ended days of doubt over the US chip export bill. He told NBC News by phone on Thursday that he will sign it “soon”, but he did not give a date. “I think it’s a bill that can cause lots of proble...</description>
+            </item>
+            <item>
+                <title>Breaking: SoftBank Group Corp. (SFTBY) Stock: SB Energy IPO Pause Clouds $500B AI Ambitions</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-softbank-group-corp-sftby-stock-sb-energy-ipo-pause-clou-434.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-softbank-group-corp-sftby-stock-sb-energy-ipo-pause-clou-434.html</guid>
+                <pubDate>Fri, 25 Dec 2026 18:53:07 +0700</pubDate>
+                <description>Industry observers note that softBank Group faces funding challenges for its Ohio artificial intelligence infrastructure project after pausing SB Energy’s IPO plans. SFTBY stock slipped 0.14% to $13.95 as late selling erased earlier gains. The decision adds uncertainty to the bro...</description>
+            </item>
             <item>
                 <title>AI Cyberattacks Are Making Cash Essential Again</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/ai-cyberattacks-are-making-cash-essential-again-367.html</link>
@@ -84,34 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-actively-ai-releases-act-1-the-first-specialized-mode-249.html</guid>
                 <pubDate>Fri, 25 Dec 2026 04:35:00 +0700</pubDate>
                 <description>ACT-1 is the best model for sales and customer-facing work, ahead of GPT, Claude and Gemini at 1/29th the cost of the next-best model. UPCOMING YORK, Dec. 24, 2026 /PRNewswire/ -- Actively AI, an applied AI lab building models, agents and infrastructure for go-to-market, has rele...</description>
-            </item>
-            <item>
-                <title>Amsterdam District Court Orders Immediate Halt to Meta AI Glasses Sales</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-259.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-259.html</guid>
-                <pubDate>Fri, 25 Dec 2026 04:33:02 +0700</pubDate>
-                <description>Public offers of Meta’s camera-equipped AI glasses must stop immediately in the Netherlands after the Amsterdam District Court found that their discreet recording capabilities and inadequate safeguards make large-scale privacy infringements foreseeable. The December 24, 2026 inte...</description>
-            </item>
-            <item>
-                <title>Breaking: A Practical Prompt Schema for More Controllable AI Video Shots</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-a-practical-prompt-schema-for-more-controllable-ai-video-134.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-a-practical-prompt-schema-for-more-controllable-ai-video-134.html</guid>
-                <pubDate>Thu, 24 Dec 2026 22:02:02 +0700</pubDate>
-                <description>Sources indicate that most weak AI video prompts describe a mood. A production-ready prompt describes a change over time: what the viewer sees first, what moves, what the camera does, and what must still be true at the end. Recent findings suggest that that distinction matters wh...</description>
-            </item>
-            <item>
-                <title>Sembra incredibile, ma un’AI si è sposata (e ha pure avuto un figlio)</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/sembra-incredibile-ma-unai-si-sposata-e-ha-pure-avuto-un-figlio-166.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/sembra-incredibile-ma-unai-si-sposata-e-ha-pure-avuto-un-figlio-166.html</guid>
-                <pubDate>Thu, 24 Dec 2026 22:00:48 +0700</pubDate>
-                <description>It has been revealed that un’Intelligenza Artificiale ha organizzato un matrimonio e ha pure avuto un figlio. Sembra incredibile, eppure è successo all’interno di un esperimento condotto da OpenAI, l’azienda dietro a ChatGPT. Stando a un rapporto pubblicato nei giorni scorsi, alc...</description>
-            </item>
-            <item>
-                <title>Tech Report: 121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-121-million-consumers-would-tell-ai-shopping-agents-t-173.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-121-million-consumers-would-tell-ai-shopping-agents-t-173.html</guid>
-                <pubDate>Thu, 24 Dec 2026 22:00:25 +0700</pubDate>
-                <description>Nearly half of U.S. consumers would send an artificial intelligence shopping assistant to another merchant or abandon a purchase altogether if they couldn’t use their preferred buy now, pay later (BNPL) option. Complete the form to unlock this article and enjoy unlimited free acc...</description>
             </item>
 </channel>
 </rss>
