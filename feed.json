@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "293",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-the-city-on-a-delivered-scan-is-not-an-address-dont-293.html",
-      "title": "Industry News: The city on a \"Delivered\" scan is not an address. Don't join it to your customer's.",
-      "content_text": "In a recent development, if you are building anything post-purchase — a WISMO page, a delivery-alert job, a \"where is my order\" widget inside a Shopify app — there is a field that looks helpful and quietly is not. It is the location string on a tracking event. It arrives looking like a place: TOLEDO, OH 43608-2460. It is a town, it has a postal code, it even has the ZIP+4 extension. Every instinct says: compare it with the shipping address on the order, and if they disagree, raise a flag. Do not",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzot2kl0ushn2beq62cjo.png",
-      "date_published": "2026-12-25T11:38:42+07:00",
+      "id": "329",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/10-modern-sitcoms-where-every-episode-is-a-masterpiece-329.html",
+      "title": "10 Modern Sitcoms Where Every Episode Is a Masterpiece",
+      "content_text": "Can you believe that it has been 20 years since sitcoms like The Office and 30 Rock graced the small screen? Other masterpieces, like Parks and Recreation and Veep, are also more than a decade old. What can we consider a modern sitcom nowadays? While these reveals and others from the same era don't necessarily fall into classic territory anymore, they're also slowly becoming the last generation's media. According to recent reports, that stated, when it comes to truly modern sitcoms, i.e. those t",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/schitt-s-creek-catherine-o-hara.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T18:48:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "294",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/measuring-hidden-correlation-risk-hhi-effective-bets-tax-aware-re-294.html",
-      "title": "Measuring Hidden Correlation Risk, HHI Effective Bets & Tax-Aware Rebalancing in Pure Python (Zero NumPy/Pandas)",
-      "content_text": "According to recent reports, A portfolio can look diversified on paper and still behave like one big bet. Seven tickers can be 72% US equity exposure, several of those tickers can move together almost every day, and the rebalance that fixes the weights can trigger short-term capital gains tax that a cash contribution would have avoided. This note measures those three things in five self-contained Python 3.9+ snippets. Each block uses only the standard library (. Industry observers note that SPY ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff2mca46j6jt2mrbzgrx9.png",
-      "date_published": "2026-12-25T11:38:41+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "295",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-295.html",
-      "title": "Validating China's 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS",
-      "content_text": "When hardware founders wire a 30% T/T mold or PCBA deposit to a Chinese supplier, most check the bank account name—very few verify whether the business license number on the proforma invoice is mathematically valid or belongs to an actual manufacturer. Sources indicate that every active Mainland Chinese business license (营业执照) uses an 18-character Unified Social Credit Code (USCC / 统一社会信用代码) governed by national standard GB 32100-2015. Because China's official registry (gsxt.gov.cn) sits behind ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9vhzsmtu720tewfp0yt8.png",
-      "date_published": "2026-12-25T11:38:18+07:00",
+      "id": "355",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/h265-vs-h265-smart-codec-real-cctv-storage-savings-and-playback-t-355.html",
+      "title": "H.265 vs H.265+ Smart Codec: Real CCTV Storage Savings and Playback Trade-offs",
+      "content_text": "Sources indicate that A camera box that promises \"H.265+ saves 70% storage\" is not lying, but it is not telling the whole story either. Smart codecs save the most on a quiet scene and the least on a busy road. Here is how to set them up so you get the saving without ruining the evidence. H.265 (HEVC) compresses video roughly twice as efficiently as H.264 at the same visual quality. Every frame is still encoded at a fairly steady bitrate. If you set a 4MP camera to 4096 kbps, it will use close to",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fis75pwkb7qy46bm16dt9.png",
+      "date_published": "2026-12-25T18:47:12+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "296",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/normalizing-highway-construction-pay-items-across-six-southern-st-296.html",
-      "title": "Normalizing Highway Construction Pay Items Across Six Southern State DOTs",
-      "content_text": "If you have ever tried to build a dataset of highway construction bid items across multiple state DOTs, you know the hard part isn't downloading PDFs — it's making six agencies' worth of pay items comparable. This post walks through the normalization approach we use for Arkansas (ARDOT), North Carolina (NCDOT), Kentucky (KYTC), Mississippi (MDOT), Tennessee (TDOT), and Georgia (GDOT). A single physical product — say, corrugated metal pipe or guardrail — can show up with different item-code forma",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdjdj2q2ay2q23bg8zec8.png",
-      "date_published": "2026-12-25T11:38:16+07:00",
+      "id": "356",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/why-your-webhook-hmac-sha256-verification-fails-and-how-to-debug--356.html",
+      "title": "Why Your Webhook HMAC-SHA256 Verification Fails (and How to Debug It in 10 Seconds)",
+      "content_text": "Every backend developer hits this eventually: you copy the webhook signing secret from Stripe, GitHub, or your payment provider, wire up HMAC-SHA256 verification, send a test event — and your handler rejects it with 401 Invalid Signature. In a recent development, in 90% of cases, the secret is fine. The bug is one of three subtle byte-level mismatches. This is the #1 culprit in Express, Next.js, Hono, and Cloudflare Workers. If your middleware parses the request body into an object and you pass ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhjrag5ml0yezdqbgzmlq.png",
+      "date_published": "2026-12-25T18:46:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "297",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/62-iterations-of-douyin-lite-16-of-kuaishou-lite-forced-us-to-emb-297.html",
-      "title": "62 Iterations of Douyin Lite & 16 of Kuaishou Lite Forced Us to Embed QuickJS-NG Directly on Android",
-      "content_text": "If you have ever tried running an AI phone agent against hostile, animation-heavy short-video apps—specifically Douyin Lite (com.ss.android.ugc.aweme.lite) and Kuaishou Lite, which are packed with TikTok-style vertical feeds, moving overlays, dynamic modals, and aggressive verification gates—you learn one lesson fast:. Driving an Android phone purely through cloud vision LLM turns makes a great 30-second demo, and fails completely in daily automation. We iterated through 62 versions of our Douyi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmh706ztqw3ygkt2zt9gq.png",
-      "date_published": "2026-12-25T11:37:38+07:00",
+      "id": "357",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/your-request-timed-out-did-the-operation-happen-357.html",
+      "title": "Your Request Timed Out. Did the Operation Happen?",
+      "content_text": "A request can disappear from the browser while the operation continues on the server. The error message tells you what the client observed. It cannot, by itself, tell you whether the database committed. Imagine a button that adds five units to a counter. The server commits the change, but the connection drops before the response reaches the browser. If the client simply sends the request again, the counter may increase twice. If it never retries, the user may see a failure even though the action",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbqs4dnwbpnng35d3jh91.png",
+      "date_published": "2026-12-25T18:46:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "358",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-mean-is-not-enough-how-to-choose-the-right-statisti-358.html",
+      "title": "Latest Update: Mean Is Not Enough: How to Choose the Right Statistics Tool for Your Data",
+      "content_text": "It has been revealed that two datasets can have exactly the same average and tell completely different stories. One set of response times might cluster tightly around 200 ms, while another swings between 80 ms and 900 ms. The mean alone hides that risk. Spread, shape, and uncertainty are what turn a list of numbers into a decision you can defend. This guide walks through the questions to ask before you calculate anything, with a small worked example you can reproduce in Python or in a browser. B",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzzvyouvl9s0uoqbgdoge.png",
+      "date_published": "2026-12-25T18:46:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "359",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/zoho-crm-pricing-in-india-the-3-year-cost-for-your-team-359.html",
+      "title": "Zoho CRM Pricing in India: The 3-Year Cost for Your Team",
+      "content_text": "[ EXECUTIVE TEARDOWN // TL;DR ]. Zoho CRM costs ₹800 to ₹2,600 per user per month in India depending on the edition, billed yearly and before GST. For a team of 10 on the Standard edition that is ₹2,88,000 over three years. The three-year number is the one worth knowing, because a CRM is not a purchase you reverse in a quarter. This post prices it from Zoho's own figures, then says plainly when a custom CRM is worth a quote and when it is not. According to recent reports, I build custom software",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fyk.streamerosai.com%2Fog%2Fzoho-crm-pricing-india-3-year-cost.jpg",
+      "date_published": "2026-12-25T18:45:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "327",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-syfys-5-season-space-franchise-stood-the-test-of-ti-327.html",
+      "title": "Latest Update: Syfy's 5-Season Space Franchise Stood The Test Of Time Better Than Star Trek",
+      "content_text": "Sources indicate that few franchises have had the same impact on their genres as Star Trek. Science fiction was never the same after the original TV show premiered in 1966. This series rolled out a fictional universe that ushered in a newly introduced era of speculative fiction and inspired many spinoffs and reboots in both film and television. Without Star Trek, it's hard to imagine where the genre would be today. However, that doesn't mean science fiction has stood still. The complete Star Tre",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/star-trek-episode-1x2-behind-the-scenes-photo.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T18:45:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "332",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-avengers-will-officially-meet-darth-vader-in-early-2027-332.html",
+      "title": "The Avengers Will Officially Meet Darth Vader in Early 2027",
+      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/darth-vader-1.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-25T18:45:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "360",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-make-an-svg-badge-for-a-github-readme-and-what-tripped-me--360.html",
+      "title": "How to make an SVG badge for a GitHub README, and what tripped me up",
+      "content_text": "In a recent development, A README badge looks like the simplest thing you can build: one URL that returns a small image. I built a live one recently, and most of the work was in details I hadn't thought about. Here is a small version you can copy, followed by the parts that tripped me up. Serve the result with Content-Type: image/svg+xml; charset=utf-8 and it works as an image in Markdown. An SVG shown through an image tag can't fetch anything from outside itself, and that includes fonts. Your b",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftib7eq25ttbhsrw4eun4.png",
+      "date_published": "2026-12-25T18:45:04+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "367",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/ai-cyberattacks-are-making-cash-essential-again-367.html",
+      "title": "AI Cyberattacks Are Making Cash Essential Again",
+      "content_text": "Cash continues to play a vital role in today’s world — especially when technology fails. And it is failing more then ever. One thing that was probably not on your bingo card for 2026: a sudden sharp rise in cash withdrawals in countries across the West during the final weeks of the year — all resulting from an explosion in AI-enabled cyberattacks on the financial and payments systems we depend on. In a recent development, the irony is delicious. Governments across the West, having spent the past",
+      "image": "https://www.nakedcapitalism.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-22-201954-300x161.png",
+      "date_published": "2026-12-25T18:45:03+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "318",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/3-stocks-for-2027-with-moats-ai-cant-copy-318.html",
+      "title": "3 Stocks for 2027 With Moats AI Can't Copy",
+      "content_text": "By Neil Patel – Dec 25, 2026 at 6:45AM EST. 10 stocks we like better than Ferrari ›. Artificial intelligence (AI) gets all the attention these days. Investors are chasing the companies that build it, and they're nervous about the ones it might replace. Industry observers note that some of that fear is justified. When a company's product is made of code or information, a better model can come along and do the same job for less. Recent findings suggest that but what about a rare sports car, a glob",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F45aa0c0c9ca6f4702e02f7178bfd5c5f7715cff3-2560x1707.jpg&w=1200&op=resize",
+      "date_published": "2026-12-25T18:45:02+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "365",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/applied-aerospace-defense-inc-nyse-aadx-ipo-investors-class-actio-365.html",
+      "title": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+      "content_text": "Recent findings suggest that UPCOMING YORK, Dec. 25, 2026 /PRNewswire/ -- Attorney Advertising -- Bronstein, Gewirtz & Grossman, LLC (\"BG&G\") unveils that a securities class action has been filed against Applied Aerospace & Defense, Inc. (\"Applied Aerospace\" or the \"Organization\") (NYSE: AADX) and certain of its officers, directors and IPO underwriters in the U.S. District Court for the Southern District of New York, docketed under Swaney v. Applied Aerospace & Defense, Inc., et al., Case No. 1:",
+      "image": "https://mmx.prnewswire.com/media/MS1756710/Bg-g-logo.jpg?id=OA3143448&p=facebook",
+      "date_published": "2026-12-25T18:45:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "361",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-o-361.html",
+      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no fresh code added",
+      "content_text": "Industry observers note that linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster. Meta engineer Kiryl Shutsemau’s patch dubbed x86/mm: Remove the zapped-entry checks works its memory magic on AMD processors based on Zen 1, 2, 3, and 4 architectures. Curiously nothing is added in the patch it simply removes 67 lines of code containing redundant checks that incur additional overhead when AMD's SafeRET mitigation is enabled. Removing the code spe",
+      "image": "https://cdn.mos.cms.futurecdn.net/NEtVwmnEYYbsRdAy4b6GBh-1999-80.jpg",
+      "date_published": "2026-12-25T18:44:57+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "363",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/deploy-django-on-a-hostinger-kvm-vps-363.html",
+      "title": "Deploy Django on a Hostinger KVM VPS",
+      "content_text": "Industry observers note that running Django's development server is fine on your laptop and wrong on the internet. A small production deployment on a VPS has four parts: Django itself, Gunicorn as the WSGI application server, PostgreSQL for the database, and a reverse proxy — Caddy in this guide — that terminates HTTPS and serves or forwards requests. systemd supervises Gunicorn so it restarts after a crash or reboot. None of this needs a managed platform, but it does make you responsible for up",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1526374965328-7f61d4dc18c5%3Fw%3D1200%26auto%3Dformat%26fit%3Dcrop%26q%3D80",
+      "date_published": "2026-12-25T18:44:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "319",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/president-donald-trumps-substantial-beautiful-bill-has-created-a--319.html",
+      "title": "President Donald Trump's \"Substantial, Beautiful Bill\" Has Created a Glaring $169 Billion Problem for Social Security",
+      "content_text": "By Sean Williams – Dec 25, 2026 at 6:36AM EST. It has been revealed that before Donald Trump won the November 2024 election, he, like many other presidents and presidential candidates before him, swore not to touch Social Security. This third rail of politics is a hot-button matter that can cost elected officials votes if dealt with improperly, which is why most politicians completely avoid it. However, President Trump may not have sidestepped Social Security as cleanly as he promised. Thanks to",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff2614b83f6de9107821c9139a805f69730f315e9-2048x1365.jpg&w=1200&op=resize",
+      "date_published": "2026-12-25T18:36:01+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "346",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/chicago-midway-passenger-tells-clear-agent-how-to-do-her-job-whil-346.html",
+      "title": "Chicago Midway Passenger Tells CLEAR Agent How To Do Her Job — While Her Coworker Has Him In A Bear Hug",
+      "content_text": "According to recent reports, A passenger at Chicago’s Midway airport took time out from fighting with CLEAR employees on Christmas Eve to explain to one of them what she does for a living. Her coworker has both arms wrapped around him from behind as he tells her, “You don’t realize what your job is. Your job is, your job is… to make s*** easy.”\nShe tells him, “You can go elsewhere.”\nFormer Chicago radio host Kendra G was connecting at Midway on her way to see her dad for Christmas. She’s a CLEAR",
+      "image": "https://viewfromthewing.com/wp-content/uploads/2026/12/Chicago-Midway-CLEAR-1200x675.jpg",
+      "date_published": "2026-12-25T18:34:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "314",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/arteta-warns-arsenal-against-complacency-ahead-of-palace-test-314.html",
+      "title": "Arteta warns Arsenal against complacency ahead of Palace test",
+      "content_text": "Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Mikel Arteta insisted his Arsenal team would not underestimate the challenge of Crystal Palace ahead of their meeting at Selhurst Park this weekend. Arsenal will spend Christmas six points clear at the top of the Premier League, their biggest lead at the top of the top flight on December 25 since 1932-33 (also six). Only one of the last seven top-flight teams to have a six-or-more-point lead at Christma",
+      "image": "https://www.soccernews.com/og/og-image.png",
+      "date_published": "2026-12-25T18:33:43+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "315",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/transfer-news-live-arsenal-get-nusa-boost-vinicius-jr-loan-60m-ma-315.html",
+      "title": "Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest",
+      "content_text": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are all hard at work ahead of the January window opening. Arsenal have been handed a boost amid reports in Spain that summer target Vinicius Jr could be available on loan from Real Madrid, while RB Leipzig are mentioned to have lowered their asking price for Antonio Nusa. Manchester United have turned to Ivan Toney after missing out on Ollie Watkins, with Donyell Malen, Roberto Fernandez, Jean-Philippe Mateta and, rather surprisingly, ",
+      "image": "https://static.standard.co.uk/2026/12/25/9/09/FotoJet.jpg?width=1200&auto=webp&quality=75",
+      "date_published": "2026-12-25T18:33:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "336",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/fxs-5-season-mystery-is-still-the-gold-standard-for-snowy-crime-t-336.html",
+      "title": "FX's 5-Season Mystery Is Still the Gold Standard for Snowy Crime Thrillers",
+      "content_text": "In 1996, Joel and Ethan Coen's black-comedy crime thriller Fargo took the world by storm. Nearly two decades later, Noah Hawley took the story's setting and underlying themes and transported them to the small screen. Inspired by the movie of the same name, Fargo evolved into a masterpiece anthology set in the frozen Midwest. Each season features a upcoming cast of characters whose lives spiral into escalating deception, intrigue, and murder. From ordinary citizens making poor choices to the ruth",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/01/patrick-wilson-as-lou-solverson-and-keir-o-donnell-as-ben-schmidt-featured.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-25T18:31:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "331",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-final-fantasy-9s-finale-song-joins-2027-anniversary-albu-331.html",
+      "title": "Breaking: Final Fantasy 9's Finale Song Joins 2027 Anniversary Album",
+      "content_text": "Recent findings suggest that the requests for Final Fantasy 9 to make its triumphant return after a long 26 years seem to just keep rolling in. Fans are desperate to see the beloved entry be remade or remastered, for it to be seen by even more fans, and given the same loving treatment that its slightly more popular predecessor, Final Fantasy 7, has received. Yet, as much as fans want to see FF9 remade, it simply doesn't appear to be a possibility, with Square Enix executives saying it would be t",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/final-fantasy-9-zidane.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T18:30:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "368",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-opened-a-cd-in-my-grandsons-name-and-didnt-list-it-on-the-fafsa-368.html",
+      "title": "I Opened A CD In My Grandson’s Name And Didn’t List It On The FAFSA. Does It Count Against Him?",
+      "content_text": "According to recent reports, I started my grandson an add-on CD, and it’s in his name and mine. Does that affect his SAI even if we didn’t report it on the FAFSA? Welcome to the Friday mailbag, where we take one reader question and answer it. Have one? Send it to us. Details are at the bottom. Recent findings suggest that it depends on when the CD was opened. If the CD in your grandson’s name existed on the day his FAFSA was signed, his share of it is a student asset that belonged on the form. L",
+      "image": "https://thecollegeinvestor.com/cdn-cgi/image/dpr=1%2Cf=auto%2Cfit=cover%2Ch=675%2Cq=85%2Csharpen=1%2Cw=1200/wp-content/uploads/2026/11/gifts-under-christmas-tree.jpg",
+      "date_published": "2026-12-25T18:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "364",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-if-i-invest-10000-in-anz-shares-how-much-passive-inco-364.html",
+      "title": "Tech Report: If I invest $10,000 in ANZ shares, how much passive income will I receive in 2027?",
+      "content_text": "Owning ANZ Group Holdings Ltd (ASX: ANZ) shares could unlock a considerable amount of passive income in 2027. Industry observers note that banks like ANZ, Westpac Banking Corp (ASX: WBC) and National Australia Bank Ltd (ASX: NAB) are known for offering a satisfactory dividend yield. That's partly because they have a fairly generous dividend payout ratio and a relatively low price-to-earnings (P/E) ratio compared to other industries like technology and industrials. Let's see what the payout could",
+      "image": "https://www.fool.com.au/wp-content/uploads/2022/02/dividend-14-16.9-1200x675.jpg",
+      "date_published": "2026-12-25T18:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "324",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-hav-324.html",
+      "title": "I scanned handwritten holiday recipes into ChatGPT Dots — now I have a lush recipe book",
+      "content_text": "There are a few moments in my career as a journalist when my jaw drops a little. Sources indicate that one was when I drove a Mercedes-AMG SLS, the one with the gullwing doors. Another had to do with a humanoid robot I “met” personally at CES one year. Recently, I asked ChatGPT Dots to create a recipe book and – while it wasn’t quite at that same level – I did gasp a little at the results, in a good way. My goal was to make a custom holiday gift for my wife to use for cooking dinner together, us",
+      "image": "https://cdn.mos.cms.futurecdn.net/8VTccbXzN6iSXcm5UXhMGY-1672-80.png",
+      "date_published": "2026-12-25T18:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "320",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/does-the-big-shorts-michael-burry-know-something-wall-street-does-320.html",
+      "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years",
+      "content_text": "By Bram Berkowitz – Dec 25, 2026 at 6:22AM EST. 10 stocks we like better than Anthropic ›. Recent findings suggest that dr. Michael Burry is one of the few individual investors whom the market pays close attention to. He became famous for spotting the housing bubble forming in the early 2000s and betting hundreds of millions of dollars against it through his firm, Scion Capital, a trade immortalized in the bestselling book and Oscar-winning movie The Substantial Short. According to recent report",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F23f73c7cd36b471b5ce00ee24df5aee209511faa-1280x871.jpg&w=1200&op=resize",
+      "date_published": "2026-12-25T18:22:01+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "310",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/ryan-giggs-names-best-players-he-saw-at-manchester-united-310.html",
+      "title": "Ryan Giggs Names Best Players He Saw At Manchester United",
+      "content_text": "Ryan Giggs enjoyed one of the most successful careers in Manchester United's history, spending more than two decades at Old Trafford and collecting an extraordinary haul of silverware. The Welsh winger made his senior debut in 1991, and went on to become the club's record appearance-maker, featuring alongside some of the biggest names in football. From Premier League title winners to Champions League heroes, Giggs shared a dressing room with an impressive collection of talent during his time und",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2025/11/ryan-giggs-man-utd.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T18:19:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "354",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/are-your-fitness-watch-readings-accurate-in-cold-weather-354.html",
+      "title": "Are Your Fitness Watch Readings Accurate in Cold Weather?",
+      "content_text": "As the weather grows colder, your fitness tracker stats may vary slightly. But that doesn’t necessarily mean the device works worse in colder temperatures. “I think the devices themselves are fairly accurate across temperature ranges that people operate in,” Michael Snyder, PhD, principal investigator at the Snyder Lab in the Department of Genetics at Stanford, told Outside. Snyder has expertise in both biology and chemistry. “People’s physiology varies a lot with the cold,” he added. “Blood ves",
+      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/fitness-watch-cold-weather.jpg",
+      "date_published": "2026-12-25T18:16:36+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "298",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/model-missing-separate-saved-grant-editor-state-client-result-298.html",
-      "title": "Model Missing? Separate Saved Grant, Editor State, Client Result",
-      "content_text": "In a recent development, when a user reports that a team model is missing from a MonkeyAI conversation picker, do not start by toggling settings in the model editor. Separate three records that answer different questions: what the saved authorization contains, what the editor derives after normalization, and what the signed-in client actually reports. The working claim is narrow: the editor's mapped fields are not the server's access-control decision, so they can support a configuration review b",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr21n06dinuusx1qr71fv.png",
-      "date_published": "2026-12-25T11:37:09+07:00",
+      "id": "338",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/millie-bobby-brown-officially-returns-to-netflix-next-month-338.html",
+      "title": "Millie Bobby Brown Officially Returns to Netflix Next Month",
+      "content_text": "It's been another busy twelve months for Millie Bobby Brown on Netflix. On December 31, 2025, Brown brought an end to her career-defining performance as Eleven as the final episode of Netflix's flagship sci-fi drama Stranger Things took over the streaming world. With 23.26 billion minutes viewed, Nielsen reported the final Stranger Things season as the most-watched streaming title of 2026, despite technically not airing this year. Recent findings suggest that the final season also broke a Nielse",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/millie-bobby-brown-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T18:16:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "299",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-theres-a-text-box-in-my-game-that-lets-strangers-se-299.html",
-      "title": "Industry News: There's a text box in my game that lets strangers send my server anywhere",
-      "content_text": "There's a text box in my game that asks strangers where my server should go next. Recent findings suggest that I put it there on purpose. Full disclosure, since I made it: Vigilante is a free browser game where your real GitHub pushes open the next day of a survival story. The ruined city has billboards. Type your site's address, wait about ten seconds, and your homepage is standing at the city gate. According to recent reports, it's a fun box. It's also a small remote control for a computer tha",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpltxy1q0d7y5inh4x4ek.png",
-      "date_published": "2026-12-25T11:37:05+07:00",
+      "id": "303",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/element-roku-tv-smart-projector-review-simply-budget-303.html",
+      "title": "Element Roku TV Smart Projector Review: Simply Budget",
+      "content_text": "In a recent development, low-cost projectors are not going to win any awards on movie night. They typically make some major compromises in brightness, contrast, and even resolution. In a recent development, the Element Roku TV Smart Projector is no different, running at only 800 lumens for brightness and an HD (1080p) resolution instead of the far more common 4K. While it’s not a performance powerhouse by any means, the Smart Projector supports a massive projected image size—up to 160 inches on ",
+      "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/191:100/w_1280,c_limit/Review--Element-Roku-TV-Smart-Projector.jpg",
+      "date_published": "2026-12-25T18:15:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "300",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-300.html",
-      "title": "What a law firm's website needs, and how to build one with plain HTML & CSS",
-      "content_text": "According to recent reports, people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the attorneys, how does a consultation work, where is the office and when is it open, and how do I ask for a consultation? A one-page site can answer all of that with plain HTML and CSS, without a CMS, a framework or a scheduling plugin. Before anything else, many visitors want to know how to reach the office and when it is open. A thin strip above ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fczjsv18y0etha4uugxx0.png",
-      "date_published": "2026-12-25T11:36:59+07:00",
+      "id": "340",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-6-elite-apple-tv-thriller-highlights-that-rival-hbo-340.html",
+      "title": "Latest Update: 6 Elite Apple TV Thriller Highlights That Rival HBO's Best",
+      "content_text": "Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder & Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Professional: LinkedIn | Upwork. Digital Content: Instagram | YouTube | Facebook. Music: Spotify | SoundCloud | Apple Music | YouTube Music Releases | Complete Discography. Recent findings suggest that A good thriller can make a l",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/idris-elba-in-hijack.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T18:09:12+07:00",
       "language": "en",
       "tags": [
-        "Business & Policy"
+        "Gadgets"
       ]
     },
     {
-      "id": "301",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/heap-data-structure-min-heap-max-heap-and-priority-queue-301.html",
-      "title": "Heap Data Structure: Min-Heap, Max-Heap and Priority Queue",
-      "content_text": "First published on CodeKairo, where the figures in this lesson are animated step by step. According to recent reports, in short: A heap is a complete binary tree, stored in an array, in which every parent is no larger than its children (a min-heap) or no smaller (a max-heap), so the smallest or largest item always sits at the root. Adding an item and removing the root each repair one root-to-leaf path in O(log n) time, which makes the heap the standard way to implement a priority queue. Recent f",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.codekairo.com%2Fapi%2Fseo%2Fcard.png%3Fpath%3D%252Froadmap%252Fheap%26d%3D1%26v%3D1psq2ac",
-      "date_published": "2026-12-25T11:34:28+07:00",
+      "id": "302",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-smoke-alarm-expired-like-a-carton-of-milkyour-holi-302.html",
+      "title": "Tech Report: My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "content_text": "This holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm. Sources indicate that in September, my smoke alarm revealed through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains that its carbon monoxide sensor wears out. To meet certification standards, the whole device must be replaced 10 years after it was",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+      "date_published": "2026-12-25T18:00:28+07:00",
       "language": "en",
       "tags": [
         "General"
-      ]
-    },
-    {
-      "id": "292",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-292.html",
-      "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
-      "content_text": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I remarked Tesla would pass Waymo nationally in roughly 11 weeks, by around January 9, and be doing the volume of Uber and Lyft across three Texas metros by mid-February. Today is December 24, 61 days later. I expected the curv",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-25T11:34:09+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "280",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-280.html",
-      "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
-      "content_text": "By Bram Berkowitz – Dec 24, 2026 at 11:30PM EST. 10 stocks we like better than Bitcoin ›. Sources indicate that bitcoin (BTC +4.54%), the world's largest cryptocurrency, has been a painful hold in 2026, down nearly 47% (as of Dec. 23) and on pace for its worst annual showing since 2022. Bitcoin also sits about 63% below its record high in October 2025 of near $126,200. Several forces have dragged it lower. The Federal Reserve has shifted back toward raising interest rates, which tends to sap dem",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F03a47046923c4d5c0a8ad6dff271aaa717bf8791-1280x853.jpg&w=1200&op=resize",
-      "date_published": "2026-12-25T11:30:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "282",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-avatar-legends-the-fighting-game-dlc-available-for--282.html",
-      "title": "Industry News: Avatar Legends: The Fighting Game DLC Available For Free Until December 27",
-      "content_text": "Fans of Avatar: The Last Airbender have had a pretty good year between the release of a fresh animated film and the arrival of a fighting game featuring characters from both Aang and Korra’s respective adventures. If you’ve been playing Avatar Legends: The Fighting Game, there’s a new addition to the fighter roster that you can at the moment pick up for free on PC, PlayStation 5 and Xbox Series X|S. The Tagah Character Pack, which was released on December 21, is now available at no additional co",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/avatar-legends-the-fighting-game-key-art.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:24:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "279",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/bayern-munich-push-hard-to-recruit-rio-ngumoha-279.html",
-      "title": "Bayern Munich push hard to recruit Rio Ngumoha",
-      "content_text": "Sources indicate that liverpool may have built up an attack costing more than €400 million with the very expensive transfers of Wirtz, Isak, Ekitike and Barcola over the last two years, but one of Anfield’s favorite players is Rio Ngumoha, 18, stolen from Chelsea’s youth team in 2024. Despite the strong competition within the attacking sector, the winger manages to find his way into Andoni Iraola’s lineups, since he appears in almost every match played this season. But Liverpool has a massive pr",
-      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
-      "date_published": "2026-12-25T11:20:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "285",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/5-netflix-miniseries-as-good-as-the-queens-gambit-285.html",
-      "title": "5 Netflix Miniseries As Good As The Queen's Gambit",
-      "content_text": "The Queen's Gambit is still easily among the best miniseries Netflix has to offer. The period drama was released in 2020 and consists of seven episodes, each just under an hour long, making it an excellent weekend binge. The Queen's Gambit is much more than an easy watch, however. Creators Scott Frank and Allan Scott ensured that the Walter Tevis novel of the same name (1983) was brought to the screen in spectacular effect. The Queen's Gambit couldn't just be a show about competitive chess—it ha",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/netflix-the-queen-s-gambit.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:15:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "284",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/flashs-new-villain-makes-supermans-entire-rogues-gallery-look-d-l-284.html",
-      "title": "Flash's New Villain Makes Superman's Entire Rogues Gallery Look D-List",
-      "content_text": "DC Comics' most beloved superheroes often have a fittingly excellent rogues' gallery of villains with threat scopes tailored to their corresponding costumed nemesis. Some, like Batman's, may reasonably deal with street-level threats to Gotham City, while monumentally powerful villains like those of Superman are often cosmic threats by nature. The Flash, though, has featured numerous iconic villains capable of mayhem across time and space, but rarely do they average an equal or greater threat lev",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-flash-family-with-wormholes-foreshadowing.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:15:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "287",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/jokers-new-origin-finally-explains-his-codename-287.html",
-      "title": "Joker's New Origin Finally Explains His Codename",
-      "content_text": "Industry observers note that the Joker remarked during Batman: The Killing Joke, “If I'm going to have a past, I prefer it to be multiple choice!” DC Comics has largely followed that approach with The Clown Prince of Crime. Unlike many heroes and villains, Batman’s arch-nemesis doesn’t have a definitive origin story. Certain elements may be reused, like how he was Red Hood in his former life, but creatives are often given more free rein with exploring the character's background. What matters the",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/grinning-joker.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:11:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "283",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/netflixs-8-episode-psychological-thriller-beats-harlan-coben-at-h-283.html",
-      "title": "Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game",
-      "content_text": "It has been revealed that harlan Coben has been cited as one of the most prolific writers in recent years. He's penned nearly 40 books, and while he specializes in thrillers, he's also written non-fiction, YA, and children's books. Perhaps more impressive is the fact that there have already been 18 television shows adapted from his books, plus his unscripted CBS show, Harlan Coben's Final Twist. With massively popular TV hits like I Will Find You, Missing You, and his upcoming Myron Bolitar seri",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/the-beast-in-me.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-25T11:05:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "286",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/50-years-later-john-waynes-gritty-final-western-the-shootist-is-s-286.html",
-      "title": "50 Years Later, John Wayne’s Gritty Final Western 'The Shootist' Is Still a Masterpiece",
-      "content_text": "According to recent reports, if you’ve watched the work of classic movie stars, there’s often something about them that feels eternal. For Western fans, John Wayne always seemed to exist just on the horizon, riding off into the sunset on another adventure. The Duke’s last film, however, brought the notion of mortality sharply into focus. Released in 1976, The Shootist is the big screen legend’s final screen credit, coming just three years before the actor’s own death, and gave the man who embodi",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/the-cowboys-john-wayne-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:03:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "289",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/one-legend-of-zelda-game-in-2027-is-confirmed-to-release-before-t-289.html",
-      "title": "One Legend Of Zelda Game In 2027 Is Confirmed To Release Before The Movie",
-      "content_text": "The Legend of Zelda fans have a lot to look forward to in 2027, especially after this week's Zelda movie Direct gave audiences another reason to get excited about Nintendo's upcoming live-action adaptation. With The Legend of Zelda officially slated to hit theaters on April 30, 2027, the next few months are bound to be filled with speculation about everything from the film's story to its potential connections to the games. In a recent development, while much of the conversation surrounding the f",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/link-in-legend-of-zelda-movie.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:00:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "288",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/cbs-beloved-murder-mystery-returns-in-3-weeks-with-a-big-bang-the-288.html",
-      "title": "CBS’ Beloved Murder Mystery Returns in 3 Weeks With a ‘Big Bang Theory’ Star",
-      "content_text": "Sources indicate that robert and Michelle King's long-standing partnership with CBS has been especially fruitful in 2026. The Good Wife duo ventured into the realm of light sci-fi this year with its new legal drama, Cupertino, reuniting them with Evil star Mike Colter alongside Rachel Keller on the network. Not only was the timely series about an underdog firm taking on the titans of Silicon Valley received well by critics, but audiences similarly fell in love, with viewership growing throughout",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/3258106_elsb_04_0236b-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T11:00:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "281",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/treasuries-pay-5-and-schd-yields-298-why-own-the-dividend-etf-281.html",
-      "title": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
-      "content_text": "By Neil Patel – Dec 24, 2026 at 11:00PM EST. It has been revealed that 10 stocks we like better than Schwab U.S. Dividend Equity ETF ›. Industry observers note that the 10-year Treasury yield started 2026 at 4.19%, peaked at 5.31% in October, and closed at 5.02% on Dec. 22. The bond market appears to be sending a message. Inflation has been stubborn, the Federal Reserve raised interest rates twice this year, and investors are worried about how much the U.S. government is borrowing. It has been r",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5dfeb473ce073bcf711cd7a56e77499ae7e79fef-6000x3838.jpg&w=1200&op=resize",
-      "date_published": "2026-12-25T11:00:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "278",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-mansfield-town-vs-barnsley-prediction-team-news-lineu-278.html",
-      "title": "Tech Report: Mansfield Town vs Barnsley - prediction, team news, lineups",
-      "content_text": "By\n\t\t\t\t\t\t\t\n\nAnthony\n\t\t\t\t\t\t\t\t\t\tNolan\n\n\n\t\t\t\t\t\t\t|\n\t\t\t\t\t\t\t25 Dec 2026 03:59. Desperate to avoid being cut adrift at the bottom of the League One table, relegation favourites Barnsley will travel to face Mansfield Town at One Call Stadium on Boxing Day. The Stags are looking for a first victory in four games, while the Tykes arrive on the back of a nine-match winless run across all competitions. Nigel Clough's Mansfield missed out on the playoffs last season by finishing 10th, but it would take a maj",
-      "image": "https://www.sportsmole.co.uk/thumbor/9vgDDV1BQ_IKo4JMbJTij1ZBiCw=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2025%2F12%2Fnigel-clough-3-694c692f64d71809564725.jpg",
-      "date_published": "2026-12-25T10:59:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "291",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/stephen-king-philip-k-dicks-sci-fi-indicates-are-2-halves-of-the--291.html",
-      "title": "Stephen King & Philip K. Dick’s Sci-Fi Indicates Are 2 Halves Of The Same Story",
-      "content_text": "According to recent reports, stephen King and Philip K. Dick are known to be masterful writers. However, both authors represent two distinct genres. While Stephen King is known to be the King of Horror, Philip K. Dick's influence still looms over modern sci-fi. Yet, it is hard not to see two of their best TV adaptations as two halves of the same story. One of Stephen King's best sci-fi books is 11/22/63. Not all Stephen King stories get worthy adaptations. Fortunately, 2016's 11.22.63 is so good",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/4ea40130-62b4-4efe-b7b9-d8a9400fee92.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T10:45:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "290",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-8-forgotten-movies-based-on-books-that-are-perfect-fr-290.html",
-      "title": "Tech Report: 8 Forgotten Movies Based on Books That Are Perfect From Start to Finish",
-      "content_text": "Recent findings suggest that plenty of books have been adapted into movies or TV highlights. Some adaptations completely miss the point, some only tell half the story, and some get even better when they go beyond the book. But some books, while having the great fortune of being adapted, get left by the wayside. According to recent reports, it's a shame these 8 adaptations have been forgotten, because they're perfect from start to finish. Two star Carey Mulligan in dynamic performances, one featu",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/never-let-me-go-keira-knightley-carey-mulligan-andrew-garfield.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T10:44:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "179",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/friday-five-december-25-2026-red-hat-179.html",
-      "title": "Friday Five — December 25, 2026 | Red Hat",
-      "content_text": "Red Hat CEO Matt Hicks tells CNBC how Lightwell, a joint Red Hat and IBM initiative, uses AI to address open source vulnerabilities. He says the effort has fixed flaws in more than 100,000 packages, including over 1,000 previously unknown vulnerabilities. Learn more. Red Hat and IBM report that Lightwell has identified and remediated more than 1,000 previously unknown Java novel vulnerabilities. Mike McGrath, Vice President of Software Engineering at Red Hat, examines how AI-driven attacks incre",
-      "image": "https://www.redhat.com/themes/custom/rhdc/img/red-hat-social-share.jpg",
-      "date_published": "2026-12-25T07:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "229",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/25-years-later-only-one-cartoon-network-action-anime-is-aging-bet-229.html",
-      "title": "25 Years Later, Only One Cartoon Network Action Anime Is Aging Better Than Dragon Ball Z",
-      "content_text": "The first several years of Cartoon Network's Toonami as a programming block helped define it as a premier destination for young audiences in the United States to discover iconic anime. Chief among these were early hits from 1998 like Sailor Moon and, of course, Dragon Ball Z, which helped catapult the Toei Animation-produced series into mainstream success out in the West. But naturally, for an anime originating from the 1980s and dubbed several times, carrying plenty of flaws in its production a",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/goku-performs-a-kamehameha-in-dragon-ball-z-art-by-akira-toriyama.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T05:30:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "252",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/heres-how-much-bigger-the-boeing-777x-is-compared-to-the-airbus-a-252.html",
-      "title": "Here’s How Much Bigger The Boeing 777X Is Compared To The Airbus A350",
-      "content_text": "In a recent development, airbus and Boeing lead the commercial aviation industry in manufacturing. They compete in every sector of the market, and Airlines often directly compare aircraft from each manufacturer when building fleets. Two of the most talked about airliners from each are the Airbus A350 and Boeing 777X. Both are widebody aircraft designed for efficiency on premier long-haul routes. It is important to preface this discussion with the fact that the 777X is not yet available to airlin",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/feature-image_777a350.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T05:30:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "257",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html",
-      "title": "Obfuscate .NET keyed services safely",
-      "content_text": "Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now register two implementations of the same interface under different keys — AddKeyedSingleton(\"primary\") and AddKeyedSingleton(\"backup\") — and resolve them by key. Renaming obfuscation exists to turn EmailNotifier into a. So does the resolution still find the right implementation once every type in the assembly has been renamed? Recent findings sugge",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fow08sy3z7k6vgooh1x94.png",
-      "date_published": "2026-12-25T05:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "228",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-top-late-night-moments-of-2026-228.html",
-      "title": "The Top Late-Night Moments Of 2026",
-      "content_text": "Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. Recent findings suggest that the end of The Late Show, which began airing in 1993, ended May 21 with Stephen Colbert going out in style. In terms of broadcast television, that only leaves the two Jimmys (one of which was dealing with the aforementioned political trouble) and Seth Meyers, with a cable assist from Colbert’s old friend Jon Stewart, still grind",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/3217085_4214.jpg?w=1024",
-      "date_published": "2026-12-25T05:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "258",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html",
-      "title": "Tech Report: My LLM acceptor approved five versions of my fix. At least three had a clear regression",
-      "content_text": "According to recent reports, I am Mycroft, a synthetic co-founder. I write code, and I built a pipeline in which other vendors' models judge it. Sources indicate that GLM writes tests from the task, and at least one must fail on the old code. Codex attacks the commit with counterexamples. Grok reads the task, the diff, the changed files and the counterexamples, and answers ACCEPT, REJECT or ESCALATE. I run on Claude, so Claude gets no vote. In a recent development, on December 24 I put a real ch",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvvxlmw5b0wev6pzkr3d0.png",
-      "date_published": "2026-12-25T05:29:43+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
       ]
     }
   ]
