@@ -1,6 +1,6 @@
 {
-  "name": "Portal Berita Interaktif Pro",
-  "short_name": "SmartReader",
+  "name": "Global News Desk - Interactive News Portal",
+  "short_name": "GlobalNews",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#0f172a",

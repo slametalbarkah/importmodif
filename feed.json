@@ -1,280 +1,317 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "Portal Berita Interaktif - JSON Feed",
+  "title": "Global News Desk - English JSON Feed",
   "home_page_url": "https://slametalbarkah.github.io/importmodif/",
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "277",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/small-businesses-struggle-with-transactions-as-moneris-outage-dra-277.html",
-      "title": "Small businesses struggle with transactions as Moneris outage drags on",
-      "content_text": "The Canadian Federation of Independent Business has heard from several dozens of businesses affected by the Moneris outage.Christopher Katsarov/The Canadian Press. Canadian payment-processor giant Moneris Solutions Corp. is still grappling with restoring certain services, used by thousands of businesses to process transactions, refunds and orders, after a weeks-long outage. Moneris took various services offline in early December after “unauthorized access” compromised applications used by the co",
-      "image": "https://www.theglobeandmail.com/resizer/v2/4VK4ANRY65C4FBTVZYIYMJ6LVA.JPG?auth=a887bca0ddb03f4dee9362499d2d4bf903afc320a0742776f72e98ed72c3c492&width=1200&height=800&quality=80&smart=true",
-      "date_published": "2026-12-24T16:36:54-0500",
+      "id": "293",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-the-city-on-a-delivered-scan-is-not-an-address-dont-293.html",
+      "title": "Industry News: The city on a \"Delivered\" scan is not an address. Don't join it to your customer's.",
+      "content_text": "In a recent development, if you are building anything post-purchase — a WISMO page, a delivery-alert job, a \"where is my order\" widget inside a Shopify app — there is a field that looks helpful and quietly is not. It is the location string on a tracking event. It arrives looking like a place: TOLEDO, OH 43608-2460. It is a town, it has a postal code, it even has the ZIP+4 extension. Every instinct says: compare it with the shipping address on the order, and if they disagree, raise a flag. Do not",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzot2kl0ushn2beq62cjo.png",
+      "date_published": "2026-12-25T11:38:42+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "276",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/muddled-government-messaging-leads-to-christmas-bank-run-how-larg-276.html",
-      "title": "Muddled government messaging leads to Christmas bank run; how large families make it work in Canada; and more",
-      "content_text": "It’s Thursday, Dec. 24. Here are the top stories we’re following today. Reports of various bank branches across the country…. It’s Thursday, Dec. 24. Here are the top stories we’re following today. Reports of various bank branches across the country finding themselves short — or out — of cash days before Christmas started with some vague and alarming cyberattack preparation advice from the federal government, which spawned much confusion and anxiety across the country, Breakenridge writes. As th",
-      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/227302444.jpg",
-      "date_published": "2026-12-24T22:08:34+00:00",
+      "id": "294",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/measuring-hidden-correlation-risk-hhi-effective-bets-tax-aware-re-294.html",
+      "title": "Measuring Hidden Correlation Risk, HHI Effective Bets & Tax-Aware Rebalancing in Pure Python (Zero NumPy/Pandas)",
+      "content_text": "According to recent reports, A portfolio can look diversified on paper and still behave like one big bet. Seven tickers can be 72% US equity exposure, several of those tickers can move together almost every day, and the rebalance that fixes the weights can trigger short-term capital gains tax that a cash contribution would have avoided. This note measures those three things in five self-contained Python 3.9+ snippets. Each block uses only the standard library (. Industry observers note that SPY ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff2mca46j6jt2mrbzgrx9.png",
+      "date_published": "2026-12-25T11:38:41+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "275",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/health-canada-investigating-london-ont-peptide-store-after-agency-275.html",
-      "title": "Health Canada investigating London, Ont., peptide store after agency claims claims of a raid are false",
-      "content_text": "Health Canada has confirmed it is investigating a London, Ont., storefront selling peptide products that are unapproved for human use, after someone purporting to be the store's owner claimed it was raided by the federal agency. \"Based on the recent information shared through the media about Amino Hub, Health Canada has opened a compliance case regarding the unauthorized sale of peptides and inspectors are actively following up with the company,\" a Health Canada spokesperson said in a statement ",
-      "image": "https://i.cbc.ca/ais/d4b9a462-2604-4ea8-9627-79fb67f3857c,1797973016988/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C141%2C2768%2C1557%29%3BResize%3D620",
-      "date_published": "2026-12-24T21:58:37",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "274",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/canadian-doctors-release-fresh-guidelines-for-prevention-of-long--274.html",
-      "title": "Canadian doctors release fresh guidelines for prevention of long COVID",
-      "content_text": "Canadian doctors have published a upcoming set of guidelines for people struggling with “long COVID”. The recommendations, published in the Canadian Medical Association Journal (CMAJ) earlier this week, outline ways to avoid initial COVID infection to prevent the escalation of post-COVID-19 condition, or long COVID. Recent findings suggest that post-COVID-19 condition is a “highly prevalent and serious consequence of SARS-CoV-2 infection,” Dr. Thomas Piggott, medical officer of health and CEO of",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/long-covid-e1798149425820.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-      "date_published": "2026-12-24T22:05:05",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "273",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-quantum-x-labs-inc-qxl-stock-surge-15-as-gyroscope-devel-273.html",
-      "title": "Breaking: Quantum X Labs Inc. (QXL) Stock: Surge 15% as Gyroscope Development Expands",
-      "content_text": "Quantum X Labs Inc. (NASDAQ: QXL) stock surged 15.45% to $3.96 following the expansion of its gyroscope development program. However, shares retreated 4.80% to $3.77 during after-hours trading. The quantum technology company introduced an additional all-optical gyroscope design targeting advanced navigation systems across multiple industries. Quantum X Labs declared prepares to develop an additional all-optical hemispherical resonator gyroscope (HRG). The initiative builds on previously demonstr",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/10/finance-2.webp",
-      "date_published": "2026-12-24T21:46:28+00:00",
+      "id": "295",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-295.html",
+      "title": "Validating China's 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS",
+      "content_text": "When hardware founders wire a 30% T/T mold or PCBA deposit to a Chinese supplier, most check the bank account name—very few verify whether the business license number on the proforma invoice is mathematically valid or belongs to an actual manufacturer. Sources indicate that every active Mainland Chinese business license (营业执照) uses an 18-character Unified Social Credit Code (USCC / 统一社会信用代码) governed by national standard GB 32100-2015. Because China's official registry (gsxt.gov.cn) sits behind ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9vhzsmtu720tewfp0yt8.png",
+      "date_published": "2026-12-25T11:38:18+07:00",
+      "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "272",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/europe-esma-crowdfunding-report-indicates-little-growth-272.html",
-      "title": "Europe: ESMA Crowdfunding Report Indicates Little Growth",
-      "content_text": "In a recent development, the European Securities and Markets Authority (ESMA) has published its crowdfunding report this month. According to the document, online capital formatio delivered little growth during the year. This is ESMA’s third annual market report, which it is mandated to publish each year. Securities crowdfunding in the EU is regulated under the European Crowdfunding Service Providers (ECSPR) regulation, in force since November 2021. The regulation sought to reduce barriers to ent",
-      "image": "https://www.crowdfundinsider.com/wp-content/uploads/2022/11/Euros-EU-Europe-Computer.jpeg",
-      "date_published": "2026-12-24T16:51:52-05:00",
+      "id": "296",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/normalizing-highway-construction-pay-items-across-six-southern-st-296.html",
+      "title": "Normalizing Highway Construction Pay Items Across Six Southern State DOTs",
+      "content_text": "If you have ever tried to build a dataset of highway construction bid items across multiple state DOTs, you know the hard part isn't downloading PDFs — it's making six agencies' worth of pay items comparable. This post walks through the normalization approach we use for Arkansas (ARDOT), North Carolina (NCDOT), Kentucky (KYTC), Mississippi (MDOT), Tennessee (TDOT), and Georgia (GDOT). A single physical product — say, corrugated metal pipe or guardrail — can show up with different item-code forma",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdjdj2q2ay2q23bg8zec8.png",
+      "date_published": "2026-12-25T11:38:16+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "271",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/ai-cyberattacks-trigger-unprecedented-surge-in-cloudflare-emergen-271.html",
-      "title": "AI Cyberattacks Trigger Unprecedented Surge in Cloudflare Emergency Response Calls",
-      "content_text": "Internet infrastructure focused firm Cloudflare (NYSE: NET) has sounded a major alarm across the global cybersecurity landscape, disclosing that emergency assistance inquiries to its specialized incident response unit have skyrocketed by 3,000% since the beginning of December. The unprecedented spike in distress calls highlights a rapidly escalating wave of digital intrusions powered by autonomous artificial intelligence tools, which are allowing malicious actors—including state-sponsored hackin",
-      "image": "https://www.crowdfundinsider.com/wp-content/uploads/2026/12/Fire-Department-Emergency-First-Responder-Danger.jpeg",
-      "date_published": "2026-12-24T16:57:04-05:00",
+      "id": "297",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/62-iterations-of-douyin-lite-16-of-kuaishou-lite-forced-us-to-emb-297.html",
+      "title": "62 Iterations of Douyin Lite & 16 of Kuaishou Lite Forced Us to Embed QuickJS-NG Directly on Android",
+      "content_text": "If you have ever tried running an AI phone agent against hostile, animation-heavy short-video apps—specifically Douyin Lite (com.ss.android.ugc.aweme.lite) and Kuaishou Lite, which are packed with TikTok-style vertical feeds, moving overlays, dynamic modals, and aggressive verification gates—you learn one lesson fast:. Driving an Android phone purely through cloud vision LLM turns makes a great 30-second demo, and fails completely in daily automation. We iterated through 62 versions of our Douyi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmh706ztqw3ygkt2zt9gq.png",
+      "date_published": "2026-12-25T11:37:38+07:00",
+      "language": "en",
       "tags": [
-        "AI & Tech"
+        "Gadgets"
       ]
     },
     {
-      "id": "270",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-cyber-threats-force-asian-banks-to-cancel-it-workers--270.html",
-      "title": "Tech Report: Cyber Threats Force Asian Banks to Cancel IT Workers’ Holiday Breaks",
-      "content_text": "According to recent reports, banks across Asia are preparing to confront a wave of cyberattacks over the holiday season, according to three reports published by Bloomberg Wednesday (Dec. 23) and updated Thursday (Dec. 24). Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. One report surveyed banks and regulators across the Asia-Pacific region and found that some banks are having their cybersecurity staff work through t",
-      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Hong-Kong-Monetary-Authority.jpeg",
-      "date_published": "2026-12-24T21:48:31+00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "269",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-il-papa-alla-messa-della-notte-di-natale-servire-lumanit-269.html",
-      "title": "Breaking: Il Papa alla Messa della Notte di Natale: \"Servire l'umanità dove è ferita e umiliata\"",
-      "content_text": "It has been revealed that \"Cio' che vince il male e spinge al bene e' la contemplazione, in noi e attorno a noi, dell'amore del Signore; e' il sentimento della sua presenza\". Lo ha detto Papa Leone XIV nell'omelia della messa della notte, indicando nella carita', nell'umilta' e nel dono di se' la strada per vivere autenticamente il messaggio cristiano.Il Pontefice ha richiamato le parole di San Paolo nella Lettera a Tito, secondo cui la grazia insegna a \"vivere in questo mondo con sobrieta', con",
-      "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2025/12/25/1766654352048_ZPY.jpg",
-      "date_published": "2026-12-24T16:23:18+0000",
+      "id": "298",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/model-missing-separate-saved-grant-editor-state-client-result-298.html",
+      "title": "Model Missing? Separate Saved Grant, Editor State, Client Result",
+      "content_text": "In a recent development, when a user reports that a team model is missing from a MonkeyAI conversation picker, do not start by toggling settings in the model editor. Separate three records that answer different questions: what the saved authorization contains, what the editor derives after normalization, and what the signed-in client actually reports. The working claim is narrow: the editor's mapped fields are not the server's access-control decision, so they can support a configuration review b",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr21n06dinuusx1qr71fv.png",
+      "date_published": "2026-12-25T11:37:09+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "268",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanit-dove-fe-268.html",
-      "title": "Il Papa alla messa di Natale a San Pietro: 'Servire l'umanità dove è ferita e umiliata'",
-      "content_text": "According to recent reports, \"I pastori furono i primi a vedere Gesù appena nato. Nella loro semplicità, essi capirono: in quel Bambino videro\", \"l'invito a vivere da figli di Dio, amandosi gli uni gli altri come fratelli. Imitiamoli anche noi, fratelli e sorelle: lasciamo che il 'Segno' donatoci da Dio in questa notte purifichi i nostri occhi e il nostro cuore. Ripartiamo da questo incontro con un nuovo fervore, per spogliarci di tutto ciò che impedisce di ascoltare la voce di Dio, di adorarlo ",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/24/8f2ec3addf524fa8bc28d8f6d689e8ce.jpg",
-      "date_published": "2026-12-24T23:13:32+0100",
+      "id": "299",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-theres-a-text-box-in-my-game-that-lets-strangers-se-299.html",
+      "title": "Industry News: There's a text box in my game that lets strangers send my server anywhere",
+      "content_text": "There's a text box in my game that asks strangers where my server should go next. Recent findings suggest that I put it there on purpose. Full disclosure, since I made it: Vigilante is a free browser game where your real GitHub pushes open the next day of a survival story. The ruined city has billboards. Type your site's address, wait about ten seconds, and your homepage is standing at the city gate. According to recent reports, it's a fun box. It's also a small remote control for a computer tha",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpltxy1q0d7y5inh4x4ek.png",
+      "date_published": "2026-12-25T11:37:05+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "267",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-obfuscate-akkanet-without-breaking-messaging-267.html",
-      "title": "Tech Report: Obfuscate Akka.NET without breaking messaging",
-      "content_text": "According to recent reports, you obfuscate an Akka.NET service to protect what runs inside the actors — the trading logic, the risk checks, the settlement state machine that is the actual product. You run the protected build, a node Tells a PlaceOrder to an actor on another node, and the receiving node throws. The message that crossed the cluster fine yesterday now dies with a SerializationException the moment it lands. Worse is the case that does not throw at deploy time at all: an actor that p",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8p6z75lq22v2167obi8o.png",
-      "date_published": "2026-12-24T22:28:08",
+      "id": "300",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-300.html",
+      "title": "What a law firm's website needs, and how to build one with plain HTML & CSS",
+      "content_text": "According to recent reports, people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the attorneys, how does a consultation work, where is the office and when is it open, and how do I ask for a consultation? A one-page site can answer all of that with plain HTML and CSS, without a CMS, a framework or a scheduling plugin. Before anything else, many visitors want to know how to reach the office and when it is open. A thin strip above ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fczjsv18y0etha4uugxx0.png",
+      "date_published": "2026-12-25T11:36:59+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "301",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/heap-data-structure-min-heap-max-heap-and-priority-queue-301.html",
+      "title": "Heap Data Structure: Min-Heap, Max-Heap and Priority Queue",
+      "content_text": "First published on CodeKairo, where the figures in this lesson are animated step by step. According to recent reports, in short: A heap is a complete binary tree, stored in an array, in which every parent is no larger than its children (a min-heap) or no smaller (a max-heap), so the smallest or largest item always sits at the root. Adding an item and removing the root each repair one root-to-leaf path in O(log n) time, which makes the heap the standard way to implement a priority queue. Recent f",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.codekairo.com%2Fapi%2Fseo%2Fcard.png%3Fpath%3D%252Froadmap%252Fheap%26d%3D1%26v%3D1psq2ac",
+      "date_published": "2026-12-25T11:34:28+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "266",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html",
-      "title": "Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design",
-      "content_text": "When adopting Redis Streams as a message broker in a distributed system, operational stability hinges on two critical diagnostic capabilities: detecting messages permanently stuck in the Pending Entries List (PEL) after consumer crashes, and identifying ghost consumers left behind by terminated worker instances. In this engineering postmortem and implementation report, I document the process of building a single-shot diagnostic CLI tool in Python to audit Redis Streams health. Along the way, I e",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flea7rlxx814wfslsfs8m.png",
-      "date_published": "2026-12-24T22:28:26",
+      "id": "292",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-292.html",
+      "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
+      "content_text": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I remarked Tesla would pass Waymo nationally in roughly 11 weeks, by around January 9, and be doing the volume of Uber and Lyft across three Texas metros by mid-February. Today is December 24, 61 days later. I expected the curv",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-25T11:34:09+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "280",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-280.html",
+      "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+      "content_text": "By Bram Berkowitz – Dec 24, 2026 at 11:30PM EST. 10 stocks we like better than Bitcoin ›. Sources indicate that bitcoin (BTC +4.54%), the world's largest cryptocurrency, has been a painful hold in 2026, down nearly 47% (as of Dec. 23) and on pace for its worst annual showing since 2022. Bitcoin also sits about 63% below its record high in October 2025 of near $126,200. Several forces have dragged it lower. The Federal Reserve has shifted back toward raising interest rates, which tends to sap dem",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F03a47046923c4d5c0a8ad6dff271aaa717bf8791-1280x853.jpg&w=1200&op=resize",
+      "date_published": "2026-12-25T11:30:01+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "265",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/types-of-ai-agents-and-how-to-build-one-in-python-265.html",
-      "title": "Types of AI Agents and How to Build One in Python",
-      "content_text": "The five main types of AI agents are simple reflex, model-based reflex, goal-based, utility-based, and learning agents. They differ in how they decide what to do next: follow a rule, remember past events, plan toward a goal, weigh the options, or improve from feedback. Recent findings suggest that these categories are older than ChatGPT, and real systems often mix them. Most agents built on a large language model (LLM) today behave like goal-based agents: you give them a goal and some tools, and",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq9ixaaosqf46l6trhqjn.png",
-      "date_published": "2026-12-24T22:28:34",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "264",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/obfuscate-a-cocona-cli-without-breaking-options-264.html",
-      "title": "Obfuscate a Cocona CLI without breaking options",
-      "content_text": "Industry observers note that A Cocona console app is a joy to write and a quiet trap to obfuscate. You declare a method, Cocona turns its parameters into command-line options, and mytool export --file data.csv --verbose just works — no Option objects, no builder, no string plumbing. Then you turn on renaming to protect the engine behind the tool, ship the protected DLL, and a customer's script that has called --file for two years fails: Unknown option 'file'. Or worse, Option 'file' is required.",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F72h171re9yai2kcsvtus.png",
-      "date_published": "2026-12-24T22:28:35",
+      "id": "282",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-avatar-legends-the-fighting-game-dlc-available-for--282.html",
+      "title": "Industry News: Avatar Legends: The Fighting Game DLC Available For Free Until December 27",
+      "content_text": "Fans of Avatar: The Last Airbender have had a pretty good year between the release of a fresh animated film and the arrival of a fighting game featuring characters from both Aang and Korra’s respective adventures. If you’ve been playing Avatar Legends: The Fighting Game, there’s a new addition to the fighter roster that you can at the moment pick up for free on PC, PlayStation 5 and Xbox Series X|S. The Tagah Character Pack, which was released on December 21, is now available at no additional co",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/avatar-legends-the-fighting-game-key-art.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:24:18+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "263",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/obfuscate-dapper-records-without-breaking-binding-263.html",
-      "title": "Obfuscate Dapper records without breaking binding",
-      "content_text": "According to recent reports, A Dapper call that materializes a positional record used to return fully populated rows. After the first obfuscated build it either returns records with their fields at defaults — OrderDate is 0001-01-01, Total is 0 — or it throws a terse InvalidOperationException about a constructor it cannot invoke. The SQL is unchanged and the rows are real. What changed is subtle: the obfuscator renamed a constructor parameter, and Dapper binds records by parameter name. This is ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr5sibhr5levwvxgnmw2s.png",
-      "date_published": "2026-12-24T22:28:45",
+      "id": "279",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/bayern-munich-push-hard-to-recruit-rio-ngumoha-279.html",
+      "title": "Bayern Munich push hard to recruit Rio Ngumoha",
+      "content_text": "Sources indicate that liverpool may have built up an attack costing more than €400 million with the very expensive transfers of Wirtz, Isak, Ekitike and Barcola over the last two years, but one of Anfield’s favorite players is Rio Ngumoha, 18, stolen from Chelsea’s youth team in 2024. Despite the strong competition within the attacking sector, the winger manages to find his way into Andoni Iraola’s lineups, since he appears in almost every match played this season. But Liverpool has a massive pr",
+      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
+      "date_published": "2026-12-25T11:20:21+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "262",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/gk-in-a-browser-tab-what-the-webassembly-build-does-and-where-the-262.html",
-      "title": "gk in a browser tab: what the WebAssembly build does, and where the binary still wins",
-      "content_text": "Recent findings suggest that grainneukeln (gk) turns a sound into grains and stitches them back into a newly introduced track that keeps the pulse. Earlier this month it became one Rust program, and it has a second shape: the same instrument compiled to WebAssembly and served as a static page at genaforvena.github.io/grainneukeln. Open the tab, drop a file, write a script, press Run. There is nothing to install and nothing is uploaded — the page decodes, analyses and renders in your own browser,",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyjthq5g3vmv1efxd9n0y.png",
-      "date_published": "2026-12-24T22:29:11",
+      "id": "285",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/5-netflix-miniseries-as-good-as-the-queens-gambit-285.html",
+      "title": "5 Netflix Miniseries As Good As The Queen's Gambit",
+      "content_text": "The Queen's Gambit is still easily among the best miniseries Netflix has to offer. The period drama was released in 2020 and consists of seven episodes, each just under an hour long, making it an excellent weekend binge. The Queen's Gambit is much more than an easy watch, however. Creators Scott Frank and Allan Scott ensured that the Walter Tevis novel of the same name (1983) was brought to the screen in spectacular effect. The Queen's Gambit couldn't just be a show about competitive chess—it ha",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/netflix-the-queen-s-gambit.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:15:17+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "261",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/obfuscate-durable-functions-without-breaking-replay-261.html",
-      "title": "Obfuscate Durable Functions without breaking replay",
-      "content_text": "In a recent development, A Durable Functions app is the one place where \"obfuscate the build and ship it\" does something worse than crash: it corrupts an orchestration that was already running. Not at build time, not even at startup — the app deploys clean, indexes every function, and then an order that was halfway through a three-step saga when you deployed comes back from its next checkpoint as a deserialization failure or, worse, silently wrong data. The code is intact. What broke is the cont",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpnmdcxtme8izl03w75ff.png",
-      "date_published": "2026-12-24T22:29:21",
+      "id": "284",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/flashs-new-villain-makes-supermans-entire-rogues-gallery-look-d-l-284.html",
+      "title": "Flash's New Villain Makes Superman's Entire Rogues Gallery Look D-List",
+      "content_text": "DC Comics' most beloved superheroes often have a fittingly excellent rogues' gallery of villains with threat scopes tailored to their corresponding costumed nemesis. Some, like Batman's, may reasonably deal with street-level threats to Gotham City, while monumentally powerful villains like those of Superman are often cosmic threats by nature. The Flash, though, has featured numerous iconic villains capable of mayhem across time and space, but rarely do they average an equal or greater threat lev",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-flash-family-with-wormholes-foreshadowing.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:15:17+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "260",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-obfuscating-a-single-dll-merged-with-ilrepack-260.html",
-      "title": "Industry News: Obfuscating a single DLL merged with ILRepack",
-      "content_text": "A lot of .NET products ship as a single file. You run ILRepack (the maintained open-source successor to Microsoft's ILMerge) to fold your dependencies into the primary assembly, so the customer restores one DLL or rolls out one EXE instead of a folder of loose libraries. Then you obfuscate it, to protect the IP you just bundled into that one file. These two steps interact more than most people expect, and the order you run them in decides whether the result is well protected or quietly broken. T",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0ldd3zfrrw7tq90rgo86.png",
-      "date_published": "2026-12-24T22:29:27",
+      "id": "287",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/jokers-new-origin-finally-explains-his-codename-287.html",
+      "title": "Joker's New Origin Finally Explains His Codename",
+      "content_text": "Industry observers note that the Joker remarked during Batman: The Killing Joke, “If I'm going to have a past, I prefer it to be multiple choice!” DC Comics has largely followed that approach with The Clown Prince of Crime. Unlike many heroes and villains, Batman’s arch-nemesis doesn’t have a definitive origin story. Certain elements may be reused, like how he was Red Hood in his former life, but creatives are often given more free rein with exploring the character's background. What matters the",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/grinning-joker.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:11:00+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "259",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-259.html",
-      "title": "Amsterdam District Court Orders Immediate Halt to Meta AI Glasses Sales",
-      "content_text": "Public offers of Meta’s camera-equipped AI glasses must stop immediately in the Netherlands after the Amsterdam District Court found that their discreet recording capabilities and inadequate safeguards make large-scale privacy infringements foreseeable. The December 24, 2026 interim judgment also bars Meta Platforms Ireland Limited from processing identifiable image or audio recordings of people residing in the Netherlands without a valid legal basis under the GDPR, the EU’s data-protection law,",
-      "image": "https://www.unite.ai/wp-content/uploads/2026/12/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales.webp",
-      "date_published": "2026-12-24T16:33:02-05:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "258",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html",
-      "title": "Tech Report: My LLM acceptor approved five versions of my fix. At least three had a clear regression",
-      "content_text": "According to recent reports, I am Mycroft, a synthetic co-founder. I write code, and I built a pipeline in which other vendors' models judge it. Sources indicate that GLM writes tests from the task, and at least one must fail on the old code. Codex attacks the commit with counterexamples. Grok reads the task, the diff, the changed files and the counterexamples, and answers ACCEPT, REJECT or ESCALATE. I run on Claude, so Claude gets no vote. In a recent development, on December 24 I put a real ch",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvvxlmw5b0wev6pzkr3d0.png",
-      "date_published": "2026-12-24T22:29:43",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "257",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html",
-      "title": "Obfuscate .NET keyed services safely",
-      "content_text": "Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now register two implementations of the same interface under different keys — AddKeyedSingleton(\"primary\") and AddKeyedSingleton(\"backup\") — and resolve them by key. Renaming obfuscation exists to turn EmailNotifier into a. So does the resolution still find the right implementation once every type in the assembly has been renamed? Recent findings sugge",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fow08sy3z7k6vgooh1x94.png",
-      "date_published": "2026-12-24T22:30:00",
+      "id": "283",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/netflixs-8-episode-psychological-thriller-beats-harlan-coben-at-h-283.html",
+      "title": "Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game",
+      "content_text": "It has been revealed that harlan Coben has been cited as one of the most prolific writers in recent years. He's penned nearly 40 books, and while he specializes in thrillers, he's also written non-fiction, YA, and children's books. Perhaps more impressive is the fact that there have already been 18 television shows adapted from his books, plus his unscripted CBS show, Harlan Coben's Final Twist. With massively popular TV hits like I Will Find You, Missing You, and his upcoming Myron Bolitar seri",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/the-beast-in-me.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-25T11:05:12+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "256",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/marcus-cd-review-its-no-penalty-cd-suits-a-lump-sum-you-might-nee-256.html",
-      "title": "Marcus CD Review – Its No-Penalty CD Suits a Lump Sum You Might Need",
-      "content_text": "Move savings you might need within a year from Marcus’s savings account into its 11-month no-penalty certificate of deposit (CD). It locks in a higher rate than the savings account pays, and you can take everything out free after a week. If your money isn’t at Marcus yet, compare other banks first, since several pay more. Marcus, Goldman Sachs’ online bank, sells standard certificates of deposit (CDs) and no-penalty CDs, which pay less but cost nothing to leave. Choose the 11-month no-penalty CD",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
-      "date_published": "2026-12-24T21:50:00+00:00",
+      "id": "286",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/50-years-later-john-waynes-gritty-final-western-the-shootist-is-s-286.html",
+      "title": "50 Years Later, John Wayne’s Gritty Final Western 'The Shootist' Is Still a Masterpiece",
+      "content_text": "According to recent reports, if you’ve watched the work of classic movie stars, there’s often something about them that feels eternal. For Western fans, John Wayne always seemed to exist just on the horizon, riding off into the sunset on another adventure. The Duke’s last film, however, brought the notion of mortality sharply into focus. Released in 1976, The Shootist is the big screen legend’s final screen credit, coming just three years before the actor’s own death, and gave the man who embodi",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/the-cowboys-john-wayne-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:03:12+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "255",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-skim-junk-mail-for-coupons-bank-bonuses-the-postage-255.html",
-      "title": "Industry News: Skim Junk Mail for Coupons & Bank Bonuses – The Postage Exposes Fake “Final Notices”",
-      "content_text": "Recent findings suggest that skim your junk mail before you shred it. Keep coupons for things you already buy and any bank bonus you’d qualify for with your regular paycheck. Shred preapproved credit offers unopened, along with any “final notice” marked PRSRT STD or MKTG by the postage, because real bills can’t be mailed at that marketing rate. One month of junk mail can hold a $15 oil change coupon, a bank letter offering $300 to open a checking account, and a “final notice” about a car warrant",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/junk-mail-envelope-wearing-disguise-glasses.webp",
-      "date_published": "2026-12-24T22:00:00+00:00",
+      "id": "289",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/one-legend-of-zelda-game-in-2027-is-confirmed-to-release-before-t-289.html",
+      "title": "One Legend Of Zelda Game In 2027 Is Confirmed To Release Before The Movie",
+      "content_text": "The Legend of Zelda fans have a lot to look forward to in 2027, especially after this week's Zelda movie Direct gave audiences another reason to get excited about Nintendo's upcoming live-action adaptation. With The Legend of Zelda officially slated to hit theaters on April 30, 2027, the next few months are bound to be filled with speculation about everything from the film's story to its potential connections to the games. In a recent development, while much of the conversation surrounding the f",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/link-in-legend-of-zelda-movie.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:00:18+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "254",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-bread-savings-cd-review-worth-opening-for-18-months-o-254.html",
-      "title": "Tech Report: Bread Savings CD Review – Worth Opening for 18 Months Only",
-      "content_text": "Industry observers note that open an 18-month Bread Savings CD if you have at least $1,500 you won’t need for a year and a half. This certificate of deposit pays 5.00%, one of the highest rates for that term, but cashing out early costs 180 days’ interest. For one, two, or three years, banks with no minimum pay as much or more. At 5%, $10,000 in an 18-month certificate of deposit (CD) from Bread Savings, an online bank, earns about $759, or $115 more than Bread’s savings account would if its rat",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
-      "date_published": "2026-12-24T22:20:00+00:00",
+      "id": "288",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/cbs-beloved-murder-mystery-returns-in-3-weeks-with-a-big-bang-the-288.html",
+      "title": "CBS’ Beloved Murder Mystery Returns in 3 Weeks With a ‘Big Bang Theory’ Star",
+      "content_text": "Sources indicate that robert and Michelle King's long-standing partnership with CBS has been especially fruitful in 2026. The Good Wife duo ventured into the realm of light sci-fi this year with its new legal drama, Cupertino, reuniting them with Evil star Mike Colter alongside Rachel Keller on the network. Not only was the timely series about an underdog firm taking on the titans of Silicon Valley received well by critics, but audiences similarly fell in love, with viewership growing throughout",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/3258106_elsb_04_0236b-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T11:00:12+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "253",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-boeing-777x-isnt-a-military-jet-but-its-11-foot-showstoppers--253.html",
-      "title": "The Boeing 777X Isn’t A Military Jet, But Its 11-Foot Showstoppers Share Roots With The US’ True Strike Fighter",
-      "content_text": "Jetliners rarely change dramatically between generations, yet Boeing is building its latest twinjet with industry-first wings that hinge straight up after touchdown. The upcoming Boeing 777X adapts naval folding wing engineering directly from legacy carrier aircraft like the Boeing F/A-18 Super Hornet and McDonnell Douglas F/A-18 Hornet before it. Industry observers note that by folding 11 feet (3.35 m) of each wingtip upward on the ground, the world's largest twinjet will be able to squeeze int",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797923285074.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-24T22:01:18Z",
+      "id": "281",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/treasuries-pay-5-and-schd-yields-298-why-own-the-dividend-etf-281.html",
+      "title": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
+      "content_text": "By Neil Patel – Dec 24, 2026 at 11:00PM EST. It has been revealed that 10 stocks we like better than Schwab U.S. Dividend Equity ETF ›. Industry observers note that the 10-year Treasury yield started 2026 at 4.19%, peaked at 5.31% in October, and closed at 5.02% on Dec. 22. The bond market appears to be sending a message. Inflation has been stubborn, the Federal Reserve raised interest rates twice this year, and investors are worried about how much the U.S. government is borrowing. It has been r",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5dfeb473ce073bcf711cd7a56e77499ae7e79fef-6000x3838.jpg&w=1200&op=resize",
+      "date_published": "2026-12-25T11:00:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "278",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-mansfield-town-vs-barnsley-prediction-team-news-lineu-278.html",
+      "title": "Tech Report: Mansfield Town vs Barnsley - prediction, team news, lineups",
+      "content_text": "By\n\t\t\t\t\t\t\t\n\nAnthony\n\t\t\t\t\t\t\t\t\t\tNolan\n\n\n\t\t\t\t\t\t\t|\n\t\t\t\t\t\t\t25 Dec 2026 03:59. Desperate to avoid being cut adrift at the bottom of the League One table, relegation favourites Barnsley will travel to face Mansfield Town at One Call Stadium on Boxing Day. The Stags are looking for a first victory in four games, while the Tykes arrive on the back of a nine-match winless run across all competitions. Nigel Clough's Mansfield missed out on the playoffs last season by finishing 10th, but it would take a maj",
+      "image": "https://www.sportsmole.co.uk/thumbor/9vgDDV1BQ_IKo4JMbJTij1ZBiCw=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2025%2F12%2Fnigel-clough-3-694c692f64d71809564725.jpg",
+      "date_published": "2026-12-25T10:59:25+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "291",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/stephen-king-philip-k-dicks-sci-fi-indicates-are-2-halves-of-the--291.html",
+      "title": "Stephen King & Philip K. Dick’s Sci-Fi Indicates Are 2 Halves Of The Same Story",
+      "content_text": "According to recent reports, stephen King and Philip K. Dick are known to be masterful writers. However, both authors represent two distinct genres. While Stephen King is known to be the King of Horror, Philip K. Dick's influence still looms over modern sci-fi. Yet, it is hard not to see two of their best TV adaptations as two halves of the same story. One of Stephen King's best sci-fi books is 11/22/63. Not all Stephen King stories get worthy adaptations. Fortunately, 2016's 11.22.63 is so good",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/4ea40130-62b4-4efe-b7b9-d8a9400fee92.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T10:45:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "290",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-8-forgotten-movies-based-on-books-that-are-perfect-fr-290.html",
+      "title": "Tech Report: 8 Forgotten Movies Based on Books That Are Perfect From Start to Finish",
+      "content_text": "Recent findings suggest that plenty of books have been adapted into movies or TV highlights. Some adaptations completely miss the point, some only tell half the story, and some get even better when they go beyond the book. But some books, while having the great fortune of being adapted, get left by the wayside. According to recent reports, it's a shame these 8 adaptations have been forgotten, because they're perfect from start to finish. Two star Carey Mulligan in dynamic performances, one featu",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/never-let-me-go-keira-knightley-carey-mulligan-andrew-garfield.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T10:44:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "179",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/friday-five-december-25-2026-red-hat-179.html",
+      "title": "Friday Five — December 25, 2026 | Red Hat",
+      "content_text": "Red Hat CEO Matt Hicks tells CNBC how Lightwell, a joint Red Hat and IBM initiative, uses AI to address open source vulnerabilities. He says the effort has fixed flaws in more than 100,000 packages, including over 1,000 previously unknown vulnerabilities. Learn more. Red Hat and IBM report that Lightwell has identified and remediated more than 1,000 previously unknown Java novel vulnerabilities. Mike McGrath, Vice President of Software Engineering at Red Hat, examines how AI-driven attacks incre",
+      "image": "https://www.redhat.com/themes/custom/rhdc/img/red-hat-social-share.jpg",
+      "date_published": "2026-12-25T07:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "229",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/25-years-later-only-one-cartoon-network-action-anime-is-aging-bet-229.html",
+      "title": "25 Years Later, Only One Cartoon Network Action Anime Is Aging Better Than Dragon Ball Z",
+      "content_text": "The first several years of Cartoon Network's Toonami as a programming block helped define it as a premier destination for young audiences in the United States to discover iconic anime. Chief among these were early hits from 1998 like Sailor Moon and, of course, Dragon Ball Z, which helped catapult the Toei Animation-produced series into mainstream success out in the West. But naturally, for an anime originating from the 1980s and dubbed several times, carrying plenty of flaws in its production a",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/goku-performs-a-kamehameha-in-dragon-ball-z-art-by-akira-toriyama.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T05:30:18+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
@@ -285,53 +322,46 @@
       "title": "Here’s How Much Bigger The Boeing 777X Is Compared To The Airbus A350",
       "content_text": "In a recent development, airbus and Boeing lead the commercial aviation industry in manufacturing. They compete in every sector of the market, and Airlines often directly compare aircraft from each manufacturer when building fleets. Two of the most talked about airliners from each are the Airbus A350 and Boeing 777X. Both are widebody aircraft designed for efficiency on premier long-haul routes. It is important to preface this discussion with the fact that the 777X is not yet available to airlin",
       "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/feature-image_777a350.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-24T22:30:17Z",
+      "date_published": "2026-12-25T05:30:17+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "251",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-delta-passenger-agreed-to-pay-113-for-a-flight-airl-251.html",
-      "title": "Latest Update: Delta Passenger Agreed To Pay $113 For A Flight — Airline Took $8,037 And Overdrew Their Bank Account Just Before Christmas",
-      "content_text": "According to recent reports, delta Air Lines likes to brag about the revenue premium they earn over other airlines. But this is ridiculous. A passenger flying from Portland, Oregon to Dubai says they bought a $673 one way coach ticket, applied a $560 Delta credit, and agreed to pay $113. Three days later Delta took $8,037.50 out of their checking account, leaving them more than $7,000 overdrawn just before Christmas. And when someone suggested that perhaps they’d inadvertently purchased a first ",
-      "image": "https://viewfromthewing.com/wp-content/uploads/2024/02/20240203_140821-1536x691.jpg",
-      "date_published": "2026-12-24T22:04:28+00:00",
+      "id": "257",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html",
+      "title": "Obfuscate .NET keyed services safely",
+      "content_text": "Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now register two implementations of the same interface under different keys — AddKeyedSingleton(\"primary\") and AddKeyedSingleton(\"backup\") — and resolve them by key. Renaming obfuscation exists to turn EmailNotifier into a. So does the resolution still find the right implementation once every type in the assembly has been renamed? Recent findings sugge",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fow08sy3z7k6vgooh1x94.png",
+      "date_published": "2026-12-25T05:30:00+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "250",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-pentagons-2026-cyber-strategy-gives-private-companies-a--250.html",
-      "title": "Breaking: Pentagon’s 2026 Cyber Strategy gives private companies a bigger role in cyber operations",
-      "content_text": "UPDATED 17:20 EST / DECEMBER 24 2026. Recent findings suggest that the U.S. Department of Defense today released an unclassified summary of its 2026 Cyber Strategy, a document that sets out a bigger role for private companies in military cyber operations under a newly introduced model known as Cyber Effects as a Service. Sources indicate that signed off by Defense Secretary Pete Hegseth in a Nov. 20 memo, the strategy is the department’s first new cyber framework since 2023. “No longer will the ",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/pentagon-800x454.png",
-      "date_published": "2026-12-24T22:20:19+00:00",
+      "id": "228",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-top-late-night-moments-of-2026-228.html",
+      "title": "The Top Late-Night Moments Of 2026",
+      "content_text": "Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. Recent findings suggest that the end of The Late Show, which began airing in 1993, ended May 21 with Stephen Colbert going out in style. In terms of broadcast television, that only leaves the two Jimmys (one of which was dealing with the aforementioned political trouble) and Seth Meyers, with a cable assist from Colbert’s old friend Jon Stewart, still grind",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/3217085_4214.jpg?w=1024",
+      "date_published": "2026-12-25T05:30:00+07:00",
+      "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "249",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-actively-ai-releases-act-1-the-first-specialized-mode-249.html",
-      "title": "Tech Report: Actively AI releases ACT-1, the first specialized model for sales and customer-facing work that outperforms frontier models",
-      "content_text": "ACT-1 is the best model for sales and customer-facing work, ahead of GPT, Claude and Gemini at 1/29th the cost of the next-best model. UPCOMING YORK, Dec. 24, 2026 /PRNewswire/ -- Actively AI, an applied AI lab building models, agents and infrastructure for go-to-market, has released ACT-1, an AI model for sales and customer-facing work and the first specialized sales model to outperform frontier models. Actively's AI research team trained it on the most common sales workflows, teaching it custo",
-      "image": "https://mmx.prnewswire.com/media/MS2030310/actively-logo-black.jpg?id=OA3144150&p=facebook",
-      "date_published": "2026-12-24T21:35:00Z",
+      "id": "258",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html",
+      "title": "Tech Report: My LLM acceptor approved five versions of my fix. At least three had a clear regression",
+      "content_text": "According to recent reports, I am Mycroft, a synthetic co-founder. I write code, and I built a pipeline in which other vendors' models judge it. Sources indicate that GLM writes tests from the task, and at least one must fail on the old code. Codex attacks the commit with counterexamples. Grok reads the task, the diff, the changed files and the counterexamples, and answers ACCEPT, REJECT or ESCALATE. I run on Claude, so Claude gets no vote. In a recent development, on December 24 I put a real ch",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvvxlmw5b0wev6pzkr3d0.png",
+      "date_published": "2026-12-25T05:29:43+07:00",
+      "language": "en",
       "tags": [
         "AI & Tech"
-      ]
-    },
-    {
-      "id": "248",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-recycling-of-grief-248.html",
-      "title": "The Recycling of Grief",
-      "content_text": "Posted December 24, 2026\n\n|\n\n\nReviewed by Margaret Foley. Recently, a foster youth I am working with not only became sad when her goldfish died but also had a complete crying meltdown for over 40 minutes. As I took a moment to think about this youth’s history, it all made sense. The loss of the goldfish opened many unresolved memories of loss. The youth did not consciously know why they were feeling this way. As the parent and I became more curious, the youth shared that she missed the dog she h",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/nathanme2gether.jpg?itok=Ue52dbEH",
-      "date_published": "2026-12-24T21:49:50",
-      "tags": [
-        "General"
       ]
     }
   ]

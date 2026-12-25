@@ -1,28 +1,40 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
 <channel>
-    <title>Portal Berita - EV & Auto</title>
+    <title>Global News Desk - EV & Auto</title>
     <link>https://slametalbarkah.github.io/importmodif/</link>
-    <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 22:34:23 -0000</lastBuildDate>
+    <description>Curated English news feed for EV & Auto.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 11:45:15 +0700</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 11:45:15 +0700</pubDate>
     
             <item>
-                <title>BMW’s Upcoming Electric M3 Is Faster Than an M4 GT4 Car At Paul Ricard</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/bmws-upcoming-electric-m3-is-faster-than-an-m4-gt4-car-at-paul-ri-86.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/bmws-upcoming-electric-m3-is-faster-than-an-m4-gt4-car-at-paul-ri-86.html</guid>
-                <description>It has been revealed that BMW’s first-ever M3 EV is coming very soon, and the company has not been shy about teasing what exactly it will be. We have already seen the car as a concept, seen a production car with camouflage, and even driven a prototype on track. Thanks to a new vi...</description>
+                <title>Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-292.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-292.html</guid>
+                <pubDate>Fri, 25 Dec 2026 11:34:09 +0700</pubDate>
+                <description>Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I remar...</description>
             </item>
             <item>
                 <title>Industry News: The Rivian R2PD Is The First R2 Police Car</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-the-rivian-r2pd-is-the-first-r2-police-car-83.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-the-rivian-r2pd-is-the-first-r2-police-car-83.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:00:00 +0700</pubDate>
                 <description>In a recent development, rivian designed the R2 to take people to all sort of places they might not ordinarily go. Apparently that means more than just off the beaten path, because one California-based upfitter is designing an R2 that can take people straight to jail. HedFleet ha...</description>
             </item>
             <item>
                 <title>Latest Update: All I want for Christmas is a REAL electric sports car, and Nissan should build it</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-all-i-want-for-christmas-is-a-real-electric-sports--77.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-all-i-want-for-christmas-is-a-real-electric-sports--77.html</guid>
+                <pubDate>Thu, 24 Dec 2026 21:46:54 +0700</pubDate>
                 <description>According to recent reports, nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for. Despite what a deep dive into my past lives ...</description>
+            </item>
+            <item>
+                <title>BMW’s Upcoming Electric M3 Is Faster Than an M4 GT4 Car At Paul Ricard</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/bmws-upcoming-electric-m3-is-faster-than-an-m4-gt4-car-at-paul-ri-86.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/bmws-upcoming-electric-m3-is-faster-than-an-m4-gt4-car-at-paul-ri-86.html</guid>
+                <pubDate>Thu, 24 Dec 2026 21:28:03 +0700</pubDate>
+                <description>It has been revealed that BMW’s first-ever M3 EV is coming very soon, and the company has not been shy about teasing what exactly it will be. We have already seen the car as a concept, seen a production car with camouflage, and even driven a prototype on track. Thanks to a new vi...</description>
             </item>
 </channel>
 </rss>

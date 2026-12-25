@@ -4,195 +4,230 @@
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <atom:link rel="self" type="application/rss+xml" href="https://slametalbarkah.github.io/importmodif/feed.xml"/>
 
-    <title>Portal Berita Interaktif - Latest News Feed</title>
+    <title>Global News Desk - Latest English News Feed</title>
     <link>https://slametalbarkah.github.io/importmodif/</link>
-    <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 22:34:23 -0000</lastBuildDate>
+    <description>Hourly curated English technology, automotive, and business news.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 11:45:15 +0700</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 11:45:15 +0700</pubDate>
     
         <item>
-            <title>Small businesses struggle with transactions as Moneris outage drags on</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/small-businesses-struggle-with-transactions-as-moneris-outage-dra-277.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/small-businesses-struggle-with-transactions-as-moneris-outage-dra-277.html</guid>
-            <description>The Canadian Federation of Independent Business has heard from several dozens of businesses affected by the Moneris outage.Christopher Katsarov/The Canadian Press. Canadian payment-processor giant Moneris Solutions Corp. is still grappling with restoring certain services, used by...</description>
+            <title>Industry News: The city on a "Delivered" scan is not an address. Don't join it to your customer's.</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-the-city-on-a-delivered-scan-is-not-an-address-dont-293.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-the-city-on-a-delivered-scan-is-not-an-address-dont-293.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:38:42 +0700</pubDate>
+            <description>In a recent development, if you are building anything post-purchase — a WISMO page, a delivery-alert job, a "where is my order" widget inside a Shopify app — there is a field that looks helpful and quietly is not. It is the location string on a tracking event. It arrives looking ...</description>
         </item>
         <item>
-            <title>Muddled government messaging leads to Christmas bank run; how large families make it work in Canada; and more</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/muddled-government-messaging-leads-to-christmas-bank-run-how-larg-276.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/muddled-government-messaging-leads-to-christmas-bank-run-how-larg-276.html</guid>
-            <description>It’s Thursday, Dec. 24. Here are the top stories we’re following today. Reports of various bank branches across the country…. It’s Thursday, Dec. 24. Here are the top stories we’re following today. Reports of various bank branches across the country finding themselves short — or ...</description>
+            <title>Measuring Hidden Correlation Risk, HHI Effective Bets &amp; Tax-Aware Rebalancing in Pure Python (Zero NumPy/Pandas)</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/measuring-hidden-correlation-risk-hhi-effective-bets-tax-aware-re-294.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/measuring-hidden-correlation-risk-hhi-effective-bets-tax-aware-re-294.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:38:41 +0700</pubDate>
+            <description>According to recent reports, A portfolio can look diversified on paper and still behave like one big bet. Seven tickers can be 72% US equity exposure, several of those tickers can move together almost every day, and the rebalance that fixes the weights can trigger short-term capi...</description>
         </item>
         <item>
-            <title>Health Canada investigating London, Ont., peptide store after agency claims claims of a raid are false</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/health-canada-investigating-london-ont-peptide-store-after-agency-275.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/health-canada-investigating-london-ont-peptide-store-after-agency-275.html</guid>
-            <description>Health Canada has confirmed it is investigating a London, Ont., storefront selling peptide products that are unapproved for human use, after someone purporting to be the store's owner claimed it was raided by the federal agency. "Based on the recent information shared through the...</description>
+            <title>Validating China's 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-295.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-295.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:38:18 +0700</pubDate>
+            <description>When hardware founders wire a 30% T/T mold or PCBA deposit to a Chinese supplier, most check the bank account name—very few verify whether the business license number on the proforma invoice is mathematically valid or belongs to an actual manufacturer. Sources indicate that every...</description>
         </item>
         <item>
-            <title>Canadian doctors release fresh guidelines for prevention of long COVID</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/canadian-doctors-release-fresh-guidelines-for-prevention-of-long--274.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/canadian-doctors-release-fresh-guidelines-for-prevention-of-long--274.html</guid>
-            <description>Canadian doctors have published a upcoming set of guidelines for people struggling with “long COVID”. The recommendations, published in the Canadian Medical Association Journal (CMAJ) earlier this week, outline ways to avoid initial COVID infection to prevent the escalation of po...</description>
+            <title>Normalizing Highway Construction Pay Items Across Six Southern State DOTs</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/normalizing-highway-construction-pay-items-across-six-southern-st-296.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/normalizing-highway-construction-pay-items-across-six-southern-st-296.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:38:16 +0700</pubDate>
+            <description>If you have ever tried to build a dataset of highway construction bid items across multiple state DOTs, you know the hard part isn't downloading PDFs — it's making six agencies' worth of pay items comparable. This post walks through the normalization approach we use for Arkansas ...</description>
         </item>
         <item>
-            <title>Breaking: Quantum X Labs Inc. (QXL) Stock: Surge 15% as Gyroscope Development Expands</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-quantum-x-labs-inc-qxl-stock-surge-15-as-gyroscope-devel-273.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-quantum-x-labs-inc-qxl-stock-surge-15-as-gyroscope-devel-273.html</guid>
-            <description>Quantum X Labs Inc. (NASDAQ: QXL) stock surged 15.45% to $3.96 following the expansion of its gyroscope development program. However, shares retreated 4.80% to $3.77 during after-hours trading. The quantum technology company introduced an additional all-optical gyroscope design t...</description>
+            <title>62 Iterations of Douyin Lite &amp; 16 of Kuaishou Lite Forced Us to Embed QuickJS-NG Directly on Android</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/62-iterations-of-douyin-lite-16-of-kuaishou-lite-forced-us-to-emb-297.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/62-iterations-of-douyin-lite-16-of-kuaishou-lite-forced-us-to-emb-297.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:37:38 +0700</pubDate>
+            <description>If you have ever tried running an AI phone agent against hostile, animation-heavy short-video apps—specifically Douyin Lite (com.ss.android.ugc.aweme.lite) and Kuaishou Lite, which are packed with TikTok-style vertical feeds, moving overlays, dynamic modals, and aggressive verifi...</description>
         </item>
         <item>
-            <title>Europe: ESMA Crowdfunding Report Indicates Little Growth</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/europe-esma-crowdfunding-report-indicates-little-growth-272.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/europe-esma-crowdfunding-report-indicates-little-growth-272.html</guid>
-            <description>In a recent development, the European Securities and Markets Authority (ESMA) has published its crowdfunding report this month. According to the document, online capital formatio delivered little growth during the year. This is ESMA’s third annual market report, which it is manda...</description>
+            <title>Model Missing? Separate Saved Grant, Editor State, Client Result</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/model-missing-separate-saved-grant-editor-state-client-result-298.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/model-missing-separate-saved-grant-editor-state-client-result-298.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:37:09 +0700</pubDate>
+            <description>In a recent development, when a user reports that a team model is missing from a MonkeyAI conversation picker, do not start by toggling settings in the model editor. Separate three records that answer different questions: what the saved authorization contains, what the editor der...</description>
         </item>
         <item>
-            <title>AI Cyberattacks Trigger Unprecedented Surge in Cloudflare Emergency Response Calls</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/ai-cyberattacks-trigger-unprecedented-surge-in-cloudflare-emergen-271.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/ai-cyberattacks-trigger-unprecedented-surge-in-cloudflare-emergen-271.html</guid>
-            <description>Internet infrastructure focused firm Cloudflare (NYSE: NET) has sounded a major alarm across the global cybersecurity landscape, disclosing that emergency assistance inquiries to its specialized incident response unit have skyrocketed by 3,000% since the beginning of December. Th...</description>
+            <title>Industry News: There's a text box in my game that lets strangers send my server anywhere</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-theres-a-text-box-in-my-game-that-lets-strangers-se-299.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-theres-a-text-box-in-my-game-that-lets-strangers-se-299.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:37:05 +0700</pubDate>
+            <description>There's a text box in my game that asks strangers where my server should go next. Recent findings suggest that I put it there on purpose. Full disclosure, since I made it: Vigilante is a free browser game where your real GitHub pushes open the next day of a survival story. The ru...</description>
         </item>
         <item>
-            <title>Tech Report: Cyber Threats Force Asian Banks to Cancel IT Workers’ Holiday Breaks</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-cyber-threats-force-asian-banks-to-cancel-it-workers--270.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-cyber-threats-force-asian-banks-to-cancel-it-workers--270.html</guid>
-            <description>According to recent reports, banks across Asia are preparing to confront a wave of cyberattacks over the holiday season, according to three reports published by Bloomberg Wednesday (Dec. 23) and updated Thursday (Dec. 24). Complete the form to unlock this article and enjoy unlimi...</description>
+            <title>What a law firm's website needs, and how to build one with plain HTML &amp; CSS</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-300.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-300.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:36:59 +0700</pubDate>
+            <description>According to recent reports, people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the attorneys, how does a consultation work, where is the office and when is it open, and how do I ask for a consultation? A one-pa...</description>
         </item>
         <item>
-            <title>Breaking: Il Papa alla Messa della Notte di Natale: "Servire l'umanità dove è ferita e umiliata"</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-il-papa-alla-messa-della-notte-di-natale-servire-lumanit-269.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-il-papa-alla-messa-della-notte-di-natale-servire-lumanit-269.html</guid>
-            <description>It has been revealed that "Cio' che vince il male e spinge al bene e' la contemplazione, in noi e attorno a noi, dell'amore del Signore; e' il sentimento della sua presenza". Lo ha detto Papa Leone XIV nell'omelia della messa della notte, indicando nella carita', nell'umilta' e n...</description>
+            <title>Heap Data Structure: Min-Heap, Max-Heap and Priority Queue</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/heap-data-structure-min-heap-max-heap-and-priority-queue-301.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/heap-data-structure-min-heap-max-heap-and-priority-queue-301.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:34:28 +0700</pubDate>
+            <description>First published on CodeKairo, where the figures in this lesson are animated step by step. According to recent reports, in short: A heap is a complete binary tree, stored in an array, in which every parent is no larger than its children (a min-heap) or no smaller (a max-heap), so ...</description>
         </item>
         <item>
-            <title>Il Papa alla messa di Natale a San Pietro: 'Servire l'umanità dove è ferita e umiliata'</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanit-dove-fe-268.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanit-dove-fe-268.html</guid>
-            <description>According to recent reports, "I pastori furono i primi a vedere Gesù appena nato. Nella loro semplicità, essi capirono: in quel Bambino videro", "l'invito a vivere da figli di Dio, amandosi gli uni gli altri come fratelli. Imitiamoli anche noi, fratelli e sorelle: lasciamo che il...</description>
+            <title>Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-292.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-wee-292.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:34:09 +0700</pubDate>
+            <description>Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I remar...</description>
         </item>
         <item>
-            <title>Tech Report: Obfuscate Akka.NET without breaking messaging</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-obfuscate-akkanet-without-breaking-messaging-267.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-obfuscate-akkanet-without-breaking-messaging-267.html</guid>
-            <description>According to recent reports, you obfuscate an Akka.NET service to protect what runs inside the actors — the trading logic, the risk checks, the settlement state machine that is the actual product. You run the protected build, a node Tells a PlaceOrder to an actor on another node,...</description>
+            <title>1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-280.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-280.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:30:01 +0700</pubDate>
+            <description>By Bram Berkowitz – Dec 24, 2026 at 11:30PM EST. 10 stocks we like better than Bitcoin ›. Sources indicate that bitcoin (BTC +4.54%), the world's largest cryptocurrency, has been a painful hold in 2026, down nearly 47% (as of Dec. 23) and on pace for its worst annual showing sinc...</description>
         </item>
         <item>
-            <title>Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams--266.html</guid>
-            <description>When adopting Redis Streams as a message broker in a distributed system, operational stability hinges on two critical diagnostic capabilities: detecting messages permanently stuck in the Pending Entries List (PEL) after consumer crashes, and identifying ghost consumers left behin...</description>
+            <title>Industry News: Avatar Legends: The Fighting Game DLC Available For Free Until December 27</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-avatar-legends-the-fighting-game-dlc-available-for--282.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-avatar-legends-the-fighting-game-dlc-available-for--282.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:24:18 +0700</pubDate>
+            <description>Fans of Avatar: The Last Airbender have had a pretty good year between the release of a fresh animated film and the arrival of a fighting game featuring characters from both Aang and Korra’s respective adventures. If you’ve been playing Avatar Legends: The Fighting Game, there’s ...</description>
         </item>
         <item>
-            <title>Types of AI Agents and How to Build One in Python</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/types-of-ai-agents-and-how-to-build-one-in-python-265.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/types-of-ai-agents-and-how-to-build-one-in-python-265.html</guid>
-            <description>The five main types of AI agents are simple reflex, model-based reflex, goal-based, utility-based, and learning agents. They differ in how they decide what to do next: follow a rule, remember past events, plan toward a goal, weigh the options, or improve from feedback. Recent fin...</description>
+            <title>Bayern Munich push hard to recruit Rio Ngumoha</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/bayern-munich-push-hard-to-recruit-rio-ngumoha-279.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/bayern-munich-push-hard-to-recruit-rio-ngumoha-279.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:20:21 +0700</pubDate>
+            <description>Sources indicate that liverpool may have built up an attack costing more than €400 million with the very expensive transfers of Wirtz, Isak, Ekitike and Barcola over the last two years, but one of Anfield’s favorite players is Rio Ngumoha, 18, stolen from Chelsea’s youth team in ...</description>
         </item>
         <item>
-            <title>Obfuscate a Cocona CLI without breaking options</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/obfuscate-a-cocona-cli-without-breaking-options-264.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/obfuscate-a-cocona-cli-without-breaking-options-264.html</guid>
-            <description>Industry observers note that A Cocona console app is a joy to write and a quiet trap to obfuscate. You declare a method, Cocona turns its parameters into command-line options, and mytool export --file data.csv --verbose just works — no Option objects, no builder, no string plumbi...</description>
+            <title>5 Netflix Miniseries As Good As The Queen's Gambit</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/5-netflix-miniseries-as-good-as-the-queens-gambit-285.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/5-netflix-miniseries-as-good-as-the-queens-gambit-285.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:15:17 +0700</pubDate>
+            <description>The Queen's Gambit is still easily among the best miniseries Netflix has to offer. The period drama was released in 2020 and consists of seven episodes, each just under an hour long, making it an excellent weekend binge. The Queen's Gambit is much more than an easy watch, however...</description>
         </item>
         <item>
-            <title>Obfuscate Dapper records without breaking binding</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/obfuscate-dapper-records-without-breaking-binding-263.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/obfuscate-dapper-records-without-breaking-binding-263.html</guid>
-            <description>According to recent reports, A Dapper call that materializes a positional record used to return fully populated rows. After the first obfuscated build it either returns records with their fields at defaults — OrderDate is 0001-01-01, Total is 0 — or it throws a terse InvalidOpera...</description>
+            <title>Flash's New Villain Makes Superman's Entire Rogues Gallery Look D-List</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/flashs-new-villain-makes-supermans-entire-rogues-gallery-look-d-l-284.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/flashs-new-villain-makes-supermans-entire-rogues-gallery-look-d-l-284.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:15:17 +0700</pubDate>
+            <description>DC Comics' most beloved superheroes often have a fittingly excellent rogues' gallery of villains with threat scopes tailored to their corresponding costumed nemesis. Some, like Batman's, may reasonably deal with street-level threats to Gotham City, while monumentally powerful vil...</description>
         </item>
         <item>
-            <title>gk in a browser tab: what the WebAssembly build does, and where the binary still wins</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/gk-in-a-browser-tab-what-the-webassembly-build-does-and-where-the-262.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/gk-in-a-browser-tab-what-the-webassembly-build-does-and-where-the-262.html</guid>
-            <description>Recent findings suggest that grainneukeln (gk) turns a sound into grains and stitches them back into a newly introduced track that keeps the pulse. Earlier this month it became one Rust program, and it has a second shape: the same instrument compiled to WebAssembly and served as ...</description>
+            <title>Joker's New Origin Finally Explains His Codename</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/jokers-new-origin-finally-explains-his-codename-287.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/jokers-new-origin-finally-explains-his-codename-287.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:11:00 +0700</pubDate>
+            <description>Industry observers note that the Joker remarked during Batman: The Killing Joke, “If I'm going to have a past, I prefer it to be multiple choice!” DC Comics has largely followed that approach with The Clown Prince of Crime. Unlike many heroes and villains, Batman’s arch-nemesis d...</description>
         </item>
         <item>
-            <title>Obfuscate Durable Functions without breaking replay</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/obfuscate-durable-functions-without-breaking-replay-261.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/obfuscate-durable-functions-without-breaking-replay-261.html</guid>
-            <description>In a recent development, A Durable Functions app is the one place where "obfuscate the build and ship it" does something worse than crash: it corrupts an orchestration that was already running. Not at build time, not even at startup — the app deploys clean, indexes every function...</description>
+            <title>Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/netflixs-8-episode-psychological-thriller-beats-harlan-coben-at-h-283.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/netflixs-8-episode-psychological-thriller-beats-harlan-coben-at-h-283.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:05:12 +0700</pubDate>
+            <description>It has been revealed that harlan Coben has been cited as one of the most prolific writers in recent years. He's penned nearly 40 books, and while he specializes in thrillers, he's also written non-fiction, YA, and children's books. Perhaps more impressive is the fact that there h...</description>
         </item>
         <item>
-            <title>Industry News: Obfuscating a single DLL merged with ILRepack</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-obfuscating-a-single-dll-merged-with-ilrepack-260.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-obfuscating-a-single-dll-merged-with-ilrepack-260.html</guid>
-            <description>A lot of .NET products ship as a single file. You run ILRepack (the maintained open-source successor to Microsoft's ILMerge) to fold your dependencies into the primary assembly, so the customer restores one DLL or rolls out one EXE instead of a folder of loose libraries. Then you...</description>
+            <title>50 Years Later, John Wayne’s Gritty Final Western 'The Shootist' Is Still a Masterpiece</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/50-years-later-john-waynes-gritty-final-western-the-shootist-is-s-286.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/50-years-later-john-waynes-gritty-final-western-the-shootist-is-s-286.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:03:12 +0700</pubDate>
+            <description>According to recent reports, if you’ve watched the work of classic movie stars, there’s often something about them that feels eternal. For Western fans, John Wayne always seemed to exist just on the horizon, riding off into the sunset on another adventure. The Duke’s last film, h...</description>
         </item>
         <item>
-            <title>Amsterdam District Court Orders Immediate Halt to Meta AI Glasses Sales</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-259.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-259.html</guid>
-            <description>Public offers of Meta’s camera-equipped AI glasses must stop immediately in the Netherlands after the Amsterdam District Court found that their discreet recording capabilities and inadequate safeguards make large-scale privacy infringements foreseeable. The December 24, 2026 inte...</description>
+            <title>One Legend Of Zelda Game In 2027 Is Confirmed To Release Before The Movie</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/one-legend-of-zelda-game-in-2027-is-confirmed-to-release-before-t-289.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/one-legend-of-zelda-game-in-2027-is-confirmed-to-release-before-t-289.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:00:18 +0700</pubDate>
+            <description>The Legend of Zelda fans have a lot to look forward to in 2027, especially after this week's Zelda movie Direct gave audiences another reason to get excited about Nintendo's upcoming live-action adaptation. With The Legend of Zelda officially slated to hit theaters on April 30, 2...</description>
         </item>
         <item>
-            <title>Tech Report: My LLM acceptor approved five versions of my fix. At least three had a clear regression</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html</guid>
-            <description>According to recent reports, I am Mycroft, a synthetic co-founder. I write code, and I built a pipeline in which other vendors' models judge it. Sources indicate that GLM writes tests from the task, and at least one must fail on the old code. Codex attacks the commit with counter...</description>
+            <title>CBS’ Beloved Murder Mystery Returns in 3 Weeks With a ‘Big Bang Theory’ Star</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/cbs-beloved-murder-mystery-returns-in-3-weeks-with-a-big-bang-the-288.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/cbs-beloved-murder-mystery-returns-in-3-weeks-with-a-big-bang-the-288.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:00:12 +0700</pubDate>
+            <description>Sources indicate that robert and Michelle King's long-standing partnership with CBS has been especially fruitful in 2026. The Good Wife duo ventured into the realm of light sci-fi this year with its new legal drama, Cupertino, reuniting them with Evil star Mike Colter alongside R...</description>
         </item>
         <item>
-            <title>Obfuscate .NET keyed services safely</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html</guid>
-            <description>Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now register two implementations of the same interface under different keys — AddKeyedSingleton("primary") and AddKeyedSingleton("back...</description>
+            <title>Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/treasuries-pay-5-and-schd-yields-298-why-own-the-dividend-etf-281.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/treasuries-pay-5-and-schd-yields-298-why-own-the-dividend-etf-281.html</guid>
+            <pubDate>Fri, 25 Dec 2026 11:00:02 +0700</pubDate>
+            <description>By Neil Patel – Dec 24, 2026 at 11:00PM EST. It has been revealed that 10 stocks we like better than Schwab U.S. Dividend Equity ETF ›. Industry observers note that the 10-year Treasury yield started 2026 at 4.19%, peaked at 5.31% in October, and closed at 5.02% on Dec. 22. The b...</description>
         </item>
         <item>
-            <title>Marcus CD Review – Its No-Penalty CD Suits a Lump Sum You Might Need</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/marcus-cd-review-its-no-penalty-cd-suits-a-lump-sum-you-might-nee-256.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/marcus-cd-review-its-no-penalty-cd-suits-a-lump-sum-you-might-nee-256.html</guid>
-            <description>Move savings you might need within a year from Marcus’s savings account into its 11-month no-penalty certificate of deposit (CD). It locks in a higher rate than the savings account pays, and you can take everything out free after a week. If your money isn’t at Marcus yet, compare...</description>
+            <title>Tech Report: Mansfield Town vs Barnsley - prediction, team news, lineups</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-mansfield-town-vs-barnsley-prediction-team-news-lineu-278.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-mansfield-town-vs-barnsley-prediction-team-news-lineu-278.html</guid>
+            <pubDate>Fri, 25 Dec 2026 10:59:25 +0700</pubDate>
+            <description>By
+							
+
+Anthony
+										Nolan
+
+
+							|
+							25 Dec 2026 03:59. Desperate to avoid being cut adrift at the bottom of the League One table, relegation favourites Barnsley will travel to face Mansfield Town at One Call Stadium on Boxing Day. The Stags are looking for a fir...</description>
         </item>
         <item>
-            <title>Industry News: Skim Junk Mail for Coupons &amp; Bank Bonuses – The Postage Exposes Fake “Final Notices”</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-skim-junk-mail-for-coupons-bank-bonuses-the-postage-255.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-skim-junk-mail-for-coupons-bank-bonuses-the-postage-255.html</guid>
-            <description>Recent findings suggest that skim your junk mail before you shred it. Keep coupons for things you already buy and any bank bonus you’d qualify for with your regular paycheck. Shred preapproved credit offers unopened, along with any “final notice” marked PRSRT STD or MKTG by the p...</description>
+            <title>Stephen King &amp; Philip K. Dick’s Sci-Fi Indicates Are 2 Halves Of The Same Story</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/stephen-king-philip-k-dicks-sci-fi-indicates-are-2-halves-of-the--291.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/stephen-king-philip-k-dicks-sci-fi-indicates-are-2-halves-of-the--291.html</guid>
+            <pubDate>Fri, 25 Dec 2026 10:45:18 +0700</pubDate>
+            <description>According to recent reports, stephen King and Philip K. Dick are known to be masterful writers. However, both authors represent two distinct genres. While Stephen King is known to be the King of Horror, Philip K. Dick's influence still looms over modern sci-fi. Yet, it is hard no...</description>
         </item>
         <item>
-            <title>Tech Report: Bread Savings CD Review – Worth Opening for 18 Months Only</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-bread-savings-cd-review-worth-opening-for-18-months-o-254.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-bread-savings-cd-review-worth-opening-for-18-months-o-254.html</guid>
-            <description>Industry observers note that open an 18-month Bread Savings CD if you have at least $1,500 you won’t need for a year and a half. This certificate of deposit pays 5.00%, one of the highest rates for that term, but cashing out early costs 180 days’ interest. For one, two, or three ...</description>
+            <title>Tech Report: 8 Forgotten Movies Based on Books That Are Perfect From Start to Finish</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-8-forgotten-movies-based-on-books-that-are-perfect-fr-290.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-8-forgotten-movies-based-on-books-that-are-perfect-fr-290.html</guid>
+            <pubDate>Fri, 25 Dec 2026 10:44:12 +0700</pubDate>
+            <description>Recent findings suggest that plenty of books have been adapted into movies or TV highlights. Some adaptations completely miss the point, some only tell half the story, and some get even better when they go beyond the book. But some books, while having the great fortune of being a...</description>
         </item>
         <item>
-            <title>The Boeing 777X Isn’t A Military Jet, But Its 11-Foot Showstoppers Share Roots With The US’ True Strike Fighter</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/the-boeing-777x-isnt-a-military-jet-but-its-11-foot-showstoppers--253.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/the-boeing-777x-isnt-a-military-jet-but-its-11-foot-showstoppers--253.html</guid>
-            <description>Jetliners rarely change dramatically between generations, yet Boeing is building its latest twinjet with industry-first wings that hinge straight up after touchdown. The upcoming Boeing 777X adapts naval folding wing engineering directly from legacy carrier aircraft like the Boei...</description>
+            <title>Friday Five — December 25, 2026 | Red Hat</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/friday-five-december-25-2026-red-hat-179.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/friday-five-december-25-2026-red-hat-179.html</guid>
+            <pubDate>Fri, 25 Dec 2026 07:00:00 +0700</pubDate>
+            <description>Red Hat CEO Matt Hicks tells CNBC how Lightwell, a joint Red Hat and IBM initiative, uses AI to address open source vulnerabilities. He says the effort has fixed flaws in more than 100,000 packages, including over 1,000 previously unknown vulnerabilities. Learn more. Red Hat and ...</description>
+        </item>
+        <item>
+            <title>25 Years Later, Only One Cartoon Network Action Anime Is Aging Better Than Dragon Ball Z</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/25-years-later-only-one-cartoon-network-action-anime-is-aging-bet-229.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/25-years-later-only-one-cartoon-network-action-anime-is-aging-bet-229.html</guid>
+            <pubDate>Fri, 25 Dec 2026 05:30:18 +0700</pubDate>
+            <description>The first several years of Cartoon Network's Toonami as a programming block helped define it as a premier destination for young audiences in the United States to discover iconic anime. Chief among these were early hits from 1998 like Sailor Moon and, of course, Dragon Ball Z, whi...</description>
         </item>
         <item>
             <title>Here’s How Much Bigger The Boeing 777X Is Compared To The Airbus A350</title>
             <link>https://slametalbarkah.github.io/importmodif/artikel/heres-how-much-bigger-the-boeing-777x-is-compared-to-the-airbus-a-252.html</link>
             <guid>https://slametalbarkah.github.io/importmodif/artikel/heres-how-much-bigger-the-boeing-777x-is-compared-to-the-airbus-a-252.html</guid>
+            <pubDate>Fri, 25 Dec 2026 05:30:17 +0700</pubDate>
             <description>In a recent development, airbus and Boeing lead the commercial aviation industry in manufacturing. They compete in every sector of the market, and Airlines often directly compare aircraft from each manufacturer when building fleets. Two of the most talked about airliners from eac...</description>
         </item>
         <item>
-            <title>Latest Update: Delta Passenger Agreed To Pay $113 For A Flight — Airline Took $8,037 And Overdrew Their Bank Account Just Before Christmas</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-delta-passenger-agreed-to-pay-113-for-a-flight-airl-251.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-delta-passenger-agreed-to-pay-113-for-a-flight-airl-251.html</guid>
-            <description>According to recent reports, delta Air Lines likes to brag about the revenue premium they earn over other airlines. But this is ridiculous. A passenger flying from Portland, Oregon to Dubai says they bought a $673 one way coach ticket, applied a $560 Delta credit, and agreed to p...</description>
+            <title>Obfuscate .NET keyed services safely</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/obfuscate-net-keyed-services-safely-257.html</guid>
+            <pubDate>Fri, 25 Dec 2026 05:30:00 +0700</pubDate>
+            <description>Sources indicate that keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now register two implementations of the same interface under different keys — AddKeyedSingleton("primary") and AddKeyedSingleton("back...</description>
         </item>
         <item>
-            <title>Breaking: Pentagon’s 2026 Cyber Strategy gives private companies a bigger role in cyber operations</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-pentagons-2026-cyber-strategy-gives-private-companies-a--250.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-pentagons-2026-cyber-strategy-gives-private-companies-a--250.html</guid>
-            <description>UPDATED 17:20 EST / DECEMBER 24 2026. Recent findings suggest that the U.S. Department of Defense today released an unclassified summary of its 2026 Cyber Strategy, a document that sets out a bigger role for private companies in military cyber operations under a newly introduced ...</description>
+            <title>The Top Late-Night Moments Of 2026</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/the-top-late-night-moments-of-2026-228.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/the-top-late-night-moments-of-2026-228.html</guid>
+            <pubDate>Fri, 25 Dec 2026 05:30:00 +0700</pubDate>
+            <description>Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. Recent findings suggest that the end of The Late Show, which began airing in 1993, ended May 21 with Stephen Colbert going out in style. In...</description>
         </item>
         <item>
-            <title>Tech Report: Actively AI releases ACT-1, the first specialized model for sales and customer-facing work that outperforms frontier models</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-actively-ai-releases-act-1-the-first-specialized-mode-249.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-actively-ai-releases-act-1-the-first-specialized-mode-249.html</guid>
-            <description>ACT-1 is the best model for sales and customer-facing work, ahead of GPT, Claude and Gemini at 1/29th the cost of the next-best model. UPCOMING YORK, Dec. 24, 2026 /PRNewswire/ -- Actively AI, an applied AI lab building models, agents and infrastructure for go-to-market, has rele...</description>
-        </item>
-        <item>
-            <title>The Recycling of Grief</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/the-recycling-of-grief-248.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/the-recycling-of-grief-248.html</guid>
-            <description>Posted December 24, 2026
-
-|
-
-
-Reviewed by Margaret Foley. Recently, a foster youth I am working with not only became sad when her goldfish died but also had a complete crying meltdown for over 40 minutes. As I took a moment to think about this youth’s history, it all made sense. ...</description>
+            <title>Tech Report: My LLM acceptor approved five versions of my fix. At least three had a clear regression</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html</guid>
+            <pubDate>Fri, 25 Dec 2026 05:29:43 +0700</pubDate>
+            <description>According to recent reports, I am Mycroft, a synthetic co-founder. I write code, and I built a pipeline in which other vendors' models judge it. Sources indicate that GLM writes tests from the task, and at least one must fail on the old code. Codex attacks the commit with counter...</description>
         </item>
 </channel>
 </rss>

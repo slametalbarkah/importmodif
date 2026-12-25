@@ -1,100 +1,117 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
 <channel>
-    <title>Portal Berita - Business & Policy</title>
+    <title>Global News Desk - Business & Policy</title>
     <link>https://slametalbarkah.github.io/importmodif/</link>
-    <description>Curated news feed for Business & Policy.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 22:34:23 -0000</lastBuildDate>
+    <description>Curated English news feed for Business & Policy.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 11:45:15 +0700</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 11:45:15 +0700</pubDate>
     
             <item>
-                <title>Breaking: Quantum X Labs Inc. (QXL) Stock: Surge 15% as Gyroscope Development Expands</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-quantum-x-labs-inc-qxl-stock-surge-15-as-gyroscope-devel-273.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-quantum-x-labs-inc-qxl-stock-surge-15-as-gyroscope-devel-273.html</guid>
-                <description>Quantum X Labs Inc. (NASDAQ: QXL) stock surged 15.45% to $3.96 following the expansion of its gyroscope development program. However, shares retreated 4.80% to $3.77 during after-hours trading. The quantum technology company introduced an additional all-optical gyroscope design t...</description>
+                <title>Validating China's 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-295.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-295.html</guid>
+                <pubDate>Fri, 25 Dec 2026 11:38:18 +0700</pubDate>
+                <description>When hardware founders wire a 30% T/T mold or PCBA deposit to a Chinese supplier, most check the bank account name—very few verify whether the business license number on the proforma invoice is mathematically valid or belongs to an actual manufacturer. Sources indicate that every...</description>
+            </item>
+            <item>
+                <title>What a law firm's website needs, and how to build one with plain HTML &amp; CSS</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-300.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-300.html</guid>
+                <pubDate>Fri, 25 Dec 2026 11:36:59 +0700</pubDate>
+                <description>According to recent reports, people who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the attorneys, how does a consultation work, where is the office and when is it open, and how do I ask for a consultation? A one-pa...</description>
+            </item>
+            <item>
+                <title>Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-w-210.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-w-210.html</guid>
+                <pubDate>Fri, 25 Dec 2026 05:21:22 +0700</pubDate>
+                <description>By RJ Fulton – Dec 24, 2026 at 5:21PM EST. It has been revealed that cryptocurrency markets extended their holiday rebound Thursday as easing U.S.-China trade tensions and improving investor sentiment helped lift major digital assets. Bitcoin (BTC +4.28%) rose 3.08% to $48,447.43...</description>
+            </item>
+            <item>
+                <title>Latest Update: Moderna CEO Stéphane Bancel Just Announced Great News for Investors</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-moderna-ceo-stphane-bancel-just-announced-great-new-212.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-moderna-ceo-stphane-bancel-just-announced-great-new-212.html</guid>
+                <pubDate>Fri, 25 Dec 2026 05:15:02 +0700</pubDate>
+                <description>By Prosper Junior Bakiny – Dec 24, 2026 at 5:15PM EST. 10 stocks we like better than Moderna ›. Moderna (MRNA -0.50%) has been one of the best-performing large-cap stocks this year. The company's shares have gained about 740% as of writing. And the company may carry this momentum...</description>
+            </item>
+            <item>
+                <title>Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-usa-rare-earth-rises-as-us-china-trade--221.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-usa-rare-earth-rises-as-us-china-trade--221.html</guid>
+                <pubDate>Fri, 25 Dec 2026 04:58:29 +0700</pubDate>
+                <description>By Howard Smith – Dec 24, 2026 at 4:58PM EST. NASDAQ · As of 1:00 PM ET 12/24/26. USA Rare Earth (USAR +4.72%), an integrated rare-earth magnet production and supply chain, closed at $6.10, up 4.73%. Shares moved after the U.S.-China trade truce extension eased rare-earth export ...</description>
             </item>
             <item>
                 <title>Knights of the Old Republic Remake took 5 years to resurface because it 'was too major' for its original devs, Saber CEO states</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/knights-of-the-old-republic-remake-took-5-years-to-resurface-beca-246.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/knights-of-the-old-republic-remake-took-5-years-to-resurface-beca-246.html</guid>
+                <pubDate>Fri, 25 Dec 2026 04:55:31 +0700</pubDate>
                 <description>After The Game Awards trailer, Star Wars: Knights of the Old Republic Remake finally seems like a real videogame that will come out. At the very least, people involved with it are actually able to talk about it, which is a good sign. It hasn't always looked this promising: Bloomb...</description>
+            </item>
+            <item>
+                <title>Breaking: Quantum X Labs Inc. (QXL) Stock: Surge 15% as Gyroscope Development Expands</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-quantum-x-labs-inc-qxl-stock-surge-15-as-gyroscope-devel-273.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-quantum-x-labs-inc-qxl-stock-surge-15-as-gyroscope-devel-273.html</guid>
+                <pubDate>Fri, 25 Dec 2026 04:46:28 +0700</pubDate>
+                <description>Quantum X Labs Inc. (NASDAQ: QXL) stock surged 15.45% to $3.96 following the expansion of its gyroscope development program. However, shares retreated 4.80% to $3.77 during after-hours trading. The quantum technology company introduced an additional all-optical gyroscope design t...</description>
             </item>
             <item>
                 <title>Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-te-227.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-te-227.html</guid>
+                <pubDate>Fri, 25 Dec 2026 04:37:02 +0700</pubDate>
                 <description>By RJ Fulton – Dec 24, 2026 at 4:37PM EST. Wall Street's holiday rally continued Thursday as easing U.S.-China trade tensions and optimism surrounding artificial intelligence (AI) lifted stocks during a shortened Christmas Eve session. The Dow Jones Industrial Average (^DJI +0.86...</description>
             </item>
             <item>
                 <title>Massive Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/massive-tech-is-dragging-the-market-lower-heres-why-that-matters--226.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/massive-tech-is-dragging-the-market-lower-heres-why-that-matters--226.html</guid>
+                <pubDate>Fri, 25 Dec 2026 04:37:02 +0700</pubDate>
                 <description>By Ben Gran – Dec 24, 2026 at 4:37PM EST. 10 stocks we like better than Vanguard S&amp;P 500 ETF ›. Sources indicate that the past few months have been a sobering reminder to investors that tech stocks don't always go up. Ever since reaching record highs on Oct. 6, the S&amp;P 500 index ...</description>
             </item>
             <item>
-                <title>Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-usa-rare-earth-rises-as-us-china-trade--221.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-usa-rare-earth-rises-as-us-china-trade--221.html</guid>
-                <description>By Howard Smith – Dec 24, 2026 at 4:58PM EST. NASDAQ · As of 1:00 PM ET 12/24/26. USA Rare Earth (USAR +4.72%), an integrated rare-earth magnet production and supply chain, closed at $6.10, up 4.73%. Shares moved after the U.S.-China trade truce extension eased rare-earth export ...</description>
+                <title>Aave V4 hits $2.5 billion deposit record as capital enters DeFi lending</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/aave-v4-hits-25-billion-deposit-record-as-capital-enters-defi-len-91.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/aave-v4-hits-25-billion-deposit-record-as-capital-enters-defi-len-91.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:01:55 +0700</pubDate>
+                <description>Deposits held in Aave V4 by customers have increased to $2.5 billion, a newly introduced ATH, according to reports from DeFi lending platform Aave. In data shared on X, Aave announced that deposits on its V4 protocol have crossed $2.5 billion for the first time since Aave V4 bega...</description>
             </item>
             <item>
-                <title>Latest Update: Moderna CEO Stéphane Bancel Just Announced Great News for Investors</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-moderna-ceo-stphane-bancel-just-announced-great-new-212.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-moderna-ceo-stphane-bancel-just-announced-great-new-212.html</guid>
-                <description>By Prosper Junior Bakiny – Dec 24, 2026 at 5:15PM EST. 10 stocks we like better than Moderna ›. Moderna (MRNA -0.50%) has been one of the best-performing large-cap stocks this year. The company's shares have gained about 740% as of writing. And the company may carry this momentum...</description>
-            </item>
-            <item>
-                <title>Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-w-210.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-w-210.html</guid>
-                <description>By RJ Fulton – Dec 24, 2026 at 5:21PM EST. It has been revealed that cryptocurrency markets extended their holiday rebound Thursday as easing U.S.-China trade tensions and improving investor sentiment helped lift major digital assets. Bitcoin (BTC +4.28%) rose 3.08% to $48,447.43...</description>
-            </item>
-            <item>
-                <title>Citadel Securities, Which Once Paid $22.6 Million For Misleading Clients On Pricing, Takes SEC To Court To Save "Best Price" Rule</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/citadel-securities-which-once-paid-226-million-for-misleading-cli-195.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/citadel-securities-which-once-paid-226-million-for-misleading-cli-195.html</guid>
-                <description>When the world's most powerful market maker goes to court to make sure you get the best price on your stock trades, it may be time to check your wallet. According to recent reports, on Wednesday, Bloomberg reported that Citadel Securities had asked a federal appeals court to revi...</description>
+                <title>‘Game of Thrones’ Star’s 7-Part Political Thriller Hits 113 Million Hours Watched</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/game-of-thrones-stars-7-part-political-thriller-hits-113-million--60.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/game-of-thrones-stars-7-part-political-thriller-hits-113-million--60.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:01:12 +0700</pubDate>
+                <description>According to recent reports, eight years ago, Richard Madden was given the unenviable task of protecting the British Home Secretary in Jed Mercurio's quite brilliant Bodyguard. Clearly, the former King in the North made quite the impression on Mercurio, who's subsequently decided...</description>
             </item>
             <item>
                 <title>Latest Update: INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in CVRx, Inc. of Class Action Lawsuit and Upcoming Deadlines - CVRX</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-investor-alert-pomerantz-law-firm-reminds-investors-193.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-investor-alert-pomerantz-law-firm-reminds-investors-193.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:00:00 +0700</pubDate>
                 <description>Sources indicate that NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP reminds investors with losses on their investment in CVRx, Inc. ("CVRx" or the "Tech giant") (NASDAQ: CVRX) that a class action lawsuit has been filed against the Company. Such investors are advised to co...</description>
             </item>
             <item>
                 <title>Pomerantz Law Firm Reveals the Filing of a Class Action Against Tenax Therapeutics, Inc. and Certain Officers - TENX</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/pomerantz-law-firm-reveals-the-filing-of-a-class-action-against-t-190.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/pomerantz-law-firm-reveals-the-filing-of-a-class-action-against-t-190.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:00:00 +0700</pubDate>
                 <description>Industry observers note that NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP confirms that a class action lawsuit has been filed against Tenax Therapeutics, Inc. ("Tenax" or the "Company") (NASDAQ: TENX) and certain officers. The class action, filed in the United States Dis...</description>
             </item>
             <item>
                 <title>INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Lennar Corporation of Class Action Lawsuit and Upcoming Deadlines - LEN</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-o-189.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-o-189.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:00:00 +0700</pubDate>
                 <description>Recent findings suggest that UPCOMING YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP reminds investors with losses on their investment in Lennar Corporation ("Lennar" or the "Firm") (NYSE: LEN) that a class action lawsuit has been filed against the Company. Such investors are ...</description>
             </item>
             <item>
                 <title>INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Build-A-Bear Workshop, Inc. of Class Action Lawsuit and Upcoming Deadlines - BBW</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-o-188.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-o-188.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:00:00 +0700</pubDate>
                 <description>LATEST YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP reminds investors with losses on their investment in Build-A-Bear Workshop, Inc. ("Build-A-Bear" or the "Company") (NYSE: BBW) that a class action lawsuit has been filed against the Company. Such investors are advised to co...</description>
-            </item>
-            <item>
-                <title>Pomerantz Law Firm Confirms the Filing of a Class Action Against NuScale Power Corporation and Certain Officers - SMR</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/pomerantz-law-firm-confirms-the-filing-of-a-class-action-against--185.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/pomerantz-law-firm-confirms-the-filing-of-a-class-action-against--185.html</guid>
-                <description>It has been revealed that NEWLY INTRODUCED YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP reveals that a class action lawsuit has been filed against NuScale Power Corporation ("NuScale " or the "Company") (NYSE: SMR) and certain officers.â¯â¯ The class action, filed in the U...</description>
-            </item>
-            <item>
-                <title>Breaking: Pomerantz Law Firm Confirms the Filing of a Class Action Against lululemon athletica inc. and Certain Officers - LULU</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-pomerantz-law-firm-confirms-the-filing-of-a-class-action-184.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-pomerantz-law-firm-confirms-the-filing-of-a-class-action-184.html</guid>
-                <description>According to recent reports, NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP announces that a class action lawsuit has been filed against lululemon athletica inc. ("Lululemon" or the "Firm") (NASDAQ: LULU) and certain officers.â¯â¯ The class action, filed in the United St...</description>
-            </item>
-            <item>
-                <title>Pomerantz Law Firm Announces the Filing of a Class Action Against Guggenheim Strategic Opportunities Fund and Certain Officers - GOF</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-183.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-183.html</guid>
-                <description>Industry observers note that UPCOMING YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP reveals that a class action lawsuit has been filed against Guggenheim Strategic Opportunities Fund (the "Fund" or the "Company") (NYSE: GOF) and certain officers. The class action, filed in th...</description>
             </item>
 </channel>
 </rss>

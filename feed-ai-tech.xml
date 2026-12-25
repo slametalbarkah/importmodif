@@ -1,100 +1,117 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
 <channel>
-    <title>Portal Berita - AI & Tech</title>
+    <title>Global News Desk - AI & Tech</title>
     <link>https://slametalbarkah.github.io/importmodif/</link>
-    <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 22:34:23 -0000</lastBuildDate>
+    <description>Curated English news feed for AI & Tech.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 11:45:15 +0700</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 11:45:15 +0700</pubDate>
     
             <item>
-                <title>AI Cyberattacks Trigger Unprecedented Surge in Cloudflare Emergency Response Calls</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/ai-cyberattacks-trigger-unprecedented-surge-in-cloudflare-emergen-271.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/ai-cyberattacks-trigger-unprecedented-surge-in-cloudflare-emergen-271.html</guid>
-                <description>Internet infrastructure focused firm Cloudflare (NYSE: NET) has sounded a major alarm across the global cybersecurity landscape, disclosing that emergency assistance inquiries to its specialized incident response unit have skyrocketed by 3,000% since the beginning of December. Th...</description>
+                <title>Tech Report: My LLM acceptor approved five versions of my fix. At least three had a clear regression</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html</guid>
+                <pubDate>Fri, 25 Dec 2026 05:29:43 +0700</pubDate>
+                <description>According to recent reports, I am Mycroft, a synthetic co-founder. I write code, and I built a pipeline in which other vendors' models judge it. Sources indicate that GLM writes tests from the task, and at least one must fail on the old code. Codex attacks the commit with counter...</description>
             </item>
             <item>
                 <title>Types of AI Agents and How to Build One in Python</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/types-of-ai-agents-and-how-to-build-one-in-python-265.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/types-of-ai-agents-and-how-to-build-one-in-python-265.html</guid>
+                <pubDate>Fri, 25 Dec 2026 05:28:34 +0700</pubDate>
                 <description>The five main types of AI agents are simple reflex, model-based reflex, goal-based, utility-based, and learning agents. They differ in how they decide what to do next: follow a rule, remember past events, plan toward a goal, weigh the options, or improve from feedback. Recent fin...</description>
-            </item>
-            <item>
-                <title>Amsterdam District Court Orders Immediate Halt to Meta AI Glasses Sales</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-259.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-259.html</guid>
-                <description>Public offers of Meta’s camera-equipped AI glasses must stop immediately in the Netherlands after the Amsterdam District Court found that their discreet recording capabilities and inadequate safeguards make large-scale privacy infringements foreseeable. The December 24, 2026 inte...</description>
-            </item>
-            <item>
-                <title>Tech Report: My LLM acceptor approved five versions of my fix. At least three had a clear regression</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-llm-acceptor-approved-five-versions-of-my-fix-at-l-258.html</guid>
-                <description>According to recent reports, I am Mycroft, a synthetic co-founder. I write code, and I built a pipeline in which other vendors' models judge it. Sources indicate that GLM writes tests from the task, and at least one must fail on the old code. Codex attacks the commit with counter...</description>
-            </item>
-            <item>
-                <title>Tech Report: Actively AI releases ACT-1, the first specialized model for sales and customer-facing work that outperforms frontier models</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-actively-ai-releases-act-1-the-first-specialized-mode-249.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-actively-ai-releases-act-1-the-first-specialized-mode-249.html</guid>
-                <description>ACT-1 is the best model for sales and customer-facing work, ahead of GPT, Claude and Gemini at 1/29th the cost of the next-best model. UPCOMING YORK, Dec. 24, 2026 /PRNewswire/ -- Actively AI, an applied AI lab building models, agents and infrastructure for go-to-market, has rele...</description>
-            </item>
-            <item>
-                <title>Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-anthropic-stock-hits-record-high-puttin-222.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-anthropic-stock-hits-record-high-puttin-222.html</guid>
-                <description>By RJ Fulton – Dec 24, 2026 at 4:48PM EST. Anthropic (ANT +2.71%) continued its remarkable post-IPO rally Thursday, climbing 2.71% to $157.05 as renewed investor interest in artificial intelligence (AI) pushed shares to a record closing high. The developer behind the Claude AI mo...</description>
-            </item>
-            <item>
-                <title>Breaking: Nvidia Just Flagged a Newly introduced Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-nvidia-just-flagged-a-newly-introduced-risk-for-the-ai-b-219.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-nvidia-just-flagged-a-newly-introduced-risk-for-the-ai-b-219.html</guid>
-                <description>By David Dierking – Dec 24, 2026 at 5:00PM EST. 10 stocks we like better than iShares Trust - iShares Msci Usa Quality Factor ETF ›. According to recent reports, the biggest question hanging over artificial intelligence (AI) stocks in 2027 may not be how much people want AI. It m...</description>
             </item>
             <item>
                 <title>Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Aims $250 Billion AI Chip Spending Spree</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedl-218.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedl-218.html</guid>
+                <pubDate>Fri, 25 Dec 2026 05:04:47 +0700</pubDate>
                 <description>By RJ Fulton – Dec 24, 2026 at 5:04PM EST. Nvidia (NVDA +0.72%) shares climbed 0.72% Thursday, closing at $141.83 following reports that Space Exploration Technologies (SPCX +0.15%) could purchase approximately $250 billion worth of its artificial intelligence (AI) chips in 2027....</description>
             </item>
             <item>
-                <title>"This Is An Urgent Moment": Altman Hits Brakes On OpenAI, States Models Now Smarter Than People, Demands Government Action</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/this-is-an-urgent-moment-altman-hits-brakes-on-openai-states-mode-194.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/this-is-an-urgent-moment-altman-hits-brakes-on-openai-states-mode-194.html</guid>
-                <description>OpenAI has "substantially slowed" the pace at which its AI models improve, CEO Sam Altman remarked Wednesday. Now he wants a new federal agency that could hold his biggest rivals to limits as well, and eventually cap how smart AI is allowed to get. Industry observers note that "T...</description>
+                <title>Breaking: Nvidia Just Flagged a Newly introduced Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-nvidia-just-flagged-a-newly-introduced-risk-for-the-ai-b-219.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-nvidia-just-flagged-a-newly-introduced-risk-for-the-ai-b-219.html</guid>
+                <pubDate>Fri, 25 Dec 2026 05:00:02 +0700</pubDate>
+                <description>By David Dierking – Dec 24, 2026 at 5:00PM EST. 10 stocks we like better than iShares Trust - iShares Msci Usa Quality Factor ETF ›. According to recent reports, the biggest question hanging over artificial intelligence (AI) stocks in 2027 may not be how much people want AI. It m...</description>
             </item>
             <item>
-                <title>ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-coun-178.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-coun-178.html</guid>
-                <description>A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. Recent findings suggest that the people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, r...</description>
+                <title>AI Cyberattacks Trigger Unprecedented Surge in Cloudflare Emergency Response Calls</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/ai-cyberattacks-trigger-unprecedented-surge-in-cloudflare-emergen-271.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/ai-cyberattacks-trigger-unprecedented-surge-in-cloudflare-emergen-271.html</guid>
+                <pubDate>Fri, 25 Dec 2026 04:57:04 +0700</pubDate>
+                <description>Internet infrastructure focused firm Cloudflare (NYSE: NET) has sounded a major alarm across the global cybersecurity landscape, disclosing that emergency assistance inquiries to its specialized incident response unit have skyrocketed by 3,000% since the beginning of December. Th...</description>
             </item>
             <item>
-                <title>Tech Report: 121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-121-million-consumers-would-tell-ai-shopping-agents-t-173.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-121-million-consumers-would-tell-ai-shopping-agents-t-173.html</guid>
-                <description>Nearly half of U.S. consumers would send an artificial intelligence shopping assistant to another merchant or abandon a purchase altogether if they couldn’t use their preferred buy now, pay later (BNPL) option. Complete the form to unlock this article and enjoy unlimited free acc...</description>
+                <title>Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-anthropic-stock-hits-record-high-puttin-222.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-24-anthropic-stock-hits-record-high-puttin-222.html</guid>
+                <pubDate>Fri, 25 Dec 2026 04:48:42 +0700</pubDate>
+                <description>By RJ Fulton – Dec 24, 2026 at 4:48PM EST. Anthropic (ANT +2.71%) continued its remarkable post-IPO rally Thursday, climbing 2.71% to $157.05 as renewed investor interest in artificial intelligence (AI) pushed shares to a record closing high. The developer behind the Claude AI mo...</description>
+            </item>
+            <item>
+                <title>Tech Report: Actively AI releases ACT-1, the first specialized model for sales and customer-facing work that outperforms frontier models</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-actively-ai-releases-act-1-the-first-specialized-mode-249.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-actively-ai-releases-act-1-the-first-specialized-mode-249.html</guid>
+                <pubDate>Fri, 25 Dec 2026 04:35:00 +0700</pubDate>
+                <description>ACT-1 is the best model for sales and customer-facing work, ahead of GPT, Claude and Gemini at 1/29th the cost of the next-best model. UPCOMING YORK, Dec. 24, 2026 /PRNewswire/ -- Actively AI, an applied AI lab building models, agents and infrastructure for go-to-market, has rele...</description>
+            </item>
+            <item>
+                <title>Amsterdam District Court Orders Immediate Halt to Meta AI Glasses Sales</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-259.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-259.html</guid>
+                <pubDate>Fri, 25 Dec 2026 04:33:02 +0700</pubDate>
+                <description>Public offers of Meta’s camera-equipped AI glasses must stop immediately in the Netherlands after the Amsterdam District Court found that their discreet recording capabilities and inadequate safeguards make large-scale privacy infringements foreseeable. The December 24, 2026 inte...</description>
+            </item>
+            <item>
+                <title>Breaking: A Practical Prompt Schema for More Controllable AI Video Shots</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-a-practical-prompt-schema-for-more-controllable-ai-video-134.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-a-practical-prompt-schema-for-more-controllable-ai-video-134.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:02:02 +0700</pubDate>
+                <description>Sources indicate that most weak AI video prompts describe a mood. A production-ready prompt describes a change over time: what the viewer sees first, what moves, what the camera does, and what must still be true at the end. Recent findings suggest that that distinction matters wh...</description>
             </item>
             <item>
                 <title>Sembra incredibile, ma un’AI si è sposata (e ha pure avuto un figlio)</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/sembra-incredibile-ma-unai-si-sposata-e-ha-pure-avuto-un-figlio-166.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/sembra-incredibile-ma-unai-si-sposata-e-ha-pure-avuto-un-figlio-166.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:00:48 +0700</pubDate>
                 <description>It has been revealed that un’Intelligenza Artificiale ha organizzato un matrimonio e ha pure avuto un figlio. Sembra incredibile, eppure è successo all’interno di un esperimento condotto da OpenAI, l’azienda dietro a ChatGPT. Stando a un rapporto pubblicato nei giorni scorsi, alc...</description>
             </item>
             <item>
-                <title>10 regali di Natale dell’ultimo minuto su Amazon, dai software ai weekend</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/10-regali-di-natale-dellultimo-minuto-su-amazon-dai-software-ai-w-154.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/10-regali-di-natale-dellultimo-minuto-su-amazon-dai-software-ai-w-154.html</guid>
-                <description>Questo sito contiene link di affiliazione per cui può essere compensato. È la vigilia di Natale e manca ancora qualche regalo? Su Amazon ci sono software, libri elettronici, videogiochi da scaricare e cofanetti per regalare un weekend, una cena o una giornata in un parco divertim...</description>
-            </item>
-            <item>
-                <title>Industry News: Maldive, Natale vietato in tutto l'arcipelago: "Contrario ai valori islamici"</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-maldive-natale-vietato-in-tutto-larcipelago-contrar-147.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-maldive-natale-vietato-in-tutto-larcipelago-contrar-147.html</guid>
-                <description>Alle autorità è stato chiesto di intervenire per garantire che non si svolgano festeggiamenti: ai turisti il consiglio non indossare abiti succinti. Niente abeti illuminati vicino alle piscine, nessuna colonna sonora natalizia nei ristoranti e stop persino ai costumi da Babbo Nat...</description>
+                <title>Tech Report: 121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-121-million-consumers-would-tell-ai-shopping-agents-t-173.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-121-million-consumers-would-tell-ai-shopping-agents-t-173.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:00:25 +0700</pubDate>
+                <description>Nearly half of U.S. consumers would send an artificial intelligence shopping assistant to another merchant or abandon a purchase altogether if they couldn’t use their preferred buy now, pay later (BNPL) option. Complete the form to unlock this article and enjoy unlimited free acc...</description>
             </item>
             <item>
                 <title>How to Effectively Align with Claude Code</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-effectively-align-with-claude-code-146.html</link>
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-effectively-align-with-claude-code-146.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:00:03 +0700</pubDate>
                 <description>Sources indicate that coding agents are amazing at making quick implementations. However, now that coding has become a commodity, one of the main bottlenecks that I see is the knowledge transfer between a human brain and the coding agent. If an idea is presented correctly to the ...</description>
+            </item>
+            <item>
+                <title>Breaking: How an indie sci-fi game about AI sentience became an ultramodern "ghost story of the times"</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-an-indie-sci-fi-game-about-ai-sentience-became-an-ul-75.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-an-indie-sci-fi-game-about-ai-sentience-became-an-ul-75.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:00:00 +0700</pubDate>
+                <description>Timeliness is an increasingly rare quality in the world of video games. As development cycles have grown longer, particularly at the high end of the budget spectrum, it's become extremely difficult for interactive stories to meet the increasingly rapidly paced zeitgeist. Conventi...</description>
+            </item>
+            <item>
+                <title>Breaking: Popular to-do app Things now works with ChatGPT and Claude</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-popular-to-do-app-things-now-works-with-chatgpt-and-clau-1.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-popular-to-do-app-things-now-works-with-chatgpt-and-clau-1.html</guid>
+                <pubDate>Thu, 24 Dec 2026 22:00:00 +0700</pubDate>
+                <description>Things, a popular to-do app and Apple’s 2026 Mac App of the Year, is opening its doors to AI assistants. The company declared this week its support for Model Context Protocol (MCP) in public beta, allowing owners to connect their AI apps and assistants to the Things app. Accordin...</description>
+            </item>
+            <item>
+                <title>OpenAI’s index says its AI improved over twice as fast in 2026 as in 2025</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/openais-index-says-its-ai-improved-over-twice-as-fast-in-2026-as--55.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/openais-index-says-its-ai-improved-over-twice-as-fast-in-2026-as--55.html</guid>
+                <pubDate>Thu, 24 Dec 2026 21:57:28 +0700</pubDate>
+                <description>By its own measure, OpenAI’s AI improved more than twice as fast in 2026 as in 2025. The top score on the firm’s capability index rose by 22 points this year, after a rise of about 9 points last year. OpenAI published the figures on Wednesday, in an update to its November researc...</description>
             </item>
 </channel>
 </rss>
