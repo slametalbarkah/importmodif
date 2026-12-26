@@ -5,9 +5,44 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:31:37 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 19:31:37 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:42:31 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 01:42:31 +0700</pubDate>
     
+            <item>
+                <title>Breaking: Build a Resilient LLM Router with Verified Free-Tier Fallbacks: Groq, Gemini, Cloudflare, OpenRouter, and Z.AI</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-build-a-resilient-llm-router-with-verified-free-tier-fal-974.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-build-a-resilient-llm-router-with-verified-free-tier-fal-974.html</guid>
+                <pubDate>Sun, 27 Dec 2026 01:35:47 +0700</pubDate>
+                <description>Free LLM APIs are great for prototypes, agents, and side projects — until one hits a rate limit, a model disappears, or a provider has a bad afternoon. The fix is not picking a single "best" free provider. The fix is a small router that tries providers in order, classifies failur...</description>
+            </item>
+            <item>
+                <title>Geronimo Stilton fans are upset over an AI-generated Christmas special</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/geronimo-stilton-fans-are-upset-over-an-ai-generated-christmas-sp-876.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/geronimo-stilton-fans-are-upset-over-an-ai-generated-christmas-sp-876.html</guid>
+                <pubDate>Sun, 27 Dec 2026 01:27:38 +0700</pubDate>
+                <description>Beloved Italian children's book series Geronimo Stilton appears to be the latest franchise to get the AI bug. Industry observers note that on Dec. 15, Italian animation studio Rainbow released The Lost Christmas Treasure, an animated holiday special starring Geronimo Stilton, the...</description>
+            </item>
+            <item>
+                <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-pu-870.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-pu-870.html</guid>
+                <pubDate>Sun, 27 Dec 2026 01:25:12 +0700</pubDate>
+                <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science. Conducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford Univ...</description>
+            </item>
+            <item>
+                <title>Breaking: Check Your Tax Return Before You File – Software Does the Math, Not the Proofreading</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-check-your-tax-return-before-you-file-software-does-the--965.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-check-your-tax-return-before-you-file-software-does-the--965.html</guid>
+                <pubDate>Sun, 27 Dec 2026 01:00:00 +0700</pubDate>
+                <description>Industry observers note that before you send your tax return, compare it with your papers. Match names and Social Security numbers to the cards, your income to every W-2 and 1099, and your account number to your bank’s app. A wrong digit or a missing form can get the return rejec...</description>
+            </item>
+            <item>
+                <title>AI may have solved one of math’s greatest mysteries, but no human understands the proof</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/ai-may-have-solved-one-of-maths-greatest-mysteries-but-no-human-u-879.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/ai-may-have-solved-one-of-maths-greatest-mysteries-but-no-human-u-879.html</guid>
+                <pubDate>Sun, 27 Dec 2026 00:47:54 +0700</pubDate>
+                <description>On November 20, Turkish-American mathematician and Anthropic employee Levent Alpöge revealed he had produced a proof of the Riemann hypothesis, one of the most important and famous open problems in mathematics, with the aid of an artificial intelligence (AI) model. Alpöge – a pro...</description>
+            </item>
             <item>
                 <title>Breaking: Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini &amp; ChatGPT</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-day-4-of-building-geo-from-zero-catching-a-chatgpt-tempo-851.html</link>
@@ -77,41 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/kaligpt-an-agentic-ai-for-offensive-security-workflows-715.html</guid>
                 <pubDate>Sat, 26 Dec 2026 06:41:06 +0700</pubDate>
                 <description>KaliGPT hit 870 stars on GitHub this week. It is a Python project that wraps an agentic loop around Gemini, ChatGPT, Ollama, and OpenRouter models. The goal is simple. It wants to make offensive security workflows faster and more accessible for ethical hackers and students. Indus...</description>
-            </item>
-            <item>
-                <title>Industry News: 2026 was the year AI pace-quitting became a thing</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-2026-was-the-year-ai-pace-quitting-became-a-thing-673.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-2026-was-the-year-ai-pace-quitting-became-a-thing-673.html</guid>
-                <pubDate>Sat, 26 Dec 2026 06:25:29 +0700</pubDate>
-                <description>According to recent reports, in 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out h...</description>
-            </item>
-            <item>
-                <title>Breaking: Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-polling-uk-government-tenders-in-python-with-zero-api-ke-669.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-polling-uk-government-tenders-in-python-with-zero-api-ke-669.html</guid>
-                <pubDate>Sat, 26 Dec 2026 05:22:06 +0700</pubDate>
-                <description>UK public procurement publishes two free JSON APIs under the Open Government Licence v3.0: Find a Tender Service (FTS) and Contracts Finder. Neither requires an API key, an account, or a scraping proxy. Both implement the Open Contracting Data Standard (OCDS 1.1). If you build so...</description>
-            </item>
-            <item>
-                <title>HBO's 36-Episode Series About AI Made The Scariest Predictions In Sci-Fi</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--657.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--657.html</guid>
-                <pubDate>Sat, 26 Dec 2026 04:45:18 +0700</pubDate>
-                <description>Recent findings suggest that as we are living in the age of AI, there is a sci-fi TV show on HBO that has become even more timely, as it makes some of the scariest predictions related to the genre, AI, and where the world could end up in the future. With several streaming service...</description>
-            </item>
-            <item>
-                <title>Adding Kimi K3 to Your LLM Stack: Provider-Agnostic Integration Patterns</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-pa-612.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/adding-kimi-k3-to-your-llm-stack-provider-agnostic-integration-pa-612.html</guid>
-                <pubDate>Sat, 26 Dec 2026 01:21:28 +0700</pubDate>
-                <description>Originally published on the Eden AI blog. Sources indicate that kimi K3 is Moonshot AI's most capable model. It has 2.8 trillion total parameters but only activates 104 billion per request thanks to its MoE (Mixture of Experts) architecture. It supports a 1-million-token context ...</description>
-            </item>
-            <item>
-                <title>Which Google Account Should Own Your Gemini API Key?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/which-google-account-should-own-your-gemini-api-key-616.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/which-google-account-should-own-your-gemini-api-key-616.html</guid>
-                <pubDate>Sat, 26 Dec 2026 01:20:02 +0700</pubDate>
-                <description>Originally published on the Eden AI blog. Put a production Gemini API key in a dedicated Google Cloud project that your company controls, with more than one company identity able to administer it. Google's Gemini API policy states serious violations may lead to permanent closure ...</description>
             </item>
 </channel>
 </rss>
