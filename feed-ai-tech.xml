@@ -5,9 +5,51 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:42:31 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 01:42:31 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:28:00 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 04:28:00 +0700</pubDate>
     
+            <item>
+                <title>How to check an x402 endpoint before your AI agent pays it: lessons from 234 paid calls</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-check-an-x402-endpoint-before-your-ai-agent-pays-it-lesson-1055.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-check-an-x402-endpoint-before-your-ai-agent-pays-it-lesson-1055.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:23:37 +0700</pubDate>
+                <description>Before your agent pays an x402 endpoint, request it once without paying and compare the price, network and payTo in its 402 with the listing. That catches a lot, but it can't tell you whether the answer you pay for will be right. It has been revealed that in October we tested tha...</description>
+            </item>
+            <item>
+                <title>Tech Report: Debugging Context Rot &amp; Broken Tool Calls in a Local Ollama AI Agent with Sentry Agent Tracing</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-debugging-context-rot-broken-tool-calls-in-a-local-ol-1056.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-debugging-context-rot-broken-tool-calls-in-a-local-ol-1056.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:22:44 +0700</pubDate>
+                <description>Sentry Agent Tracing Challenge Submission. According to recent reports, releasePulse Agent is a local release and dependency triage assistant. A developer asks it, across a three-turn conversation, to inspect a sample repository (acme-payments-api), check security advisories, rea...</description>
+            </item>
+            <item>
+                <title>Beyond Agent Harnesses: Why Reliable AI Engineering Must Be Project-Centric</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/beyond-agent-harnesses-why-reliable-ai-engineering-must-be-projec-1058.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/beyond-agent-harnesses-why-reliable-ai-engineering-must-be-projec-1058.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:22:09 +0700</pubDate>
+                <description>Recent findings suggest that AI coding agents are becoming increasingly capable of planning tasks, modifying repositories, invoking tools, inspecting outputs, and operating across extended execution sessions. Yet reliable engineering cannot be reduced to model capability or agent...</description>
+            </item>
+            <item>
+                <title>Designing Web Interfaces with ChatGPT: A Practical Workflow</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/designing-web-interfaces-with-chatgpt-a-practical-workflow-1060.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/designing-web-interfaces-with-chatgpt-a-practical-workflow-1060.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:20:24 +0700</pubDate>
+                <description>In a recent development, chatGPT does not produce visual raster mockups or design canvas files directly. Instead, it operates across the foundational layers of interface design: information architecture, visual layout specifications, design token generation, and front-end compone...</description>
+            </item>
+            <item>
+                <title>Nursing home software PointClickCare confirms a security incident</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/nursing-home-software-pointclickcare-confirms-a-security-incident-1017.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/nursing-home-software-pointclickcare-confirms-a-security-incident-1017.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:14:19 +0700</pubDate>
+                <description>PointClickCare has confirmed that a security incident is behind the outage of its nursing home software. The organization switched the platform off on Christmas Day. On Saturday, it mentioned it was bringing it back in phases, according to its status page. In a recent development...</description>
+            </item>
+            <item>
+                <title>Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-buildin-1015.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-buildin-1015.html</guid>
+                <pubDate>Sun, 27 Dec 2026 03:30:02 +0700</pubDate>
+                <description>By Adam Levy – Dec 26, 2026 at 3:30PM EST. 10 stocks we like better than Broadcom ›. Michael Burry surprised investors when he disclosed that he had closed his bearish put options on Nvidia (NVDA +0.72%) and bought long-dated out-of-the-money call options on the stock instead. Bu...</description>
+            </item>
             <item>
                 <title>Breaking: Build a Resilient LLM Router with Verified Free-Tier Fallbacks: Groq, Gemini, Cloudflare, OpenRouter, and Z.AI</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-build-a-resilient-llm-router-with-verified-free-tier-fal-974.html</link>
@@ -70,48 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-nvidia-engineer-rejects-free-geforce-gpu-sharing-dr-856.html</guid>
                 <pubDate>Sat, 26 Dec 2026 19:15:00 +0700</pubDate>
                 <description>It has been revealed that alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s newly introduced open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual ma...</description>
-            </item>
-            <item>
-                <title>Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/got-1000-2-magnificent-ai-stocks-to-buy-before-2027-817.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/got-1000-2-magnificent-ai-stocks-to-buy-before-2027-817.html</guid>
-                <pubDate>Sat, 26 Dec 2026 19:00:02 +0700</pubDate>
-                <description>By Patrick Sanders – Dec 26, 2026 at 7:00AM EST. 10 stocks we like better than Amazon ›. Sources indicate that this has been a challenging year for artificial intelligence (AI) stocks, as a downturn in the sector has taken a lot of wind out of their sails in the second half of th...</description>
-            </item>
-            <item>
-                <title>Inflation-weary shoppers turn to AI agents to spot discounts</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-868.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-868.html</guid>
-                <pubDate>Sat, 26 Dec 2026 19:00:00 +0700</pubDate>
-                <description>Serge Salager is CEO of Visualping, a page-monitoring service that has seen a sharp increase in people of its price-tracking tool.Jennifer Gauthier/The Globe and Mail. It’s midafternoon, and an e-mail lands in your inbox with the subject line “NOTABLE” and a red siren-light emoji...</description>
-            </item>
-            <item>
-                <title>Tech Report: Keep a Grant Snapshot Before Disabling a Shared AI Model</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html</guid>
-                <pubDate>Sat, 26 Dec 2026 15:50:16 +0700</pubDate>
-                <description>During an incident, switching off a shared AI model can look like a quick way to remove access. In MonkeyAI, the model editor reads the authorization lists and the model's enabled flag independently, so disabling a model does not, by itself, erase what the editor demonstrates as ...</description>
-            </item>
-            <item>
-                <title>Industry News: I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-i-asked-chatgpt-to-find-me-the-next-nvidia-stock-an-792.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-i-asked-chatgpt-to-find-me-the-next-nvidia-stock-an-792.html</guid>
-                <pubDate>Sat, 26 Dec 2026 15:36:58 +0700</pubDate>
-                <description>You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy...</description>
-            </item>
-            <item>
-                <title>Tech Report: t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-t3os-is-open-source-a-headless-ubuntu-built-only-for--738.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-t3os-is-open-source-a-headless-ubuntu-built-only-for--738.html</guid>
-                <pubDate>Sat, 26 Dec 2026 11:35:01 +0700</pubDate>
-                <description>Theo Browne, of T3, released t3os on December 25, 2026, and the pitch is deliberately narrow: this is not an operating system for you. It is a headless box for your coding agents. According to recent reports, that framing matters. t3os is not a newly introduced Linux distribution...</description>
-            </item>
-            <item>
-                <title>KaliGPT an agentic AI for offensive security workflows</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/kaligpt-an-agentic-ai-for-offensive-security-workflows-715.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/kaligpt-an-agentic-ai-for-offensive-security-workflows-715.html</guid>
-                <pubDate>Sat, 26 Dec 2026 06:41:06 +0700</pubDate>
-                <description>KaliGPT hit 870 stars on GitHub this week. It is a Python project that wraps an agentic loop around Gemini, ChatGPT, Ollama, and OpenRouter models. The goal is simple. It wants to make offensive security workflows faster and more accessible for ethical hackers and students. Indus...</description>
             </item>
 </channel>
 </rss>
