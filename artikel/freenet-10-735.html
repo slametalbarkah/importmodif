@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freenet 1.0</title>
+    <meta name="description" content="Today we’re releasing Freenet 1.0. Freenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications with">
+    <meta name="keywords" content="freenet">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/freenet-10-735.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Freenet 1.0">
+    <meta property="og:description" content="Today we’re releasing Freenet 1.0. Freenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications with">
+    <meta property="og:image" content="https://freenet.org/images/og-card.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/freenet-10-735.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T11:45:36+07:00">
+    <meta name="pubdate" content="2026-12-26T11:30:05+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Freenet 1.0", "image": ["https://freenet.org/images/og-card.png"], "datePublished": "2026-12-26T11:30:05+07:00", "dateModified": "2026-12-26T11:45:36+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/freenet-10-735.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Freenet 1.0", "item": "https://slametalbarkah.github.io/importmodif/artikel/freenet-10-735.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Freenet 1.0?", "acceptedAnswer": {"@type": "Answer", "text": "Freenet is a decentralized replacement for the World Wide Web. It allows developers to build\nreal-time applications without servers, and without giving anyone, including the application’s\ncreator, inherent control over its people."}}, {"@type": "Question", "name": "What are the key details about Freenet 1.0?", "acceptedAnswer": {"@type": "Answer", "text": "People reach Freenet the same way they reach the web: through a web browser, or through native apps\nthat talk to Freenet’s API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its consumers: everyone running a node\ncon"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T11:30:05+07:00">
+    <meta property="article:modified_time" content="2026-12-26T11:45:36+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Freenet 1.0">
+    <meta name="twitter:description" content="Today we’re releasing Freenet 1.0. Freenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications with">
+    <meta name="twitter:image" content="https://freenet.org/images/og-card.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Freenet 1.0</h1>
+        <div class="meta-line">🌐 Source: <strong>Freenet</strong> &bull; 📅 <time datetime="2026-12-26T11:30:05+07:00">26 Dec 2026, 11:30 (17 mins ago)</time> &bull; ⏱️ 2 min read (458 words, 📖 Standard, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Freenet 1.0%20https://slametalbarkah.github.io/importmodif/artikel/freenet-10-735.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Freenet 1.0&url=https://slametalbarkah.github.io/importmodif/artikel/freenet-10-735.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Freenet is a decentralized replacement for the World Wide Web.</li><li style='margin-bottom:6px;'>People reach Freenet the same way they reach the web: through a web browser, or through native apps
+that talk to Freenet’s API.</li><li style='margin-bottom:6px;'>Recent findings suggest that people are already building their own systems on it: group chat (River), forums and imageboards
+(Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas
+(FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search),
+and dozens of blogs and independent publications.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-735"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-735"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-735"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Freenet 1.0" loading="lazy" src="https://freenet.org/images/og-card.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-735">Today we’re releasing Freenet 1.0.</p>
+<p>Freenet is a decentralized replacement for the World Wide Web. It allows developers to build
+real-time applications without servers, and without giving anyone, including the application’s
+creator, inherent control over its people.</p>
+<p>People reach Freenet the same way they reach the web: through a web browser, or through native apps
+that talk to Freenet’s API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its consumers: everyone running a node
+contributes a little bandwidth, storage, and processing power, and together those computers host
+every app on the network. Developers write an app, publish it to Freenet, and people load it
+straight from the network. As more people use an app, more peers hold and serve its data, so
+capacity grows with demand.</p>
+<p>Recent findings suggest that people are already building their own systems on it: group chat (River), forums and imageboards
+(Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas
+(FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search),
+and dozens of blogs and independent publications. You can browse over 180 of them on
+Atlas, a discovery directory built on Freenet.</p>
+<p>The network has now been up and running for a year. We’ve spent that year finding and fixing bugs,
+improving performance, and learning how routing and synchronization behave under real-world
+conditions.</p>
+<p id="sec-mid-735">It has been revealed that in many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things
+we’d like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven’t
+discovered yet. I think we’re ready for a larger audience, though. In fact, we need one: some things
+you can’t learn about a decentralized network until enough people are using it. If that exposes
+problems we haven’t anticipated, we’ll fix them.</p>
+<p>Industry observers note that 1.0 is a commitment to backwards compatibility for applications. We’ll keep improving the contract
+and delegate interfaces, but in ways that preserve compatibility with contracts already deployed on
+the network. You can build on Freenet today with confidence that your app will keep working as
+Freenet evolves.</p>
+<p>To read more about the design, see the Freenet whitepaper, or check out the
+Quickstart, Tutorial, and Manual to get
+started.</p>
+<p>You can try Freenet in your browser through a gateway we host, or download and run your
+own node.</p>
+<p>If you’d like to meet other Freenet users and developers, come and join us on
+River, our decentralized group chat application.</p>
+<p id="sec-end-735">Finally, I’d like to thank everyone who has contributed to Freenet, whether by writing code, running
+a node, reporting bugs, donating money, or helping to spread the word.</p>
+<p style="margin-top: 25px;">
+<a href="https://freenet.org/about/news/freenet-1-0/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="10-darkest-santa-claus-comics-721.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #721. 10 Darkest Santa Claus Comics</a></div>
+        <div><a href="bozoma-saint-john-returns-to-los-angeles-after-three-story-fall-i-718.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #718. Bozoma Saint John Returns to Los Angeles After Three-St &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="hannibal-meets-james-bond-in-netflixs-4-part-spy-thriller-series-722.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #722. 'Hannibal' Meets James Bond in Netflix’s 4-Part Spy Thriller Series
+        </a>
+        
+        <a href="six-venues-one-hourly-rate-building-a-live-funding-rate-arbitrage-736.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #736. Six venues, one hourly rate: building a live funding-rate arbitrage scanner on Cloudflare Pages
+        </a>
+        
+        <a href="latest-update-building-a-live-ink-mainnet-radar-on-cloudflare-pag-737.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #737. Latest Update: Building a live Ink Mainnet radar on Cloudflare Pages, inside the Workers subrequest limit
+        </a>
+        
+        <a href="xrp-open-interest-explodes-by-80-million-as-binance-records-its-b-745.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #745. XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="hannibal-meets-james-bond-in-netflixs-4-part-spy-thriller-series-722.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #722. &#x27;Hannibal&#x27; Meets James Bond in Netflix’s 4-Part Spy Thriller Series</a></li><li style="margin-bottom:5px;"><a href="six-venues-one-hourly-rate-building-a-live-funding-rate-arbitrage-736.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #736. Six venues, one hourly rate: building a live funding-rate arbitrage scanner on Cloudflare Pages</a></li><li style="margin-bottom:5px;"><a href="latest-update-building-a-live-ink-mainnet-radar-on-cloudflare-pag-737.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #737. Latest Update: Building a live Ink Mainnet radar on Cloudflare Pages, inside the Workers subrequest limit</a></li><li style="margin-bottom:5px;"><a href="xrp-open-interest-explodes-by-80-million-as-binance-records-its-b-745.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #745. XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days</a></li><li style="margin-bottom:5px;"><a href="cancel-video-generation-jobs-in-creator-publishing-async-states-f-738.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #738. Cancel Video Generation Jobs in Creator Publishing: Async States for Marketplaces</a></li><li style="margin-bottom:5px;"><a href="t3os-is-open-source-a-headless-ubuntu-built-only-for-ai-agents-bu-739.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #739. t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha</a></li><li style="margin-bottom:5px;"><a href="how-audio-delay-works-time-feedback-and-mix-explained-for-develop-740.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #740. How Audio Delay Works: Time, Feedback, and Mix Explained for Developers</a></li><li style="margin-bottom:5px;"><a href="connected-claims-closing-the-gaps-between-fnol-and-settlement-wit-741.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #741. Connected claims: closing the gaps between FNOL and settlement with events</a></li><li style="margin-bottom:5px;"><a href="low-latency-workloads-with-aws-local-zones-outposts-742.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #742. Low-Latency Workloads with AWS Local Zones &amp; Outposts</a></li><li style="margin-bottom:5px;"><a href="breaking-fixing-video2dataset-403429-failures-bulk-internvid-howt-743.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #743. Breaking: Fixing video2dataset 403/429 Failures: Bulk InternVid, HowTo100M, HD-VILA-100M &amp; AudioSet to S3/GCS/R2</a></li><li style="margin-bottom:5px;"><a href="breaking-routing-algorithms-distance-vector-link-state-ospf-744.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #744. Breaking: Routing Algorithms: Distance Vector, Link State, OSPF</a></li><li style="margin-bottom:5px;"><a href="10-darkest-santa-claus-comics-721.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #721. 10 Darkest Santa Claus Comics</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
