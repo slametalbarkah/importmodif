@@ -5,9 +5,23 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:43:03 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 11:43:03 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:56:17 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 15:56:17 +0700</pubDate>
     
+            <item>
+                <title>Tech Report: Keep a Grant Snapshot Before Disabling a Shared AI Model</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html</guid>
+                <pubDate>Sat, 26 Dec 2026 15:50:16 +0700</pubDate>
+                <description>During an incident, switching off a shared AI model can look like a quick way to remove access. In MonkeyAI, the model editor reads the authorization lists and the model's enabled flag independently, so disabling a model does not, by itself, erase what the editor demonstrates as ...</description>
+            </item>
+            <item>
+                <title>Industry News: I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-i-asked-chatgpt-to-find-me-the-next-nvidia-stock-an-792.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-i-asked-chatgpt-to-find-me-the-next-nvidia-stock-an-792.html</guid>
+                <pubDate>Sat, 26 Dec 2026 15:36:58 +0700</pubDate>
+                <description>You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy...</description>
+            </item>
             <item>
                 <title>Tech Report: t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-t3os-is-open-source-a-headless-ubuntu-built-only-for--738.html</link>
@@ -98,20 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/andreessen-horowitz-backed-nudify-and-ai-companion-apps-watchdog--580.html</guid>
                 <pubDate>Sat, 26 Dec 2026 00:45:19 +0700</pubDate>
                 <description>Andreessen Horowitz has invested in AI apps that could make sexualised images of people or run sexual chatbots, according to a watchdog report. The Tech Transparency Project, a nonprofit that investigates large tech companies, published its findings on Tuesday. It indicates the v...</description>
-            </item>
-            <item>
-                <title>1 No-Brainer AI Memory Stock to Buy Hand Over Fist This Month</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/1-no-brainer-ai-memory-stock-to-buy-hand-over-fist-this-month-570.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/1-no-brainer-ai-memory-stock-to-buy-hand-over-fist-this-month-570.html</guid>
-                <pubDate>Sat, 26 Dec 2026 00:30:02 +0700</pubDate>
-                <description>By Micah Zimmerman – Dec 25, 2026 at 12:30PM EST. 10 stocks we like better than Sandisk ›. Recent findings suggest that when an artificial intelligence (AI) chatbot answers a long question, it has to keep track of everything that came before it. That running memory, called the KV...</description>
-            </item>
-            <item>
-                <title>Get Found by Local Customers for Free – Finish Your Google Business Profile First</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/get-found-by-local-customers-for-free-finish-your-google-business-610.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/get-found-by-local-customers-for-free-finish-your-google-business-610.html</guid>
-                <pubDate>Sat, 26 Dec 2026 00:30:00 +0700</pubDate>
-                <description>Recent findings suggest that claim your free Google Business Profile, the listing that highlights your business to nearby customers on Google Search and Maps, and fill in every field before you pay for ads. Then copy the same name, address, phone number, and hours to your other f...</description>
             </item>
 </channel>
 </rss>

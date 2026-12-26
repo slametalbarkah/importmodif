@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "735",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-six-venues-one-hourly-rate-building-a-live-funding-ra-735.html",
-      "title": "Tech Report: Six venues, one hourly rate: building a live funding-rate arbitrage scanner on Cloudflare Pages",
-      "content_text": "FundingArb Terminal is live at https://stark-funding-arb.pages.dev. It pulls current perpetual funding rates from six venues, puts them on the same hourly basis, and ranks the delta-neutral pairs: long the perp on the venue paying the lowest (or most negative) funding, short the same token on the venue paying the highest. Nothing on the page is stored or sampled ahead of time. A Cloudflare Pages Function builds the table from the venues' public APIs when a request comes in, and the edge caches t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwj8zdlnasgxzc91zqujt.png",
-      "date_published": "2026-12-26T11:36:07+07:00",
+      "id": "790",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/bitcoin-hashrate-falls-below-1-zhs-as-miners-face-pressure-analys-790.html",
+      "title": "Bitcoin Hashrate Falls Below 1 ZH/s as Miners Face Pressure, Analyst Maps Next BTC Targets",
+      "content_text": "In a recent development, bitcoin’s hashrate has fallen below 1 ZH/s as mining profitability weakens and operating costs pressure miners. The latest decline exceeds 14%, according to market analyst Darkfost. This follows an even deeper drawdown of more than 18% recorded in August. Recent findings suggest that meanwhile, Bitcoin traders are watching lower price levels after BTC failed to sustain its recent recovery. Market analyst Kaz expects another decline toward 47,500-48,000 before a potential",
+      "image": "https://blockonomi.com/wp-content/uploads/2019/03/bitcoin-mining.jpg",
+      "date_published": "2026-12-26T15:52:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "736",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-building-a-live-ink-mainnet-radar-on-cloudflare-pag-736.html",
-      "title": "Latest Update: Building a live Ink Mainnet radar on Cloudflare Pages, inside the Workers subrequest limit",
-      "content_text": "According to recent reports, ink Terminal (InkPulse) is live at https://stark-ink-terminal.pages.dev. It reads Ink Mainnet (chain ID 57073) directly from the public RPC and shows three things: a pool radar across Ink DEXs and launchpads, a feed of large ETH and ERC-20 moves, and a wallet checker that scores how active an address is on Ink. There is no database and no sample dataset behind it. Every number on the page comes from chain reads made when the request arrives, with a short edge cache i",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbzth7717qmyfpv90s6c.png",
-      "date_published": "2026-12-26T11:35:54+07:00",
+      "id": "781",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html",
+      "title": "Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.",
+      "content_text": "Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Recent findings suggest that my agent fills in Korean government application forms, and I built a Sentry alert to tell me when a form comes back wrong. On four forms it had never seen, the alert marked 39 of 42 wrong runs. Then I split that by form: on three of the four it had marked every run, the 7 fully right ones among them. Recent findings suggest that that was my second alert. The first ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx9bvzdrhwshbhjk5i324.png",
+      "date_published": "2026-12-26T15:52:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "737",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/cancel-video-generation-jobs-in-creator-publishing-async-states-f-737.html",
-      "title": "Cancel Video Generation Jobs in Creator Publishing: Async States for Marketplaces",
-      "content_text": "Short answer: cancellation is a state transition, not a delete button. Keep the job record, accept a cancellation request only from a cancellable state, and publish one terminal outcome that the creator UI can verify. For a marketplace auto-tagging library, that small distinction protects both search quality and bandwidth. A generation worker may have already uploaded partial media when a creator clicks Cancel. If the API removes the row immediately, a late worker callback can recreate tags or m",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbwsu4pn2wyuu1vlasmge.png",
-      "date_published": "2026-12-26T11:35:04+07:00",
+      "id": "782",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-how-to-compress-large-powerpoint-pptx-files-locally-i-782.html",
+      "title": "Tech Report: How to Compress Large PowerPoint (.pptx) Files Locally in Your Browser (No Upload, 100% Private)",
+      "content_text": "Large PowerPoint decks are notorious for ballooning to 50 MB, 100 MB, or more—making them painful to email, share on Slack, or upload to LMS/portal forms. Most online \"PPTX compressor\" websites solve this by asking you to upload your presentation to a remote server, which is a non-starter for confidential pitch decks, financial reports, or internal roadmaps. Fortunately, modern browsers have everything needed to shrink .pptx files 100% locally on your own machine—zero uploads, zero server proces",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkhvbndi8ksd8o32xo30o.png",
+      "date_published": "2026-12-26T15:52:11+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "738",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-t3os-is-open-source-a-headless-ubuntu-built-only-for--738.html",
-      "title": "Tech Report: t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha",
-      "content_text": "Theo Browne, of T3, released t3os on December 25, 2026, and the pitch is deliberately narrow: this is not an operating system for you. It is a headless box for your coding agents. According to recent reports, that framing matters. t3os is not a newly introduced Linux distribution. It is an automated Ubuntu 26.04 Server installer plus scripts, MIT licensed, that turns a spare PC into a dedicated worker for Claude Code, Codex and T3 Code. The repo is at github.com/pingdotgg/t3os, and the current r",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Ft3os-headless-ubuntu-ai-agents-early-alpha-cover.webp",
-      "date_published": "2026-12-26T11:35:01+07:00",
+      "id": "784",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-secure-lambda-extension-management-apis-784.html",
+      "title": "How to Secure Lambda Extension Management APIs",
+      "content_text": "Canonical version: https://thelooplet.com/posts/how-to-secure-lambda-extension-management-apis. Recent findings suggest that TL;DR: Two security flaws in unrelated serverless projects show that missing authentication on extension management APIs is a common problem. Teams should treat any unauthenticated API as a high priority for fixes. Two security flaws in unrelated serverless projects reveal that missing authentication on extension management APIs is a common problem. Teams should treat any ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frwebw96wipdv5lizqqlk.png",
+      "date_published": "2026-12-26T15:51:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "785",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/my-backup-heartbeat-skipped-281-of-288-checks-a-day-why-green-cro-785.html",
+      "title": "My backup heartbeat skipped 281 of 288 checks a day: why green cron alerts lie",
+      "content_text": "In a recent development, in late November I ran a deliberate alert drill on a multi-tenant SaaS I operate solo. The drill uncovered two silent failures that had been sitting behind green dashboards. My payments heartbeat was skipping its check on 288 of 288 runs a day. My backup freshness check was skipping 281 of 288 runs a day, about 97% of every sweep. Nothing threw an error. The external heartbeat monitor stayed green the whole time. According to recent reports, the setup is deliberately bor",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpqi7t6s2xby881v1lvet.png",
+      "date_published": "2026-12-26T15:51:28+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "751",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/dejan-lovren-makes-feelings-clear-after-mo-salahs-christmas-day-p-751.html",
+      "title": "Dejan Lovren Makes Feelings Clear After Mo Salah’s Christmas Day Post Causes a Stir",
+      "content_text": "Dejan Lovren has defended Mohamed Salah on social media after his former Liverpool teammate's annual Christmas Day family photo drew criticism on social media again. On December 25, 2026, Salah shared a picture of himself, his wife Magi and their three children in matching pyjamas beside a Christmas tree, captioned \"#MerryChristmas\". It has been revealed that he has posted a family Christmas photo every year since 2019, and this was his first since leaving Liverpool for Trabzonspor in the summer",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-26-dec-2026-07-59-am-4500.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T15:50:24+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "787",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html",
+      "title": "Tech Report: Keep a Grant Snapshot Before Disabling a Shared AI Model",
+      "content_text": "During an incident, switching off a shared AI model can look like a quick way to remove access. In MonkeyAI, the model editor reads the authorization lists and the model's enabled flag independently, so disabling a model does not, by itself, erase what the editor demonstrates as granted. The useful move is to capture those grant lists as their own rollback snapshot and keep editor state separate from server enforcement. Recent findings suggest that in MonkeyAI's model editor code, authorization.",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fil0bxpw0cya6nu0e82bd.png",
+      "date_published": "2026-12-26T15:50:16+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "739",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-how-audio-delay-works-time-feedback-and-mix-explain-739.html",
-      "title": "Latest Update: How Audio Delay Works: Time, Feedback, and Mix Explained for Developers",
-      "content_text": "Recent findings suggest that delay is one of the simplest audio effects to understand. It is also one of the easiest to build badly. The idea is plain. Take the sound. Wait a short time. Play it again, a little quieter. That is an echo. Three controls decide how that echo behaves. Delay time is the gap between the original sound and its repeat. It is usually measured in milliseconds. A very short gap, under about 30 milliseconds, does not sound like an echo at all. It sounds like thickness. The ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn6wsya6ycmyzdro2ghzl.jpg",
-      "date_published": "2026-12-26T11:34:49+07:00",
+      "id": "788",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-before-retiring-a-model-count-the-editor-audience-not-788.html",
+      "title": "Tech Report: Before Retiring a Model, Count the Editor Audience, Not Raw Grants",
+      "content_text": "In a recent development, retiring a model in a team workspace is as much a communication task as a configuration task: someone needs a defensible list of people whose model menu may change. A common shortcut is to copy the model editor's groupIds and memberIds arrays and treat their lengths as the audience. That number can overcount overlapping grants and undercount people reached through a group. It also cannot answer access questions by itself. The useful hand-check is to expand group IDs agai",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgpp8665glubl1phnx5x.png",
+      "date_published": "2026-12-26T15:50:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "740",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/connected-claims-closing-the-gaps-between-fnol-and-settlement-wit-740.html",
-      "title": "Connected claims: closing the gaps between FNOL and settlement with events",
-      "content_text": "By Sukanya Dey, Content Team at Neutrinos. Sources indicate that an insurance claim rarely lives in one system. The first notice of loss (FNOL) arrives through a portal or a call centre. The policy sits in a core system. A surveyor works from an app, a repairer sends invoices by email and the payment leaves from finance. Industry observers note that each of those steps may already be automated. The customer still waits, because the gaps between the steps are not. This article looks at those gaps",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6g2dfl5lk9owj47fm97u.png",
-      "date_published": "2026-12-26T11:34:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "741",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/low-latency-workloads-with-aws-local-zones-outposts-741.html",
-      "title": "Low-Latency Workloads with AWS Local Zones & Outposts",
-      "content_text": "Most enterprise applications run comfortably in a standard AWS Region. Yet some workloads simply cannot tolerate a 40–100 ms round trip back to a distant Region—or legally cannot let customer data leave national borders. High-frequency trading, real-time multiplayer gaming, live video production, core banking systems, and hospital imaging platforms often demand single-digit millisecond latency and strict local data residency. Rather than forcing teams back into legacy infrastructure silos, AWS e",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fipbavy4tgwlcuxjg7nza.jpg",
-      "date_published": "2026-12-26T11:34:23+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "742",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/fixing-video2dataset-403429-failures-bulk-internvid-howto100m-hd--742.html",
-      "title": "Fixing video2dataset 403/429 Failures: Bulk InternVid, HowTo100M, HD-VILA-100M & AudioSet to S3/GCS/R2",
-      "content_text": "Published by the FlashData engineering team. Full reference: canonical guide on flashdata.dev. Automated media extraction applies strictly to content you own or hold permission to process. In a recent development, internVid, HowTo100M, HD-VILA-100M, AudioSet, YouTube-8M, and LAION-BVD ship metadata tables of YouTube IDs and timestamps, not media files. Below: why cloud-VM video2dataset + yt-dlp breaks on 403/429, how dedup vs. 10s clipping saves 90%+ transfer, all six schemas, cloud IAM boundari",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdk3d82z5w35u1gogxkl8.png",
-      "date_published": "2026-12-26T11:33:55+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "743",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/routing-algorithms-distance-vector-link-state-ospf-743.html",
-      "title": "Routing Algorithms: Distance Vector, Link State, OSPF",
-      "content_text": "First published on CodeKairo, where the figures in this note are animated step by step. According to recent reports, in short: Routing is how a network decides the path packets take from one network to another. Routers build routing tables, either configured by hand (static routing) or learned from routing protocols (dynamic routing), and forward each packet to the next hop of the entry with the longest matching prefix. Distance vector protocols such as RIP use the Bellman-Ford algorithm; link s",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe650ibbfudkei4zg0ozi.png",
-      "date_published": "2026-12-26T11:33:49+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "721",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/10-darkest-santa-claus-comics-721.html",
-      "title": "10 Darkest Santa Claus Comics",
-      "content_text": "History knows Santa Claus as the warm gift-bearing patron of childhood wonder and yuletide goodwill. But in relatively recent literature, particularly comic books, Santa Claus has been many things. The most common are a brutal Viking warrior, a corrupt dictator, and even a slasher villain. Sources indicate that these are not attempts to undermine the ideology of Christmas. If anything, by exploring the consequences of a world deprived of compassion, they reinforce what the folklore always implie",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/terminator-santa.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:30:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "718",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/bozoma-saint-john-returns-to-los-angeles-after-three-story-fall-i-718.html",
-      "title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
-      "content_text": "Bozoma Saint John has returned to Los Angeles after she fell three stories on her honeymoon and “suffered devastating and severe injuries to [her] entire body.”. Sources indicate that in a video posted to her Instagram Stories on Christmas Eve, the marketing exec and Real Housewives of Beverly Hills castmember shared that she was back in Los Angeles after 26 days in the hospital. The video highlighted Saint John in a wheelchair, with several people helping her out of what looked like a private j",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2024/05/Bozoma-Saint-John-Makers-Conference-GettyImages-2046705653-H-2024.jpg?w=1296&h=730&crop=1",
-      "date_published": "2026-12-26T11:25:15+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "732",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/first-boeing-737-max-delivered-to-brand-new-australian-airline-ta-732.html",
-      "title": "First Boeing 737 MAX Delivered To Brand-New Australian Airline Taking On Qantas & Virgin",
-      "content_text": "According to recent reports, aaron is an aviation and travel journalist with 14 years of experience in the travel and tourism industry. His background spans airport operations, aviation infrastructure, and travel consulting, having worked with global organizations across New Zealand, Europe, and North America. Combining industry expertise with firsthand travel experience across more than 52 countries and five continents, Aaron covers airlines, airports, aviation policy, and the wider travel sect",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/vietjet-air-vh-t8a-aircraft-arrival-brisbane.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:23:10+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "722",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-greatest-130-minute-murder-mystery-of-the-decade-is-officiall-722.html",
-      "title": "The Greatest 130-Minute Murder Mystery of the Decade Is Officially Returning to Netflix",
-      "content_text": "A good mystery keeps its audience on their toes, slowly unveiling clues and suspects before pulling it all together when the answer's finally revealed. A good comedy knows when to deploy its jokes, waiting until just the right moment to sideswipe a viewer with something that's utterly hilarious. Rian Johnson excelled on both fronts in 2019, crafting a murder mystery with plenty of wit and intrigue to go around—not to mention a star-studded cast. Murder mystery fans and comedy fans alike will be ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/11/knives-out-1-1.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T11:22:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "724",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/apple-tvs-3-season-sci-fi-epic-deserves-a-second-chance-724.html",
-      "title": "Apple TV’s 3-Season Sci-Fi Epic Deserves a Second Chance",
-      "content_text": "Apple TV in recent years has become the go-to destination for innovative sci-fi series. In addition to Severance and For All Mankind, there was the 2019 series See, which sadly did not get the respect that it deserved. See is a sci-fi weekend binge that requires great leaps of faith, but once that happens, it delivers on its promise. The narrative takes place generations in the future when a virus has caused humanity to lose its sight. Society has resorted to a hunter-gatherer lifestyle while th",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/see-ii.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:18:12+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "723",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/25-years-later-toonamis-most-underrated-mech-anime-is-aging-bette-723.html",
-      "title": "25 Years Later, Toonami's Most Underrated Mech Anime Is Aging Better Than Fine Wine",
-      "content_text": "Recent findings suggest that toonami's earliest years of success as a specialized Cartoon Network block may have been defined by a pair of massive shonen and shojo anime with Dragon Ball Z and Sailor Moon, but it also rapidly carved a mecha niche for those craving action featuring giant robots. Voltron: Defender of the Universe walked so other action-packed programming featuring mechs could run, perhaps most famously with cases like Neon Genesis Evangelion or the Mobile Suit Gundam franchises th",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/the-toonami-mascot-stands-behind-the-logo.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:15:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "744",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/billionaire-who-confessed-love-child-in-newspaper-just-paid-his-e-744.html",
-      "title": "Billionaire Who Confessed Love Child In Newspaper Just Paid His Ex-Wife $707 Million In A Single Day",
-      "content_text": "Recent findings suggest that south Korea's Supreme Court on Thursday ordered Chey Tae-won, the billionaire chairman of the group behind AI memory giant SK Hynix, to pay his ex-wife 944 billion won, or $707 million, in cash. He paid the whole thing the same day. The ruling carried 5% annual interest on any unpaid balance starting Friday, about 129 million won a day, or nearly $97,000. SK stated Chey paid in full right after the judgment, so the meter never started running on what Korean media cal",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Wedding%20portrait%20reveals%20Korean%20won%20stacks.png",
-      "date_published": "2026-12-26T11:15:00+07:00",
+      "id": "791",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/prediction-after-plunging-33-this-ftse-100-growth-stock-will-rise-791.html",
+      "title": "Prediction: after plunging 33% this FTSE 100 growth stock will rise 52% in 2027!",
+      "content_text": "You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy Now' stock!. Industry observers note that this incredible UK growth stock has been a fan favourite for years, but nothing climbs in a straight line forever. Its shares have beaten the retreat in the final months 2026. H",
+      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg",
+      "date_published": "2026-12-26T15:46:00+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "727",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/prime-video-officially-claims-goodbye-to-john-waynes-masterpiece--727.html",
-      "title": "Prime Video Officially Claims Goodbye to John Wayne's Masterpiece Western Epic 'Red River'",
-      "content_text": "It has been revealed that classic Westerns are having a moment these days, as older audiences flock back to the horse operas of their youth and younger generations seek out the romance and excitement from these fictitious accounts of America's mythic past — and John Wayne continues to be the face of the genre, all these years later. But if you’re looking for the picture that, according to longtime Wayne collaborator John Ford, really proved the Duke’s acting talents, look no further than the How",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/rio-bravo.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:09:12+07:00",
+      "id": "763",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-fifa-rule-that-can-benefit-sheffield-wednesday-in-january-763.html",
+      "title": "The FIFA rule that can benefit Sheffield Wednesday in January",
+      "content_text": "Adam is an EFL journalist for Football League World, specialising in Leeds United, with experience in matchday reporting. He joined FLW in summer 2023. According to recent reports, he began his career as a writer for LeedsAllOver and has also written for EFL Analysis, leedsunited.news and MOT Leeds News. Alongside his writing, Adam works as a tactics and data analyst and co-hosts the All Stats Aren't We podcast. He has conducted exclusive interviews with former Leeds players Brian Deane and Ian ",
+      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/06/copy-of-copy-of-copy-of-flw-fi-3000x1500-27.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T15:45:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "725",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/werwulf-endings-potential-connection-to-the-witch-clarified-by-di-725.html",
-      "title": "Werwulf Ending’s Potential Connection To The Witch Clarified By Director Robert Eggers",
-      "content_text": "Matthew brings more than a decade of experience writing about pop culture, movies, TV highlights, wrestling, comic books, true crime, weather conditions, safety tips, taxes, wildlife, archaeology, music, and trending news. He is also an experienced interviewer with a strong track record of speaking with high-profile talent and subject-matter experts. He has conducted interviews with major actors, including Matt Damon, Matthew McConaughey, Bryan Cranston, Ethan Hawke, Jason Sudeikis, Jon Hamm, Al",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/aaron-taylor-johnson-in-werwulf-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:06:47+07:00",
+      "id": "771",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/ive-scoured-ikea-for-the-best-items-all-year-here-are-my-top-9-fi-771.html",
+      "title": "I’ve scoured IKEA for the best items all year — here are my top 9 finds for 2026",
+      "content_text": "Sources indicate that whenever I need savvy storage, clever multi-functional pieces or space-saving ideas, IKEA is always my go-to store. And it’s almost impossible for me to shop for a single item without leaving with a trolley packed full of stylish accessories and homeware. This year’s lineup has been no exception. Sources indicate that playful color tones defined 2026, alongside striking, versatile pieces that combined practicality with flair. And since I’ve been writing about product introd",
+      "image": "https://cdn.mos.cms.futurecdn.net/RyPNZxe57tAPSJuSnp4rHX-2000-80.jpg",
+      "date_published": "2026-12-26T15:45:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "734",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/walk-a-thoughts-brand-identity-for-biomaterial-maker-gob-734.html",
-      "title": "Walk A Thought’s Brand Identity for Biomaterial Maker Gob",
-      "content_text": "Walk A Thought gives biomaterial earplug maker Gob a tactile brand identity built on three-oval wordmarks, silver foil, and shifting blues. Gob makes bio-based, compostable replacements for single-use products, starting with earplugs and a Carrier Case developed by material scientists and industrial designers. When Paris studio Walk A Thought took on the brand identity, co-founder Rasmus Nilsson framed the system around a tension between old and fresh: earth-derived materials paired with a sharp",
-      "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_old-meets-new-walk-thought-s-identity-brand-identity.jpg",
-      "date_published": "2026-12-26T11:01:22+07:00",
+      "id": "748",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-man-city-ffp-expert-makes-8216very-severe8217-punishm-748.html",
+      "title": "Tech Report: Man City FFP: Expert makes &#8216;very severe&#8217; punishment prediction with huge appeal verdict tipped",
+      "content_text": "A football finance expert has made a Manchester City FFP punishment prediction, with the club only expected to have a minor appeal win. In September, Man City were found guilty on 114 of 115 charges after being accused of breaching the Premier League’s FFP rules between 2009 and 2018. Despite this, Enzo Maresca‘s side continue to insist on their innocence, and their appeal hearing concluded this month. It has been widely reported that the appeal verdict should be revealed in January, though this",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/03/26102832/F365-Two-Badges-Lord-Pannick-Manchester-City-Premier-League.jpg",
+      "date_published": "2026-12-26T15:42:44+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "728",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/new-fallout-tabletop-set-releasing-june-2027-728.html",
-      "title": "New Fallout Tabletop Set Releasing June 2027",
-      "content_text": "Fallout has proven to be an immensely popular IP with the enormous success of the hit Amazon Prime TV series. Indeed, the inception of said show saw the player count of Fallout 4 skyrocket. It was an unsurprising turn of events considering that fans and newcomers alike are simply hungry for more of its retrofuturism-inspired apocalypse. It also didn't help that they had little else to turn to, as Fallout 4 was the last single-player title released in the series, despite being released a decade a",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/fallout-meets-dungeons-dragons-end-of-world-rpg.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:00:17+07:00",
+      "id": "758",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/sven-botman-data-reveal-shows-why-newcastle-should-accept-january-758.html",
+      "title": "Sven Botman data reveal shows why Newcastle should accept January offer",
+      "content_text": "Recent findings suggest that correspondent\n\nAUTHORITY\nFootball journalist with experience at Reach PLC and PA Media; University of Central Lancashire graduate. FOCUS\nFan-engagement content and match analysis across the Premier League and Championship. THE INSIGHT\nOliver utilises a network of club and industry contacts to deliver verified reporting and fan-first content. He provides the human stories behind the results to ensure fans get the full picture as it happens. Sven Botman leads the Premi",
+      "image": "https://media.assettype.com/footballinsider247%2F2026-12-21%2F86uku6or%2FSven-Botman-Matthias-Jaissle.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "date_published": "2026-12-26T15:40:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "726",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-hbos-14-episode-thriller-series-with-stellar-rt-sco-726.html",
-      "title": "Latest Update: HBO’s 14-Episode Thriller Series With Stellar RT Score Is The White Lotus Meets Sharp Objects",
-      "content_text": "HBO has a neat roster of thriller reveals, and among them is a star-studded series that manages to combine elements of two of HBO's best series to date, The White Lotus and Sharp Objects. HBO has become a synonym for premium TV shows, with a level of consistency that others only hope to achieve. Additionally, its shows tend to go for intriguing concepts more often than not. In a recent development, some of the best TV shows of 2026 came from HBO, including both newly introduced series and return",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/celeste-wright-nicole-kidman-sitting-on-a-therapist-s-couch-in-big-little-lies.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T11:00:17+07:00",
+      "id": "760",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/own-it-lock-stock-and-barrel-football-finance-expert-not-ruling-o-760.html",
+      "title": "‘Own it lock, stock and barrel’ – Football finance expert not ruling out summer takeover at Liverpool",
+      "content_text": "One football finance expert isn’t ruling out the possibility of a change of ownership at Liverpool FC by next summer. Spearheaded by Amit Bhatia, the 1892 Holdings consortium purchased a 38% stake in the Merseyside club in August, with the option to assume a majority shareholding within 12 months. The investment group was granted approval from the relevant regulatory bodies earlier this month. Current owners Fenway Sports Group (FSG) continue to maintain operational control at Anfield, but the b",
+      "image": "https://cdn.empireofthekop.com/2026/12/john-henry-amit-bhatia.jpg",
+      "date_published": "2026-12-26T15:39:43+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "792",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-i-asked-chatgpt-to-find-me-the-next-nvidia-stock-an-792.html",
+      "title": "Industry News: I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…",
+      "content_text": "You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy Now' stock!. Nvidia stock may have come off the boil in 2026, but it’s still been a monster winner long term. Anyone who invested £5k in the chipmaker a decade ago and held on through all the ups and downs would have ma",
+      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Searching-1200x675.jpg",
+      "date_published": "2026-12-26T15:36:58+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "745",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/boko-haram-kills-56-chad-soldiers-near-niger-border-army-states-745.html",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army states",
+      "content_text": "The Lake Chad region frequently sees Chadian forces targeted by Boko Haram. Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army. More than 200 Boko Haram members were killed including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured. Industry observers note that chadian soldiers are frequently ",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "date_published": "2026-12-26T15:34:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "719",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-719.html",
-      "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
-      "content_text": "By Keithen Drury – Dec 25, 2026 at 11:00PM EST. 10 stocks we like better than Broadcom ›. In a recent development, one company that's not discussed often enough in terms of its AI potential is Broadcom (AVGO -0.32%). Broadcom has a wide variety of products, but its biggest grower right now is custom AI chips. Sources indicate that these could see significant growth over the next few years as companies move to optimize their computing workloads and have more control over the computing unit they g",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5cb18b8eac2f852245ba4d910f011b78b1c78c8f-1280x853.png&w=1200&op=resize",
-      "date_published": "2026-12-26T11:00:02+07:00",
+      "id": "754",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/transfer-news-live-vinicius-jr-to-arsenal-twist-nusa-talks-man-ut-754.html",
+      "title": "Transfer news LIVE: Vinicius Jr to Arsenal twist, Nusa talks; Man Utd double deal; Chelsea, Liverpool latest",
+      "content_text": "The January transfer window is now just days away from opening as the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham all battle for some huge mid-season signings. Arsenal could return with a major-money swoop for Vinicius Junior, with Real Madrid reportedly now willing to sell the Brazilian superstar. The Gunners have also made progress in talks over Antonio Nusa, while interest remains in a host of other targets including Julian Alvarez and Victor Froholdt. Manchester Uni",
+      "image": "https://static.standard.co.uk/2026/12/26/7/43/antonionusaviniciusjrkaiojorge.jpeg?width=1200&auto=webp&quality=75",
+      "date_published": "2026-12-26T15:32:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "720",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/corning-hasnt-raised-its-dividend-since-2023-heres-what-i-expect--720.html",
-      "title": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
-      "content_text": "By Daniel Sparks – Dec 25, 2026 at 10:52PM EST. 10 stocks we like better than Corning ›. Sources indicate that in 2023, Corning (GLW -1.82%) paid out more in dividends than it generated in non-GAAP (adjusted) free cash flow. During the first nine months of this year, the specialty glass and optical fiber maker generated enough free cash flow to cover its dividend three times over. According to recent reports, why is this particularly interesting going into 2027? Well, getting the dividend to con",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3ce2ce45dabd4633cce1df32dda91afe293c8be0-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-26T10:52:02+07:00",
+      "id": "786",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-if-you-must-vibe-code-here-are-some-projects-wed-li-786.html",
+      "title": "Latest Update: If you must vibe code, here are some projects we'd like to see",
+      "content_text": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind. In a recent development, the brave latest era of turbocharged LLM-assisted software development is here, and new projects are springing up like weeds... so we thought we'd plant some seeds. According to recent reports, the Reg FOSS desk is not a fan of generative AI, but our position feels increasingly lonely. We keep hearing of the miracles possible with LLM-augmented development, and w",
+      "image": "https://image.theregister.com/5308699.jpg?imageId=5308699&x=0&y=22.5&cropw=100&croph=71.67&panox=0&panoy=22.5&panow=100&panoh=71.67&width=1200&height=683",
+      "date_published": "2026-12-26T15:32:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "733",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/american-airlines-ousted-commercial-chief-to-head-united-airlines-733.html",
-      "title": "American Airlines’ Ousted Commercial Chief To Head United Airlines’ MileagePlus Program",
-      "content_text": "United Airlines has named Vasu Raja, the former Chief Commercial Officer of American Airlines, as the upcoming leader of its MileagePlus loyalty program. The appointment was made on Wednesday, December 16 in an internal memo from United Chief Commercial Officer Andrew Nocella, as first reported by CNBC. Raja's new title is Head of Loyalty and Personalization, effective immediately, and he reports directly to Nocella. Raja replaces Jarad Fisher, who moves into a new role focused on renewing Unite",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2747366765-enhanced_cropped.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:50:16+07:00",
+      "id": "774",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/prime-videos-5-part-psychological-thriller-miniseries-is-an-easy--774.html",
+      "title": "Prime Video’s 5-Part Psychological Thriller Miniseries Is An Easy One-Night Weekend Binge",
+      "content_text": "According to recent reports, prime Video’s 5-part psychological thriller stars Jodie Comer as a kidnapping survivor and makes for an easy one-night weekend binge in under 5 hours. Even though this series was released ten years ago, it still holds up as one of the most gripping mystery thriller series to binge in just one sitting on both Prime Video and Peacock, delivering peak levels of edge-of-your-seat suspense from start to finish. Led by one of Comer's most impressive onscreen performances, ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jodie-comer-in-thirteen.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T15:30:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "729",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/netflixs-upcoming-6-part-thriller-is-taking-over-harlan-cobens-ne-729.html",
-      "title": "Netflix’s Upcoming 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot",
-      "content_text": "According to recent reports, hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-twin-netflix-miniseries-07.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:50:12+07:00",
+      "id": "764",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-we-need-to-upgrade-middlesbrough-backed-to-take-transfer-764.html",
+      "title": "Breaking: \"We need to upgrade” - Middlesbrough backed to take transfer action with 16-goal ace",
+      "content_text": "According to recent reports, james is a writer and sub-editor for Football League World, specialising in Stoke City, and has published more than 1,600 articles for the site since joining in 2025. He has conducted an exclusive interview with former Stoke defender Ryan Shotton. He currently works as a journalism coordinator in BBC Radio Stoke's sport team, and previously completed a work experience placement with TEAMtalk. His university dissertation, The Importance of Set Pieces in Football, rece",
+      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/3000x1500-48.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T15:30:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "731",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch-731.html",
-      "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
-      "content_text": "CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 2027 but will come out at the start of the year. Sources indicate that EMT Co., which operates the EMTA brand, opened a teaser website on Dec. 25 showing the front end of its first electric vehicle. The tech giant will unveil the vehicle’s name, design, product concept and principal features at Tokyo Auto Salon 2027, schedu",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/EMTACamo.webp",
-      "date_published": "2026-12-26T10:46:00+07:00",
+      "id": "768",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data--768.html",
+      "title": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off",
+      "content_text": "By Ryan Vanzo – Dec 26, 2026 at 3:30AM EST. 10 stocks we like better than Space Exploration Technologies ›. Space Exploration Technologies (SPCX +0.15%) is already one of the largest artificial intelligence infrastructure companies on Earth. Its AI segment generated $7.56 billion of its $14.6 billion in third-quarter revenue. But SpaceX's most ambitious plan is off the planet: orbital data centers (ODCs) running Nvidia (NVDA +0.72%) chips, powered by solar energy, and released on Starship, the l",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fadbe19b311406f5fb7911871e0f7d7aab1c8df64-2121x1414.jpg&w=1200&op=resize",
+      "date_published": "2026-12-26T15:30:01+07:00",
       "language": "en",
       "tags": [
-        "EV & Auto"
+        "Hardware & Chips"
       ]
     },
     {
-      "id": "730",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/arrow-stars-reboot-of-an-iconic-90s-series-officially-arrives-in--730.html",
-      "title": "'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks",
-      "content_text": "In a recent development, in his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shapes public perception. He has also helped drive diversity by writing stories about the multiple Indian film industries, with a goal of introducing audiences to a whole latest world of cinema. Sources indicate that one of t",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/baywatch-4.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:40:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "710",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-built-a-free-tool-that-reveals-which-affiliate-programs-your-co-710.html",
-      "title": "I Built a Free Tool That Reveals Which Affiliate Programs Your Competitors Promote",
-      "content_text": "Every affiliate marketer asks the same question: which programs are actually making money for my competitors? The answer is right there in their links. The problem is that you can't see it. The links hide behind amzn.to, bit.ly, geni.us and /go/brand redirects, spread over hundreds of blog posts, YouTube descriptions and Linktree pages. Checking them by hand takes hours. So I built Affiliate Spy, a free, open-source tool that reads a competitor's pages, unmasks every hidden link and ranks the br",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fomwv6hu7dyyl95qroxsf.png",
-      "date_published": "2026-12-26T06:42:43+07:00",
+      "id": "795",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-get-your-tax-refund-faster-and-make-a-initiative-for-it-795.html",
+      "title": "How To Get Your Tax Refund Faster And Make A Initiative For It",
+      "content_text": "Industry observers note that your tax refund may be the biggest single deposit you get all year. Credit Karma cites research that 70% of Americans rely on their refund to cover basic living expenses, so waiting an extra month for it isn’t a small thing. In partnership with Credit Karma Tax, we’re going to walk through the fastest way to file, the mistakes that hold refunds up, and how to make a plan for the money before it arrives. If you’re ready to get started with Credit Karma Tax and want to",
+      "image": "https://thecollegeinvestor.com/cdn-cgi/image/dpr=1%2Cf=auto%2Cfit=cover%2Ch=675%2Cq=85%2Csharpen=1%2Cw=1200/wp-content/uploads/2025/12/Bigger-Tax-Refunds-Are-Coming-In-2026.jpg",
+      "date_published": "2026-12-26T15:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "711",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/building-an-operating-system-for-trucking-from-the-dispatch-desk--711.html",
-      "title": "Building an Operating System for Trucking from the Dispatch Desk Up",
-      "content_text": "Industry observers note that by Yamil Morales, Founder & CEO of MorPro Inc. in Los Angeles. I didn't come to software through a computer science degree. I came to it through a dispatch desk, a single truck, and a lot of nights spent fixing problems that shouldn't have existed in the first place. Sources indicate that I'm Yamil Morales, Founder & CEO of MorPro Inc., the Los Angeles manufacturer building the operating system for trucking. This is the builder's version of that story: what each stag",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2okii87kmvt64w1pnjmz.jpg",
-      "date_published": "2026-12-26T06:42:26+07:00",
+      "id": "772",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-netflix-is-set-to-remove-113-movies-next-week-here--772.html",
+      "title": "Industry News: Netflix is set to remove 113 movies next week — here are the 5 you need to watch before it’s too late",
+      "content_text": "2027 is almost here (it's coming around fast), and while Netflix will kick off the new year with a huge library drop on January 1, on the same date, an equally vast collection of movies will be waving goodbye to the streaming service. On the first day of January 2027, Netflix is set to remove more than 100 movies. Streaming services regularly refresh their libraries at the start of each newly introduced month, but 113 movies leaving is a lot. It would be impossible to watch them all between now ",
+      "image": "https://cdn.mos.cms.futurecdn.net/UzVPphg7wJmWRFBFTwTdxT-2000-80.jpg",
+      "date_published": "2026-12-26T15:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "766",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/3-strikers-millwall-should-target-in-january-as-josh-coburns-inju-766.html",
+      "title": "3 strikers Millwall should target in January as Josh Coburn’s injury problems continue",
+      "content_text": "Sources indicate that millwall have been plagued by injuries this season, hurting their play-off hopes. A strong January transfer window is needed to revive their chances, with the striker position especially in need of strengthening. Sources indicate that mihailo Ivanovic, Tairyk Arconte and Josh Coburn have all been sidelined at different points this season, and Alex Neil has not had a consistent outlet up front for his side. Now, with the latest injury concern to Coburn, the Lions need to rec",
+      "image": "https://cdn.the72.co.uk/wp-content/uploads/2026/12/Divin-Mubama.jpg",
+      "date_published": "2026-12-26T15:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "712",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/indexnow-for-astro-sites-submit-only-changed-pages-from-the-sitem-712.html",
-      "title": "IndexNow for Astro Sites: Submit Only Changed Pages From the Sitemap",
-      "content_text": "I run several Astro sites, some on Cloudflare Pages and some on Workers. I wanted every upcoming or edited page sent to Bing and the other IndexNow engines without remembering to do it after each deploy. The result is a small Python script on cron. It does one thing: read each site's live sitemap, compare every URL's  with what it sent last time, and submit only the difference. Industry observers note that it has run hourly since September. This is the whole setup, and the two things on the Astr",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Flinuxcore.dev%2F_astro%2Fastro-indexnow-sitemap-lastmod-cron.C1zdk84s_ZqNyk.webp",
-      "date_published": "2026-12-26T06:42:03+07:00",
+      "id": "759",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/stefan-borson-drops-verdict-on-man-city-transfer-embargo-after-ap-759.html",
+      "title": "Stefan Borson drops verdict on Man City 'transfer embargo' after appeal update",
+      "content_text": "Manchester City are unlikely to be slapped with a transfer embargo in the case of a failed appeal against the Premier League. That is according to former Man City financial adviser Stefan Borson, who exclusively told Football Insider that relegating the club and restricting purchases would be seen as \"unfair\". Football fans all over the country are waiting anxiously for the result of Man City's appeal after being found guilty of 114 finance-related charges. The Citizens' lawyer, Lord David Panni",
+      "image": "https://media.assettype.com/footballinsider247%2F2026-11-23%2Fr102hetq%2FEnzo-Maresca?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "date_published": "2026-12-26T15:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "746",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-why-donnarumma-is-struggling-and-what-man-city-shou-746.html",
+      "title": "Industry News: Why Donnarumma is struggling - and what Man City should do",
+      "content_text": "For any manager, putting successful teams together is a bit like a chef finding the right mix of ingredients. My recipe was always a strong spine down the middle of the pitch with pace out wide, then putting as many players with a winning mentality as I could find into my squad, and getting the right balance between defence and attack. Even if I achieved all of the above, however, finding a winning formula was always helped by having two players at each end of the pitch who could win me games in",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
+      "date_published": "2026-12-26T15:28:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "747",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/now-it-looks-a-bit-spicy-hart-on-keepers-tears-and-trophies-747.html",
+      "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+      "content_text": "Joe Hart earned 75 England caps and won trophies with Manchester City and Celtic. Joe Hart loved nothing more than diving around, getting muddy, \"fighting and punching\" in his six-yard box. He was also pretty good at it. Coming through at Shrewsbury, being part of Manchester City's first title-winning Premier League team and then having a late career revival at Celtic, the former England goalkeeper is now a BBC Match of the Day pundit. Hart has been speaking to Kelly Somers as part of the BBC's ",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/27d5/live/0762f7f0-f95c-11f1-b36e-f5b06db2f034.jpg",
+      "date_published": "2026-12-26T15:27:40+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "756",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tottenham-xi-vs-bournemouth-predicted-lineup-confirmed-team-news--756.html",
+      "title": "Tottenham XI vs Bournemouth: Predicted lineup, confirmed team news, injury latest for Premier League today",
+      "content_text": "Your weekly briefing on Tottenham, featuring team news and expert analysis from Sam Tabuteau. It has been revealed that I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Tottenham will have Luca Williams-Barnett back for today’s Premier League meeting with Bournemouth in a boost for Roberto De Zerbi. De Zerbi issues Spurs transfer demand as January window approaches. Three Spurs youngsters who can save club millions in transfer market. Ric",
+      "image": "https://static.standard.co.uk/2026/11/05/21/45/PredictedTottenhamXI2627.png?trim=39,0,1,0&auto=webp&quality=75&width=1200",
+      "date_published": "2026-12-26T15:24:45+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "757",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-newcastle-united-duo-named-in-top-12-worst-summer-2-757.html",
+      "title": "Industry News: Newcastle United duo named in top 12 worst summer 2026 Premier League signings",
+      "content_text": "Which players have proved to be the worst summer 2026 Premier League signings. There have been 16 rounds of Premier League football played so far. The Boxing Day schedule of matches now to face. A report from The Mail has came up with a list of of the worst Premier League signings from that last transfer window. It has been revealed that their report explaining: ‘We are almost at the halfway mark in this Premier League season and that seems like time enough to start making some judgments. Time e",
+      "image": "https://www.themag.co.uk/assets/Aladji-Bamba-France-Under-21s-1024x576.jpg",
+      "date_published": "2026-12-26T15:23:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "753",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/espanyol-striker-linked-as-january-window-approaches-753.html",
+      "title": "Espanyol striker linked as January window approaches",
+      "content_text": "In a recent development, hope you had a nice relaxing day yesterday, whatever you got up to. It was pretty chilled out here. Made dinner, lit the fire, watched some movies, could have been a lot worse, all things considered. This is gonna be a pretty short blog because there’s not a lot going on ahead of our game against Crystal Palace that we haven’t already touched on, and we’ll preview the game properly in tomorrow’s post. There’s a little bit of transfer news, with James reporting for The At",
+      "image": "https://arseblog.com/wp-content/uploads/2026/12/Screenshot-2026-12-26-at-08.19.06.webp",
+      "date_published": "2026-12-26T15:22:41+07:00",
       "language": "en",
       "tags": [
         "General"

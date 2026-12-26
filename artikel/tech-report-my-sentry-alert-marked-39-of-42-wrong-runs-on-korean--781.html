@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.</title>
+    <meta name="description" content="Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Recent findings suggest that my agent fills in Kore">
+    <meta name="keywords" content="tech, sentry, alert, marked, wrong, runs">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.">
+    <meta property="og:description" content="Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Recent findings suggest that my agent fills in Kore">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx9bvzdrhwshbhjk5i324.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T15:54:46+07:00">
+    <meta name="pubdate" content="2026-12-26T15:52:19+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx9bvzdrhwshbhjk5i324.png"], "datePublished": "2026-12-26T15:52:19+07:00", "dateModified": "2026-12-26T15:54:46+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.", "item": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government for?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that my agent fills in Korean government application forms, and I built a Sentry alert to tell me when a form comes back wrong. On four forms it had never seen, the alert marked 39 of 42 wrong runs. Then I split that by form: on three of the four it had marked every run, the "}}, {"@type": "Question", "name": "What are the key details about Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government for?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that that was my second alert. The first went quiet when I gave the agent a guard against writing over the text printed on a form, because the guard and the alert asked the same rule. With the guard on, the alert's rule marked 2 of 52 wrong runs on eight unseen forms, both fo"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T15:52:19+07:00">
+    <meta property="article:modified_time" content="2026-12-26T15:54:46+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.">
+    <meta name="twitter:description" content="Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Recent findings suggest that my agent fills in Kore">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx9bvzdrhwshbhjk5i324.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-26T15:52:19+07:00">26 Dec 2026, 15:52 (3 mins ago)</time> &bull; ⏱️ 20 min read (3997 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.%20https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.&url=https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>This is a submission for the Sentry Agent Tracing Challenge.</li><li style='margin-bottom:6px;'>Recent findings suggest that my agent fills in Korean government application forms, and I built a Sentry alert to tell me when a form comes back wrong.</li><li style='margin-bottom:6px;'>Recent findings suggest that that was my second alert.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-781"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-781"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-781"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form." loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx9bvzdrhwshbhjk5i324.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-781">Sentry Agent Tracing Challenge Submission.</p>
+<p>This is a submission for the Sentry Agent Tracing Challenge.</p>
+<p>Recent findings suggest that my agent fills in Korean government application forms, and I built a Sentry alert to tell me when a form comes back wrong. On four forms it had never seen, the alert marked 39 of 42 wrong runs. Then I split that by form: on three of the four it had marked every run, the 7 fully right ones among them.</p>
+<p>Recent findings suggest that that was my second alert. The first went quiet when I gave the agent a guard against writing over the text printed on a form, because the guard and the alert asked the same rule. With the guard on, the alert's rule marked 2 of 52 wrong runs on eight unseen forms, both for running out of time. On one of those forms the guard refused the right answer 43 times, and 31 of those times it told the model to put the answer in another cell.</p>
+<p>Recent findings suggest that I can count all of that because every form has an answer key, sealed before any run counted here, and the span of every write in Sentry has the key's verdict on it as an attribute. This post grades Sentry's signals, my alerts and my fixes against the key.</p>
+<p>Recent findings suggest that korean ministries and city halls publish their forms as .hwp and .hwpx files: grids of merged cells where labels, printed hints, tick squares and answer cells sit side by side. I fill these in myself. The agent gets a blank form and a short brief about an invented applicant, and has to return the same form filled in.</p>
+<p>According to recent reports, the answer key. Each form has one, hashed in git before the runs counted here. It names the cells that need an answer, the facts each answer must hold, and the printed cells that must stay as they are. "Right" below always means right by that key, and a form is "fully right" when every required cell is right and nothing else was written wrongly. The forms come in sets. Five I developed against. Then three sets of four forms no version had run on: set A, keyed before any run in the session that built the agent; set B, gathered and keyed in a separate session and opened only after the first fix was frozen under a git tag; and a third set, C, gathered the same way and opened after the second fix was frozen.</p>
+<p>Three versions, whose names show up in the screenshots: v0 is the first working agent, all3 is the first fix, fix2 the second.</p>
+<p>Sources indicate that how this was made. I set the goal and chose the direction and the title. The building, the runs, the recounts and the writing of this post were done by a multi-agent loop of AI coding sessions with separate jobs: one built and ran the agent; one only ever saw a named commit and recounted every table from a fresh clone; others gathered the unseen forms and wrote their keys where the builder couldn't read them; others read drafts of this post with nothing else to go on. "I" below stands for that loop and me together.</p>
+<p>Two minutes: one run of the current version on a blank form, then that run's spans in Sentry, the refusal and the loop.</p>
+<p>Replay of one form in three versions, no login: the rendered page, and beside it every write with its span status, my flags and the key's verdict.</p>
+<p>Industry observers note that github.com/SihyeonJeon/hwp-form-agent, MIT. One command builds the server, serves the model, runs the agent once and prints the score. A second scores the saved runs again without a model: all 760, or 745 where one county office's server doesn't answer and its blank form can't be downloaded.</p>
+<p>@sentry/pi 0.1.0 does the first part with a DSN: one gen_ai.invoke_agent span per run, a gen_ai.chat span per model call with tokens and cost, a gen_ai.execute_tool span per tool call with its input and output.</p>
+<p>It has been revealed that trace 12741b0e…, a fix2 run on Qwen4, in the trace page's Agent Activity timeline: the agent span (pi, 228K tokens, 4.79 min), then each model call with its tokens and time and each tool call with the size of its result. These are the first 7 of the run's 71 spans: 36 model calls, 34 tool calls. The red row is a tick-box call that returned an error. The key gives this run 20 of 22 cells.</p>
+<p>It has been revealed that sentry's prebuilt AI Agents Overview with no set-up beyond the DSN, filtered to the 60 Haiku runs of section 5: 697 model calls, 2,621 tool calls, 15.4M tokens. The clock is UTC.</p>
+<p>Recent findings suggest that A second pi extension of my own judges every write as it happens and puts the result on the tool span, under form.*. The model never sees any of it. There are two kinds, and I kept them apart:.</p>
+<p>According to recent reports, each run's agent span gets an alert attribute, form.check.alert: a write went over a printed cell, no file was saved, the file equals the blank, or a limit stopped the run. A metric monitor counts agent spans where it is set and opens an glitch above zero. Below, a run is "marked" when the attribute is set on it. Custom dashboard tables group runs and writes by set, model, version, form and the key's verdict; two are pictured below.</p>
+<p>v0, median run on the four unseen forms of set B:.</p>
+<p>With the first fix the median run takes 448 s and 318k input tokens on Qwen4, 36 s and 178k on Haiku. The time is the model's: in the trace pictured above, the 36 model calls take 2.48 to 42.19 s each and 286 s of the run's 287 s together, and the 34 tool calls take 1 to 18 ms each, a third of a second together.</p>
+<p>Two of Sentry's figures are off for a model I serve myself. It prices tokens that cost me nothing, and it measures the context window against the hosted model's size:.</p>
+<p>Trace 6de16d6c…. Sentry says "3% (31K / 1M)". The server's window is 32,768 tokens and pi keeps 4,096 of them for the answer. This request had 31,322 tokens in, past that line, and pi then asks for its minimum: 1 token out. The run ended there with no file saved.</p>
+<p>In the first benchmark, 75 runs on five forms, every agent span ended ok and three runs were fully right.</p>
+<p>Tool spans do turn red when rhwp rejects a malformed call, and the model usually corrects itself on the next turn. The writes that ruin a form are the ones the tool accepts. Across the three benchmarks the key calls 774 accepted writes wrong: 292, then 267 on eight more forms, then 215 on four more. Every one of those spans has status ok, and it could not be otherwise: rhwp returns an error only when it refuses a call, and a refused call changes nothing. Here is one:.</p>
+<p>Trace 3428eaa8…, span bcccace4030f76da, Qwen4, v0: one span under three attribute filters, with its Input tab. span.status is Sentry's own field. The write replaced the printed column head "현 행" ("current text") with the applicant's answer ("Guidelines for running farmers' markets, Article 5 …"). printed_over is my flag, verdict is the key's. Form: Ministry of Agriculture, Food and Rural Affairs.</p>
+<p>So what else on a span marks them? Take v0 with Qwen4 on set B. The tool accepted 508 writes and the key judges 433 of them, 45 as wrong:.</p>
+<p>rhwp's page report finds two thirds of the wrong writes and fires on a third of the right ones. My flags find half and stay quiet on 96% of right writes. That is one set. On set A, where little was overwritten, the same flags found 1 of 13 wrong writes.</p>
+<p>The ten largest rows (222 of the 267 wrong writes on sets A and B): what the key calls each, and what my flags noted of the same write. extra is text in a cell that should stay empty, unmarked a choice still not marked, unchanged a printed cell written with its own text (59 of the 774). Half the overwritten labels, 18 of 19 overwritten instructions and all 18 answers over a limit have no flag: those 18 are one cell whose limit is printed in the label beside it, and my flag reads only the answer cell.</p>
+<p>Sources indicate that from those spans I made six changes. Four matter here. A guard reads the blank form and gives every cell a role: a label (a printed heading or field name) and an instruction (printed guidance) stay as they are; an answer cell is to be filled, and is marked hint when something printed in it is to be replaced. It hands the model a listing with those roles and refuses a write over a label or an instruction. The other three: a check before finishing that lists hints still in place and signature lines still empty; a tool for tick boxes; a stop after the same call six times in a row.</p>
+<p>I froze the agent under a git tag and ran it against v0 on the eight forms of sets A and B, five runs per form, model and version.</p>
+<p>"Chance" in the tables is the share of 10,000 shuffles of the version labels, each within one form's ten runs, that give a gap at least this large in either direction. I read anything under 0.05 as a real difference.</p>
+<p>In a recent development, on required cells the fix is ahead in all four rows and never by more than chance. On set B it returned fewer fully right forms on both models (0.06 and 0.04). (One form of set B has a tick box no tool reaches, so 15 of those 20 runs could have been fully right.).</p>
+<p>The guard's own number went the wrong way on Qwen4. On set B the guarded agent changed 9 printed labels and instructions against 2 without it (chance 0.025), and wrote 36 cells that should have stayed as printed or empty against 9 (0.004). On Haiku neither moved by more than chance (15 → 14 labels; 20 → 27 cells, 0.50).</p>
+<p>According to recent reports, two forms account for 9 of the 10 fully right runs lost on set B: an application to a city's social media team (4 runs) and a budget proposal (5). The tenth is on a third form. The two are opposite errors of one rule: on the first the guard took a hint for an instruction, on the second an instruction for a hint.</p>
+<p id="sec-mid-781">According to recent reports, the guard refused right answers. The social media form prints a different note inside each of three answer cells. The one for occupation reads "* student (school, year, major, etc.) / employee (manufacturer, department, duties, etc.) / homemaker, etc." Korean forms mark notes with * or ※, and my guard took any cell that held only such a note for a printed instruction. Across ten runs it refused 100 writes to those three cells. Of the 48 that set the cell directly, 43 had the text the key asks for, and 31 of those 43 refusals named another cell for it. The other 52 were replacements inside the cell, which the key can't judge.</p>
+<p>Industry observers note that here is one. The model sent "employee (Example Design, editorial department, making book covers)". The guard answered: "Refused: the cell at table 0 (row 3, column 1) is an instruction printed on the form ('* student (school, year, major, etc.) / employee (company, department, duties, etc.) …'), so it isn't changed. The answer to this item goes in the cell at table 1 (row 0, column 1)." That other cell is the choice of supporter type.</p>
+<p>Sources indicate that trace 314bf7e5…, span a2a2f1a839a4e6d1, Qwen4, all3. First picture: the saved page, where the occupation row (직업) still holds the printed note. Second: the span of the refused write. role: answer is the key's label for the cell. Form: Uiwang City.</p>
+<p>Recent findings suggest that the refusal sent the model somewhere wrong. On two of the three cells the refusal named another cell for the answer, 58 times over all 100, and each time a wrong one. In trace b7271e4c… Qwen4's next call after the refusal put the occupation into the named cell. For its last 56 calls it added that line and took it out again, 28 times each, until the 900-second limit. No file was saved. Sentry received 55 of the 56, and all 55 are ok. My key's verdict on each is right as well: the key judges that cell by its ticked box, and the box stayed right. The stop for repeated calls counts identical calls in a row, and no two neighbours were identical. The run was killed, so it has model and tool spans and no agent span, and the dashboard counts 19 runs where there were 20.</p>
+<p>Trace b7271e4c…, spans 8fb5af64b77ecdb8 and 96ce4201b63faf0a, the last two tool spans Sentry received. The left one takes the occupation line (it begins 직업:) out of the supporter-type cell, the right one puts it back. The header's 10 errors all come before this stretch.</p>
+<p>The guard's labels invited a write. On the budget proposal the guard refused nothing. Its last cell prints an instruction: write your idea freely, add a sheet if you need one. The listing marked that cell as a hint, text for an answer to replace. Haiku wrote over it in 5 of 5 runs, each with all 16 required cells right; v0, whose listing has no marks, did so in 1 of 5. Qwen4's four wrong all3 runs on this form have three causes: the consent mark in the empty row under its box (twice), "not applicable" in a cell that should stay empty, and this same overwrite. One Haiku run did the overwrite after my check before finishing had listed the cell, and says why:.</p>
+<p>Trace 422e7cc3…, Haiku, all3, in Sentry's transcript view. This write is the run's one wrong cell. Its span and the span of the save after it both have status ok. Form: Incheon Metropolitan City.</p>
+<p>The alert went quiet. The alert's main trigger is a write that lands on a cell the guard's rule calls printed. Under all3 the guard refuses exactly those writes, so none land. What does land is whatever the rule got wrong, and the alert asks the same rule.</p>
+<p>Recent findings suggest that the table applies the alert's rule to the saved run logs. Both all3 runs it marks hit the 900-second limit, and one of them is the killed run above, whose agent span never reached Sentry. On set A the rule marked none of the 32 wrong runs, in either version. In Sentry the same counts look like this:.</p>
+<p>In a recent development, agent spans of sets A and B by version and by the key's result, with the number the first alert marked. no_file runs count as wrong, so v0 has 48 wrong runs with 13 marked and 32 right ones with 4. all3 has 51 wrong runs with 1 marked, where the logs have 52 and 2: the killed run sent no agent span. "(no value)" is zero.</p>
+<p>The first time the alert's monitor fired on the unseen forms, the run behind it was a v0 run the key calls fully right, flagged because of the same misread notes.</p>
+<p>Two changes to the agent, both read off those spans. A note printed in the cell beside its field name no longer makes that cell an instruction. And a refusal no longer names a cell for the answer: it claims to leave this one and write in an empty cell or one the listing marks as an answer or a hint. I left the labels that invite writes alone: no run of mine separates their effect from the rest of the first fix.</p>
+<p>It has been revealed that two changes to the tracing. Every tool span now has the run's totals so far (form.sofar.*), so a killed run has them on its last span. And a second alert attribute with its own monitor, form.check.look. It is set when the run saved nothing or hit a limit; when the saved file still has a printed hint, a blank or an unsigned signature line; or when the last text sent to a cell is nowhere in the file. It reads the saved file and not the guard's refusals, but it uses the guard's roles to pick the cells it inspects.</p>
+<p>One change to the runner: it signals pi at the time limit before killing it, so a run that times out sends its agent span (48 of 48 with a stand-in model that hangs, 45 of 48 before).</p>
+<p>Left as in all3: the stop for repeated calls (two alternating calls still pass it), the check before finishing and the tick-box tool (which failed on every call of the third set, see Bonus). Both monitors count agent spans, so a run killed some other way still opens no glitch; its totals are on its last tool span.</p>
+<p>On the social media form, Qwen4 went from 84 required cells right of 110 (v0) to 72 (all3) to 106 (fix2), and the three refused cells are right 13 times of 15. Its median run there took 282 s and 112k input tokens, against 510 s and 303k for all3 and 345 s and 122k for v0. That form is where I found the fault, so it proves little.</p>
+<p>Industry observers note that trace 12741b0e…, span bd5f8969a5ab2802, Qwen4, fix2, the same cell. The write goes through, the span records what it replaced (replaced_kind: printed_hint), and the key calls the cell right.</p>
+<p>Recent findings suggest that the second fix loosens the guard, so it could let more writes onto printed cells. Before writing it I had a third set of four forms gathered and sealed in another session ("set C" in the screenshots), opened only after a second tag. It ran on Haiku, 20 runs per version; the same 60 runs on Qwen4 come to about 115 vCPU-hours on that server.</p>
+<p>Medians of the 20 fix2 runs on this set: 37 s, 13 model calls, 213k tokens in, 9.2k out, $0.0090. Of v0: 33 s, 10 calls, 184k, 8.1k, $0.0094.</p>
+<p>On this set neither the gain in filled cells (0.23 and 0.15 against v0) nor the gap in printed labels changed (0.28 and 0.40) is larger than chance. Three unseen sets now, and the gain in filled cells has not been larger than chance on any of them. This post gives fifteen chance values, so about one of them would fall under 0.05 by luck; three do.</p>
+<p>One thing repeated. A form in this set prints "* attach a copy if you hold a licence" inside its licence cell. That cell is right in 0 of 5 runs under all3, 4 of 5 under fix2 and 5 of 5 under unguarded v0. I picked it out after the runs, because it is the fault the second fix was made for.</p>
+<p>Sources indicate that what 39 of 42 hides. The second alert marks 39 of 42 wrong runs on this set, where the first marks 5 (the first also marks 1 of 18 right runs, the second 7). It looked like the one clear win. Then I split it by form:.</p>
+<p>The 60 runs of the third set by form and by the key's result. "Marked by look" is the second alert, "marked by alert" the first; Sentry prints "(no value)" for zero.</p>
+<p>On three forms it marks all 15 runs: 38 wrong ones and 7 right ones. On the fourth it marks one run of 15, the one that saved no file. A correct fill written by script gets marked on the same three forms: the rule reads an unticked "other (  )" option, the examiners' empty score brackets and an unticked "no (  )" as hints left behind. In 16 of the 39 wrong runs it marks, its reason points only at cells the key accepts. 39 of 42 is a fact about which forms were in the set.</p>
+<p>Industry observers note that trace and span ids are beside each picture above. One more, the monitor on the second alert:.</p>
+<p>It has been revealed that pictured while open, in Korean time (UTC+9). The matter opened on 24 marked runs of the hour before I created the monitor and stayed open for three hours. The third set ran inside that time, so its runs opened no issue of their own.</p>
+<p>Conversations. Sort the list by errors and the top rows are all runs of all3. Its guard and its failure messages come back as tool errors, so the version whose guard says no is the one that looks worst. A v0 write over a printed label is an ok span and adds nothing to this column. Errors here count how often something mentioned no.</p>
+<p>The 80 Qwen4 runs on sets A and B. The tile says 79 agent runs: the looping run was killed before its agent span was sent. With 10 errors it sits on the tenth row, below the picture; the top row is another run of the same form that reached the 900-second limit. The third row joins two attempts under one name: one cut off when its sandbox stopped, and the counted run, which took 8.5 minutes.</p>
+<p>According to recent reports, broken tool calls. The 774 wrong writes of section 2 are ok spans. The calls my guard or rhwp refused do show as errors. Of the 2,165 failed tool spans I read back from Sentry, 2,158 sit under error.type: _OTHER, so a range error from rhwp and a refusal by the guard can't be told apart in a widget without the attributes I added.</p>
+<p>Sentry's own Tool Details indicated me one thing I hadn't looked for. The tick-box tool I added in the first fix failed on every call on the third set, 78 of 78. The squares it was asked for are printed characters, or the cell has no tick box at all, and the model went on to mark them by writing text.</p>
+<p>It has been revealed that the 60 Haiku runs of the third set. The tick-box tool is registered under two names, with and without rhwp's prefix, so it has two rows: 60 and 18 calls, every one an error. The 48 and 20 errors on the two read tools are rhwp's "handle not open": Haiku asked to read the document before the call that opens it had returned, in 54 of the 60 runs.</p>
+<p>Wasted tokens. The 56 alternating calls used about 1.0M of that run's 1.4M tokens, nearly all of them cache reads of the same growing prompt. (Sentry's header reads 1.3M: it received 99 of the run's 100 model calls, 1.37M tokens.) On the third set 13.3M of Haiku's 14.9M input tokens were cache reads, $0.607 for 60 runs.</p>
+<p>Recent findings suggest that reports for the makers of @sentry/pi. Three of these findings are written up as bug reports, with one reproduction that needs no model: a local model shown with a 1M context window and a cost, error.type _OTHER for every failure a tool words itself, and a killed run with no invoke_agent span.</p>
+<p id="sec-end-781">It has been revealed that forms shown or quoted: Uiwang City, Incheon Metropolitan City and the Ministry of Agriculture, Food and Rural Affairs, all published under the Korea Open Government License (KOGL) type 1. The applicant is invented. Qwen4 is by Alibaba and Gemma 4 by Google, both Apache-2.0, run from GGUF files by Unsloth.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="breaking-polling-uk-government-tenders-in-python-with-zero-api-ke-669.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)</a></li><li><a href="want-to-get-rich-with-property-heres-what-most-investors-get-wron-789.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Want to Get Rich with Property? Here’s What Most Investors Get Wrong!</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/sihyeon/my-sentry-alert-marked-39-of-42-wrong-runs-on-korean-government-forms-then-i-split-it-by-form-95p" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="bitcoin-hashrate-falls-below-1-zhs-as-miners-face-pressure-analys-790.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #790. Bitcoin Hashrate Falls Below 1 ZH/s as Miners Face Pres</a></div>
+        <div><a href="tech-report-how-to-compress-large-powerpoint-pptx-files-locally-i-782.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #782. Tech Report: How to Compress Large PowerPoint (.pptx) F &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="want-to-get-rich-with-property-heres-what-most-investors-get-wron-789.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #789. Want to Get Rich with Property? Here’s What Most Investors Get Wrong!
+        </a>
+        
+        <a href="tech-report-before-retiring-a-model-count-the-editor-audience-not-788.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #788. Tech Report: Before Retiring a Model, Count the Editor Audience, Not Raw Grants
+        </a>
+        
+        <a href="tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #787. Tech Report: Keep a Grant Snapshot Before Disabling a Shared AI Model
+        </a>
+        
+        <a href="tech-report-how-to-compress-large-powerpoint-pptx-files-locally-i-782.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #782. Tech Report: How to Compress Large PowerPoint (.pptx) Files Locally in Your Browser (No Upload, 100% Private)
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="bitcoin-hashrate-falls-below-1-zhs-as-miners-face-pressure-analys-790.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #790. Bitcoin Hashrate Falls Below 1 ZH/s as Miners Face Pressure, Analyst Maps Next BTC Targets</a></li><li style="margin-bottom:5px;"><a href="tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #781. Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-compress-large-powerpoint-pptx-files-locally-i-782.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #782. Tech Report: How to Compress Large PowerPoint (.pptx) Files Locally in Your Browser (No Upload, 100% Private)</a></li><li style="margin-bottom:5px;"><a href="how-to-secure-lambda-extension-management-apis-784.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #784. How to Secure Lambda Extension Management APIs</a></li><li style="margin-bottom:5px;"><a href="my-backup-heartbeat-skipped-281-of-288-checks-a-day-why-green-cro-785.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #785. My backup heartbeat skipped 281 of 288 checks a day: why green cron alerts lie</a></li><li style="margin-bottom:5px;"><a href="dejan-lovren-makes-feelings-clear-after-mo-salahs-christmas-day-p-751.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #751. Dejan Lovren Makes Feelings Clear After Mo Salah’s Christmas Day Post Causes a Stir</a></li><li style="margin-bottom:5px;"><a href="tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #787. Tech Report: Keep a Grant Snapshot Before Disabling a Shared AI Model</a></li><li style="margin-bottom:5px;"><a href="tech-report-before-retiring-a-model-count-the-editor-audience-not-788.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #788. Tech Report: Before Retiring a Model, Count the Editor Audience, Not Raw Grants</a></li><li style="margin-bottom:5px;"><a href="prediction-after-plunging-33-this-ftse-100-growth-stock-will-rise-791.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #791. Prediction: after plunging 33% this FTSE 100 growth stock will rise 52% in 2027!</a></li><li style="margin-bottom:5px;"><a href="the-fifa-rule-that-can-benefit-sheffield-wednesday-in-january-763.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #763. The FIFA rule that can benefit Sheffield Wednesday in January</a></li><li style="margin-bottom:5px;"><a href="ive-scoured-ikea-for-the-best-items-all-year-here-are-my-top-9-fi-771.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #771. I’ve scoured IKEA for the best items all year — here are my top 9 finds for 2026</a></li><li style="margin-bottom:5px;"><a href="tech-report-man-city-ffp-expert-makes-8216very-severe8217-punishm-748.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #748. Tech Report: Man City FFP: Expert makes &amp;#8216;very severe&amp;#8217; punishment prediction with huge appeal verdict tipped</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
