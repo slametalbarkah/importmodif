@@ -5,9 +5,51 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:56:17 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 15:56:17 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:31:37 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 19:31:37 +0700</pubDate>
     
+            <item>
+                <title>Breaking: Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini &amp; ChatGPT</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-day-4-of-building-geo-from-zero-catching-a-chatgpt-tempo-851.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-day-4-of-building-geo-from-zero-catching-a-chatgpt-tempo-851.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:25:59 +0700</pubDate>
+                <description>The easiest trap in GEO (Generative Engine Optimization) is testing your product on your own daily AI account, screenshotting a response powered by hidden chat memory, and declaring victory. Nobody trusts self-congratulatory screenshots—and honestly, we almost fooled ourselves to...</description>
+            </item>
+            <item>
+                <title>How to Test Whether Your CLAUDE.md Is Too Long</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-test-whether-your-claudemd-is-too-long-857.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-test-whether-your-claudemd-is-too-long-857.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:24:05 +0700</pubDate>
+                <description>Run the same tasks without a CLAUDE.md, with a short one and with your full one. In a recent development, anthropic's December guide for Claude Code tells you to remove unnecessary instructions from it. Mine grew from 326 bytes to 16,152 in four months. A clean-up brought it down...</description>
+            </item>
+            <item>
+                <title>Breaking: How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-track-competitor-google-ads-in-google-sheets-with-861.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-track-competitor-google-ads-in-google-sheets-with-861.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:23:13 +0700</pubDate>
+                <description>Industry observers note that this guide uses an Apify Actor that turns a domain, an advertiser ID or a brand name into flat JSON ad rows, then builds a daily competitor-ad monitor in n8n with Google Sheets and Slack. I built the Actor, Google Ads Transparency Scraper — Competitor...</description>
+            </item>
+            <item>
+                <title>Industry News: Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassin</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-nvidia-engineer-rejects-free-geforce-gpu-sharing-dr-856.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-nvidia-engineer-rejects-free-geforce-gpu-sharing-dr-856.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:15:00 +0700</pubDate>
+                <description>It has been revealed that alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s newly introduced open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual ma...</description>
+            </item>
+            <item>
+                <title>Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/got-1000-2-magnificent-ai-stocks-to-buy-before-2027-817.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/got-1000-2-magnificent-ai-stocks-to-buy-before-2027-817.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:00:02 +0700</pubDate>
+                <description>By Patrick Sanders – Dec 26, 2026 at 7:00AM EST. 10 stocks we like better than Amazon ›. Sources indicate that this has been a challenging year for artificial intelligence (AI) stocks, as a downturn in the sector has taken a lot of wind out of their sails in the second half of th...</description>
+            </item>
+            <item>
+                <title>Inflation-weary shoppers turn to AI agents to spot discounts</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-868.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-868.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:00:00 +0700</pubDate>
+                <description>Serge Salager is CEO of Visualping, a page-monitoring service that has seen a sharp increase in people of its price-tracking tool.Jennifer Gauthier/The Globe and Mail. It’s midafternoon, and an e-mail lands in your inbox with the subject line “NOTABLE” and a red siren-light emoji...</description>
+            </item>
             <item>
                 <title>Tech Report: Keep a Grant Snapshot Before Disabling a Shared AI Model</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html</link>
@@ -70,48 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/which-google-account-should-own-your-gemini-api-key-616.html</guid>
                 <pubDate>Sat, 26 Dec 2026 01:20:02 +0700</pubDate>
                 <description>Originally published on the Eden AI blog. Put a production Gemini API key in a dedicated Google Cloud project that your company controls, with more than one company identity able to administer it. Google's Gemini API policy states serious violations may lead to permanent closure ...</description>
-            </item>
-            <item>
-                <title>OpenAI Daybreak Blue still refuses to solve a trivial XOR challenge</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/openai-daybreak-blue-still-refuses-to-solve-a-trivial-xor-challen-621.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/openai-daybreak-blue-still-refuses-to-solve-a-trivial-xor-challen-621.html</guid>
-                <pubDate>Sat, 26 Dec 2026 01:19:21 +0700</pubDate>
-                <description>In a recent development, an OpenAI user with Daybreak Blue access ran a basic cryptography challenge and watched 6.1-Sol refuse to break a trivial XOR lock. The incident mirrors recent complaints that Anthropic has watered down its reasoning models, and it suggests the behavior i...</description>
-            </item>
-            <item>
-                <title>BBVA will bar customers from giving AI agents their bank passwords</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/bbva-will-bar-customers-from-giving-ai-agents-their-bank-password-571.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/bbva-will-bar-customers-from-giving-ai-agents-their-bank-password-571.html</guid>
-                <pubDate>Sat, 26 Dec 2026 01:15:16 +0700</pubDate>
-                <description>BBVA is changing its contract to bar customers from giving AI agents their bank passwords. Under the fresh terms, customers who share them anyway will be bound by the transactions that follow. The Spanish bank’s changes take effect on 24 February 2027. It has been revealed that t...</description>
-            </item>
-            <item>
-                <title>Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/forget-alphabet-berkshire-hathaways-biggest-ai-opportunity-might--564.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/forget-alphabet-berkshire-hathaways-biggest-ai-opportunity-might--564.html</guid>
-                <pubDate>Sat, 26 Dec 2026 01:15:02 +0700</pubDate>
-                <description>By Prosper Junior Bakiny – Dec 25, 2026 at 1:15PM EST. 10 stocks we like better than Berkshire Hathaway ›. Last year, Berkshire Hathaway (BRKA +0.33%) (BRKB +0.41%) initiated a position in Alphabet (GOOG +1.30%) (GOOGL +1.21%), a leader in cloud computing and artificial intellige...</description>
-            </item>
-            <item>
-                <title>Claude can now store your passwords and sign in to websites for you</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/claude-can-now-store-your-passwords-and-sign-in-to-websites-for-y-575.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/claude-can-now-store-your-passwords-and-sign-in-to-websites-for-y-575.html</guid>
-                <pubDate>Sat, 26 Dec 2026 01:13:04 +0700</pubDate>
-                <description>Claude can now store people’s website passwords and sign in for them. If users choose, it can do this without asking each time, even during scheduled tasks that run while they are away. Anthropic announced saved logins on Tuesday. The feature is in beta and is reaching US owners ...</description>
-            </item>
-            <item>
-                <title>‘Artificial’ Review: Luca Guadagnino’s Dark and Campy Tech Comedy Highlights Just How Stupid the Road to Smarter AI Has Already Been</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/artificial-review-luca-guadagninos-dark-and-campy-tech-comedy-hig-573.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/artificial-review-luca-guadagninos-dark-and-campy-tech-comedy-hig-573.html</guid>
-                <pubDate>Sat, 26 Dec 2026 01:09:00 +0700</pubDate>
-                <description>In a recent development, editor’s Note: This review was originally published during the 2026 Latest York Film Festival. Neon releases the film on Christmas Day. In case anyone at the world premiere of Luca Guadagnino’s “Artificial” wasn’t already thinking of the OpenAI biopic as ...</description>
-            </item>
-            <item>
-                <title>Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/andreessen-horowitz-backed-nudify-and-ai-companion-apps-watchdog--580.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/andreessen-horowitz-backed-nudify-and-ai-companion-apps-watchdog--580.html</guid>
-                <pubDate>Sat, 26 Dec 2026 00:45:19 +0700</pubDate>
-                <description>Andreessen Horowitz has invested in AI apps that could make sexualised images of people or run sexual chatbots, according to a watchdog report. The Tech Transparency Project, a nonprofit that investigates large tech companies, published its findings on Tuesday. It indicates the v...</description>
             </item>
 </channel>
 </rss>

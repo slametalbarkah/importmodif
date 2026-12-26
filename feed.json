@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "790",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/bitcoin-hashrate-falls-below-1-zhs-as-miners-face-pressure-analys-790.html",
-      "title": "Bitcoin Hashrate Falls Below 1 ZH/s as Miners Face Pressure, Analyst Maps Next BTC Targets",
-      "content_text": "In a recent development, bitcoin’s hashrate has fallen below 1 ZH/s as mining profitability weakens and operating costs pressure miners. The latest decline exceeds 14%, according to market analyst Darkfost. This follows an even deeper drawdown of more than 18% recorded in August. Recent findings suggest that meanwhile, Bitcoin traders are watching lower price levels after BTC failed to sustain its recent recovery. Market analyst Kaz expects another decline toward 47,500-48,000 before a potential",
-      "image": "https://blockonomi.com/wp-content/uploads/2019/03/bitcoin-mining.jpg",
-      "date_published": "2026-12-26T15:52:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "781",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html",
-      "title": "Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.",
-      "content_text": "Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Recent findings suggest that my agent fills in Korean government application forms, and I built a Sentry alert to tell me when a form comes back wrong. On four forms it had never seen, the alert marked 39 of 42 wrong runs. Then I split that by form: on three of the four it had marked every run, the 7 fully right ones among them. Recent findings suggest that that was my second alert. The first ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx9bvzdrhwshbhjk5i324.png",
-      "date_published": "2026-12-26T15:52:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "782",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-how-to-compress-large-powerpoint-pptx-files-locally-i-782.html",
-      "title": "Tech Report: How to Compress Large PowerPoint (.pptx) Files Locally in Your Browser (No Upload, 100% Private)",
-      "content_text": "Large PowerPoint decks are notorious for ballooning to 50 MB, 100 MB, or more—making them painful to email, share on Slack, or upload to LMS/portal forms. Most online \"PPTX compressor\" websites solve this by asking you to upload your presentation to a remote server, which is a non-starter for confidential pitch decks, financial reports, or internal roadmaps. Fortunately, modern browsers have everything needed to shrink .pptx files 100% locally on your own machine—zero uploads, zero server proces",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkhvbndi8ksd8o32xo30o.png",
-      "date_published": "2026-12-26T15:52:11+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "784",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-secure-lambda-extension-management-apis-784.html",
-      "title": "How to Secure Lambda Extension Management APIs",
-      "content_text": "Canonical version: https://thelooplet.com/posts/how-to-secure-lambda-extension-management-apis. Recent findings suggest that TL;DR: Two security flaws in unrelated serverless projects show that missing authentication on extension management APIs is a common problem. Teams should treat any unauthenticated API as a high priority for fixes. Two security flaws in unrelated serverless projects reveal that missing authentication on extension management APIs is a common problem. Teams should treat any ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frwebw96wipdv5lizqqlk.png",
-      "date_published": "2026-12-26T15:51:29+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "785",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/my-backup-heartbeat-skipped-281-of-288-checks-a-day-why-green-cro-785.html",
-      "title": "My backup heartbeat skipped 281 of 288 checks a day: why green cron alerts lie",
-      "content_text": "In a recent development, in late November I ran a deliberate alert drill on a multi-tenant SaaS I operate solo. The drill uncovered two silent failures that had been sitting behind green dashboards. My payments heartbeat was skipping its check on 288 of 288 runs a day. My backup freshness check was skipping 281 of 288 runs a day, about 97% of every sweep. Nothing threw an error. The external heartbeat monitor stayed green the whole time. According to recent reports, the setup is deliberately bor",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpqi7t6s2xby881v1lvet.png",
-      "date_published": "2026-12-26T15:51:28+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "751",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/dejan-lovren-makes-feelings-clear-after-mo-salahs-christmas-day-p-751.html",
-      "title": "Dejan Lovren Makes Feelings Clear After Mo Salah’s Christmas Day Post Causes a Stir",
-      "content_text": "Dejan Lovren has defended Mohamed Salah on social media after his former Liverpool teammate's annual Christmas Day family photo drew criticism on social media again. On December 25, 2026, Salah shared a picture of himself, his wife Magi and their three children in matching pyjamas beside a Christmas tree, captioned \"#MerryChristmas\". It has been revealed that he has posted a family Christmas photo every year since 2019, and this was his first since leaving Liverpool for Trabzonspor in the summer",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-26-dec-2026-07-59-am-4500.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T15:50:24+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "787",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html",
-      "title": "Tech Report: Keep a Grant Snapshot Before Disabling a Shared AI Model",
-      "content_text": "During an incident, switching off a shared AI model can look like a quick way to remove access. In MonkeyAI, the model editor reads the authorization lists and the model's enabled flag independently, so disabling a model does not, by itself, erase what the editor demonstrates as granted. The useful move is to capture those grant lists as their own rollback snapshot and keep editor state separate from server enforcement. Recent findings suggest that in MonkeyAI's model editor code, authorization.",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fil0bxpw0cya6nu0e82bd.png",
-      "date_published": "2026-12-26T15:50:16+07:00",
+      "id": "851",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-day-4-of-building-geo-from-zero-catching-a-chatgpt-tempo-851.html",
+      "title": "Breaking: Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini & ChatGPT",
+      "content_text": "The easiest trap in GEO (Generative Engine Optimization) is testing your product on your own daily AI account, screenshotting a response powered by hidden chat memory, and declaring victory. Nobody trusts self-congratulatory screenshots—and honestly, we almost fooled ourselves today. This is the Day 4 (2026-12-26) field log for iFlow Auto (formerly iFlow Automation, an independent cross-device AI automation, Computer Use, and AI Desktop Agent platform maintained by gw123; global site iflow.mytoo",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fiflow.mytool.zone%2Fapi%2Fpublic%2Fblog%2Fmedia%2Fgeo-day4-chatgpt-gemini-zero-memory-breakthrough%2F2026-12-26-day4-chatgpt-q09-clean-my4e6q8g.jpg",
+      "date_published": "2026-12-26T19:25:59+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "788",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-before-retiring-a-model-count-the-editor-audience-not-788.html",
-      "title": "Tech Report: Before Retiring a Model, Count the Editor Audience, Not Raw Grants",
-      "content_text": "In a recent development, retiring a model in a team workspace is as much a communication task as a configuration task: someone needs a defensible list of people whose model menu may change. A common shortcut is to copy the model editor's groupIds and memberIds arrays and treat their lengths as the audience. That number can overcount overlapping grants and undercount people reached through a group. It also cannot answer access questions by itself. The useful hand-check is to expand group IDs agai",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgpp8665glubl1phnx5x.png",
-      "date_published": "2026-12-26T15:50:01+07:00",
+      "id": "852",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-review-note-that-notes-no-fix-yet-stops-being-evidence-once-its-852.html",
+      "title": "A review note that notes \"no fix yet\" stops being evidence once its files change",
+      "content_text": "Industry observers note that A code review is a claim about a particular tree. When a review finds a defect, Mishe asks the owning role to record a disposition: fix it, revert it, or explain why it is acceptable. A disposition that states \"still present at HEAD; no fix yet\" is treated as live knowledge. It suppresses the same finding on later passes, so the backlog does not keep asking the same question. That works only while the claim is still true. In a recent development, on 26 December, a ba",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvc6dp9wtk5nat625upmr.png",
+      "date_published": "2026-12-26T19:25:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "791",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/prediction-after-plunging-33-this-ftse-100-growth-stock-will-rise-791.html",
-      "title": "Prediction: after plunging 33% this FTSE 100 growth stock will rise 52% in 2027!",
-      "content_text": "You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy Now' stock!. Industry observers note that this incredible UK growth stock has been a fan favourite for years, but nothing climbs in a straight line forever. Its shares have beaten the retreat in the final months 2026. H",
-      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg",
-      "date_published": "2026-12-26T15:46:00+07:00",
+      "id": "854",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-long-to-crack-a-password-my-mac-guessed-16-mill-854.html",
+      "title": "Industry News: How long to crack a password? My Mac guessed 16 million a second",
+      "content_text": "Originally published on tabishapps.com. Recent findings suggest that the test: I measured how many password guesses an Apple M3 Pro Mac can check per second, using a fast hash (MD5), a slow hash (PBKDF2 with 600,000 rounds) and scrypt. Then I worked out how long common password types last. Sources indicate that the result: with a fast hash the Mac checked about 16 million guesses a second, so a random 8-letter lowercase password fell in 1.9 hours on average. With the slow hash it managed 42 a se",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzuvam62d6ig22f8p58st.png",
+      "date_published": "2026-12-26T19:25:45+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "763",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-fifa-rule-that-can-benefit-sheffield-wednesday-in-january-763.html",
-      "title": "The FIFA rule that can benefit Sheffield Wednesday in January",
-      "content_text": "Adam is an EFL journalist for Football League World, specialising in Leeds United, with experience in matchday reporting. He joined FLW in summer 2023. According to recent reports, he began his career as a writer for LeedsAllOver and has also written for EFL Analysis, leedsunited.news and MOT Leeds News. Alongside his writing, Adam works as a tactics and data analyst and co-hosts the All Stats Aren't We podcast. He has conducted exclusive interviews with former Leeds players Brian Deane and Ian ",
-      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/06/copy-of-copy-of-copy-of-flw-fi-3000x1500-27.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T15:45:12+07:00",
+      "id": "853",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-use-codex-no-coding-needed-853.html",
+      "title": "How to Use Codex — No Coding Needed",
+      "content_text": "By Paragon AI MAG — Series 8, Episode 15. About one in five people using OpenAI's coding agent is not a programmer at all. Picture an office worker with five monthly spreadsheets that never match. She types one plain sentence. A minute later, one clean summary file sits in her folder. She wrote no code. Sources indicate that normal ChatGPT answers in text, and you still copy, paste and format everything yourself. Codex is OpenAI's AI agent for software work: you describe a job in plain words, it",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6alff2pp74pxhn72tdyq.png",
+      "date_published": "2026-12-26T19:25:45+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "771",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/ive-scoured-ikea-for-the-best-items-all-year-here-are-my-top-9-fi-771.html",
-      "title": "I’ve scoured IKEA for the best items all year — here are my top 9 finds for 2026",
-      "content_text": "Sources indicate that whenever I need savvy storage, clever multi-functional pieces or space-saving ideas, IKEA is always my go-to store. And it’s almost impossible for me to shop for a single item without leaving with a trolley packed full of stylish accessories and homeware. This year’s lineup has been no exception. Sources indicate that playful color tones defined 2026, alongside striking, versatile pieces that combined practicality with flair. And since I’ve been writing about product introd",
-      "image": "https://cdn.mos.cms.futurecdn.net/RyPNZxe57tAPSJuSnp4rHX-2000-80.jpg",
-      "date_published": "2026-12-26T15:45:00+07:00",
+      "id": "855",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/black-box-distillation-in-practice-training-a-small-model-on-clos-855.html",
+      "title": "Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling",
+      "content_text": "Industry observers note that TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks. The price: it collapses on out-of-distribution inputs, and you never know whether the teacher can't teach you something or just won't. Teacher: GPT-4o (closed, text output only). Student: Qwen2.5-1.5B-Instruct. Dataset: 5,000 samples covering math reasoning, code generation, and instruction following. Training: LoRA, rank 64, all linear layers, lr 1e-4, 3 ep",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv4w0n60w207se5h718y2.jpg",
+      "date_published": "2026-12-26T19:25:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "748",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-man-city-ffp-expert-makes-8216very-severe8217-punishm-748.html",
-      "title": "Tech Report: Man City FFP: Expert makes &#8216;very severe&#8217; punishment prediction with huge appeal verdict tipped",
-      "content_text": "A football finance expert has made a Manchester City FFP punishment prediction, with the club only expected to have a minor appeal win. In September, Man City were found guilty on 114 of 115 charges after being accused of breaching the Premier League’s FFP rules between 2009 and 2018. Despite this, Enzo Maresca‘s side continue to insist on their innocence, and their appeal hearing concluded this month. It has been widely reported that the appeal verdict should be revealed in January, though this",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/03/26102832/F365-Two-Badges-Lord-Pannick-Manchester-City-Premier-League.jpg",
-      "date_published": "2026-12-26T15:42:44+07:00",
+      "id": "844",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--844.html",
+      "title": "Tech Report: Don't Throw Away Fireplace Ash This Christmas – These 5 Garden Plants Could Benefit From a Free Winter Soil Fix",
+      "content_text": "Sources indicate that there’s nothing cozier than a wood fire in winter, and sitting in front of the flickering flames is even more enjoyable when you know you can use the leftover wood ash as a soil fix in your garden. Whether you use a wood-burning stove or a fireplace, wood ash can be a useful fertilizer, too. So don't throw wood ash away, thinking it's just another waste product, because there are plenty of popular garden plants that can benefit from it. You can use wood ash in the garden in",
+      "image": "https://cdn.mos.cms.futurecdn.net/sCDjTk8AADjn97qTV9ebC3-2000-80.jpg",
+      "date_published": "2026-12-26T19:25:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "758",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/sven-botman-data-reveal-shows-why-newcastle-should-accept-january-758.html",
-      "title": "Sven Botman data reveal shows why Newcastle should accept January offer",
-      "content_text": "Recent findings suggest that correspondent\n\nAUTHORITY\nFootball journalist with experience at Reach PLC and PA Media; University of Central Lancashire graduate. FOCUS\nFan-engagement content and match analysis across the Premier League and Championship. THE INSIGHT\nOliver utilises a network of club and industry contacts to deliver verified reporting and fan-first content. He provides the human stories behind the results to ensure fans get the full picture as it happens. Sven Botman leads the Premi",
-      "image": "https://media.assettype.com/footballinsider247%2F2026-12-21%2F86uku6or%2FSven-Botman-Matthias-Jaissle.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "date_published": "2026-12-26T15:40:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "760",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/own-it-lock-stock-and-barrel-football-finance-expert-not-ruling-o-760.html",
-      "title": "‘Own it lock, stock and barrel’ – Football finance expert not ruling out summer takeover at Liverpool",
-      "content_text": "One football finance expert isn’t ruling out the possibility of a change of ownership at Liverpool FC by next summer. Spearheaded by Amit Bhatia, the 1892 Holdings consortium purchased a 38% stake in the Merseyside club in August, with the option to assume a majority shareholding within 12 months. The investment group was granted approval from the relevant regulatory bodies earlier this month. Current owners Fenway Sports Group (FSG) continue to maintain operational control at Anfield, but the b",
-      "image": "https://cdn.empireofthekop.com/2026/12/john-henry-amit-bhatia.jpg",
-      "date_published": "2026-12-26T15:39:43+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "792",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-i-asked-chatgpt-to-find-me-the-next-nvidia-stock-an-792.html",
-      "title": "Industry News: I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…",
-      "content_text": "You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy Now' stock!. Nvidia stock may have come off the boil in 2026, but it’s still been a monster winner long term. Anyone who invested £5k in the chipmaker a decade ago and held on through all the ups and downs would have ma",
-      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Searching-1200x675.jpg",
-      "date_published": "2026-12-26T15:36:58+07:00",
+      "id": "857",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-test-whether-your-claudemd-is-too-long-857.html",
+      "title": "How to Test Whether Your CLAUDE.md Is Too Long",
+      "content_text": "Run the same tasks without a CLAUDE.md, with a short one and with your full one. In a recent development, anthropic's December guide for Claude Code tells you to remove unnecessary instructions from it. Mine grew from 326 bytes to 16,152 in four months. A clean-up brought it down to 13,842. I wanted to know what else I could cut, so I gave Sonnet 5.6 six small tasks, 108 runs in total. Industry observers note that with the short file, Claude followed these rules at least as often, and a run cost",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fztctgwy9asi59tkijaw6.png",
+      "date_published": "2026-12-26T19:24:05+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "745",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/boko-haram-kills-56-chad-soldiers-near-niger-border-army-states-745.html",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army states",
-      "content_text": "The Lake Chad region frequently sees Chadian forces targeted by Boko Haram. Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army. More than 200 Boko Haram members were killed including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured. Industry observers note that chadian soldiers are frequently ",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-      "date_published": "2026-12-26T15:34:20+07:00",
+      "id": "859",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-fixing-canonicals-redirects-and-sitemaps-in-headles-859.html",
+      "title": "Latest Update: Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15",
+      "content_text": "According to recent reports, A hypothetical scenario worth planning for: a decoupled site introduces fast, then search traffic drops because its pages point crawlers at the wrong host. Decoupling moves metadata rendering from PHP templates into JavaScript, while WordPress keeps generating SEO metadata from the backend. If those backend URLs reach public pages unchanged, crawlers can index the CMS host instead of the frontend. Six pieces need handling on purpose: canonicals, redirects, sitemaps, ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwvydn2ynigsksczk3s40.jpg",
+      "date_published": "2026-12-26T19:23:30+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "754",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/transfer-news-live-vinicius-jr-to-arsenal-twist-nusa-talks-man-ut-754.html",
-      "title": "Transfer news LIVE: Vinicius Jr to Arsenal twist, Nusa talks; Man Utd double deal; Chelsea, Liverpool latest",
-      "content_text": "The January transfer window is now just days away from opening as the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham all battle for some huge mid-season signings. Arsenal could return with a major-money swoop for Vinicius Junior, with Real Madrid reportedly now willing to sell the Brazilian superstar. The Gunners have also made progress in talks over Antonio Nusa, while interest remains in a host of other targets including Julian Alvarez and Victor Froholdt. Manchester Uni",
-      "image": "https://static.standard.co.uk/2026/12/26/7/43/antonionusaviniciusjrkaiojorge.jpeg?width=1200&auto=webp&quality=75",
-      "date_published": "2026-12-26T15:32:46+07:00",
+      "id": "860",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-debugging-dawncad-agent-with-sentry-agent-tracing-a-860.html",
+      "title": "Latest Update: Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery",
+      "content_text": "Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. It has been revealed that dawnCAD CAD Agent is an open-source (MIT OR Apache-2.0) mechanical CAD design agent. You describe a part in millimetres, and the agent writes a DawnCAD ConstructionScript JSON object instead of raw CAD code. A deterministic toolchain validates the script against the shared Pydantic contract (dawn_cad_agent.contracts.construction), compiles it with OpenCascade (cadquer",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkrfewslwg3k6euapx9lv.png",
+      "date_published": "2026-12-26T19:23:27+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "786",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-if-you-must-vibe-code-here-are-some-projects-wed-li-786.html",
-      "title": "Latest Update: If you must vibe code, here are some projects we'd like to see",
-      "content_text": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind. In a recent development, the brave latest era of turbocharged LLM-assisted software development is here, and new projects are springing up like weeds... so we thought we'd plant some seeds. According to recent reports, the Reg FOSS desk is not a fan of generative AI, but our position feels increasingly lonely. We keep hearing of the miracles possible with LLM-augmented development, and w",
-      "image": "https://image.theregister.com/5308699.jpg?imageId=5308699&x=0&y=22.5&cropw=100&croph=71.67&panox=0&panoy=22.5&panow=100&panoh=71.67&width=1200&height=683",
-      "date_published": "2026-12-26T15:32:00+07:00",
+      "id": "861",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-track-competitor-google-ads-in-google-sheets-with-861.html",
+      "title": "Breaking: How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)",
+      "content_text": "Industry observers note that this guide uses an Apify Actor that turns a domain, an advertiser ID or a brand name into flat JSON ad rows, then builds a daily competitor-ad monitor in n8n with Google Sheets and Slack. I built the Actor, Google Ads Transparency Scraper — Competitor PPC Ads (No Login), so I'm the one who gets paid when it runs. Every row count, format breakdown and field below is from live runs on 2026-12-18, 2026-12-19 and 2026-12-26 (UTC). In a recent development, requests are fo",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxeaipict6ji2danhfg87.png",
+      "date_published": "2026-12-26T19:23:13+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "846",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-tax-preparer-you-can-trust-signs-your-return-and-charges-a-set--846.html",
+      "title": "A Tax Preparer You Can Trust Signs Your Return and Charges a Set Fee",
+      "content_text": "Industry observers note that before you hire a tax preparer, look up their credentials in the IRS’s free directory and ask what they charge. Walk away from anyone who won’t sign your return, wants a share of your refund, or offers to have it sent to their own account. According to recent reports, when a paid tax preparer gets your return wrong, you owe any extra tax, not the preparer. The IRS holds you accountable for every item on the return. Industry observers note that in most states, all it ",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/tax-preparer-pen-signature-price-tag.webp",
+      "date_published": "2026-12-26T19:20:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "774",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/prime-videos-5-part-psychological-thriller-miniseries-is-an-easy--774.html",
-      "title": "Prime Video’s 5-Part Psychological Thriller Miniseries Is An Easy One-Night Weekend Binge",
-      "content_text": "According to recent reports, prime Video’s 5-part psychological thriller stars Jodie Comer as a kidnapping survivor and makes for an easy one-night weekend binge in under 5 hours. Even though this series was released ten years ago, it still holds up as one of the most gripping mystery thriller series to binge in just one sitting on both Prime Video and Peacock, delivering peak levels of edge-of-your-seat suspense from start to finish. Led by one of Comer's most impressive onscreen performances, ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jodie-comer-in-thirteen.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T15:30:18+07:00",
+      "id": "823",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/5-masterpiece-fantasy-books-better-than-their-tv-adaptations-823.html",
+      "title": "5 Masterpiece Fantasy Books Better Than Their TV Adaptations",
+      "content_text": "In a recent development, hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/w_203_unit_04736_rt.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:16:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "764",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-we-need-to-upgrade-middlesbrough-backed-to-take-transfer-764.html",
-      "title": "Breaking: \"We need to upgrade” - Middlesbrough backed to take transfer action with 16-goal ace",
-      "content_text": "According to recent reports, james is a writer and sub-editor for Football League World, specialising in Stoke City, and has published more than 1,600 articles for the site since joining in 2025. He has conducted an exclusive interview with former Stoke defender Ryan Shotton. He currently works as a journalism coordinator in BBC Radio Stoke's sport team, and previously completed a work experience placement with TEAMtalk. His university dissertation, The Importance of Set Pieces in Football, rece",
-      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/3000x1500-48.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T15:30:12+07:00",
+      "id": "815",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/heres-how-many-shares-of-target-youd-need-for-1000-in-yearly-divi-815.html",
+      "title": "Here's How Many Shares of Target You'd Need for $1,000 in Yearly Dividends",
+      "content_text": "By Stefon Walters – Dec 26, 2026 at 7:16AM EST. 10 stocks we like better than Target ›. Industry observers note that although Target's (TGT -1.52%) stock is up over 64% this year (as of Dec. 22), an underrated part of investing in it is its dividend. With a 2.9% dividend yield, it's one of the higher-yielding stocks in the S&P 500. It's also nearly three times the yield you'd receive from an S&P 500 exchange-traded fund (ETF). Right now, Target's annualized dividend is $4.64 per share, so to rec",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F322a53e69f12e44a0332df3ad49a6cb731b6cbba-1280x720.png&w=1200&op=resize",
+      "date_published": "2026-12-26T19:16:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "768",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data--768.html",
-      "title": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off",
-      "content_text": "By Ryan Vanzo – Dec 26, 2026 at 3:30AM EST. 10 stocks we like better than Space Exploration Technologies ›. Space Exploration Technologies (SPCX +0.15%) is already one of the largest artificial intelligence infrastructure companies on Earth. Its AI segment generated $7.56 billion of its $14.6 billion in third-quarter revenue. But SpaceX's most ambitious plan is off the planet: orbital data centers (ODCs) running Nvidia (NVDA +0.72%) chips, powered by solar energy, and released on Starship, the l",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fadbe19b311406f5fb7911871e0f7d7aab1c8df64-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-26T15:30:01+07:00",
+      "id": "831",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/best-deals-on-gaming-laptops-831.html",
+      "title": "Best deals on gaming laptops",
+      "content_text": "According to recent reports, as we reach the end of 2026, the RAMpocalypse continues to force prices of all kinds of tech ever higher. But we've still been scouring the online shelves looking for gaming laptop deals that we would stand by—and there are still some great lappys to be found for the discerning shopper. In a recent development, below, we've curated a selection of the best gaming laptop deals we've spotted online at different price levels. Remember that this list isn't exhaustive, but",
+      "image": "https://cdn.mos.cms.futurecdn.net/g9z5AxmPWDfZuwquynZPyP-1920-80.jpg",
+      "date_published": "2026-12-26T19:15:06+07:00",
       "language": "en",
       "tags": [
         "Hardware & Chips"
       ]
     },
     {
-      "id": "795",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-get-your-tax-refund-faster-and-make-a-initiative-for-it-795.html",
-      "title": "How To Get Your Tax Refund Faster And Make A Initiative For It",
-      "content_text": "Industry observers note that your tax refund may be the biggest single deposit you get all year. Credit Karma cites research that 70% of Americans rely on their refund to cover basic living expenses, so waiting an extra month for it isn’t a small thing. In partnership with Credit Karma Tax, we’re going to walk through the fastest way to file, the mistakes that hold refunds up, and how to make a plan for the money before it arrives. If you’re ready to get started with Credit Karma Tax and want to",
-      "image": "https://thecollegeinvestor.com/cdn-cgi/image/dpr=1%2Cf=auto%2Cfit=cover%2Ch=675%2Cq=85%2Csharpen=1%2Cw=1200/wp-content/uploads/2025/12/Bigger-Tax-Refunds-Are-Coming-In-2026.jpg",
-      "date_published": "2026-12-26T15:30:00+07:00",
+      "id": "856",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-nvidia-engineer-rejects-free-geforce-gpu-sharing-dr-856.html",
+      "title": "Industry News: Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassin",
+      "content_text": "It has been revealed that alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s newly introduced open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual machines (VMs) share one GeForce GPU, a licensed feature typically relegated to enterprise cards, for free. Courbot called Rasmusson’s email “nonsensical LLM word salad,” and the latter replied by saying there’s a conflict",
+      "image": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-2560-80.jpg",
+      "date_published": "2026-12-26T19:15:00+07:00",
       "language": "en",
       "tags": [
-        "General"
+        "AI & Tech"
       ]
     },
     {
-      "id": "772",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-netflix-is-set-to-remove-113-movies-next-week-here--772.html",
-      "title": "Industry News: Netflix is set to remove 113 movies next week — here are the 5 you need to watch before it’s too late",
-      "content_text": "2027 is almost here (it's coming around fast), and while Netflix will kick off the new year with a huge library drop on January 1, on the same date, an equally vast collection of movies will be waving goodbye to the streaming service. On the first day of January 2027, Netflix is set to remove more than 100 movies. Streaming services regularly refresh their libraries at the start of each newly introduced month, but 113 movies leaving is a lot. It would be impossible to watch them all between now ",
-      "image": "https://cdn.mos.cms.futurecdn.net/UzVPphg7wJmWRFBFTwTdxT-2000-80.jpg",
-      "date_published": "2026-12-26T15:30:00+07:00",
+      "id": "819",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/5-ways-to-optimize-your-new-apple-watch-for-sleep-tracking-to-mak-819.html",
+      "title": "5 ways to optimize your new Apple watch for sleep tracking — to make sure your sleep score is accurate",
+      "content_text": "Unwrapped an Apple Watch this Christmas and heading into the new year with serious health goals? You're in the right place. As well as looking at how you can get the most out of Apple Watch sleep and health data here, we've also got advice from two sleep experts. The Apple Watch 12 ranks among the best sleep trackers you can buy in 2026, according to our tech reviewers. By day its going to count your steps, log your workouts, and send important notifications straight to your wrist. By night it w",
+      "image": "https://cdn.mos.cms.futurecdn.net/ikuhFezZHepk9UscDYxBPo-1920-80.jpg",
+      "date_published": "2026-12-26T19:15:00+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "766",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/3-strikers-millwall-should-target-in-january-as-josh-coburns-inju-766.html",
-      "title": "3 strikers Millwall should target in January as Josh Coburn’s injury problems continue",
-      "content_text": "Sources indicate that millwall have been plagued by injuries this season, hurting their play-off hopes. A strong January transfer window is needed to revive their chances, with the striker position especially in need of strengthening. Sources indicate that mihailo Ivanovic, Tairyk Arconte and Josh Coburn have all been sidelined at different points this season, and Alex Neil has not had a consistent outlet up front for his side. Now, with the latest injury concern to Coburn, the Lions need to rec",
-      "image": "https://cdn.the72.co.uk/wp-content/uploads/2026/12/Divin-Mubama.jpg",
-      "date_published": "2026-12-26T15:30:00+07:00",
+      "id": "810",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/premier-league-form-table-updated-ahead-of-17th-round-of-2026-27--810.html",
+      "title": "Premier League form table updated ahead of 17th round of 2026-27 EPL matches",
+      "content_text": "This is how the Premier League form table looks ahead of the seventeenth round of EPL matches, which include Newcastle United v Manchester City. Matthias Jaissle and his Newcastle United team are in action on Saturday. An 8pm kick-off at St James’ Park. Newcastle United facing Manchester City. The visitors arrive at a point in time when they are making more headlines for events off the pitch, than on it. Premier League form table on the morning of Saturday 26 December 2026. The last six PL resul",
+      "image": "https://www.themag.co.uk/assets/pre-match-manchester-united-december-2026-newcastle-nufc.jpg",
+      "date_published": "2026-12-26T19:11:26+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "759",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/stefan-borson-drops-verdict-on-man-city-transfer-embargo-after-ap-759.html",
-      "title": "Stefan Borson drops verdict on Man City 'transfer embargo' after appeal update",
-      "content_text": "Manchester City are unlikely to be slapped with a transfer embargo in the case of a failed appeal against the Premier League. That is according to former Man City financial adviser Stefan Borson, who exclusively told Football Insider that relegating the club and restricting purchases would be seen as \"unfair\". Football fans all over the country are waiting anxiously for the result of Man City's appeal after being found guilty of 114 finance-related charges. The Citizens' lawyer, Lord David Panni",
-      "image": "https://media.assettype.com/footballinsider247%2F2026-11-23%2Fr102hetq%2FEnzo-Maresca?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "date_published": "2026-12-26T15:30:00+07:00",
+      "id": "816",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/would-you-pay-9x-sales-for-a-defense-stock-because-this-private-e-816.html",
+      "title": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
+      "content_text": "By Rich Smith – Dec 26, 2026 at 7:07AM EST. It's a strange time to be a defense investor in the second quarter of the 21st century. In a recent development, for the longest time -- basically from the fall of the Soviet Union to a week before Tuesday -- defense investing was simple. Post-Cold War consolidation reduced the number of big defense prime contractors to a mere handful. If you knew Boeing, General Dynamics, Huntington Ingalls, Lockheed Martin, and Northrop Grumman, you basically underst",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fecebe7edaf47f796adb480914c54a18530c83f11-5500x3500.jpg&w=1200&op=resize",
+      "date_published": "2026-12-26T19:07:01+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "845",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-how-long-do-you-have-to-return-that-outdoor-gift-a-qu-845.html",
+      "title": "Tech Report: How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.",
+      "content_text": "It has been revealed that if you buy through our links, we may earn an affiliate commission. This supports our mission to get more people active and outside.Learn about Outside Online's affiliate link policy. An REI store in Long Island (Photo: \tNewsday LLC / Contributor via Getty). Recent findings suggest that we’ll be the first to acknowledge that shopping for a hiker is a hard thing to do—especially for people who don’t hike. Between constantly evolving categories, like tents and shoes, and i",
+      "image": "https://cdn.backpacker.com/wp-content/uploads/2024/11/REI-long-island.jpg",
+      "date_published": "2026-12-26T19:05:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "746",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-why-donnarumma-is-struggling-and-what-man-city-shou-746.html",
-      "title": "Industry News: Why Donnarumma is struggling - and what Man City should do",
-      "content_text": "For any manager, putting successful teams together is a bit like a chef finding the right mix of ingredients. My recipe was always a strong spine down the middle of the pitch with pace out wide, then putting as many players with a winning mentality as I could find into my squad, and getting the right balance between defence and attack. Even if I achieved all of the above, however, finding a winning formula was always helped by having two players at each end of the pitch who could win me games in",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
-      "date_published": "2026-12-26T15:28:00+07:00",
+      "id": "836",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/7-muscle-cars-with-6-cylinder-engines-836.html",
+      "title": "7 Muscle Cars With 6-Cylinder Engines",
+      "content_text": "In the American automotive consciousness, talk of muscle cars is dominated by veneration for the beloved V8. This isn't without reason. Muscle cars of the day — namely the Fords and Chevys — offered a wide variety of trims and engine options, but the most ferocious ones were V8s that chugged gasoline like it was water and they were dying of thirst. The heyday of muscle cars was also the heyday of substantial-block V8s and of ringing out every last ounce of power from an engine possible. Recent f",
+      "image": "https://www.jalopnik.com/img/gallery/7-muscle-cars-with-6-cylinder-engines/l-intro-1798002342.jpg",
+      "date_published": "2026-12-26T19:05:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "747",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/now-it-looks-a-bit-spicy-hart-on-keepers-tears-and-trophies-747.html",
-      "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
-      "content_text": "Joe Hart earned 75 England caps and won trophies with Manchester City and Celtic. Joe Hart loved nothing more than diving around, getting muddy, \"fighting and punching\" in his six-yard box. He was also pretty good at it. Coming through at Shrewsbury, being part of Manchester City's first title-winning Premier League team and then having a late career revival at Celtic, the former England goalkeeper is now a BBC Match of the Day pundit. Hart has been speaking to Kelly Somers as part of the BBC's ",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/27d5/live/0762f7f0-f95c-11f1-b36e-f5b06db2f034.jpg",
-      "date_published": "2026-12-26T15:27:40+07:00",
+      "id": "837",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-united-airlines-co-pilot-incapacitated-captain-calls--837.html",
+      "title": "Tech Report: United Airlines Co-Pilot Incapacitated, Captain Calls Flight Attendant To Cockpit — ‘I’m Just Too Busy Up Here By Myself’",
+      "content_text": "“I’m just too busy up here by myself.” That’s what the captain of United Airlines flight 800 told Denver Approach. He was descending through 16,500 feet with 206 people on board. His first officer was incapacitated and he was alone in the cockpit. Meanwhile, according to a Denver Fire dispatch transcript, rescuers on the ground were trying to find out whether the first officer was breathing. The captain couldn’t find another pilot on the Boston to Denver flight, so he brought a flight attendant ",
+      "image": "https://viewfromthewing.com/wp-content/uploads/2016/10/IMG_1424.jpg",
+      "date_published": "2026-12-26T19:04:34+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "756",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tottenham-xi-vs-bournemouth-predicted-lineup-confirmed-team-news--756.html",
-      "title": "Tottenham XI vs Bournemouth: Predicted lineup, confirmed team news, injury latest for Premier League today",
-      "content_text": "Your weekly briefing on Tottenham, featuring team news and expert analysis from Sam Tabuteau. It has been revealed that I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Tottenham will have Luca Williams-Barnett back for today’s Premier League meeting with Bournemouth in a boost for Roberto De Zerbi. De Zerbi issues Spurs transfer demand as January window approaches. Three Spurs youngsters who can save club millions in transfer market. Ric",
-      "image": "https://static.standard.co.uk/2026/11/05/21/45/PredictedTottenhamXI2627.png?trim=39,0,1,0&auto=webp&quality=75&width=1200",
-      "date_published": "2026-12-26T15:24:45+07:00",
+      "id": "827",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-2027-movies-that-could-break-box-office-records-inc-827.html",
+      "title": "Latest Update: 2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars",
+      "content_text": "Sources indicate that 2026 was a massive year for movies, with the likes of The Mandalorian and Grogu, Supergirl, and Spider-Man: Brand New Day all releasing this past year, the latter of which actually became the highest-grossing movie of all time domestically. Even in light of the negative reviews of Avengers: Doomsday, that movie, too, represented a major blockbuster of 2026—and, notably, one that has a thrilling sequel rolling out in 2027. Sources indicate that in fact, as exciting as 2026 h",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/the-lord-of-the-rings-gollum.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:01:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "757",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-newcastle-united-duo-named-in-top-12-worst-summer-2-757.html",
-      "title": "Industry News: Newcastle United duo named in top 12 worst summer 2026 Premier League signings",
-      "content_text": "Which players have proved to be the worst summer 2026 Premier League signings. There have been 16 rounds of Premier League football played so far. The Boxing Day schedule of matches now to face. A report from The Mail has came up with a list of of the worst Premier League signings from that last transfer window. It has been revealed that their report explaining: ‘We are almost at the halfway mark in this Premier League season and that seems like time enough to start making some judgments. Time e",
-      "image": "https://www.themag.co.uk/assets/Aladji-Bamba-France-Under-21s-1024x576.jpg",
-      "date_published": "2026-12-26T15:23:12+07:00",
+      "id": "825",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/5-best-disney-tv-shows-of-2026-825.html",
+      "title": "5 Best Disney+ TV Shows Of 2026",
+      "content_text": "It's been a big year for Disney+. Though there are fewer purely Disney+ originals than on other platforms like Netflix and Prime Video, major franchises like Star Wars and Marvel have continued to test the limits of their creative boundaries in 2026, releasing brand-latest series that showcase the best of what these fantastical worlds have to offer, experimenting with genres, characters, and formats. From political citywide unrest to powerful androids, tragic villains, and epic Greek myths, this",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-bettany-as-vision-in-visionquest.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:01:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "753",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/espanyol-striker-linked-as-january-window-approaches-753.html",
-      "title": "Espanyol striker linked as January window approaches",
-      "content_text": "In a recent development, hope you had a nice relaxing day yesterday, whatever you got up to. It was pretty chilled out here. Made dinner, lit the fire, watched some movies, could have been a lot worse, all things considered. This is gonna be a pretty short blog because there’s not a lot going on ahead of our game against Crystal Palace that we haven’t already touched on, and we’ll preview the game properly in tomorrow’s post. There’s a little bit of transfer news, with James reporting for The At",
-      "image": "https://arseblog.com/wp-content/uploads/2026/12/Screenshot-2026-12-26-at-08.19.06.webp",
-      "date_published": "2026-12-26T15:22:41+07:00",
+      "id": "822",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/pokmon-winds-waves-starter-evolution-clues-leaked-822.html",
+      "title": "Pokémon Winds & Waves Starter Evolution Clues Leaked",
+      "content_text": "Industry observers note that the reveal of Pokémon Winds and Waves was probably the most exciting part of the franchise's 30th anniversary celebrations, and there was certainly some stiff competition in that regard. TCG fans were very well serviced with their specific set, while there have been a myriad of physical releases and other products for fans to mark the occasion. All of that aside, the upcoming release of Winds and Waves is a huge moment for Pokémon as a whole for a number of reasons. ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/pokemon.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:01:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "834",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/bitcoin-etf-inflows-return-with-record-short-interest-hanging-ove-834.html",
+      "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+      "content_text": "US spot Bitcoin ETFs saw weekly net withdrawals erased on Christmas Eve as Bitcoin recovered toward $50,000. The 12 funds attracted $281.7 million on Dec. 24, reversing $274.1 million in net withdrawals over the preceding three sessions and leaving them with $7.6 million in weekly inflows. In a recent development, fidelity's FBTC led Thursday's inflows with $140.8 million, followed by BlackRock's IBIT with $135.7 million, according to Farside Investors. Bitwise's BITB attracted $5.2 million, whi",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-christmas-inflows.webp",
+      "date_published": "2026-12-26T19:00:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "850",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-a-19th-century-farmer-photographed-the-first-ev-850.html",
+      "title": "Industry News: How a 19th-Century Farmer Photographed the First-Ever Snowflake",
+      "content_text": "Photography has unlocked so many of life’s secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the “Snowflake Man.”. Born in 1865, Bentley was an American farmer from Jericho, Vermont, who was obsessed with the weather and, in particular, snowflakes. Unable to attend school because the dairy farm he lived on was too remote, he relied on his mother, who instilled in him a love of learning. Sources indicate that according to a recen",
+      "image": "https://petapixel.com/assets/uploads/2026/12/Wilson-Bentley-Snowflakes.jpg",
+      "date_published": "2026-12-26T19:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "838",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-the-u-2-dragon-lady-flies-above-70000-feet-pilots-w-838.html",
+      "title": "Latest Update: The U-2 Dragon Lady Flies Above 70,000 Feet & Pilots Wear Spacesuits To Survive",
+      "content_text": "With the retirement of the Lockheed SR-71 Blackbird in the 1990s, the Lockheed U-2 Dragon Lady once again took its place as the US Air Force's highest-altitude crewed aircraft. At the altitudes it operates at, pilots need to have special pressurized suits. They don the David Clark S1034 suit, which belongs to the same broader family of David Clark pressure-suit technology as NASA's S1035 Advanced Crew Escape Suit. That suit was previously used by astronauts on the Space Shuttle. Both offer full-",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/u-2-dragon-lady-at-high-altitude.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "824",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/20-years-later-doctor-who-director-explains-what-the-shows-scarie-824.html",
+      "title": "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
+      "content_text": "Ask a Doctor Who fan what their favorite scary episode is, and you’re guaranteed at least half will pick “Blink” or perhaps “Midnight.” They’re not bad episodes by any means, and they’re certainly terrifying, but as someone who grew up in a very religious family, only one episode kept me up at night with nightmares. Enter “The Impossible Planet” and “Satan’s Pit.” Even 20 years later, sitting in a packed cinema to watch the two-parter — now transformed into a 118-minute Doctor Who: The Satan Pit",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/doctor-who-ood.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:00:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "826",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/netflix-is-officially-removing-robert-pattinsons-twilight-saga-ah-826.html",
+      "title": "Netflix Is Officially Removing Robert Pattinson’s ‘Twilight’ Saga Ahead of Spin-Off Series",
+      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/twilight-movie-screencaps-com-2249.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:00:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "833",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/this-simple-lifting-technique-helps-you-get-the-most-out-of-every-833.html",
+      "title": "This Simple Lifting Technique Helps You Get the Most Out of Every Set to Build Muscle Faster",
+      "content_text": "By now, you probably have some understanding that to grow muscle and get stronger, you have to regularly and progressively challenge your muscles. And as you get stronger, that often means increasing the weight you’re lifting. Recent findings suggest that but there are times when increasing your weights is simply not an option. Maybe you have limited equipment, you’re nursing an injury and don’t want to go too hard too fast, or you don’t feel comfortable lifting heavier without a spotter. Whatev",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/5e2d83ce-f7fb-410f-a917-588543e1ddf2.jpg?crop=1xw:0.75xh;0xw,0.06xh&resize=1200:*",
+      "date_published": "2026-12-26T19:00:03+07:00",
       "language": "en",
       "tags": [
         "General"

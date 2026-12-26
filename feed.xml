@@ -8,223 +8,218 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:56:17 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 15:56:17 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:31:37 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 19:31:37 +0700</pubDate>
     
         <item>
-            <title>Bitcoin Hashrate Falls Below 1 ZH/s as Miners Face Pressure, Analyst Maps Next BTC Targets</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/bitcoin-hashrate-falls-below-1-zhs-as-miners-face-pressure-analys-790.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/bitcoin-hashrate-falls-below-1-zhs-as-miners-face-pressure-analys-790.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:52:19 +0700</pubDate>
-            <description>In a recent development, bitcoin’s hashrate has fallen below 1 ZH/s as mining profitability weakens and operating costs pressure miners. The latest decline exceeds 14%, according to market analyst Darkfost. This follows an even deeper drawdown of more than 18% recorded in August....</description>
+            <title>Breaking: Day 4 of Building GEO from Zero: Catching a ChatGPT Temporary Chat False Positive and Real Breakthroughs on Gemini &amp; ChatGPT</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-day-4-of-building-geo-from-zero-catching-a-chatgpt-tempo-851.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-day-4-of-building-geo-from-zero-catching-a-chatgpt-tempo-851.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:59 +0700</pubDate>
+            <description>The easiest trap in GEO (Generative Engine Optimization) is testing your product on your own daily AI account, screenshotting a response powered by hidden chat memory, and declaring victory. Nobody trusts self-congratulatory screenshots—and honestly, we almost fooled ourselves to...</description>
         </item>
         <item>
-            <title>Tech Report: My Sentry alert marked 39 of 42 wrong runs on Korean government forms. Then I split it by form.</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-sentry-alert-marked-39-of-42-wrong-runs-on-korean--781.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:52:19 +0700</pubDate>
-            <description>Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Recent findings suggest that my agent fills in Korean government application forms, and I built a Sentry alert to tell me when a form comes back wrong. On four forms it had nev...</description>
+            <title>A review note that notes "no fix yet" stops being evidence once its files change</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/a-review-note-that-notes-no-fix-yet-stops-being-evidence-once-its-852.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/a-review-note-that-notes-no-fix-yet-stops-being-evidence-once-its-852.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:46 +0700</pubDate>
+            <description>Industry observers note that A code review is a claim about a particular tree. When a review finds a defect, Mishe asks the owning role to record a disposition: fix it, revert it, or explain why it is acceptable. A disposition that states "still present at HEAD; no fix yet" is tr...</description>
         </item>
         <item>
-            <title>Tech Report: How to Compress Large PowerPoint (.pptx) Files Locally in Your Browser (No Upload, 100% Private)</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-how-to-compress-large-powerpoint-pptx-files-locally-i-782.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-how-to-compress-large-powerpoint-pptx-files-locally-i-782.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:52:11 +0700</pubDate>
-            <description>Large PowerPoint decks are notorious for ballooning to 50 MB, 100 MB, or more—making them painful to email, share on Slack, or upload to LMS/portal forms. Most online "PPTX compressor" websites solve this by asking you to upload your presentation to a remote server, which is a no...</description>
+            <title>Industry News: How long to crack a password? My Mac guessed 16 million a second</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-long-to-crack-a-password-my-mac-guessed-16-mill-854.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-long-to-crack-a-password-my-mac-guessed-16-mill-854.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:45 +0700</pubDate>
+            <description>Originally published on tabishapps.com. Recent findings suggest that the test: I measured how many password guesses an Apple M3 Pro Mac can check per second, using a fast hash (MD5), a slow hash (PBKDF2 with 600,000 rounds) and scrypt. Then I worked out how long common password t...</description>
         </item>
         <item>
-            <title>How to Secure Lambda Extension Management APIs</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-secure-lambda-extension-management-apis-784.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-secure-lambda-extension-management-apis-784.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:51:29 +0700</pubDate>
-            <description>Canonical version: https://thelooplet.com/posts/how-to-secure-lambda-extension-management-apis. Recent findings suggest that TL;DR: Two security flaws in unrelated serverless projects show that missing authentication on extension management APIs is a common problem. Teams should ...</description>
+            <title>How to Use Codex — No Coding Needed</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-use-codex-no-coding-needed-853.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-use-codex-no-coding-needed-853.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:45 +0700</pubDate>
+            <description>By Paragon AI MAG — Series 8, Episode 15. About one in five people using OpenAI's coding agent is not a programmer at all. Picture an office worker with five monthly spreadsheets that never match. She types one plain sentence. A minute later, one clean summary file sits in her fo...</description>
         </item>
         <item>
-            <title>My backup heartbeat skipped 281 of 288 checks a day: why green cron alerts lie</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/my-backup-heartbeat-skipped-281-of-288-checks-a-day-why-green-cro-785.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/my-backup-heartbeat-skipped-281-of-288-checks-a-day-why-green-cro-785.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:51:28 +0700</pubDate>
-            <description>In a recent development, in late November I ran a deliberate alert drill on a multi-tenant SaaS I operate solo. The drill uncovered two silent failures that had been sitting behind green dashboards. My payments heartbeat was skipping its check on 288 of 288 runs a day. My backup ...</description>
+            <title>Black-Box Distillation in Practice: Training a Small Model on Closed API Outputs — What I Gained and Where It Hit the Ceiling</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/black-box-distillation-in-practice-training-a-small-model-on-clos-855.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/black-box-distillation-in-practice-training-a-small-model-on-clos-855.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:36 +0700</pubDate>
+            <description>Industry observers note that TL;DR: Using nothing but text returned by an API, you can lift a 1.5B model by 20–40 points on specific tasks. The price: it collapses on out-of-distribution inputs, and you never know whether the teacher can't teach you something or just won't. Teach...</description>
         </item>
         <item>
-            <title>Dejan Lovren Makes Feelings Clear After Mo Salah’s Christmas Day Post Causes a Stir</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/dejan-lovren-makes-feelings-clear-after-mo-salahs-christmas-day-p-751.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/dejan-lovren-makes-feelings-clear-after-mo-salahs-christmas-day-p-751.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:50:24 +0700</pubDate>
-            <description>Dejan Lovren has defended Mohamed Salah on social media after his former Liverpool teammate's annual Christmas Day family photo drew criticism on social media again. On December 25, 2026, Salah shared a picture of himself, his wife Magi and their three children in matching pyjama...</description>
+            <title>Tech Report: Don't Throw Away Fireplace Ash This Christmas – These 5 Garden Plants Could Benefit From a Free Winter Soil Fix</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--844.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-dont-throw-away-fireplace-ash-this-christmas-these-5--844.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:25:00 +0700</pubDate>
+            <description>Sources indicate that there’s nothing cozier than a wood fire in winter, and sitting in front of the flickering flames is even more enjoyable when you know you can use the leftover wood ash as a soil fix in your garden. Whether you use a wood-burning stove or a fireplace, wood as...</description>
         </item>
         <item>
-            <title>Tech Report: Keep a Grant Snapshot Before Disabling a Shared AI Model</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-keep-a-grant-snapshot-before-disabling-a-shared-ai-mo-787.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:50:16 +0700</pubDate>
-            <description>During an incident, switching off a shared AI model can look like a quick way to remove access. In MonkeyAI, the model editor reads the authorization lists and the model's enabled flag independently, so disabling a model does not, by itself, erase what the editor demonstrates as ...</description>
+            <title>How to Test Whether Your CLAUDE.md Is Too Long</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-test-whether-your-claudemd-is-too-long-857.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-test-whether-your-claudemd-is-too-long-857.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:24:05 +0700</pubDate>
+            <description>Run the same tasks without a CLAUDE.md, with a short one and with your full one. In a recent development, anthropic's December guide for Claude Code tells you to remove unnecessary instructions from it. Mine grew from 326 bytes to 16,152 in four months. A clean-up brought it down...</description>
         </item>
         <item>
-            <title>Tech Report: Before Retiring a Model, Count the Editor Audience, Not Raw Grants</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-before-retiring-a-model-count-the-editor-audience-not-788.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-before-retiring-a-model-count-the-editor-audience-not-788.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:50:01 +0700</pubDate>
-            <description>In a recent development, retiring a model in a team workspace is as much a communication task as a configuration task: someone needs a defensible list of people whose model menu may change. A common shortcut is to copy the model editor's groupIds and memberIds arrays and treat th...</description>
+            <title>Latest Update: Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-fixing-canonicals-redirects-and-sitemaps-in-headles-859.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-fixing-canonicals-redirects-and-sitemaps-in-headles-859.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:23:30 +0700</pubDate>
+            <description>According to recent reports, A hypothetical scenario worth planning for: a decoupled site introduces fast, then search traffic drops because its pages point crawlers at the wrong host. Decoupling moves metadata rendering from PHP templates into JavaScript, while WordPress keeps g...</description>
         </item>
         <item>
-            <title>Prediction: after plunging 33% this FTSE 100 growth stock will rise 52% in 2027!</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/prediction-after-plunging-33-this-ftse-100-growth-stock-will-rise-791.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/prediction-after-plunging-33-this-ftse-100-growth-stock-will-rise-791.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:46:00 +0700</pubDate>
-            <description>You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy...</description>
+            <title>Latest Update: Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-debugging-dawncad-agent-with-sentry-agent-tracing-a-860.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-debugging-dawncad-agent-with-sentry-agent-tracing-a-860.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:23:27 +0700</pubDate>
+            <description>Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. It has been revealed that dawnCAD CAD Agent is an open-source (MIT OR Apache-2.0) mechanical CAD design agent. You describe a part in millimetres, and the agent writes a DawnCA...</description>
         </item>
         <item>
-            <title>The FIFA rule that can benefit Sheffield Wednesday in January</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/the-fifa-rule-that-can-benefit-sheffield-wednesday-in-january-763.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/the-fifa-rule-that-can-benefit-sheffield-wednesday-in-january-763.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:45:12 +0700</pubDate>
-            <description>Adam is an EFL journalist for Football League World, specialising in Leeds United, with experience in matchday reporting. He joined FLW in summer 2023. According to recent reports, he began his career as a writer for LeedsAllOver and has also written for EFL Analysis, leedsunited...</description>
+            <title>Breaking: How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-track-competitor-google-ads-in-google-sheets-with-861.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-track-competitor-google-ads-in-google-sheets-with-861.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:23:13 +0700</pubDate>
+            <description>Industry observers note that this guide uses an Apify Actor that turns a domain, an advertiser ID or a brand name into flat JSON ad rows, then builds a daily competitor-ad monitor in n8n with Google Sheets and Slack. I built the Actor, Google Ads Transparency Scraper — Competitor...</description>
         </item>
         <item>
-            <title>I’ve scoured IKEA for the best items all year — here are my top 9 finds for 2026</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/ive-scoured-ikea-for-the-best-items-all-year-here-are-my-top-9-fi-771.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/ive-scoured-ikea-for-the-best-items-all-year-here-are-my-top-9-fi-771.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:45:00 +0700</pubDate>
-            <description>Sources indicate that whenever I need savvy storage, clever multi-functional pieces or space-saving ideas, IKEA is always my go-to store. And it’s almost impossible for me to shop for a single item without leaving with a trolley packed full of stylish accessories and homeware. Th...</description>
+            <title>A Tax Preparer You Can Trust Signs Your Return and Charges a Set Fee</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/a-tax-preparer-you-can-trust-signs-your-return-and-charges-a-set--846.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/a-tax-preparer-you-can-trust-signs-your-return-and-charges-a-set--846.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:20:00 +0700</pubDate>
+            <description>Industry observers note that before you hire a tax preparer, look up their credentials in the IRS’s free directory and ask what they charge. Walk away from anyone who won’t sign your return, wants a share of your refund, or offers to have it sent to their own account. According t...</description>
         </item>
         <item>
-            <title>Tech Report: Man City FFP: Expert makes &amp;#8216;very severe&amp;#8217; punishment prediction with huge appeal verdict tipped</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-man-city-ffp-expert-makes-8216very-severe8217-punishm-748.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-man-city-ffp-expert-makes-8216very-severe8217-punishm-748.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:42:44 +0700</pubDate>
-            <description>A football finance expert has made a Manchester City FFP punishment prediction, with the club only expected to have a minor appeal win. In September, Man City were found guilty on 114 of 115 charges after being accused of breaching the Premier League’s FFP rules between 2009 and ...</description>
+            <title>5 Masterpiece Fantasy Books Better Than Their TV Adaptations</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/5-masterpiece-fantasy-books-better-than-their-tv-adaptations-823.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/5-masterpiece-fantasy-books-better-than-their-tv-adaptations-823.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:16:12 +0700</pubDate>
+            <description>In a recent development, hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusi...</description>
         </item>
         <item>
-            <title>Sven Botman data reveal shows why Newcastle should accept January offer</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/sven-botman-data-reveal-shows-why-newcastle-should-accept-january-758.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/sven-botman-data-reveal-shows-why-newcastle-should-accept-january-758.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:40:00 +0700</pubDate>
-            <description>Recent findings suggest that correspondent
-
-AUTHORITY
-Football journalist with experience at Reach PLC and PA Media; University of Central Lancashire graduate. FOCUS
-Fan-engagement content and match analysis across the Premier League and Championship. THE INSIGHT
-Oliver utilises ...</description>
+            <title>Here's How Many Shares of Target You'd Need for $1,000 in Yearly Dividends</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/heres-how-many-shares-of-target-youd-need-for-1000-in-yearly-divi-815.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/heres-how-many-shares-of-target-youd-need-for-1000-in-yearly-divi-815.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:16:01 +0700</pubDate>
+            <description>By Stefon Walters – Dec 26, 2026 at 7:16AM EST. 10 stocks we like better than Target ›. Industry observers note that although Target's (TGT -1.52%) stock is up over 64% this year (as of Dec. 22), an underrated part of investing in it is its dividend. With a 2.9% dividend yield, i...</description>
         </item>
         <item>
-            <title>‘Own it lock, stock and barrel’ – Football finance expert not ruling out summer takeover at Liverpool</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/own-it-lock-stock-and-barrel-football-finance-expert-not-ruling-o-760.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/own-it-lock-stock-and-barrel-football-finance-expert-not-ruling-o-760.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:39:43 +0700</pubDate>
-            <description>One football finance expert isn’t ruling out the possibility of a change of ownership at Liverpool FC by next summer. Spearheaded by Amit Bhatia, the 1892 Holdings consortium purchased a 38% stake in the Merseyside club in August, with the option to assume a majority shareholding...</description>
+            <title>Best deals on gaming laptops</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/best-deals-on-gaming-laptops-831.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/best-deals-on-gaming-laptops-831.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:15:06 +0700</pubDate>
+            <description>According to recent reports, as we reach the end of 2026, the RAMpocalypse continues to force prices of all kinds of tech ever higher. But we've still been scouring the online shelves looking for gaming laptop deals that we would stand by—and there are still some great lappys to ...</description>
         </item>
         <item>
-            <title>Industry News: I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-i-asked-chatgpt-to-find-me-the-next-nvidia-stock-an-792.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-i-asked-chatgpt-to-find-me-the-next-nvidia-stock-an-792.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:36:58 +0700</pubDate>
-            <description>You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy...</description>
+            <title>Industry News: Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassin</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-nvidia-engineer-rejects-free-geforce-gpu-sharing-dr-856.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-nvidia-engineer-rejects-free-geforce-gpu-sharing-dr-856.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:15:00 +0700</pubDate>
+            <description>It has been revealed that alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s newly introduced open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual ma...</description>
         </item>
         <item>
-            <title>Boko Haram kills 56 Chad soldiers near Niger border, army states</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/boko-haram-kills-56-chad-soldiers-near-niger-border-army-states-745.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/boko-haram-kills-56-chad-soldiers-near-niger-border-army-states-745.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:34:20 +0700</pubDate>
-            <description>The Lake Chad region frequently sees Chadian forces targeted by Boko Haram. Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army. More than 200 Boko Ha...</description>
+            <title>5 ways to optimize your new Apple watch for sleep tracking — to make sure your sleep score is accurate</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/5-ways-to-optimize-your-new-apple-watch-for-sleep-tracking-to-mak-819.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/5-ways-to-optimize-your-new-apple-watch-for-sleep-tracking-to-mak-819.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:15:00 +0700</pubDate>
+            <description>Unwrapped an Apple Watch this Christmas and heading into the new year with serious health goals? You're in the right place. As well as looking at how you can get the most out of Apple Watch sleep and health data here, we've also got advice from two sleep experts. The Apple Watch ...</description>
         </item>
         <item>
-            <title>Transfer news LIVE: Vinicius Jr to Arsenal twist, Nusa talks; Man Utd double deal; Chelsea, Liverpool latest</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/transfer-news-live-vinicius-jr-to-arsenal-twist-nusa-talks-man-ut-754.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/transfer-news-live-vinicius-jr-to-arsenal-twist-nusa-talks-man-ut-754.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:32:46 +0700</pubDate>
-            <description>The January transfer window is now just days away from opening as the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham all battle for some huge mid-season signings. Arsenal could return with a major-money swoop for Vinicius Junior, with Real Madrid reportedly...</description>
+            <title>Premier League form table updated ahead of 17th round of 2026-27 EPL matches</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/premier-league-form-table-updated-ahead-of-17th-round-of-2026-27--810.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/premier-league-form-table-updated-ahead-of-17th-round-of-2026-27--810.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:11:26 +0700</pubDate>
+            <description>This is how the Premier League form table looks ahead of the seventeenth round of EPL matches, which include Newcastle United v Manchester City. Matthias Jaissle and his Newcastle United team are in action on Saturday. An 8pm kick-off at St James’ Park. Newcastle United facing Ma...</description>
         </item>
         <item>
-            <title>Latest Update: If you must vibe code, here are some projects we'd like to see</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-if-you-must-vibe-code-here-are-some-projects-wed-li-786.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-if-you-must-vibe-code-here-are-some-projects-wed-li-786.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:32:00 +0700</pubDate>
-            <description>Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind. In a recent development, the brave latest era of turbocharged LLM-assisted software development is here, and new projects are springing up like weeds... so we thought we'...</description>
+            <title>Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/would-you-pay-9x-sales-for-a-defense-stock-because-this-private-e-816.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/would-you-pay-9x-sales-for-a-defense-stock-because-this-private-e-816.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:07:01 +0700</pubDate>
+            <description>By Rich Smith – Dec 26, 2026 at 7:07AM EST. It's a strange time to be a defense investor in the second quarter of the 21st century. In a recent development, for the longest time -- basically from the fall of the Soviet Union to a week before Tuesday -- defense investing was simpl...</description>
         </item>
         <item>
-            <title>Prime Video’s 5-Part Psychological Thriller Miniseries Is An Easy One-Night Weekend Binge</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/prime-videos-5-part-psychological-thriller-miniseries-is-an-easy--774.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/prime-videos-5-part-psychological-thriller-miniseries-is-an-easy--774.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:30:18 +0700</pubDate>
-            <description>According to recent reports, prime Video’s 5-part psychological thriller stars Jodie Comer as a kidnapping survivor and makes for an easy one-night weekend binge in under 5 hours. Even though this series was released ten years ago, it still holds up as one of the most gripping my...</description>
+            <title>Tech Report: How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-how-long-do-you-have-to-return-that-outdoor-gift-a-qu-845.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-how-long-do-you-have-to-return-that-outdoor-gift-a-qu-845.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:05:12 +0700</pubDate>
+            <description>It has been revealed that if you buy through our links, we may earn an affiliate commission. This supports our mission to get more people active and outside.Learn about Outside Online's affiliate link policy. An REI store in Long Island (Photo: 	Newsday LLC / Contributor via Gett...</description>
         </item>
         <item>
-            <title>Breaking: "We need to upgrade” - Middlesbrough backed to take transfer action with 16-goal ace</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-we-need-to-upgrade-middlesbrough-backed-to-take-transfer-764.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-we-need-to-upgrade-middlesbrough-backed-to-take-transfer-764.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:30:12 +0700</pubDate>
-            <description>According to recent reports, james is a writer and sub-editor for Football League World, specialising in Stoke City, and has published more than 1,600 articles for the site since joining in 2025. He has conducted an exclusive interview with former Stoke defender Ryan Shotton. He ...</description>
+            <title>7 Muscle Cars With 6-Cylinder Engines</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/7-muscle-cars-with-6-cylinder-engines-836.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/7-muscle-cars-with-6-cylinder-engines-836.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:05:00 +0700</pubDate>
+            <description>In the American automotive consciousness, talk of muscle cars is dominated by veneration for the beloved V8. This isn't without reason. Muscle cars of the day — namely the Fords and Chevys — offered a wide variety of trims and engine options, but the most ferocious ones were V8s ...</description>
         </item>
         <item>
-            <title>SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data--768.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data--768.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:30:01 +0700</pubDate>
-            <description>By Ryan Vanzo – Dec 26, 2026 at 3:30AM EST. 10 stocks we like better than Space Exploration Technologies ›. Space Exploration Technologies (SPCX +0.15%) is already one of the largest artificial intelligence infrastructure companies on Earth. Its AI segment generated $7.56 billion...</description>
+            <title>Tech Report: United Airlines Co-Pilot Incapacitated, Captain Calls Flight Attendant To Cockpit — ‘I’m Just Too Busy Up Here By Myself’</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-united-airlines-co-pilot-incapacitated-captain-calls--837.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-united-airlines-co-pilot-incapacitated-captain-calls--837.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:04:34 +0700</pubDate>
+            <description>“I’m just too busy up here by myself.” That’s what the captain of United Airlines flight 800 told Denver Approach. He was descending through 16,500 feet with 206 people on board. His first officer was incapacitated and he was alone in the cockpit. Meanwhile, according to a Denver...</description>
         </item>
         <item>
-            <title>How To Get Your Tax Refund Faster And Make A Initiative For It</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-get-your-tax-refund-faster-and-make-a-initiative-for-it-795.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-get-your-tax-refund-faster-and-make-a-initiative-for-it-795.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:30:00 +0700</pubDate>
-            <description>Industry observers note that your tax refund may be the biggest single deposit you get all year. Credit Karma cites research that 70% of Americans rely on their refund to cover basic living expenses, so waiting an extra month for it isn’t a small thing. In partnership with Credit...</description>
+            <title>Latest Update: 2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-2027-movies-that-could-break-box-office-records-inc-827.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-2027-movies-that-could-break-box-office-records-inc-827.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:01:18 +0700</pubDate>
+            <description>Sources indicate that 2026 was a massive year for movies, with the likes of The Mandalorian and Grogu, Supergirl, and Spider-Man: Brand New Day all releasing this past year, the latter of which actually became the highest-grossing movie of all time domestically. Even in light of ...</description>
         </item>
         <item>
-            <title>Industry News: Netflix is set to remove 113 movies next week — here are the 5 you need to watch before it’s too late</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-netflix-is-set-to-remove-113-movies-next-week-here--772.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-netflix-is-set-to-remove-113-movies-next-week-here--772.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:30:00 +0700</pubDate>
-            <description>2027 is almost here (it's coming around fast), and while Netflix will kick off the new year with a huge library drop on January 1, on the same date, an equally vast collection of movies will be waving goodbye to the streaming service. On the first day of January 2027, Netflix is ...</description>
+            <title>5 Best Disney+ TV Shows Of 2026</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/5-best-disney-tv-shows-of-2026-825.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/5-best-disney-tv-shows-of-2026-825.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:01:18 +0700</pubDate>
+            <description>It's been a big year for Disney+. Though there are fewer purely Disney+ originals than on other platforms like Netflix and Prime Video, major franchises like Star Wars and Marvel have continued to test the limits of their creative boundaries in 2026, releasing brand-latest series...</description>
         </item>
         <item>
-            <title>3 strikers Millwall should target in January as Josh Coburn’s injury problems continue</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/3-strikers-millwall-should-target-in-january-as-josh-coburns-inju-766.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/3-strikers-millwall-should-target-in-january-as-josh-coburns-inju-766.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:30:00 +0700</pubDate>
-            <description>Sources indicate that millwall have been plagued by injuries this season, hurting their play-off hopes. A strong January transfer window is needed to revive their chances, with the striker position especially in need of strengthening. Sources indicate that mihailo Ivanovic, Tairy...</description>
+            <title>Pokémon Winds &amp; Waves Starter Evolution Clues Leaked</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/pokmon-winds-waves-starter-evolution-clues-leaked-822.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/pokmon-winds-waves-starter-evolution-clues-leaked-822.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:01:18 +0700</pubDate>
+            <description>Industry observers note that the reveal of Pokémon Winds and Waves was probably the most exciting part of the franchise's 30th anniversary celebrations, and there was certainly some stiff competition in that regard. TCG fans were very well serviced with their specific set, while ...</description>
         </item>
         <item>
-            <title>Stefan Borson drops verdict on Man City 'transfer embargo' after appeal update</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/stefan-borson-drops-verdict-on-man-city-transfer-embargo-after-ap-759.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/stefan-borson-drops-verdict-on-man-city-transfer-embargo-after-ap-759.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:30:00 +0700</pubDate>
-            <description>Manchester City are unlikely to be slapped with a transfer embargo in the case of a failed appeal against the Premier League. That is according to former Man City financial adviser Stefan Borson, who exclusively told Football Insider that relegating the club and restricting purch...</description>
+            <title>Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/bitcoin-etf-inflows-return-with-record-short-interest-hanging-ove-834.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/bitcoin-etf-inflows-return-with-record-short-interest-hanging-ove-834.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:00:31 +0700</pubDate>
+            <description>US spot Bitcoin ETFs saw weekly net withdrawals erased on Christmas Eve as Bitcoin recovered toward $50,000. The 12 funds attracted $281.7 million on Dec. 24, reversing $274.1 million in net withdrawals over the preceding three sessions and leaving them with $7.6 million in weekl...</description>
         </item>
         <item>
-            <title>Industry News: Why Donnarumma is struggling - and what Man City should do</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-why-donnarumma-is-struggling-and-what-man-city-shou-746.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-why-donnarumma-is-struggling-and-what-man-city-shou-746.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:28:00 +0700</pubDate>
-            <description>For any manager, putting successful teams together is a bit like a chef finding the right mix of ingredients. My recipe was always a strong spine down the middle of the pitch with pace out wide, then putting as many players with a winning mentality as I could find into my squad, ...</description>
+            <title>Industry News: How a 19th-Century Farmer Photographed the First-Ever Snowflake</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-a-19th-century-farmer-photographed-the-first-ev-850.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-a-19th-century-farmer-photographed-the-first-ev-850.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:00:18 +0700</pubDate>
+            <description>Photography has unlocked so many of life’s secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the “Snowflake Man.”. Born in 1865, Bentley was an American farmer from Jericho, Vermont, who was obsessed with the wea...</description>
         </item>
         <item>
-            <title>'Now it looks a bit spicy' - Hart on keepers, tears and trophies</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/now-it-looks-a-bit-spicy-hart-on-keepers-tears-and-trophies-747.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/now-it-looks-a-bit-spicy-hart-on-keepers-tears-and-trophies-747.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:27:40 +0700</pubDate>
-            <description>Joe Hart earned 75 England caps and won trophies with Manchester City and Celtic. Joe Hart loved nothing more than diving around, getting muddy, "fighting and punching" in his six-yard box. He was also pretty good at it. Coming through at Shrewsbury, being part of Manchester City...</description>
+            <title>Latest Update: The U-2 Dragon Lady Flies Above 70,000 Feet &amp; Pilots Wear Spacesuits To Survive</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-the-u-2-dragon-lady-flies-above-70000-feet-pilots-w-838.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-the-u-2-dragon-lady-flies-above-70000-feet-pilots-w-838.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:00:18 +0700</pubDate>
+            <description>With the retirement of the Lockheed SR-71 Blackbird in the 1990s, the Lockheed U-2 Dragon Lady once again took its place as the US Air Force's highest-altitude crewed aircraft. At the altitudes it operates at, pilots need to have special pressurized suits. They don the David Clar...</description>
         </item>
         <item>
-            <title>Tottenham XI vs Bournemouth: Predicted lineup, confirmed team news, injury latest for Premier League today</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tottenham-xi-vs-bournemouth-predicted-lineup-confirmed-team-news--756.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tottenham-xi-vs-bournemouth-predicted-lineup-confirmed-team-news--756.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:24:45 +0700</pubDate>
-            <description>Your weekly briefing on Tottenham, featuring team news and expert analysis from Sam Tabuteau. It has been revealed that I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Tottenham will have Luca Williams-Barnett back for to...</description>
+            <title>20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/20-years-later-doctor-who-director-explains-what-the-shows-scarie-824.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/20-years-later-doctor-who-director-explains-what-the-shows-scarie-824.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:00:17 +0700</pubDate>
+            <description>Ask a Doctor Who fan what their favorite scary episode is, and you’re guaranteed at least half will pick “Blink” or perhaps “Midnight.” They’re not bad episodes by any means, and they’re certainly terrifying, but as someone who grew up in a very religious family, only one episode...</description>
         </item>
         <item>
-            <title>Industry News: Newcastle United duo named in top 12 worst summer 2026 Premier League signings</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-newcastle-united-duo-named-in-top-12-worst-summer-2-757.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-newcastle-united-duo-named-in-top-12-worst-summer-2-757.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:23:12 +0700</pubDate>
-            <description>Which players have proved to be the worst summer 2026 Premier League signings. There have been 16 rounds of Premier League football played so far. The Boxing Day schedule of matches now to face. A report from The Mail has came up with a list of of the worst Premier League signing...</description>
+            <title>Netflix Is Officially Removing Robert Pattinson’s ‘Twilight’ Saga Ahead of Spin-Off Series</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/netflix-is-officially-removing-robert-pattinsons-twilight-saga-ah-826.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/netflix-is-officially-removing-robert-pattinsons-twilight-saga-ah-826.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:00:12 +0700</pubDate>
+            <description>Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking n...</description>
         </item>
         <item>
-            <title>Espanyol striker linked as January window approaches</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/espanyol-striker-linked-as-january-window-approaches-753.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/espanyol-striker-linked-as-january-window-approaches-753.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:22:41 +0700</pubDate>
-            <description>In a recent development, hope you had a nice relaxing day yesterday, whatever you got up to. It was pretty chilled out here. Made dinner, lit the fire, watched some movies, could have been a lot worse, all things considered. This is gonna be a pretty short blog because there’s no...</description>
+            <title>This Simple Lifting Technique Helps You Get the Most Out of Every Set to Build Muscle Faster</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/this-simple-lifting-technique-helps-you-get-the-most-out-of-every-833.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/this-simple-lifting-technique-helps-you-get-the-most-out-of-every-833.html</guid>
+            <pubDate>Sat, 26 Dec 2026 19:00:03 +0700</pubDate>
+            <description>By now, you probably have some understanding that to grow muscle and get stronger, you have to regularly and progressively challenge your muscles. And as you get stronger, that often means increasing the weight you’re lifting. Recent findings suggest that but there are times when...</description>
         </item>
 </channel>
 </rss>
