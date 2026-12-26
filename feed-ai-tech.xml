@@ -5,9 +5,16 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:45:54 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 06:45:54 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:43:03 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 11:43:03 +0700</pubDate>
     
+            <item>
+                <title>Tech Report: t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-t3os-is-open-source-a-headless-ubuntu-built-only-for--738.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-t3os-is-open-source-a-headless-ubuntu-built-only-for--738.html</guid>
+                <pubDate>Sat, 26 Dec 2026 11:35:01 +0700</pubDate>
+                <description>Theo Browne, of T3, released t3os on December 25, 2026, and the pitch is deliberately narrow: this is not an operating system for you. It is a headless box for your coding agents. According to recent reports, that framing matters. t3os is not a newly introduced Linux distribution...</description>
+            </item>
             <item>
                 <title>KaliGPT an agentic AI for offensive security workflows</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/kaligpt-an-agentic-ai-for-offensive-security-workflows-715.html</link>
@@ -105,13 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/get-found-by-local-customers-for-free-finish-your-google-business-610.html</guid>
                 <pubDate>Sat, 26 Dec 2026 00:30:00 +0700</pubDate>
                 <description>Recent findings suggest that claim your free Google Business Profile, the listing that highlights your business to nearby customers on Google Search and Maps, and fill in every field before you pay for ads. Then copy the same name, address, phone number, and hours to your other f...</description>
-            </item>
-            <item>
-                <title>Latest Update: OpenAI aims its own retail spaces for its devices, job listings show</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-openai-aims-its-own-retail-spaces-for-its-devices-j-581.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-openai-aims-its-own-retail-spaces-for-its-devices-j-581.html</guid>
-                <pubDate>Sat, 26 Dec 2026 00:28:54 +0700</pubDate>
-                <description>Sam Altman at OpenAI DevDay in San Francisco, 29 September 2026. OpenAI plans to sell its hardware in retail spaces of its own, as well as through other retailers, two of its job listings show. Customers would try a device there, buy it, and get support for it. Recent findings su...</description>
             </item>
 </channel>
 </rss>

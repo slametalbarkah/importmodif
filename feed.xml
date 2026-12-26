@@ -8,9 +8,198 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:45:54 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 06:45:54 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:43:03 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 11:43:03 +0700</pubDate>
     
+        <item>
+            <title>Tech Report: Six venues, one hourly rate: building a live funding-rate arbitrage scanner on Cloudflare Pages</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-six-venues-one-hourly-rate-building-a-live-funding-ra-735.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-six-venues-one-hourly-rate-building-a-live-funding-ra-735.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:36:07 +0700</pubDate>
+            <description>FundingArb Terminal is live at https://stark-funding-arb.pages.dev. It pulls current perpetual funding rates from six venues, puts them on the same hourly basis, and ranks the delta-neutral pairs: long the perp on the venue paying the lowest (or most negative) funding, short the ...</description>
+        </item>
+        <item>
+            <title>Latest Update: Building a live Ink Mainnet radar on Cloudflare Pages, inside the Workers subrequest limit</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-building-a-live-ink-mainnet-radar-on-cloudflare-pag-736.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-building-a-live-ink-mainnet-radar-on-cloudflare-pag-736.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:35:54 +0700</pubDate>
+            <description>According to recent reports, ink Terminal (InkPulse) is live at https://stark-ink-terminal.pages.dev. It reads Ink Mainnet (chain ID 57073) directly from the public RPC and shows three things: a pool radar across Ink DEXs and launchpads, a feed of large ETH and ERC-20 moves, and ...</description>
+        </item>
+        <item>
+            <title>Cancel Video Generation Jobs in Creator Publishing: Async States for Marketplaces</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/cancel-video-generation-jobs-in-creator-publishing-async-states-f-737.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/cancel-video-generation-jobs-in-creator-publishing-async-states-f-737.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:35:04 +0700</pubDate>
+            <description>Short answer: cancellation is a state transition, not a delete button. Keep the job record, accept a cancellation request only from a cancellable state, and publish one terminal outcome that the creator UI can verify. For a marketplace auto-tagging library, that small distinction...</description>
+        </item>
+        <item>
+            <title>Tech Report: t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-t3os-is-open-source-a-headless-ubuntu-built-only-for--738.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-t3os-is-open-source-a-headless-ubuntu-built-only-for--738.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:35:01 +0700</pubDate>
+            <description>Theo Browne, of T3, released t3os on December 25, 2026, and the pitch is deliberately narrow: this is not an operating system for you. It is a headless box for your coding agents. According to recent reports, that framing matters. t3os is not a newly introduced Linux distribution...</description>
+        </item>
+        <item>
+            <title>Latest Update: How Audio Delay Works: Time, Feedback, and Mix Explained for Developers</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-how-audio-delay-works-time-feedback-and-mix-explain-739.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-how-audio-delay-works-time-feedback-and-mix-explain-739.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:34:49 +0700</pubDate>
+            <description>Recent findings suggest that delay is one of the simplest audio effects to understand. It is also one of the easiest to build badly. The idea is plain. Take the sound. Wait a short time. Play it again, a little quieter. That is an echo. Three controls decide how that echo behaves...</description>
+        </item>
+        <item>
+            <title>Connected claims: closing the gaps between FNOL and settlement with events</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/connected-claims-closing-the-gaps-between-fnol-and-settlement-wit-740.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/connected-claims-closing-the-gaps-between-fnol-and-settlement-wit-740.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:34:25 +0700</pubDate>
+            <description>By Sukanya Dey, Content Team at Neutrinos. Sources indicate that an insurance claim rarely lives in one system. The first notice of loss (FNOL) arrives through a portal or a call centre. The policy sits in a core system. A surveyor works from an app, a repairer sends invoices by ...</description>
+        </item>
+        <item>
+            <title>Low-Latency Workloads with AWS Local Zones &amp; Outposts</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/low-latency-workloads-with-aws-local-zones-outposts-741.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/low-latency-workloads-with-aws-local-zones-outposts-741.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:34:23 +0700</pubDate>
+            <description>Most enterprise applications run comfortably in a standard AWS Region. Yet some workloads simply cannot tolerate a 40–100 ms round trip back to a distant Region—or legally cannot let customer data leave national borders. High-frequency trading, real-time multiplayer gaming, live ...</description>
+        </item>
+        <item>
+            <title>Fixing video2dataset 403/429 Failures: Bulk InternVid, HowTo100M, HD-VILA-100M &amp; AudioSet to S3/GCS/R2</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/fixing-video2dataset-403429-failures-bulk-internvid-howto100m-hd--742.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/fixing-video2dataset-403429-failures-bulk-internvid-howto100m-hd--742.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:33:55 +0700</pubDate>
+            <description>Published by the FlashData engineering team. Full reference: canonical guide on flashdata.dev. Automated media extraction applies strictly to content you own or hold permission to process. In a recent development, internVid, HowTo100M, HD-VILA-100M, AudioSet, YouTube-8M, and LAIO...</description>
+        </item>
+        <item>
+            <title>Routing Algorithms: Distance Vector, Link State, OSPF</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/routing-algorithms-distance-vector-link-state-ospf-743.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/routing-algorithms-distance-vector-link-state-ospf-743.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:33:49 +0700</pubDate>
+            <description>First published on CodeKairo, where the figures in this note are animated step by step. According to recent reports, in short: Routing is how a network decides the path packets take from one network to another. Routers build routing tables, either configured by hand (static routi...</description>
+        </item>
+        <item>
+            <title>10 Darkest Santa Claus Comics</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/10-darkest-santa-claus-comics-721.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/10-darkest-santa-claus-comics-721.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:30:18 +0700</pubDate>
+            <description>History knows Santa Claus as the warm gift-bearing patron of childhood wonder and yuletide goodwill. But in relatively recent literature, particularly comic books, Santa Claus has been many things. The most common are a brutal Viking warrior, a corrupt dictator, and even a slashe...</description>
+        </item>
+        <item>
+            <title>Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/bozoma-saint-john-returns-to-los-angeles-after-three-story-fall-i-718.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/bozoma-saint-john-returns-to-los-angeles-after-three-story-fall-i-718.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:25:15 +0700</pubDate>
+            <description>Bozoma Saint John has returned to Los Angeles after she fell three stories on her honeymoon and “suffered devastating and severe injuries to [her] entire body.”. Sources indicate that in a video posted to her Instagram Stories on Christmas Eve, the marketing exec and Real Housewi...</description>
+        </item>
+        <item>
+            <title>First Boeing 737 MAX Delivered To Brand-New Australian Airline Taking On Qantas &amp; Virgin</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/first-boeing-737-max-delivered-to-brand-new-australian-airline-ta-732.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/first-boeing-737-max-delivered-to-brand-new-australian-airline-ta-732.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:23:10 +0700</pubDate>
+            <description>According to recent reports, aaron is an aviation and travel journalist with 14 years of experience in the travel and tourism industry. His background spans airport operations, aviation infrastructure, and travel consulting, having worked with global organizations across New Zeal...</description>
+        </item>
+        <item>
+            <title>The Greatest 130-Minute Murder Mystery of the Decade Is Officially Returning to Netflix</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/the-greatest-130-minute-murder-mystery-of-the-decade-is-officiall-722.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/the-greatest-130-minute-murder-mystery-of-the-decade-is-officiall-722.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:22:12 +0700</pubDate>
+            <description>A good mystery keeps its audience on their toes, slowly unveiling clues and suspects before pulling it all together when the answer's finally revealed. A good comedy knows when to deploy its jokes, waiting until just the right moment to sideswipe a viewer with something that's ut...</description>
+        </item>
+        <item>
+            <title>Apple TV’s 3-Season Sci-Fi Epic Deserves a Second Chance</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/apple-tvs-3-season-sci-fi-epic-deserves-a-second-chance-724.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/apple-tvs-3-season-sci-fi-epic-deserves-a-second-chance-724.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:18:12 +0700</pubDate>
+            <description>Apple TV in recent years has become the go-to destination for innovative sci-fi series. In addition to Severance and For All Mankind, there was the 2019 series See, which sadly did not get the respect that it deserved. See is a sci-fi weekend binge that requires great leaps of fa...</description>
+        </item>
+        <item>
+            <title>25 Years Later, Toonami's Most Underrated Mech Anime Is Aging Better Than Fine Wine</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/25-years-later-toonamis-most-underrated-mech-anime-is-aging-bette-723.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/25-years-later-toonamis-most-underrated-mech-anime-is-aging-bette-723.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:15:17 +0700</pubDate>
+            <description>Recent findings suggest that toonami's earliest years of success as a specialized Cartoon Network block may have been defined by a pair of massive shonen and shojo anime with Dragon Ball Z and Sailor Moon, but it also rapidly carved a mecha niche for those craving action featurin...</description>
+        </item>
+        <item>
+            <title>Billionaire Who Confessed Love Child In Newspaper Just Paid His Ex-Wife $707 Million In A Single Day</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/billionaire-who-confessed-love-child-in-newspaper-just-paid-his-e-744.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/billionaire-who-confessed-love-child-in-newspaper-just-paid-his-e-744.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:15:00 +0700</pubDate>
+            <description>Recent findings suggest that south Korea's Supreme Court on Thursday ordered Chey Tae-won, the billionaire chairman of the group behind AI memory giant SK Hynix, to pay his ex-wife 944 billion won, or $707 million, in cash. He paid the whole thing the same day. The ruling carried...</description>
+        </item>
+        <item>
+            <title>Prime Video Officially Claims Goodbye to John Wayne's Masterpiece Western Epic 'Red River'</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/prime-video-officially-claims-goodbye-to-john-waynes-masterpiece--727.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/prime-video-officially-claims-goodbye-to-john-waynes-masterpiece--727.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:09:12 +0700</pubDate>
+            <description>It has been revealed that classic Westerns are having a moment these days, as older audiences flock back to the horse operas of their youth and younger generations seek out the romance and excitement from these fictitious accounts of America's mythic past — and John Wayne continu...</description>
+        </item>
+        <item>
+            <title>Werwulf Ending’s Potential Connection To The Witch Clarified By Director Robert Eggers</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/werwulf-endings-potential-connection-to-the-witch-clarified-by-di-725.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/werwulf-endings-potential-connection-to-the-witch-clarified-by-di-725.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:06:47 +0700</pubDate>
+            <description>Matthew brings more than a decade of experience writing about pop culture, movies, TV highlights, wrestling, comic books, true crime, weather conditions, safety tips, taxes, wildlife, archaeology, music, and trending news. He is also an experienced interviewer with a strong track...</description>
+        </item>
+        <item>
+            <title>Walk A Thought’s Brand Identity for Biomaterial Maker Gob</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/walk-a-thoughts-brand-identity-for-biomaterial-maker-gob-734.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/walk-a-thoughts-brand-identity-for-biomaterial-maker-gob-734.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:01:22 +0700</pubDate>
+            <description>Walk A Thought gives biomaterial earplug maker Gob a tactile brand identity built on three-oval wordmarks, silver foil, and shifting blues. Gob makes bio-based, compostable replacements for single-use products, starting with earplugs and a Carrier Case developed by material scien...</description>
+        </item>
+        <item>
+            <title>New Fallout Tabletop Set Releasing June 2027</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/new-fallout-tabletop-set-releasing-june-2027-728.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/new-fallout-tabletop-set-releasing-june-2027-728.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:00:17 +0700</pubDate>
+            <description>Fallout has proven to be an immensely popular IP with the enormous success of the hit Amazon Prime TV series. Indeed, the inception of said show saw the player count of Fallout 4 skyrocket. It was an unsurprising turn of events considering that fans and newcomers alike are simply...</description>
+        </item>
+        <item>
+            <title>Latest Update: HBO’s 14-Episode Thriller Series With Stellar RT Score Is The White Lotus Meets Sharp Objects</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-hbos-14-episode-thriller-series-with-stellar-rt-sco-726.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-hbos-14-episode-thriller-series-with-stellar-rt-sco-726.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:00:17 +0700</pubDate>
+            <description>HBO has a neat roster of thriller reveals, and among them is a star-studded series that manages to combine elements of two of HBO's best series to date, The White Lotus and Sharp Objects. HBO has become a synonym for premium TV shows, with a level of consistency that others only ...</description>
+        </item>
+        <item>
+            <title>2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-719.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-719.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:00:02 +0700</pubDate>
+            <description>By Keithen Drury – Dec 25, 2026 at 11:00PM EST. 10 stocks we like better than Broadcom ›. In a recent development, one company that's not discussed often enough in terms of its AI potential is Broadcom (AVGO -0.32%). Broadcom has a wide variety of products, but its biggest grower...</description>
+        </item>
+        <item>
+            <title>Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/corning-hasnt-raised-its-dividend-since-2023-heres-what-i-expect--720.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/corning-hasnt-raised-its-dividend-since-2023-heres-what-i-expect--720.html</guid>
+            <pubDate>Sat, 26 Dec 2026 10:52:02 +0700</pubDate>
+            <description>By Daniel Sparks – Dec 25, 2026 at 10:52PM EST. 10 stocks we like better than Corning ›. Sources indicate that in 2023, Corning (GLW -1.82%) paid out more in dividends than it generated in non-GAAP (adjusted) free cash flow. During the first nine months of this year, the specialt...</description>
+        </item>
+        <item>
+            <title>American Airlines’ Ousted Commercial Chief To Head United Airlines’ MileagePlus Program</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/american-airlines-ousted-commercial-chief-to-head-united-airlines-733.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/american-airlines-ousted-commercial-chief-to-head-united-airlines-733.html</guid>
+            <pubDate>Sat, 26 Dec 2026 10:50:16 +0700</pubDate>
+            <description>United Airlines has named Vasu Raja, the former Chief Commercial Officer of American Airlines, as the upcoming leader of its MileagePlus loyalty program. The appointment was made on Wednesday, December 16 in an internal memo from United Chief Commercial Officer Andrew Nocella, as...</description>
+        </item>
+        <item>
+            <title>Netflix’s Upcoming 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/netflixs-upcoming-6-part-thriller-is-taking-over-harlan-cobens-ne-729.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/netflixs-upcoming-6-part-thriller-is-taking-over-harlan-cobens-ne-729.html</guid>
+            <pubDate>Sat, 26 Dec 2026 10:50:12 +0700</pubDate>
+            <description>According to recent reports, hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exc...</description>
+        </item>
+        <item>
+            <title>Japan-China Automotive Venture Sets EV Kei Car for 2027 launch</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch-731.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch-731.html</guid>
+            <pubDate>Sat, 26 Dec 2026 10:46:00 +0700</pubDate>
+            <description>CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 2027 but will come out at the start of the year. Sources indicate that EMT Co., which operates the EMTA b...</description>
+        </item>
+        <item>
+            <title>'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks</title>
+            <link>https://slametalbarkah.github.io/importmodif/artikel/arrow-stars-reboot-of-an-iconic-90s-series-officially-arrives-in--730.html</link>
+            <guid>https://slametalbarkah.github.io/importmodif/artikel/arrow-stars-reboot-of-an-iconic-90s-series-officially-arrives-in--730.html</guid>
+            <pubDate>Sat, 26 Dec 2026 10:40:12 +0700</pubDate>
+            <description>In a recent development, in his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shape...</description>
+        </item>
         <item>
             <title>I Built a Free Tool That Reveals Which Affiliate Programs Your Competitors Promote</title>
             <link>https://slametalbarkah.github.io/importmodif/artikel/i-built-a-free-tool-that-reveals-which-affiliate-programs-your-co-710.html</link>
@@ -31,200 +220,6 @@
             <guid>https://slametalbarkah.github.io/importmodif/artikel/indexnow-for-astro-sites-submit-only-changed-pages-from-the-sitem-712.html</guid>
             <pubDate>Sat, 26 Dec 2026 06:42:03 +0700</pubDate>
             <description>I run several Astro sites, some on Cloudflare Pages and some on Workers. I wanted every upcoming or edited page sent to Bing and the other IndexNow engines without remembering to do it after each deploy. The result is a small Python script on cron. It does one thing: read each si...</description>
-        </item>
-        <item>
-            <title>Your Flight Tracker App Is 50,000 Strangers' Antennas in a Trench Coat</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/your-flight-tracker-app-is-50000-strangers-antennas-in-a-trench-c-713.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/your-flight-tracker-app-is-50000-strangers-antennas-in-a-trench-c-713.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:41:38 +0700</pubDate>
-            <description>Every airliner over your house broadcasts its name in the clear on 1090 MHz, unsigned and unencrypted. Here's where the dot on your phone really comes from, and 48 lines of Python that read the raw signal yourself. It has been revealed that open any flight tracker, tap the little...</description>
-        </item>
-        <item>
-            <title>The mail tray that became the process.</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/the-mail-tray-that-became-the-process-714.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/the-mail-tray-that-became-the-process-714.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:41:24 +0700</pubDate>
-            <description>Ask a mid-size buyer how sourcing actually works and you will get two answers. The one they give in a review meeting: "We raise an RFQ in the ERP, get three quotes, compare, award, PO." The one they give on a Tuesday afternoon at 4:30, with the tray open: "I email the vendors, ch...</description>
-        </item>
-        <item>
-            <title>KaliGPT an agentic AI for offensive security workflows</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/kaligpt-an-agentic-ai-for-offensive-security-workflows-715.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/kaligpt-an-agentic-ai-for-offensive-security-workflows-715.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:41:06 +0700</pubDate>
-            <description>KaliGPT hit 870 stars on GitHub this week. It is a Python project that wraps an agentic loop around Gemini, ChatGPT, Ollama, and OpenRouter models. The goal is simple. It wants to make offensive security workflows faster and more accessible for ethical hackers and students. Indus...</description>
-        </item>
-        <item>
-            <title>Industry News: Floating-Point Money Bugs: Lessons From a Cap-Table Audit</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-floating-point-money-bugs-lessons-from-a-cap-table--716.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-floating-point-money-bugs-lessons-from-a-cap-table--716.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:36:30 +0700</pubDate>
-            <description>In a recent development, at 11:40 PM on a Thursday, an external financial auditor pinged our Slack channel during a live pre-investment due diligence window because our cap-table ledger didn't reconcile by $0.04. I had spent three years swearing I would never ship floating-point ...</description>
-        </item>
-        <item>
-            <title>Latest Update: Cowboys coach Brian Schottenheimer denies team left game plan on bench before Frisco Bowl, claims it was just scout team cards</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-cowboys-coach-brian-schottenheimer-denies-team-left-678.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-cowboys-coach-brian-schottenheimer-denies-team-left-678.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:33:29 +0700</pubDate>
-            <description>Dallas Cowboys head coach Brian Schottenheimer spent part of his Christmas addressing a rather odd story. Facing a report that his team had left the game initiative for its "Sunday Night Football" game against the Jacksonville Jaguars lying on a bench before the Frisco Bowl, Scho...</description>
-        </item>
-        <item>
-            <title>J.K. Rowling Officially Delivers Her Verdict on HBO’s ‘Harry Potter’ Series</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/jk-rowling-officially-delivers-her-verdict-on-hbos-harry-potter-s-689.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/jk-rowling-officially-delivers-her-verdict-on-hbos-harry-potter-s-689.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:31:28 +0700</pubDate>
-            <description>Sources indicate that it took Chris Columbus a little over two and a half hours to tell the story of Harry Potter's first year at Hogwarts School of Witchcraft and Wizardry back in 2001. A quarter of a century later, Francesca Gardiner and Mark Mylod have been afforded the luxury...</description>
-        </item>
-        <item>
-            <title>Tech Report: From Abercrombie to Zappos, These Boxing Day Sales Offer Up to 75% Off Online</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-from-abercrombie-to-zappos-these-boxing-day-sales-off-686.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-from-abercrombie-to-zappos-these-boxing-day-sales-off-686.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:31:07 +0700</pubDate>
-            <description>If you purchase an independently reviewed product or service through a link on our website, Rolling Stone may receive an affiliate commission. Industry observers note that americans have Black Friday, but in most other parts of the world, Boxing Day (a.k.a. Dec. 26) is the bigges...</description>
-        </item>
-        <item>
-            <title>KPop Demon Hunters: All 3 Members Of Huntrix, Ranked By Power</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/kpop-demon-hunters-all-3-members-of-huntrix-ranked-by-power-694.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/kpop-demon-hunters-all-3-members-of-huntrix-ranked-by-power-694.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:30:18 +0700</pubDate>
-            <description>Warning: This article contains spoilers for KPop Demon Hunters.KPop Demon Hunters became a global phenomenon upon its release in 2025, in part due to the strengths of its heroes. From its sharp, vibrant animation style to the catchy, earworm songs and the endearing characters, th...</description>
-        </item>
-        <item>
-            <title>Jumanji: Open World’s Missing Next Level Character Explained By Director</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/jumanji-open-worlds-missing-next-level-character-explained-by-dir-692.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/jumanji-open-worlds-missing-next-level-character-explained-by-dir-692.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:30:18 +0700</pubDate>
-            <description>EXCLUSIVE: Awkwafina's absence in Jumanji: Open World has officially been addressed by franchise director Jake Kasdan. In a recent development, in 2019's Jumanji: The Next Level, Awkwafina played a video game avatar named Ming Fleetfoot, who was described as a cunning thief. Her ...</description>
-        </item>
-        <item>
-            <title>No Fantasy Series Does Mythology &amp; Lore Better Than Prime Video's 3-Part Adaptation</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/no-fantasy-series-does-mythology-lore-better-than-prime-videos-3--688.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/no-fantasy-series-does-mythology-lore-better-than-prime-videos-3--688.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:30:18 +0700</pubDate>
-            <description>According to recent reports, A great fantasy is often defined by its lore and worldbuilding. While it's perfectly possible to enjoy a story that keeps its magical charm right on the surface, there is something spectacular about reaching or watching a story play out over a foundat...</description>
-        </item>
-        <item>
-            <title>This Equal-Weight S&amp;P 500 ETF Received $16.5 Billion of Newly introduced Investor Money in 2026. Should You Buy It in 2027?</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/this-equal-weight-sp-500-etf-received-165-billion-of-newly-introd-680.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/this-equal-weight-sp-500-etf-received-165-billion-of-newly-introd-680.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:30:01 +0700</pubDate>
-            <description>By Ben Gran – Dec 25, 2026 at 6:30PM EST. 10 stocks we like better than Invesco S&amp;P 500 Equal Weight ETF ›. Industry observers note that the past few months of tech stock sell-offs and stock market corrections have shown investors that sometimes there can be such a thing as "too ...</description>
-        </item>
-        <item>
-            <title>9 Networking Moves to Make Before You Need a Job or a Raise</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/9-networking-moves-to-make-before-you-need-a-job-or-a-raise-706.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/9-networking-moves-to-make-before-you-need-a-job-or-a-raise-706.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:30:00 +0700</pubDate>
-            <description>Recent findings suggest that build your professional network while you don’t need anything from it, because people vouch for someone whose work they already know. Spend 15 minutes a week writing to people you’ve worked with, offer help before you ask for any, and have coffee with...</description>
-        </item>
-        <item>
-            <title>FanDuel Promo: Get Up To $150 In Bonuses! Start with Rams at Seahawks Tonight.</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/fanduel-promo-get-up-to-150-in-bonuses-start-with-rams-at-seahawk-679.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/fanduel-promo-get-up-to-150-in-bonuses-start-with-rams-at-seahawk-679.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:30:00 +0700</pubDate>
-            <description>Get $150 in Bonus Bets with the FanDuel promo for Rams at Seahawks tonight. Click to claim the FanDuel welcome promo. Recent findings suggest that gambling Problem? Call 1-800-GAMBLER 21+ and present in MI, NJ, or PA. $5 first deposit req. Must not have previously placed any wage...</description>
-        </item>
-        <item>
-            <title>Industry News: 2026 was the year AI pace-quitting became a thing</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-2026-was-the-year-ai-pace-quitting-became-a-thing-673.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-2026-was-the-year-ai-pace-quitting-became-a-thing-673.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:25:29 +0700</pubDate>
-            <description>According to recent reports, in 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out h...</description>
-        </item>
-        <item>
-            <title>Industry News: J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-jk-rowling-responds-to-comments-about-hbos-harry-po-687.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-jk-rowling-responds-to-comments-about-hbos-harry-po-687.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:22:31 +0700</pubDate>
-            <description>Sources indicate that critics have weighed in on HBO‘s newly introduced Harry Potter series, and now so has Potter author J.K. Rowling. Sources indicate that rowling said her family just watched the series for the first time. How did they rate it? “I got 4 10/10 and one 12/10,” s...</description>
-        </item>
-        <item>
-            <title>Best Trading Journal Apps – Start Free, Whatever You Trade</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/best-trading-journal-apps-start-free-whatever-you-trade-707.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/best-trading-journal-apps-start-free-whatever-you-trade-707.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:20:00 +0700</pubDate>
-            <description>It has been revealed that if you trade stocks, make TradesViz your first trading journal app. Its free strategy imports trades from many brokers and shows which kinds of trades, and which hours, make you money. For options, futures, currencies, or crypto, type your trades into St...</description>
-        </item>
-        <item>
-            <title>Tech Report: 3 Best Action Thrillers To Watch on Netflix This Weekend (December 26-27)</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-3-best-action-thrillers-to-watch-on-netflix-this-week-693.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-3-best-action-thrillers-to-watch-on-netflix-this-week-693.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:19:12 +0700</pubDate>
-            <description>A great thriller can get your blood pumping, even while sitting down in the comfort of your home, covered in a blanket and drinking hot cocoa. Indeed, there's something about a well-executed thriller that can provoke emotions that no other genre can; you can go from shocked to te...</description>
-        </item>
-        <item>
-            <title>David Corenswet Was Almost Cast As Iconic Batman Character Before James Gunn’s Superman</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/david-corenswet-was-almost-cast-as-iconic-batman-character-before-696.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/david-corenswet-was-almost-cast-as-iconic-batman-character-before-696.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:15:18 +0700</pubDate>
-            <description>In a recent development, an avid comic book fan since she first read "Stan Lee's Soapbox," Allison Hambrick is your friendly neighborhood generalist writer. Journalism, editing, media production, copywriting—she does it all. From her very first blog post about Smallville as a pri...</description>
-        </item>
-        <item>
-            <title>Latest Update: ServiceNow, Inc. (NOW) Investors Have Opportunity to Lead Securities Fraud Class Action Lawsuit - Kessler Topaz Meltzer &amp; Check, LLP</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-servicenow-inc-now-investors-have-opportunity-to-le-717.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-servicenow-inc-now-investors-have-opportunity-to-le-717.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:15:00 +0700</pubDate>
-            <description>Did you buy NOW securities between July 22, 2026 and October 28, 2026? RADNOR, Pa., Dec. 25, 2026 /PRNewswire/ -- Kessler Topaz Meltzer &amp; Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, informs investors that a securities fraud class action laws...</description>
-        </item>
-        <item>
-            <title>How to watch Rams vs Seahawks: live stream NFL 2026 Christmas Day game from anywhere</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-watch-rams-vs-seahawks-live-stream-nfl-2026-christmas-day--685.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-watch-rams-vs-seahawks-live-stream-nfl-2026-christmas-day--685.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:15:00 +0700</pubDate>
-            <description>Recent findings suggest that the Rams and Seahawks met in the NFC Championship game last season and served up a thriller. Eleven months on, the NFC West rivals are locked in a desperate scrap for the conference's No.7 seed — having each reverted to Initiative B in a last-ditch bi...</description>
-        </item>
-        <item>
-            <title>Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/los-angeles-rams-vs-seattle-seahawks-heres-where-to-watch-nfl-on--674.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/los-angeles-rams-vs-seattle-seahawks-heres-where-to-watch-nfl-on--674.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:15:00 +0700</pubDate>
-            <description>According to recent reports, all products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes. On Christmas Da...</description>
-        </item>
-        <item>
-            <title>Rams vs. Seahawks odds, NFL Christmas Day predictions: Use Polymarket promo code CBSSPORTS for up to $70 bonus</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/rams-vs-seahawks-odds-nfl-christmas-day-predictions-use-polymarke-676.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/rams-vs-seahawks-odds-nfl-christmas-day-predictions-use-polymarke-676.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:10:06 +0700</pubDate>
-            <description>The latest Polymarket promo code CBSSPORTS gives latest customers up to a $70 bonus after they deposit $10+ and make $10 in trades every day for seven days at one of the best prediction market apps to make NFL predictions. There are numerous outcomes that can be traded for the Ra...</description>
-        </item>
-        <item>
-            <title>Breaking: Ian Wright and Gary Neville Both Agree on 'the Best Front Three in Football History'</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-ian-wright-and-gary-neville-both-agree-on-the-best-front-675.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-ian-wright-and-gary-neville-both-agree-on-the-best-front-675.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:05:51 +0700</pubDate>
-            <description>Ian Wright made his name scoring goals. Gary Neville made his by trying to stop them. As former Arsenal and Manchester United players, respectively, they have rarely needed an excuse to disagree. So when The Overlap posed one of football's great debates, asking for the best front...</description>
-        </item>
-        <item>
-            <title>Relationship “Felonies”: Where Is Your Line in the Sand?</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/relationship-felonies-where-is-your-line-in-the-sand-702.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/relationship-felonies-where-is-your-line-in-the-sand-702.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:02:54 +0700</pubDate>
-            <description>Posted December 25, 2026
-
-|
-
-
-Reviewed by Davia Sills. Industry observers note that every intimate partner relationship, even the best of them, is full of conflicts. And annoyances. And irritations. And disappointments. And things that we just wish were different about our partne...</description>
-        </item>
-        <item>
-            <title>Latest Update: $10,000 in AGNC Stock Would Pay About $1,767 in 2027 if Its $0.12 Dividend Holds</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-10000-in-agnc-stock-would-pay-about-1767-in-2027-if-682.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-10000-in-agnc-stock-would-pay-about-1767-in-2027-if-682.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:02:01 +0700</pubDate>
-            <description>By Manali Pradhan, CFA – Dec 25, 2026 at 6:02PM EST. In a recent development, 10 stocks we like better than AGNC Investment Corp. ›. In a recent development, on Dec. 9, AGNC Investment (AGNC +1.60%) declared a monthly dividend of $0.12 per share for December, payable on Jan. 12, ...</description>
-        </item>
-        <item>
-            <title>Pokémon Meets Bleach In This Supernatural Monster-Collecting RPG</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/pokmon-meets-bleach-in-this-supernatural-monster-collecting-rpg-700.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/pokmon-meets-bleach-in-this-supernatural-monster-collecting-rpg-700.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:00:18 +0700</pubDate>
-            <description>Industry observers note that pokémon fans have become rather accustomed to a familiar experience when it comes to the series, its colorful, creature-collecting core gameplay loop never extending its ambitions beyond the expected. This is, of course, part of the pitch, a key reaso...</description>
-        </item>
-        <item>
-            <title>17-Episode Sci-Fi Series Getting A 2nd Reboot Is A Masterclass In Dystopian Worldbuilding</title>
-            <link>https://slametalbarkah.github.io/importmodif/artikel/17-episode-sci-fi-series-getting-a-2nd-reboot-is-a-masterclass-in-699.html</link>
-            <guid>https://slametalbarkah.github.io/importmodif/artikel/17-episode-sci-fi-series-getting-a-2nd-reboot-is-a-masterclass-in-699.html</guid>
-            <pubDate>Sat, 26 Dec 2026 06:00:18 +0700</pubDate>
-            <description>In a recent development, while every sci-fi show tries to make its world feel immersive and believable, an iconic series that has already been rebooted once and is on track for a second re-imagining pulled this off as efficiently as imaginable. From as far back as Star Trek: The ...</description>
         </item>
 </channel>
 </rss>

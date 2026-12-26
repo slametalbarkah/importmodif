@@ -1,6 +1,195 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/tech-report-six-venues-one-hourly-rate-building-a-live-funding-ra-735.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwj8zdlnasgxzc91zqujt.png</image:loc>
+      <image:title>Tech Report: Six venues, one hourly rate: building a live funding-rate arbitrage scanner on Cloudflare Pages</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/latest-update-building-a-live-ink-mainnet-radar-on-cloudflare-pag-736.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbzth7717qmyfpv90s6c.png</image:loc>
+      <image:title>Latest Update: Building a live Ink Mainnet radar on Cloudflare Pages, inside the Workers subrequest limit</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/cancel-video-generation-jobs-in-creator-publishing-async-states-f-737.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbwsu4pn2wyuu1vlasmge.png</image:loc>
+      <image:title>Cancel Video Generation Jobs in Creator Publishing: Async States for Marketplaces</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/tech-report-t3os-is-open-source-a-headless-ubuntu-built-only-for--738.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Ft3os-headless-ubuntu-ai-agents-early-alpha-cover.webp</image:loc>
+      <image:title>Tech Report: t3os Is Open Source: A Headless Ubuntu Built Only for AI Agents, but It Is Early Alpha</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/latest-update-how-audio-delay-works-time-feedback-and-mix-explain-739.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn6wsya6ycmyzdro2ghzl.jpg</image:loc>
+      <image:title>Latest Update: How Audio Delay Works: Time, Feedback, and Mix Explained for Developers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/connected-claims-closing-the-gaps-between-fnol-and-settlement-wit-740.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6g2dfl5lk9owj47fm97u.png</image:loc>
+      <image:title>Connected claims: closing the gaps between FNOL and settlement with events</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/low-latency-workloads-with-aws-local-zones-outposts-741.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fipbavy4tgwlcuxjg7nza.jpg</image:loc>
+      <image:title>Low-Latency Workloads with AWS Local Zones &amp; Outposts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/fixing-video2dataset-403429-failures-bulk-internvid-howto100m-hd--742.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdk3d82z5w35u1gogxkl8.png</image:loc>
+      <image:title>Fixing video2dataset 403/429 Failures: Bulk InternVid, HowTo100M, HD-VILA-100M &amp; AudioSet to S3/GCS/R2</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/routing-algorithms-distance-vector-link-state-ospf-743.html</loc>
+    <image:image>
+      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe650ibbfudkei4zg0ozi.png</image:loc>
+      <image:title>Routing Algorithms: Distance Vector, Link State, OSPF</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/10-darkest-santa-claus-comics-721.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/terminator-santa.jpeg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>10 Darkest Santa Claus Comics</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/bozoma-saint-john-returns-to-los-angeles-after-three-story-fall-i-718.html</loc>
+    <image:image>
+      <image:loc>https://www.hollywoodreporter.com/wp-content/uploads/2024/05/Bozoma-Saint-John-Makers-Conference-GettyImages-2046705653-H-2024.jpg?w=1296&amp;h=730&amp;crop=1</image:loc>
+      <image:title>Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/first-boeing-737-max-delivered-to-brand-new-australian-airline-ta-732.html</loc>
+    <image:image>
+      <image:loc>https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/vietjet-air-vh-t8a-aircraft-arrival-brisbane.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>First Boeing 737 MAX Delivered To Brand-New Australian Airline Taking On Qantas &amp; Virgin</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/the-greatest-130-minute-murder-mystery-of-the-decade-is-officiall-722.html</loc>
+    <image:image>
+      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/11/knives-out-1-1.jpg?w=1200&amp;h=675&amp;fit=crop</image:loc>
+      <image:title>The Greatest 130-Minute Murder Mystery of the Decade Is Officially Returning to Netflix</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/apple-tvs-3-season-sci-fi-epic-deserves-a-second-chance-724.html</loc>
+    <image:image>
+      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/see-ii.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Apple TV’s 3-Season Sci-Fi Epic Deserves a Second Chance</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/25-years-later-toonamis-most-underrated-mech-anime-is-aging-bette-723.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/the-toonami-mascot-stands-behind-the-logo.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>25 Years Later, Toonami's Most Underrated Mech Anime Is Aging Better Than Fine Wine</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/billionaire-who-confessed-love-child-in-newspaper-just-paid-his-e-744.html</loc>
+    <image:image>
+      <image:loc>https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Wedding%20portrait%20reveals%20Korean%20won%20stacks.png</image:loc>
+      <image:title>Billionaire Who Confessed Love Child In Newspaper Just Paid His Ex-Wife $707 Million In A Single Day</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/prime-video-officially-claims-goodbye-to-john-waynes-masterpiece--727.html</loc>
+    <image:image>
+      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/rio-bravo.jpeg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Prime Video Officially Claims Goodbye to John Wayne's Masterpiece Western Epic 'Red River'</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/werwulf-endings-potential-connection-to-the-witch-clarified-by-di-725.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/aaron-taylor-johnson-in-werwulf-1.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Werwulf Ending’s Potential Connection To The Witch Clarified By Director Robert Eggers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/walk-a-thoughts-brand-identity-for-biomaterial-maker-gob-734.html</loc>
+    <image:image>
+      <image:loc>https://cms.abduzeedo.com/sites/default/files/originals/hero_old-meets-new-walk-thought-s-identity-brand-identity.jpg</image:loc>
+      <image:title>Walk A Thought’s Brand Identity for Biomaterial Maker Gob</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/new-fallout-tabletop-set-releasing-june-2027-728.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/fallout-meets-dungeons-dragons-end-of-world-rpg.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>New Fallout Tabletop Set Releasing June 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/latest-update-hbos-14-episode-thriller-series-with-stellar-rt-sco-726.html</loc>
+    <image:image>
+      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/celeste-wright-nicole-kidman-sitting-on-a-therapist-s-couch-in-big-little-lies.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Latest Update: HBO’s 14-Episode Thriller Series With Stellar RT Score Is The White Lotus Meets Sharp Objects</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-719.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5cb18b8eac2f852245ba4d910f011b78b1c78c8f-1280x853.png&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/corning-hasnt-raised-its-dividend-since-2023-heres-what-i-expect--720.html</loc>
+    <image:image>
+      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3ce2ce45dabd4633cce1df32dda91afe293c8be0-2121x1414.jpg&amp;w=1200&amp;op=resize</image:loc>
+      <image:title>Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/american-airlines-ousted-commercial-chief-to-head-united-airlines-733.html</loc>
+    <image:image>
+      <image:loc>https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2747366765-enhanced_cropped.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>American Airlines’ Ousted Commercial Chief To Head United Airlines’ MileagePlus Program</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/netflixs-upcoming-6-part-thriller-is-taking-over-harlan-cobens-ne-729.html</loc>
+    <image:image>
+      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-twin-netflix-miniseries-07.jpeg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>Netflix’s Upcoming 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch-731.html</loc>
+    <image:image>
+      <image:loc>https://cleantechnica.com/wp-content/uploads/2026/12/EMTACamo.webp</image:loc>
+      <image:title>Japan-China Automotive Venture Sets EV Kei Car for 2027 launch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/importmodif/artikel/arrow-stars-reboot-of-an-iconic-90s-series-officially-arrives-in--730.html</loc>
+    <image:image>
+      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/baywatch-4.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
+      <image:title>'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/importmodif/artikel/i-built-a-free-tool-that-reveals-which-affiliate-programs-your-co-710.html</loc>
     <image:image>
       <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fomwv6hu7dyyl95qroxsf.png</image:loc>
@@ -2896,174 +3085,6 @@
     <image:image>
       <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F32b483b324c74a9d0d075f4674ba2dd0528614e1-1290x860.jpg&amp;w=1200&amp;op=resize</image:loc>
       <image:title>Here's What I Think Sandisk Stock Will Be Worth When 2028 Ends</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/industry-news-the-city-on-a-delivered-scan-is-not-an-address-dont-293.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzot2kl0ushn2beq62cjo.png</image:loc>
-      <image:title>Industry News: The city on a "Delivered" scan is not an address. Don't join it to your customer's.</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/measuring-hidden-correlation-risk-hhi-effective-bets-tax-aware-re-294.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff2mca46j6jt2mrbzgrx9.png</image:loc>
-      <image:title>Measuring Hidden Correlation Risk, HHI Effective Bets &amp; Tax-Aware Rebalancing in Pure Python (Zero NumPy/Panda</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/validating-chinas-18-digit-unified-social-credit-code-gb-32100-20-295.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9vhzsmtu720tewfp0yt8.png</image:loc>
-      <image:title>Validating China's 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/normalizing-highway-construction-pay-items-across-six-southern-st-296.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdjdj2q2ay2q23bg8zec8.png</image:loc>
-      <image:title>Normalizing Highway Construction Pay Items Across Six Southern State DOTs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/62-iterations-of-douyin-lite-16-of-kuaishou-lite-forced-us-to-emb-297.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmh706ztqw3ygkt2zt9gq.png</image:loc>
-      <image:title>62 Iterations of Douyin Lite &amp; 16 of Kuaishou Lite Forced Us to Embed QuickJS-NG Directly on Android</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/model-missing-separate-saved-grant-editor-state-client-result-298.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr21n06dinuusx1qr71fv.png</image:loc>
-      <image:title>Model Missing? Separate Saved Grant, Editor State, Client Result</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/industry-news-theres-a-text-box-in-my-game-that-lets-strangers-se-299.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpltxy1q0d7y5inh4x4ek.png</image:loc>
-      <image:title>Industry News: There's a text box in my game that lets strangers send my server anywhere</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-ht-300.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fczjsv18y0etha4uugxx0.png</image:loc>
-      <image:title>What a law firm's website needs, and how to build one with plain HTML &amp; CSS</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/heap-data-structure-min-heap-max-heap-and-priority-queue-301.html</loc>
-    <image:image>
-      <image:loc>https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.codekairo.com%2Fapi%2Fseo%2Fcard.png%3Fpath%3D%252Froadmap%252Fheap%26d%3D1%26v%3D1psq2ac</image:loc>
-      <image:title>Heap Data Structure: Min-Heap, Max-Heap and Priority Queue</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-280.html</loc>
-    <image:image>
-      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F03a47046923c4d5c0a8ad6dff271aaa717bf8791-1280x853.jpg&amp;w=1200&amp;op=resize</image:loc>
-      <image:title>1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/industry-news-avatar-legends-the-fighting-game-dlc-available-for--282.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/avatar-legends-the-fighting-game-key-art.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>Industry News: Avatar Legends: The Fighting Game DLC Available For Free Until December 27</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/bayern-munich-push-hard-to-recruit-rio-ngumoha-279.html</loc>
-    <image:image>
-      <image:loc>https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg</image:loc>
-      <image:title>Bayern Munich push hard to recruit Rio Ngumoha</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/5-netflix-miniseries-as-good-as-the-queens-gambit-285.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/netflix-the-queen-s-gambit.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>5 Netflix Miniseries As Good As The Queen's Gambit</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/flashs-new-villain-makes-supermans-entire-rogues-gallery-look-d-l-284.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-flash-family-with-wormholes-foreshadowing.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>Flash's New Villain Makes Superman's Entire Rogues Gallery Look D-List</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/jokers-new-origin-finally-explains-his-codename-287.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/grinning-joker.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>Joker's New Origin Finally Explains His Codename</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/netflixs-8-episode-psychological-thriller-beats-harlan-coben-at-h-283.html</loc>
-    <image:image>
-      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/the-beast-in-me.jpg?w=1200&amp;h=675&amp;fit=crop</image:loc>
-      <image:title>Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/50-years-later-john-waynes-gritty-final-western-the-shootist-is-s-286.html</loc>
-    <image:image>
-      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/the-cowboys-john-wayne-1.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>50 Years Later, John Wayne’s Gritty Final Western 'The Shootist' Is Still a Masterpiece</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/one-legend-of-zelda-game-in-2027-is-confirmed-to-release-before-t-289.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/link-in-legend-of-zelda-movie.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>One Legend Of Zelda Game In 2027 Is Confirmed To Release Before The Movie</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/cbs-beloved-murder-mystery-returns-in-3-weeks-with-a-big-bang-the-288.html</loc>
-    <image:image>
-      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/3258106_elsb_04_0236b-1.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>CBS’ Beloved Murder Mystery Returns in 3 Weeks With a ‘Big Bang Theory’ Star</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/treasuries-pay-5-and-schd-yields-298-why-own-the-dividend-etf-281.html</loc>
-    <image:image>
-      <image:loc>https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5dfeb473ce073bcf711cd7a56e77499ae7e79fef-6000x3838.jpg&amp;w=1200&amp;op=resize</image:loc>
-      <image:title>Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/tech-report-mansfield-town-vs-barnsley-prediction-team-news-lineu-278.html</loc>
-    <image:image>
-      <image:loc>https://www.sportsmole.co.uk/thumbor/9vgDDV1BQ_IKo4JMbJTij1ZBiCw=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2025%2F12%2Fnigel-clough-3-694c692f64d71809564725.jpg</image:loc>
-      <image:title>Tech Report: Mansfield Town vs Barnsley - prediction, team news, lineups</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/stephen-king-philip-k-dicks-sci-fi-indicates-are-2-halves-of-the--291.html</loc>
-    <image:image>
-      <image:loc>https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/4ea40130-62b4-4efe-b7b9-d8a9400fee92.jpeg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>Stephen King &amp; Philip K. Dick’s Sci-Fi Indicates Are 2 Halves Of The Same Story</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/tech-report-8-forgotten-movies-based-on-books-that-are-perfect-fr-290.html</loc>
-    <image:image>
-      <image:loc>https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/never-let-me-go-keira-knightley-carey-mulligan-andrew-garfield.jpg?w=1600&amp;h=900&amp;fit=crop</image:loc>
-      <image:title>Tech Report: 8 Forgotten Movies Based on Books That Are Perfect From Start to Finish</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/importmodif/artikel/friday-five-december-25-2026-red-hat-179.html</loc>
-    <image:image>
-      <image:loc>https://www.redhat.com/themes/custom/rhdc/img/red-hat-social-share.jpg</image:loc>
-      <image:title>Friday Five — December 25, 2026 | Red Hat</image:title>
     </image:image>
   </url>
 </urlset>
