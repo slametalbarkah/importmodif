@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "1149",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-capture-one-webhook-then-test-forever-without-a-tun-1149.html",
-      "title": "Industry News: Capture One Webhook, Then Test Forever Without a Tunnel",
-      "content_text": "Industry observers note that you need a tunnel for exactly one delivery. After that, a captured webhook — raw body bytes plus its signature header — replays against your handler offline, in CI, as many times as you like, and it tests the parts a tunnel cannot: duplicates, tampering, and ordering. I ran the full loop on 17 Dec 2026: one signed delivery through a tunnel returned 200 in 1.86 seconds; replaying the same bytes locally was recognised as a duplicate, and both a one-digit amount change ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg4c2cv6s50yjzdlkwrvi.png",
-      "date_published": "2026-12-27T11:23:17+07:00",
+      "id": "1168",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-chelsea-xi-vs-coventry-predicted-lineup-confirmed-tea-1168.html",
+      "title": "Tech Report: Chelsea XI vs Coventry: Predicted lineup, confirmed team news, injury latest for Premier League today",
+      "content_text": "Your weekly briefing on Chelsea, featuring team news and expert analysis from Dom Smith. I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Joao Pedro is in contention to start for Chelsea in today’s tricky clash with Frank Lampard’s Coventry. The Brazilian appeared off the bench in Monday night’s 2-0 home defeat by Aston Villa, and had a goal disallowed for a marginal offside as he made his return following a thigh injury that had kept him",
+      "image": "https://static.standard.co.uk/2026/12/27/12/2311880439..?trim=675,0,2023,0&auto=webp&quality=75&width=1200",
+      "date_published": "2026-12-27T19:41:16+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1150",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/ccna-200-301-practice-syslog-timestamps-for-precise-troubleshooti-1150.html",
-      "title": "CCNA 200-301 Practice: Syslog Timestamps for Precise Troubleshooting",
-      "content_text": "CCNA 200-301 syslog timestamps: why 'logging timestamps msec' is the right command for millisecond precision on Cisco IOS. Sources indicate that when troubleshooting network issues, knowing exactly when an event occurred is just as important as knowing what happened. By default, Cisco IOS syslog messages include only hour, minute, and second timestamps. However, in fast-moving networks, events can happen within the same second, making it difficult to reconstruct the true sequence of incidents. T",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffioqm6ytzxd8344g7un4.png",
-      "date_published": "2026-12-27T11:22:17+07:00",
+      "id": "1164",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/marotta-refuses-to-rule-out-january-signing-inter-cant-keep-conce-1164.html",
+      "title": "Marotta refuses to rule out January signing: ‘Inter can’t keep conceding so many goals’",
+      "content_text": "Inter President Giuseppe Marotta admits the Nerazzurri might need defensive reinforcements in the January window, defends Cristian Chivu, but admits: ‘We can’t concede so many goals so easily.’. Inter President Marotta released an interview with Sky Sport Italia, where he didn’t only discuss transfers, but also his vision for the Nerazzurri’s future. “Looking at the latest period, which began when Oaktree took ownership, and at the one before it, I’d say it’s certainly been a successful era,” Ma",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2025/04/Beppe-Marotta-Inter-President.jpg",
+      "date_published": "2026-12-27T19:40:45+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1151",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/self-hosting-vercels-eve-patch-to-0830-before-someone-starts-your-1151.html",
-      "title": "Self-Hosting Vercel's eve? Patch to 0.83.0 Before Someone Starts Your Agent Workflows for You",
-      "content_text": "By Shakeel Ahmed — teacher & AI content creator, Hasilpur, Pakistan — AI Growth Lab. Originally published on AI Growth Lab: https://aigrowthlabshakeel.blogspot.com/. Sources indicate that if you self-host an AI agent built with Vercel's eve framework, check your version before you do anything else today. Versions 0.7.0 through 0.82.0, when run with eve start and the built-in local Workflow backend, accepted forged workflow messages with no check on who sent them. The fix is version 0.83.0 or lat",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnx449db9ct1m1ejfshgg.webp",
-      "date_published": "2026-12-27T11:20:55+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1152",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-hynaweb-oss-showcase-winner-how-a-13-year-old-built-a-multi-m-1152.html",
-      "title": "🏆 The HYNAWEB OSS Showcase Winner: How a 13-Year-Old Built a Multi-Model AI Engine on a $160 Laptop",
-      "content_text": "A few weeks ago, HYNAWEB hosted our first community event: The OSS Showcase. We asked the community to bring their favorite hidden gems—tools built by solo devs, students, and indie hackers who just wanted to solve a problem without the bloat. The response was incredible. We saw brilliant architectures, creative UIs, and pure passion. But one project stood out. It didn't just solve a problem; it perfectly captured the HYNAWEB philosophy: extreme optimization, zero bloat, and building on constrai",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnsefgbiwr59012i2ahb5.png",
-      "date_published": "2026-12-27T11:20:50+07:00",
+      "id": "1228",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-chin-1228.html",
+      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+      "content_text": "MiniMax, a Chinese AI lab, claims its M4 AI model took an AI accelerator from a written spec to a finished chip layout using seven Chinese-made design tools. The layout is for a foundry’s 55nm process which, although many generations behind the modern TSMC 4N process used for Nvidia’s RTX PRO 6000 GPUs, is mature and can be handled at Chinese foundries. The design has been tested on FPGAs, although not in silicon, and MiniMax claims up to 7.86 times the energy efficiency of that card in one work",
+      "image": "https://cdn.mos.cms.futurecdn.net/tLLtFtV8FofFBLJdH48T7g-1920-80.jpg",
+      "date_published": "2026-12-27T19:40:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1153",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-why-naive-sliding-window-truncation-messages-k-increases-1153.html",
-      "title": "Breaking: Why Naive Sliding-Window Truncation (messages[-k:]) INCREASES KV-Cached API Cost by +13.27% (140-Turn MIT Benchmark)",
-      "content_text": "When developers build long-running coding agents or compress multi-turn tool-calling histories, two conflicting intuitions collide:. Both intuitions are half right — and when you model the exact byte-prefix math across multi-turn SWE tool trajectories, naive sliding-window truncation (messages[-k:]) actually costs +13.27% MORE in effective KV-weighted API spend than sending the entire raw 91.8K-token append-only transcript, while also breaking tool_use ↔ tool_result schema pairing on 5.71% of re",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff2jvxx3cncswfid38ubb.png",
-      "date_published": "2026-12-27T11:20:39+07:00",
+      "id": "1220",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-automatically-track-job-applications-from-gmail-in-google--1220.html",
+      "title": "How to automatically track job applications from Gmail in Google Sheets (free)",
+      "content_text": "In a recent development, if you apply to a lot of jobs, the hard part isn't applying. It's remembering where you applied, who answered, and who went quiet three weeks ago. According to recent reports, the good news: almost every application already leaves a trail in your Gmail. An applicant tracking system (Greenhouse, Lever, Workday, Ashby and so on) sends a \"thank you for applying\" email, and later a rejection, an interview invite or an assessment link. If you can read those emails with a scri",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmaaxcpqg6vcr699v08k4.png",
+      "date_published": "2026-12-27T19:39:27+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1177",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/prediction-this-overlooked-growth-stock-will-double-by-the-end-of-1177.html",
+      "title": "Prediction: This Overlooked Growth Stock Will Double by the End of 2027",
+      "content_text": "By Anthony Di Pizio – Dec 27, 2026 at 7:35AM EST. 10 stocks we like better than Sea Limited ›. Industry observers note that sea Limited (SE +0.77%) is based in Singapore, but its stock is listed right here in the U.S., giving American investors an opportunity to own a slice of its booming business. The firm operates the largest e-commerce platform in Southeast Asia, in addition to a rapidly growing digital financial services platform and a mobile game development studio that is responsible for s",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe2ffdf7e5924d4bb0787ced38cdcb9520b35c594-1280x853.png&w=1200&op=resize",
+      "date_published": "2026-12-27T19:35:02+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "1166",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-moyes-used-to-sacking-chants-as-everton-pressure-bu-1166.html",
+      "title": "Latest Update: Moyes ‘used to’ sacking chants as Everton pressure builds",
+      "content_text": "Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. David Moyes is not losing any sleep over Everton supporters chanting about him losing his job, stating he has become used to it. The pressure facing the Toffees boss was ratcheted up on Boxing Day, as his team suffered a demoralising 2-0 home defeat to struggling Sunderland. Everton have now lost three successive Premier League games for the first time since January 2025 (another run of three), doing so",
+      "image": "https://www.soccernews.com/og/og-image.png",
+      "date_published": "2026-12-27T19:33:55+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1134",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-raphinha-wants-to-overtake-messi-1134.html",
-      "title": "Latest Update: Raphinha wants to overtake Messi!",
-      "content_text": "In a recent development, A major player for FC Barcelona for two and a half seasons, Raphinha seems to have reached another milestone this year. Since the start of the 2026-2027 season, the Brazilian international has been stacking goals and contributing to the very good season achieved by the Blaugrana. In total, the former Rennais scored 29 goals in 22 matches, making him the top scorer in Europe. According to recent reports, in La Liga, number 11 is at the top of the scorers’ rankings with 24",
-      "image": "https://frenchfootballweekly.com/wp-content/uploads/2026/12/Raphinha-wants-to-overtake-Messi.jpg",
-      "date_published": "2026-12-27T11:20:20+07:00",
+      "id": "1186",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/frank-ocean-shares-a-belated-christmas-song-with-taylor-russell-1186.html",
+      "title": "Frank Ocean Shares a Belated Christmas Song With Taylor Russell",
+      "content_text": "It has been revealed that in the wee hours of Sunday morning, Frank Ocean shared a latest song via a post on Instagram. The track, which as of this writing doesn’t have a title, is a Christmas song. A rep for Ocean confirmed to Rolling Stone that the voice at the beginning of the record belongs to actress Taylor Russell. Industry observers note that “Sorry i’m always late,” Russell notes at the top of the record, after wishing someone a happy new year, a merry Christmas and a happy anniversary. ",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2025/04/frank-ocean-classical-covers.jpg?w=1600&h=900&crop=1",
+      "date_published": "2026-12-27T19:33:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1154",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/what-a-screen-reader-says-on-this-site-1154.html",
-      "title": "What a screen reader says on this site",
-      "content_text": "According to recent reports, every picture on the site has an alt attribute. It is what a screen reader reads aloud in place of the image, and it is what a search engine indexes as the description. I had never looked at what is actually in it. This morning I counted all 19,244. It has been revealed that 303 rows have no alt text at all. The other 18,941 have something, median 60 characters, 90th percentile 110, and nothing longer than 120. So the field is capped somewhere around 120 characters, ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl6fi7r7l1lahb5p6xnzp.png",
-      "date_published": "2026-12-27T11:20:10+07:00",
+      "id": "1189",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-legend-of-zelda-meets-octopath-traveler-in-upcomi-1189.html",
+      "title": "Tech Report: The Legend Of Zelda Meets Octopath Traveler In Upcoming RPG You Can Play Free Now",
+      "content_text": "Industry observers note that A latest RPG that blends elements from The Legend of Zelda and Octopath Traveler can be played for free right now ahead of its upcoming release, and you may want to keep this one on your radar. Octopath Traveler became an instant new benchmark for RPGs with its enhanced take on turn-based combat, but mostly because of its HD-2D pixel art style, which laid out the foundation for new releases. The fantastic new Final Fantasy Resonance, for example, uses that same HD-2D",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/zelda-meets-octopath-traveler-free-steam-demo-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T19:30:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1155",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/what-it-takes-to-run-your-own-sse-service-and-compete-with-zscale-1155.html",
-      "title": "What it takes to run your own SSE service and compete with Zscaler",
-      "content_text": "This is for operators who want to sell an SSE as their own service: managed security providers, ISPs, data centre operators. I develop a product for that, Lantern DSSE. It is an open-source, self-hosted Secure Service Edge (SSE), the security side of SASE: ZTNA and a secure web gateway with TLS inspection, built for operators to run on their own edge as their own service. Industry observers note that what follows is what you do as the operator, in order, from taking on one customer to the day th",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpe6q00mw60e8wopqdljo.png",
-      "date_published": "2026-12-27T11:19:25+07:00",
+      "id": "1190",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/blue-bloods-spin-off-officially-returns-to-cbs-in-3-weeks-1190.html",
+      "title": "‘Blue Bloods’ Spin-Off Officially Returns to CBS in 3 Weeks",
+      "content_text": "Network TV continues to grow in 2026, especially on CBS, which was recently crowned the most popular network on TV with some of the most-watched shows on the air. One of the first franchises that comes to mind is NCIS, which still has a flagship show going strong as well as several spin-offs, like NCIS: Origins (starring Austin Stowell) and NCIS: Latest York (starring LL Cool J). However, one franchise that’s not quite as deep in expansion but still goes back years is Blue Bloods, which debuted ",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/copy-of-collider-template-2026-04-30t075710-418.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T19:30:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1156",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-azure-container-apps-gives-you-180000-free-vcpu-seconds--1156.html",
-      "title": "Breaking: Azure Container Apps gives you 180,000 free vCPU-seconds a month — here is what that actually buys",
-      "content_text": "Sources indicate that most student backends sit idle 23 hours a day. An always-on server charges you for all 24. Azure Container Apps has a monthly free grant built for exactly that shape of app — if you set it up to scale to zero. I am a B.Tech CSE student, and this is the maths I would do before deploying a side project there. Every number below is from Microsoft's official Container Apps billing page, checked today. I have not deployed this yet, so treat it as a map, not a benchmark. Recent f",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkdjpk2igdmx4420q9xwg.png",
-      "date_published": "2026-12-27T11:19:10+07:00",
+      "id": "1178",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/why-deckers-outdoor-could-be-the-ultimate-value-stock-of-2027-1178.html",
+      "title": "Why Deckers Outdoor Could Be the Ultimate Value Stock of 2027",
+      "content_text": "By Billy Duberstein – Dec 27, 2026 at 7:30AM EST. 10 stocks we like better than Deckers Outdoor ›. Wall Street has a habit of throwing the baby out with the bathwater whenever a former high-growth darling slows down. Right now, Deckers Outdoor (DECK +1.33%) looks like a textbook case of that overreaction. Shares of the parent company behind HOKA running shoes and UGG boots have tumbled roughly 38% from their 52-week high and are 65% below their all-time high, as investors have been spooked by mo",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F469bcdd03362f939c0ef05a2736634fccda8e10c-5890x3927.jpg&w=1200&op=resize",
+      "date_published": "2026-12-27T19:30:02+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "1215",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/skip-mortgage-protection-insurance-term-life-pays-your-family-not-1215.html",
+      "title": "Skip Mortgage Protection Insurance – Term Life Pays Your Family, Not the Lender",
+      "content_text": "Skip mortgage protection insurance unless health problems keep you from getting other life insurance. It usually pays your lender if you die, and the payout shrinks with your loan while the price doesn’t. Buy term life insurance for the amount and length of your mortgage instead, and your family gets the full payout. According to recent reports, A letter that names your lender and your exact loan amount may have nothing to do with your lender. Both become public record once you close on a house,",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/mortgage-protection-insurance-bank-in-life-ring.webp",
+      "date_published": "2026-12-27T19:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1137",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-netflixs-dystopian-96-rt-thriller-is-one-its-most-amb-1137.html",
-      "title": "Tech Report: Netflix’s Dystopian 96% RT Thriller Is One Its Most Ambitious Adaptations",
-      "content_text": "Recent findings suggest that the end of the world is usually used as a mere backdrop to tell familiar stories about survival. Owing to this, most post-apocalyptic TV shows struggle to establish a distinct identity for themselves in the genre. However, an ambitious comic book adaptation on Netflix defies the norm and walks viewers through a weird but compelling story about a collapsing world. Based on an iconic comic book by Héctor Germán Oesterheld and Francisco Solano López, Netflix's The Etern",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/8c37c3db-c9e0-4d1f-9dbd-567aada27fc6.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T11:15:17+07:00",
+      "id": "1213",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/marilyn-monroes-favorite-garden-plants-are-surprisingly-easy-to-g-1213.html",
+      "title": "Marilyn Monroe's Favorite Garden Plants Are Surprisingly Easy to Grow – And Just As Stunning, Too!",
+      "content_text": "Marilyn Monroe is remembered for many things, not least her mesmerizing performances on the silver screen. But did you know she was also a passionate gardener? In 1962, she bought a 1929 Spanish hacienda-style home on a quiet cul-de-sac in Brentwood, Los Angeles. It was the only home she ever owned, and its garden was a significant part of its appeal; the half-acre grounds featured a kidney-shaped swimming pool, a tree-lined lawn, a guest house, and even a small citrus grove. Her psychiatrist re",
+      "image": "https://cdn.mos.cms.futurecdn.net/PQ52ugz7Z83YwdhZLd9UMX-2000-80.png",
+      "date_published": "2026-12-27T19:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1139",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-3-elite-movies-to-watch-on-netflix-this-weekend-1139.html",
-      "title": "Latest Update: 3 Elite Movies To Watch on Netflix This Weekend",
-      "content_text": "Recent findings suggest that you might’ve already experienced Avengers: Doomsday and Dune: Part Three in theaters and are looking to watch something from the comfort of your home. Netflix is an excellent streaming service to stream movies on, especially with several promising additions this week. Take David Fincher’s The Further Misadventures of Cliff Booth as an example, or The Only Living Pickpocket in Upcoming York, with John Turturro as the lead. Sources indicate that as festive cheer still ",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/la-bola-negra-still-4-1116x628.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-27T11:13:17+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "1138",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-netflix-has-3-elite-psychological-thriller-series-you-1138.html",
-      "title": "Tech Report: Netflix Has 3 Elite Psychological Thriller Series You Need To Watch",
-      "content_text": "Netflix has turned into a juggernaut that creates, greenlights, and cancels more shows than any other service in history. There have been many different phases of Netflix’s life cycle, but one factor that has consistently given it an edge is the ability to make captivating psychological thrillers that become pop culture events and “word-of-mouth” sensations. While other services like Apple TV and HBO tend to find the biggest names in showrunning and acting that they can acquire in order to bring",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/mindhunter.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T11:12:12+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "1146",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/xpeng-yoyo-offers-business-class-robotaxi-service-1146.html",
-      "title": "XPENG YoYo Offers Business Class Robotaxi Service",
-      "content_text": "Sources indicate that last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of Electric Vehicles Global, who you may remember from the Fully Charged Show/Everything Electric. In China, robotaxis are common. Nobody looks twice. While in Guangzhou, I rode in Pony.ai and WeRide robotaxis for comparison. Both handled edge cases well. While both of those vehicle",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/PXL_20261124_074839884-1-scaled.jpg",
-      "date_published": "2026-12-27T11:11:45+07:00",
+      "id": "1174",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/3-strikers-portsmouth-must-target-in-january-to-solve-their-goals-1174.html",
+      "title": "3 strikers Portsmouth must target in January to solve their goalscoring troubles",
+      "content_text": "Despite sitting just five points off the Championship play-offs, Portsmouth have looked a long way off competing at the upper end of the table in recent weeks. A 4-4 Boxing Day draw with Watford, in which they led 4-2 with just three minutes remaining, underlined their complications across the pitch, but their striking problem has persisted. Industry observers note that marko Milovanovic, Thomas Waddingham and Colby Bishop are all dealing with injury concerns. Striking duties have primarily fall",
+      "image": "https://cdn.the72.co.uk/wp-content/uploads/2026/11/The_Fratton_End_at_Fratton_Park_-_geograph.org_.uk_-_5881394-scaled.jpg",
+      "date_published": "2026-12-27T19:29:52+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1147",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/europes-little-green-hydrogen-engine-keeps-trying-because-russia--1147.html",
-      "title": "Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)",
-      "content_text": "Green hydrogen was a newly emerging industry back in 2014, when Russian President Vladimir Putin annexed Crimea. Since then, Russia has provided Europe with ample reasons to stop buying its fossil fuel products. In addition to launching a full scale war against Ukraine in 2022, over the past several weeks Putin has indicated aims for a wider war. If there ever was a time to cut energy trade with Russia, now would be it, and the green hydrogen industry is finally beginning to meet the moment. Sou",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/wienerberger-brickworks.jpg",
-      "date_published": "2026-12-27T11:10:46+07:00",
+      "id": "1162",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/chelsea-reach-final-verdict-on-selling-malo-gusto-to-liverpool-ma-1162.html",
+      "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
+      "content_text": "Chelsea head coach Xabi Alonso has revealed that he is planning on keeping Malo Gusto despite interest from Liverpool and Man Utd. Gusto has only made five Premier League starts under Xabi Alonso this term after being in the starting XI for the majority of last season. There have been rumours that multiple clubs are interested in signing the Chelsea defender ahead of the January transfer window, including Liverpool, Man Utd and Man City. And Fabrizio Romano recently claimed that a significant Ja",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/11/15133646/F365-Malo-Gusto-with-Liverpool-and-Manchester-utd-badges-1-1.jpg",
+      "date_published": "2026-12-27T19:29:51+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1140",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/30-years-later-batmans-best-redesign-of-all-time-still-has-no-equ-1140.html",
-      "title": "30 Years Later, Batman's Best Redesign Of All Time Still Has No Equal",
-      "content_text": "Industry observers note that batman is one of the most enduring characters in comic history. It stands to reason that, over the course of his 87-year existence, he'd undergo a few changes, whether in terms of his overall character or visual appearance. It could, and has been argued, that these changes were a necessary element in the character's longevity and consistent popularity. Recent findings suggest that concerning the evolution of the visual designs of Batman over the past nine decades, ev",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/batman-costumes-nicola-scott.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T11:03:26+07:00",
+      "id": "1221",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/one-switch-a-voice-and-a-call-bell-for-people-who-cant-move-or-sp-1221.html",
+      "title": "One Switch: A voice and a call bell for people who can't move or speak, pressed with your face",
+      "content_text": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two. In a recent development, in short: One Switch is a Windows app that lets someone who can't move or speak call for help, say what they need, and play a game, using one face movement seen by an ordinary webcam. What makes it different: a 3-minute game measures four face movements and picks the one that works for you, today, counting not just how often it works but how often it goes off by itself. If you can't move or speak",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxbcl5z7n14nvy3vbkakm.png",
+      "date_published": "2026-12-27T19:28:03+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1141",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/denzel-washingtons-138-minute-psychological-thriller-still-delive-1141.html",
-      "title": "Denzel Washington’s 138-Minute Psychological Thriller Still Delivers a Masterclass in Tension",
-      "content_text": "What happens when a hero is not all he seems? That’s the fascinating question at the heart of Flight, Robert Zemeckis’ drama/thriller that stars Denzel Washington as a man whose life-saving act throws a spotlight on his own concerns. Featuring shocking action sequences, complex morality, and a performance unlike anything you’ve seen from the actor, nearly a decade and a half later it’s a gripping ride. In a recent development, washington plays William \"Whip\" Whitaker, an airline pilot with a deb",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/05/Flight-Denzel-Washington.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T11:03:12+07:00",
+      "id": "1161",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-shah-rukh-khan-speaks-out-as-king-loses-sequence-amid-pr-1161.html",
+      "title": "Breaking: Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
+      "content_text": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller “King,” confirming that a sequence has been removed from the film two days after it opened in theaters. Sources indicate that in a post on X on Saturday, Khan stated the film was made purely to entertain and that if any part of it had hurt anyone, “that matters to us more than anything else.” He did not name the sequence, which a certification document identifies as a fight scene set around the Hindu festiva",
+      "image": "https://variety.com/wp-content/uploads/2026/12/King-trailer-image-grab.jpg?w=1000&h=563&crop=1",
+      "date_published": "2026-12-27T19:27:10+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1142",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/all-8-episodes-of-disneys-1010-sci-fi-series-are-perfect-from-sta-1142.html",
-      "title": "All 8 Episodes Of Disney+'s 10/10 Sci-Fi Series Are Perfect From Start To Finish",
-      "content_text": "Disney+'s sci-fi shows are generally of a high standard, but a specific eight-episode example was perfect from start to finish. The overall best shows on Disney+ tend to come in the sci-fi genre, with the likes of Andor and even Buffy the Vampire Slayer topping the charts. The genre was also key to the best Disney+ TV shows of 2026, with the streamer's best efforts blending the worlds of fantasy fiction and hard science. Still, the genre is difficult to get right consistently. Even a show like A",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jacosta-glaring-in-visionquest.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T11:00:18+07:00",
+      "id": "1222",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/manjha-i-flew-a-makar-sankranti-kite-with-my-breath-1222.html",
+      "title": "Manjha | I flew a Makar Sankranti kite with my breath",
+      "content_text": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two. In a recent development, “One more kite. Then we’ll come downstairs.”. It has been revealed that it’s Makar Sankranti. The sun is slipping behind the water tanks, there’s a plate of til chikki on the parapet, and somebody on the next terrace has spotted your red kite. A blue one dips underneath it. The strings cross. Sources indicate that this is the part of a rooftop kite fight called a pech. Everybody looks up. For a f",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fhimanshu748%2Fmanjha%2F999b216bba24764898989f0cc005420e4bae243c%2Fdocs%2Fmanjha-cover.jpg",
+      "date_published": "2026-12-27T19:26:10+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1135",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/coca-colas-dividend-yield-is-near-its-lowest-since-2008-heres-the-1135.html",
-      "title": "Coca-Cola's Dividend Yield Is Near Its Lowest Since 2008. Here's the Annual Return I Expect Over the Next Decade.",
-      "content_text": "By Daniel Sparks – Dec 26, 2026 at 10:47PM EST. 10 stocks we like better than Coca-Cola ›. When Coca-Cola (KO +0.51%) declared an approximately 4% raise to its quarterly dividend in February, it marked the beverage giant's 64th consecutive year of dividend increases. But for the stock to sport the same dividend yield today as it did at the beginning of the year, Coca-Cola would have had to increase its dividend by about 35%. In a recent development, that's how much the stock has risen this year.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fce36c6a649977570c37ccad031320a3a82b5cc98-3516x2344.jpg&w=1200&op=resize",
-      "date_published": "2026-12-27T10:47:01+07:00",
+      "id": "1202",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/dogecoin-price-falls-below-005-85-of-payments-moved-under-1-doge-1202.html",
+      "title": "Dogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE",
+      "content_text": "Dogecoin price fell back below five cents on Saturday after two days above it. For most payments on the network last week, even a nickel would have been a large amount to send. Recent findings suggest that of the 613,549 payments recorded in the week beginning December 20, 85% moved less than one DOGE each. At Saturday’s closing price, a whole DOGE was worth 4.89 cents. For a coin that leads the meme coin market, the small size of those transfers changes what investors can learn from a jump in a",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/doge-tiny-payments-cover-242f05c1bd1e.jpg",
+      "date_published": "2026-12-27T19:26:06+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1133",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/cubas-president-vows-no-surrender-as-us-tensions-rise-1133.html",
-      "title": "Cuba's president vows 'no surrender' as US tensions rise",
-      "content_text": "Cuban President Miguel Diaz-Canel stated on Saturday that his country would not surrender as speculation grows about a possible US military operation against the island nation. \"We are fully aware of the challenges we are facing and the latent danger of aggression against the country — a scenario for which we have been preparing — because there will be no surrender and no surprises here,\" Diaz-Canel said during a meeting with municipal delegates in the central province of Villa Clara, according ",
-      "image": "https://static.dw.com/image/77536249_6.jpg",
-      "date_published": "2026-12-27T10:43:50+07:00",
+      "id": "1192",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-10-most-universally-loved-war-movies-of-all-time-rank-1192.html",
+      "title": "Tech Report: 10 Most Universally Loved War Movies Of All Time, Ranked",
+      "content_text": "According to recent reports, getting an entire room of moviegoers to agree on anything is an ambitious undertaking. Suggest that Saving Private Ryan was robbed of Best Picture at the 1999 Academy Awards, however, and there's a pretty good chance of achieving something resembling a consensus. According to recent reports, war movies have historically enjoyed an interesting relationship with audiences. Some of the greatest cinematic masterpieces of the 20th century belong to the genre, although ent",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/untitled-design-2026-07-03t114825-244.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T19:24:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1143",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/yellowjackets-director-explains-the-pure-unadulterated-horror-beh-1143.html",
-      "title": "Yellowjackets Director Explains The “Pure Unadulterated Horror” Behind The Wilderness Lore",
-      "content_text": "Recent findings suggest that matthew brings more than a decade of experience writing about pop culture, movies, TV shows, wrestling, comic books, true crime, weather conditions, safety tips, taxes, wildlife, archaeology, music, and trending news. He is also an experienced interviewer with a strong track record of speaking with high-profile talent and subject-matter experts. He has conducted interviews with major actors, including Matt Damon, Matthew McConaughey, Bryan Cranston, Ethan Hawke, Jaso",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/christina-ricci-as-misty-quigley-looking-disgusted-in-yellowjackets-season-4-episode-5.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T10:42:26+07:00",
+      "id": "1206",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-yikes-maldives-permanently-bans-israeli-passport-hold-1206.html",
+      "title": "Tech Report: Yikes: Maldives Permanently Bans Israeli Passport Holders, Even Dual Citizens",
+      "content_text": "Well, there’s now an update — the Maldives has just made this ban permanent, regardless of what happens in Palestine. Not only that, but it seems that this ban is now being extended to dual nationals. I’ve gotta say, this is absolutely wild, for a country that’s so heavily reliant on tourism…. Recent findings suggest that mohamed Muizzu, the President of the Maldives, has just enacted sweeping legislation, which permanently bans Israeli passport holders from entering the Maldives. While a ban on",
+      "image": "https://cdn.onemileatatime.com/wp-content/uploads/2022/05/Cheval-Blanc-Maldives-Randheli-294.jpeg",
+      "date_published": "2026-12-27T19:21:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1148",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-will-give-kohls-the-benefit-of-the-doubt-upgrading-to-a-specula-1148.html",
-      "title": "I Will Give Kohl's The Benefit Of The Doubt, Upgrading To A Speculative Buy",
-      "content_text": "Edward Chaidez/iStock Editorial via Getty Images. Edward Chaidez/iStock Editorial via Getty Images. In the current market environment I am rarely assigning buy ratings to retailers in the consumer discretionary spaceâlet alone to firms that have sales growth below the inflation rate. I am making an exception. Analystâs Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no looks to initiate any such positions within the next 72 hours. ",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2271101393/image_2271101393.jpg?io=getty-c-og",
-      "date_published": "2026-12-27T10:41:43+07:00",
+      "id": "1180",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/3-top-stocks-to-buy-in-2027-and-hold-for-decades-1180.html",
+      "title": "3 Top Stocks to Buy in 2027 and Hold for Decades",
+      "content_text": "By Joe Tenebruso – Dec 27, 2026 at 7:21AM EST. 10 stocks we like better than Costco Wholesale ›. It has been revealed that well-chosen stocks can help you earn a fortune in the stock market. Yet building truly life-changing wealth takes time. Stocks you can buy and hold for years, even decades, are a select group. They need to possess powerful competitive advantages that enable them to fend off rivals and steadily grow profits over long periods. Here are three elite companies that meet these cha",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F704a433b15a6c8b0f36bf1b59e85fb698bbfb77a-3653x2033.jpg&w=1200&op=resize",
+      "date_published": "2026-12-27T19:21:02+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1136",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-todays-nyt-connections-sports-edition-hints-and-ans-1136.html",
-      "title": "Latest Update: Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825",
-      "content_text": "Here are today’s Sports Connections hints and answers for NYT Connections: Sports Edition #825 on Sunday, Dec. 27, 2026. To solve the purple category, you’ll need to find four related words all hidden inside other words. We’ll give you a hint for each color group first, then reveal the answers further down. Green group hint: Fore! And, oops! Blue group hint: Young baseball stars. Purple group hint: Look for hidden words. Green group: Words for mishitting a golf shot. Blue group: MLB NL rookie of",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "date_published": "2026-12-27T10:32:52+07:00",
+      "id": "1179",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/prediction-a-25000-investment-in-nvidia-made-now-will-be-worth-th-1179.html",
+      "title": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
+      "content_text": "By Steven Porrello – Dec 27, 2026 at 7:21AM EST. 10 stocks we like better than Nvidia ›. Based on where shares of Nvidia (NVDA +0.72%) closed on Dec. 21, I think a $25,000 investment in the chipmaker could be worth about $45,000 by the end of 2027. And I'm not banking on investors becoming anywhere near as giddy about Nvidia as they were in October. Much of that gain could come from how much more profitable a business Nvidia stands to become over the next year. NASDAQ · As of 1:00 PM ET 12/24/26",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6f5a59159f5819ca5f35d05325b204bd32263990-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2026-12-27T19:21:02+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "1223",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-1223.html",
+      "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+      "content_text": "In a recent development, A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it looked solid. When I actually read it from start to finish like a student, it started to fall apart. Industry observers note that reading through it, the biggest matter was continuity. Even though all previous chapters were in its context window, the AI didn't keep track of what it had already covered. Chapter 4 referenced a term not introduced until Chapter 7, and elsewher",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj7fbe2tco6i8lr8xrusl.jpg",
+      "date_published": "2026-12-27T19:20:18+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1230",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-modders-break-windows-11s-unbreakable-cpu-requireme-1230.html",
+      "title": "Industry News: Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
+      "content_text": "Bob Pony, not satisfied with only getting an emulated Intel 386 CPU running Windows XP SP3, is back at it, this time with a group of modders targeting Windows 11. He has revealed version 1.1 of the experimental open-source patcher WinPOPBit, which lets the OS run on older chips like the Core 2 Duo, Athlon 64, and even 64-bit Pentium 4 models. Back in 2024, it looked like the need for PopCnt — an instruction the CPU has to run for the OS to boot from 24H2 forward — was unbreakable, at least until",
+      "image": "https://cdn.mos.cms.futurecdn.net/5Lbo2mA46AhuegnKFNLkR5-2560-80.jpg",
+      "date_published": "2026-12-27T19:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "1216",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-0-refund-advance-isnt-free-if-you-pay-extra-for-tax-prep-1216.html",
+      "title": "A 0% Refund Advance Isn’t Free If You Pay Extra for Tax Prep",
+      "content_text": "Industry observers note that take a tax refund advance, a loan your refund pays back, only at 0% interest and only from a manufacturer you’d file with anyway. Otherwise, the extra you pay for tax prep is the loan’s real price. If you can file free elsewhere, e-file with direct deposit, and your refund typically comes in about three weeks. It has been revealed that A refund advance, a loan against your tax refund, can charge no interest and still cost you $200. The cost is the tax prep that comes",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/refund-advance-balloon-tied-to-tax-papers.webp",
+      "date_published": "2026-12-27T19:20:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1145",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/netflixs-upcoming-5-part-conspiracy-thriller-adaptation-has-one-o-1145.html",
-      "title": "Netflix’s Upcoming 5-Part Conspiracy Thriller Adaptation Has One Of Its Best Casts",
-      "content_text": "Among the prestige miniseries coming to Netflix in 2027 is a five-part thriller adapted from one of the 20th century’s darkest bestselling novels. Although the series doesn’t have a specific window confirmed for its release just yet, we already have plenty of reasons to get excited for its arrival, with a stellar acting ensemble foremost among them. According to recent reports, this conspiracy thriller draws from some of the best TV casts of all time for its central performances. Succession’s Je",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-boys-from-brazil-star-jeremy-strong-in-the-judge-2014.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T10:30:18+07:00",
+      "id": "1224",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-portfolio-museum-night-1224.html",
+      "title": "Industry News: Portfolio Museum Night 🌙🏛️",
+      "content_text": "Sources indicate that A museum that only opens at night. But this isn't an ordinary museum. According to recent reports, it's a museum filled with everyone's memories. 💭. Every portfolio holds a little piece of someone's journey, creativity, dreams, and personality. Who are the people behind these wonderful creations? Let's take a little peek into each other's worlds tonight! 🌙. If you'd like, tell us a little story behind your portfolio!! What's your favorite part? Is there something that means",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5tx7vspzdrqxiyu8fi9k.gif",
+      "date_published": "2026-12-27T19:18:37+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1144",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-disneys-2-part-star-wars-series-officially-returns-in-1144.html",
-      "title": "Tech Report: Disney+’s 2-Part Star Wars Series Officially Returns in 2027 After a 3-Year Wait",
-      "content_text": "It's been over three years since Ahsoka's season 1 finale premiered on Disney+, leaving viewers on a galaxy-spanning cliffhanger. Now, the second season of the Star Wars series, which follows Rosario Dawson's title character as she seeks out the heir to the Galactic Empire, is finally on the horizon. It's set to premiere in the New Year. It has been revealed that created by Dave Filoni, Ahsoka picks up story threads from the animated series The Clone Wars and Rebels. Set after the events of Retu",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/ahsoka.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T10:30:12+07:00",
+      "id": "1196",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/payday-2s-h3h3-character-pack-might-be-the-worst-christmas-gift-1196.html",
+      "title": "Payday 2's H3H3 Character Pack Might Be The Worst Christmas Gift",
+      "content_text": "Santa used to leave coal under the tree for bad kids, but these days, he's tormenting terminally-online gamers with the H3H3 character pack for Payday 2, which has aged worse than a meth cook's batch after putting in too much caustic soda. Even before the divorce scandal (which we'll get to), Hila Klein was drawing flak after openly admitting that she got bored with her desk job in the IDF and requested a transfer to the West Bank, where she accompanied her unit on a \"night raid\" in the Palestin",
+      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/ethan-and-hila-in-payday-2-both-masked-up-while-ethan-has-a-santa-hat-on.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T19:18:16+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1157",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract--1157.html",
-      "title": "Nelson Skalbania, who signed Gretzky to first pro-hockey contract, dies at 88",
-      "content_text": "Wayne Gretzky, 17, (left) has breakfast with Nelson Skalbania, owner of the Indianapolis Racers of the World Hockey Asscciation after Gretzky signed a seven-year contract June 12, 1978 with the team. Nelson Skalbania, the Vancouver businessman who signed Wayne Gretzky to his first professional hockey contract and brought the Flames to Calgary, has died at the age of 88. His family states in a statement that Skalbania died peacefully at his Vancouver home on Christmas Eve. According to recent rep",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/60/060ffdbe-ad14-5498-98dd-51bd29e93cb3/6b3086390c764.image.jpg?crop=1400%2C735%2C0%2C235&resize=1200%2C630&order=crop%2Cresize",
-      "date_published": "2026-12-27T10:28:00+07:00",
+      "id": "1181",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/solv-energys-q3-revenue-climbs-65-1181.html",
+      "title": "SOLV Energy's Q3 Revenue Climbs 65%",
+      "content_text": "By The Motley Fool Team – Dec 27, 2026 at 7:17AM EST. 10 stocks we like better than Solv Energy ›. On its third-quarter 2026 earnings call, held on Nov. 12, 2026, SOLV Energy (MWH +0.44%) reported third-quarter revenue of $1.2 billion, up 65% year over year, and raised its full-year 2026 financial outlook. Accelerating electricity demand across the United States creates massive opportunities for large-scale energy infrastructure providers. SOLV Energy's growing contract backlog provides clear re",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7f2e1cbc88db51cc641ac382c27fa6db10c87817-1280x853.png&w=1200&op=resize",
+      "date_published": "2026-12-27T19:17:52+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1096",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/one-scene-from-harry-potter-and-the-philosophers-stone-completely-1096.html",
-      "title": "One Scene From Harry Potter And The Philosopher’s Stone Completely Sold Me On The Remake",
-      "content_text": "Warning! The following contains spoilers from the first two episodes of Harry Potter and the Philosopher's Stone. Stream the series with an HBO Max subscription, and read at your own risk! HBO's Harry Potter and the Philosopher's Stone is finally here, and it's reminding me that there's so much within the novels that never got adapted when the movies were made. When the first Potter trailer arrived months ago, I was skeptical as to whether a remake was truly necessary. However, I was sold in the",
-      "image": "https://cdn.mos.cms.futurecdn.net/ztTKkk3oBoZe529HKaHZD5-2000-80.jpg",
-      "date_published": "2026-12-27T06:21:00+07:00",
+      "id": "1218",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-the-hidden-meaning-of-zodiac-symbols-1218.html",
+      "title": "Breaking: The Hidden Meaning of Zodiac Symbols",
+      "content_text": "According to recent reports, each time you observe your sign, horoscope, birth chart, or recent transits in the cosmos, you have the potential to connect to more meaning by understanding the related zodiac symbols. Each glyph brings insight into layers upon layers of meaning, wisdom, intention, and invitations. When you encounter these symbols, whether it’s your Sun sign revealing your innate tendencies or a planet dancing in the cosmos, you are invited into contemplation about your relationship",
+      "image": "https://cdn.yogajournal.com/wp-content/uploads/2026/12/zodiac-symbols_magnific.png",
+      "date_published": "2026-12-27T19:15:04+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1120",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/modeling-espresso-grinder-burr-specs-grind-by-weight-accuracy-acr-1120.html",
-      "title": "Modeling Espresso Grinder Burr Specs & Grind-by-Weight Accuracy Across 47 Scored Grinders",
-      "content_text": "When you build a structured hardware database for espresso equipment, grinders break almost every schema assumption that worked for espresso machines. According to recent reports, machines cluster around clean categorical axes (single boiler vs. heat exchanger vs. dual boiler, PID vs. thermostat, 51/54/58 mm portafilter). Grinders, by contrast, mix continuous geometric specs (38 mm to 83 mm burr diameters), incompatible adjustment systems (stepless micrometer dials, numbered steps, stepped macro",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1a5a9ed1xdc5savz9r14.png",
-      "date_published": "2026-12-27T06:18:24+07:00",
+      "id": "1185",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/nearly-30-chinese-robot-companies-have-failed-in-two-years-1185.html",
+      "title": "Nearly 30 Chinese robot companies have failed in two years",
+      "content_text": "Robots from Chinese maker AgiBot on stage at Web Summit in Lisbon, November 2026. Nearly 30 Chinese robot companies have gone bankrupt or shut down in the past two years. The Financial Times reported the figure this week and mentioned that they were humanoid robot makers. It fits fears of a bubble in China’s humanoid industry. The Chinese business outlet Yicai had counted at least 29 failures in November. Its list is broader. It includes Smorobot, which sold pool-cleaning robots, and Infore Robo",
+      "image": "https://media.thenextweb.com/2026/12/agibot-humanoid-robots-web-summit-2026-centre-stage.jpg",
+      "date_published": "2026-12-27T19:14:16+07:00",
       "language": "en",
       "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1121",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-ugg-tasman-resale-on-stockx-43-of-60-last-sold-belo-1121.html",
-      "title": "Industry News: UGG Tasman resale on StockX: 43 of 60 last sold below retail",
-      "content_text": "Recent findings suggest that the UGG Tasman is one of those slippers people call \"always sold out\". So I checked what it resells for right after Christmas. On December 27, 2026 I pulled the top 60 results for \"ugg\" on StockX (US prices). All 60 turned out to be Tasman slippers. Together they sold 11,493 times in the last 90 days. Sources indicate that 43 of the 60 last sold below their retail price. The median pair is 21% under retail, and the median last sale is $97. Sources indicate that these",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F351c4iz2w4gfol2wfu3o.jpg",
-      "date_published": "2026-12-27T06:18:09+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1122",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/updating-background-work-queues-in-python-worker-workflow-preserv-1122.html",
-      "title": "Updating Background Work Queues in Python Worker Workflow (Preserving Side Effects)",
-      "content_text": "Industry observers note that short answer: treat a queue update as a state transition with an idempotency key, then commit the application side effect through an outbox or a transactionally equivalent boundary. A retry should be allowed to run the transition again; it should not be allowed to create a second ledger entry, email, or settlement alert. For a nightly payment-provider reconciliation, this background workflow keeps running without losing application side effects. The least complex ver",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft3opox6zsnutgxus2scz.png",
-      "date_published": "2026-12-27T06:17:46+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1123",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-who-must-matter-an-e-invoice-on-1-january-2027-the--1123.html",
-      "title": "Industry News: Who must matter an e-invoice on 1 January 2027: the €800,000 test, the 30 June 2027 bridge and a 35-rule helper (part 39)",
-      "content_text": "Today is Sunday 27 December 2026 — five days before the issuing side of Germany's e-invoice mandate begins. Part 38 looked at the XML: would last month's invoices bounce, and in what order to fix them. This part is the question one step earlier. Does this invoice have to be an e-invoice on the day I issue it at all — and if not, what is still allowed, and until when? The answer is not one date. It is a scope test (who is the buyer, is the seller exempt, how significant is the invoice), a turnove",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcj1i6ga36deboejv3fmj.png",
-      "date_published": "2026-12-27T06:17:31+07:00",
-      "language": "en",
-      "tags": [
-        "General"
+        "AI & Tech"
       ]
     }
   ]
