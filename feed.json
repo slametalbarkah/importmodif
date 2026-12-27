@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "1433",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/anand-says-international-law-must-be-respected-amid-us-cuba-tensi-1433.html",
-      "title": "Anand says international law must be respected amid U.S., Cuba tensions",
-      "content_text": "Industry observers note that canada is weighing in on the growing tensions between the U.S. and Cuba, calling on “all parties” to find a diplomatic solution. Foreign Affairs Minister Anita Anand made the call on Sunday, saying the federal government was following the developments in Cuba closely. “We call on all parties to advance a diplomatic resolution that respects international law, prioritizes the well-being of the Cuban people, and reinforces security and stability in our region and our he",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/07/b0f029f86a396460460265f57eacdf6ce2226ed4c2cf24880539988b17bee82a_93a9d3.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-      "date_published": "2026-12-28T04:54:54+07:00",
+      "id": "1463",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-tracker-officially-returns-to-cbs-in-2027-but-there-1463.html",
+      "title": "Industry News: ‘Tracker’ Officially Returns to CBS in 2027, But There’s a Catch",
+      "content_text": "Sources indicate that justin Hartley was already a major star thanks to his roles in This Is Us and Smallville, but the last few years have been huge for him, with his role as Colter Shaw in Tracker making him a breakout star. CBS released the first season of Tracker at the start of 2024, and less than a year later, it returned for Season 2. Season 3 of Tracker aired last year, and CBS carved out a space for Season 4 in October, but it’s now on a mid-season break. Just a few weeks ago, CBS began",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/tracker-4x08-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T06:30:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1462",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/dc-is-bringing-back-green-lanterns-classic-love-interest-with-one-1462.html",
+      "title": "DC Is Bringing Back Green Lantern’s Classic Love Interest With One Absolutely Devilish Twist",
+      "content_text": "Warning: contains spoilers for \"Training Complete,\" appearing in Tales of the Green Lantern Corps: Training Day #1! DC is bringing back a classic Green Lantern love interest, but with a devilish twist. Hal Jordan had several lovers in his day, and none have been more impactful than Carol Ferris. The head of Ferris Aircraft, who has been Jordan’s employer for many years, Carol has also been the villainous Star Sapphire, a thorn in Green Lantern’s side. Recently, Carol Ferris’ Star Sapphire person",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/carol-ferris-as-star-sapphire-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T06:30:11+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1474",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/10-jrpg-companions-who-are-must-haves-in-your-party-1474.html",
+      "title": "10 JRPG Companions Who Are Must-Haves In Your Party",
+      "content_text": "It has been revealed that for as long as JRPG's have existed, the main character is usually the\r\n        strongest in the game. Naturally, because it'd be rough to make the one\r\n        character you can't sub out the sandbag of the team. That remarked, in some JRPGs, there's that\r\n        one companion\r\n        who oftentimes overtakes the protagonist in power, earning them a\r\n        mandatory spot on your team no matter how many times you run the game\r\n        back. In a recent development, s",
+      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/15376acf998e093e-10-jrpg-companions-who-are-must-haves-in-your-party.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T06:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1493",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-free-news-json-feed-with-no-key-one-story-grouped-across-left-c-1493.html",
+      "title": "A free news JSON feed with no key: one story grouped across left, centre and right",
+      "content_text": "Most news APIs ask for a key before you can test anything. I wanted to see if a small open source project could publish its data instead, with no key, no login and no rate limit page to read first. NeutralWire groups one story from left, centre and right outlets on one page. The same grouped data is served as plain JSON, so you can build on it. Recent findings suggest that the one I use for demos is /api/news. It returns about 170 KB of JSON for the default category. Each topic holds articles fr",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc8cgi22ob0z5uyexurkq.png",
+      "date_published": "2026-12-28T06:29:36+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1494",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/one-rushed-rewrite-and-a-bug-that-stayed-hidden-for-16-days-1494.html",
+      "title": "One rushed rewrite, and a bug that stayed hidden for 16 days",
+      "content_text": "We run a team of coding agents. Every minute, a small supervisor program checks whether any of them has stalled. On 6 December we replaced that supervisor with a new version in Rust. On 8 December it skipped 8 checks because the previous check was still running. On 22 December it skipped 515. The health status stayed green the whole time. According to recent reports, we were in a hurry, so we did the rewrite outside our normal process. One AI agent built the code and 11 tests from a written brie",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fagentony.io%2Fimg%2Fblog%2Fgreen-health-light.webp",
+      "date_published": "2026-12-28T06:29:30+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1495",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-my-agent-booked-0700-i-asked-for-0720-1495.html",
+      "title": "Latest Update: My Agent Booked 07:00. I Asked for 07:20.",
+      "content_text": "Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Sources indicate that four model calls. Five tool calls. All nine succeeded. I got a valid receipt for the wrong time. 好，明早七点过二十分动身。\nOkay, let’s leave tomorrow morning at twenty past seven. SQLite said 07:00. Sentry Agent Activity showed Errors 1. My call counter, lc.error_count, said 0. According to recent reports, follow the last two tools up the span tree. Their immediate parent, MCP commit",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftkxlkpegbo48z3ozy5c9.png",
+      "date_published": "2026-12-28T06:29:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1497",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/building-homecostcalcpro-renovation-calculators-with-shareable-ur-1497.html",
+      "title": "Building HomeCostCalcPro: renovation calculators with shareable URL state",
+      "content_text": "I built HomeCostCalcPro because estimating renovation materials usually means juggling a tape measure, a spreadsheet, and a calculator app, then losing the numbers when someone asks how you got them. A drywall estimate is not just length times width. You need ceiling height, whether the ceiling is included, doors and windows, sheet size, thickness, stud spacing, corners, and a waste allowance. Paint adds coats, primer, and coverage per gallon. Flooring adds box coverage and layout waste. Each ca",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk2jmc8bxnaxwknrg3xxc.png",
+      "date_published": "2026-12-28T06:28:09+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1442",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/ariana-grande-ricky-alvarez-cozy-up-in-sweet-slideshow-of-newly-i-1442.html",
+      "title": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of Newly introduced Photos",
+      "content_text": "It has been revealed that ariana Grande put her relationship with Ricky Alvarez on display for the holiday season. The pop star posted a slideshow flush with personal snapshots full of love and cheer just ahead of the new year. Recent findings suggest that “a hundred slides and words wouldn’t be nearly enough,” Grande captioned the collection of 20 pictures she shared Sunday (Dec. 27). Instagram allows a max of 20 images per post. Recent findings suggest that seven of the 20 newly shared images ",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/ricky-alvarez-ariana-grande-nov-2026-billboard-1800.jpg?w=1024",
+      "date_published": "2026-12-28T06:28:04+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1498",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/fole-an-accordion-you-play-by-breathing-1498.html",
+      "title": "Fole: an accordion you play by breathing",
+      "content_text": "Presage SmartSpectra SDK Challenge: Round Two Submission. This is a submission for the Presage SmartSpectra SDK Challenge: Round Two. In a recent development, you sit in front of your webcam and breathe, and an accordion on the screen plays. Breathe in and the bellows open. Breathe out and they close. Hold your breath and it goes silent. Recent findings suggest that on this kind of accordion, one button gives two notes: one while the bellows open, another while they close. Fole presses the butto",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fok9umtqrv20asli4ymkt.png",
+      "date_published": "2026-12-28T06:27:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1499",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-concern-a-scoped-realtime-connection-token-for-coll-1499.html",
+      "title": "Latest Update: Concern a Scoped Realtime Connection Token for Collaborative Property Apps — 3 Checks",
+      "content_text": "Recent findings suggest that give a tenant or maintenance coordinator a short-lived connection token for exactly the rooms their current work order permits. In a collaborative app, this scoped realtime connection is the first control to get right. Infrai fits the issuing step when you want a plain REST call, one key, and one bill across backend capabilities. Keep the lease, channel policy, and reconnect state in your backend. A dropped WebSocket is an expected transition; it must not turn into a",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F40dgbap3iv04li80op0s.png",
+      "date_published": "2026-12-28T06:26:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1440",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/two-wins-and-no-clean-sheets-in-nine-arsenal-keep-giving-title-ri-1440.html",
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope",
+      "content_text": "Disasi header earns Palace deserved draw against Arsenal. Arsenal are so synonymous with solid defences and clean sheets that their fans have sung \"1-0 to the Arsenal\" for decades. Right now, however, the solid backline that their supporters have come to expect has deserted the Gunners. The Premier League champions may well be top of the table, but Mikel Arteta's side have conceded in each of their past nine matches in all competitions - and their leaky defence seems the only thing at the moment",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
+      "date_published": "2026-12-28T06:21:56+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1466",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-one-big-change-the-upcoming-harry-potter-series-mad-1466.html",
+      "title": "Latest Update: One Big Change The Upcoming Harry Potter Series Made I Don’t Think Anyone Will Complain About",
+      "content_text": "The Harry Potter TV series finally made its debut amid streaming schedule, and the Wizarding World is back in full force. Of course, this time, fans are being treated to a more “faithful” adaptation, which features scenes from the books that aren't in the films. There are also brand-latest scenes that aren't present in either the books or movies. Amid all that, I’ve noticed one major change in the 2026 TV release that I don’t think anyone will complain about, though the creative team has address",
+      "image": "https://cdn.mos.cms.futurecdn.net/AfA6s8uhKLencKsd7zQ2RB-2000-80.jpg",
+      "date_published": "2026-12-28T06:21:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1496",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/trump-warns-latest-chip-export-restrictions-could-spur-china-to-i-1496.html",
+      "title": "Trump warns latest chip export restrictions could spur China to invade Taiwan, trigger World War III — indicates Taiwan 'is China,' demands emergency meeting with Congress",
+      "content_text": "According to recent reports, U.S. President Donald Trump has warned Republican lawmakers that latest restrictions on exports of advanced processors and semiconductor production equipment to China have made a Chinese attack on Taiwan inevitable and could eventually lead to World War III, reports Axios, citing a message that was sent to lawmakers on Trump's behalf. The president also explicitly described Taiwan as part of China, revealed that Beijing was prepared to purchase American chips other t",
+      "image": "https://cdn.mos.cms.futurecdn.net/aoT7haYsHdeZtxcyikgCWY-2560-80.jpg",
+      "date_published": "2026-12-28T06:20:28+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "1488",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/renting-in-nyc-divide-your-yearly-income-by-40-for-your-top-rent-1488.html",
+      "title": "Renting in NYC? Divide Your Yearly Income by 40 for Your Top Rent",
+      "content_text": "Before you look at Newly introduced York City apartments, work out the highest rent most landlords will approve. It’s your yearly income divided by 40, so $100,000 gets you up to $2,500 a month. To go higher, add a roommate’s income or a guarantor who earns 80 times the rent and agrees to pay it if you don’t. A $100,000 salary falls short of what most landlords want for the typical one-bedroom in Manhattan, Brooklyn, Queens, or the Bronx. Industry observers note that their usual test is the 40x ",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/nyc-rent-40x-awning-renter-moving-box.webp",
+      "date_published": "2026-12-28T06:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1491",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/forget-ham-give-grilled-cheese-heartier-flavor-with-this-italian--1491.html",
+      "title": "Forget Ham: Give Grilled Cheese Heartier Flavor With This Italian Meat",
+      "content_text": "We may receive a commission on purchases made from links. There are endless ways to customize a grilled cheese, including international styles worth trying, and while we'd always encourage a little experimentation, there's also beauty in simplicity; sometimes, bread, cheese, and a humble slice of ham are all a sandwich needs to shine. If you want to stick to this winning formula while giving it a heartier, more elevated touch, simply swap the ham for mortadella. It has been revealed that mortade",
+      "image": "https://www.foodrepublic.com/img/gallery/forget-ham-give-grilled-cheese-heartier-flavor-with-this-italian-meat/l-intro-1797939273.jpg",
+      "date_published": "2026-12-28T06:17:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1465",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-netflixs-17-minute-horror-romance-deserves-its-masterpie-1465.html",
+      "title": "Breaking: Netflix's 17-Minute Horror-Romance Deserves Its Masterpiece Status",
+      "content_text": "Industry observers note that faith Roswell is a Senior Writer on Screen Rant's Classic TV team. Since earning her degree in Creative Writing over a decade ago, Faith has written articles on film and TV from a variety of different angles. Faith now combines her knowledge of psychology with her love of monster movies to give more insight into what makes the best ones. You may have read her Screen Rant lists and features covering horror, sci-fi, and fantasy, or read her Amazon Top 10 book, \"Movie M",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-design-2026-12-27t151105-697.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T06:15:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1456",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-there-is-1-big-obvious-risk-facing-the-stock-market-in-2-1456.html",
+      "title": "Breaking: There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.",
+      "content_text": "By Ben Gran – Dec 27, 2026 at 6:15PM EST. 10 stocks we like better than SPDR S&P 500 ETF Trust ›. If I had to tell investors one thing to keep in mind about stock market risks in 2027, it would be this: the biggest risk to stocks is the artificial intelligence (AI) boom. Specifically: \"Are AI companies spending too much on AI data centers?\". Major tech companies and AI hyperscalers are spending hundreds of billions of dollars -- approximately $1 trillion in 2026 alone -- on capital expenditures ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd70b8db3bb6b86314b99edf0ce6aea2b062e849b-6152x4101.jpg&w=1200&op=resize",
+      "date_published": "2026-12-28T06:15:02+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "1403",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4--1403.html",
-      "title": "Tech Report: New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
-      "content_text": "Sources indicate that as the all-electric BMW M3 inches its way towards production, the testing – and teasing! – schedules remain as intense as ever. In its latest video, BMW’s M division pits a preproduction prototype of its sporty newly introduced EV against a M4 GT4 EVO. Sources indicate that set to debut at the 2027 Consumer Electronics Show (CES) in Las Vegas in just a few days, BMW’s newest EV promises to redefine how enthusiasts look at electric cars. The driver-focused electric M will be",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/electric_BMW.png?resize=1200,628",
-      "date_published": "2026-12-28T04:53:35+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "1417",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/magnetic-atoms-reveal-hidden-loop-currents-in-quantum-material-1417.html",
-      "title": "Magnetic Atoms Reveal Hidden Loop Currents in Quantum Material",
-      "content_text": "Using individual magnetic atoms as microscopic probes, researchers have developed a powerful new way to investigate hidden electronic states in quantum materials. Physicists have found some of the strongest evidence yet for a quantum phenomenon that has evaded direct experimental confirmation for decades. Using individual cobalt atoms as microscopic magnetic probes, an international research team has uncovered an electronic signature consistent with the existence of loop currents, a mysterious s",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-28T04:52:35+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1422",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-add-a-tenant-custom-domain-during-nodejs-onboarding-owners-1422.html",
-      "title": "How to Add a Tenant Custom Domain During Node.js Onboarding: Ownership Checks",
-      "content_text": "A logistics tenant should not become active just because someone typed a domain into a form. The useful trade-off is quick feedback versus credible evidence: make TXT proof the ownership gate, then treat MX, SPF, DKIM, and DMARC observations as deliverability signals that can change later. This keeps onboarding moving while giving operations a traceable reason for every decision. Industry observers note that short answer: create a pending domain record, problem a random TXT token under a verific",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fom0jbmrqr1s5151gwgtl.png",
-      "date_published": "2026-12-28T04:51:44+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1423",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-sentry-caught-my-agent-turning-faster-into-25-faster-1423.html",
-      "title": "How Sentry caught my agent turning “faster” into “25% faster”",
-      "content_text": "Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Would you budget for fewer servers after upgrading Python? Industry observers note that I built EchoProof AI to check the evidence behind engineering decisions. I gave it four short reports and two citation links. My first version counted two independent experiments as evidence that Python 3.11 was 25% faster on average than 3.10. Here’s the last sentence of the Phoronix summary I gave it. CPy",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpq3r459cppshv3tvr0xd.png",
-      "date_published": "2026-12-28T04:49:46+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1424",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/hover-and-press-f-adding-a-no-right-click-flag-to-a-canvas-minesw-1424.html",
-      "title": "Hover and press F: adding a no-right-click flag to a canvas minesweeper-style game",
-      "content_text": "Industry observers note that mole Sweep is a small Minesweeper-style puzzle on JumpBud: dig the safe patches of a meadow, flag the hidden moles. It already had four ways to flag a patch: right-click, long-press, a Dig/Flag mode button, and arrow keys + F. Search data said that was not enough. The page's few impressions this week (10, average position 1.0, so a tiny sample) came from questions like \"how do you put down a flag in minesweeper\". And the people asking that are often on a Mac trackpad",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhp0a81owjgig96neasgv.png",
-      "date_published": "2026-12-28T04:48:36+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1393",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-greatest-sci-fi-miniseries-will-rip-your-heart-out-5-years-la-1393.html",
-      "title": "The Greatest Sci-Fi Miniseries Will Rip Your Heart Out 5 Years Later",
-      "content_text": "Recent findings suggest that science fiction television highlights are often fantastic escapes from reality. Whether they're transporting you to a dystopian setting (like The Handmaid's Tale or The Last of Us) or just to a universe very different from our own (Severance and Stranger Things come to mind), they never fail to make sure that we can hop out of our real lives for a bit. But some sci-fi shows have failed to really embed themselves in our psyche. Without an emotional connection to the s",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/station-eleven-series-hbo.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T04:48:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1425",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/incident-readiness-after-running-js-jobs-100-159-on-php-below-81-1425.html",
-      "title": "Incident Readiness After Running JS Jobs 1.0.0-1.5.9 on PHP Below 8.1",
-      "content_text": "In a recent development, CVE-2026-156691 may require an investigation if a site ran a vulnerable JS Jobs release on PHP below 8.1. No reviewed source confirms exploitation, yet teams should preserve evidence before patching removes some traces. In a recent development, joomla's CNA published CVE-2026-156691 on 2026-12-26 for JS Jobs 1.0.0-1.5.9. It maps to CWE-89 with CVSS 4.0 severity 9.2 Critical. Version 1.6.0 is fixed. The reviewed records did not report confirmed exploitation. Checkbox and ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmmobespxrdx8ok9k4per.png",
-      "date_published": "2026-12-28T04:48:09+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1378",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-crypto-market-today-dec-27-bitcoin-holds-near-50000-a-1378.html",
-      "title": "Tech Report: Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027",
-      "content_text": "By RJ Fulton – Dec 27, 2026 at 4:47PM EST. Cryptocurrency markets posted modest gains Sunday as Bitcoin continued hovering near the $50,000 mark, with investors searching for direction following a volatile year. Bitcoin (BTC +0.66%) rose 1.02% to $49,799.82, while Ethereum (ETH +0.65%) gained 0.68% to $1,588.85 and Solana (SOL +0.62%) advanced 0.89% to $60.46. Recent findings suggest that bitcoin's recent stability has been supported by improving demand for U.S. spot Bitcoin exchange-traded fund",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb6868c76b24aac40ea9cb355bf9956bb265249eb-6359x4239.jpg&w=1200&op=resize",
-      "date_published": "2026-12-28T04:47:44+07:00",
+      "id": "1500",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/coinbase-confirms-hack-amid-reports-of-80-million-theft-1500.html",
+      "title": "Coinbase Confirms Hack Amid Reports of $80 Million Theft",
+      "content_text": "Coinbase, America’s largest cryptocurrency exchange, has become the latest digital assets business targeted by hackers. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. In a recent development, jeff Lunglhofer, Coinbase’s chief security officer, wrote in a Friday (Dec. 25) social media post that a “small amount” of corporate cash had been taken in the hack, though there had been no impact to customer funds. “We’ve pat",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/05/Coinbase-earnings-xxx1.jpg",
+      "date_published": "2026-12-28T06:12:00+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "1426",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-inspecting-realtime-application-channels-and-collab-1426.html",
-      "title": "Industry News: Inspecting Realtime Application Channels (and Collaborative Reconnect Authorization)",
-      "content_text": "Short answer: inspect the channel from a backend endpoint, authorize every lookup, and treat reconnect as a state-recovery event. For a fintech collaboration app, presence accuracy matters more than shaving a few milliseconds from a happy-path publish. I use the channel metadata as a checkpoint, then put an offline notification behind a durable job trigger so a disconnected user does not silently miss it. Recent findings suggest that the inspection call is GET /v1/realtime/channel/get/{channel}.",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkfgc1m7sk1unqmktwso1.png",
-      "date_published": "2026-12-28T04:47:33+07:00",
+      "id": "1452",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-fantasy-football-booms-and-busts-unsung-heroes-outshine--1452.html",
+      "title": "Breaking: Fantasy Football Booms and Busts: Unsung heroes outshine superstars in Week 16 playoff semifinals",
+      "content_text": "Industry observers note that it was mid-afternoon on Saturday, and Samaje Perine was having the game of his life at Indianapolis. Twenty-three touches, 166 total yards, a couple of touchdowns. A shocking breakout from an NFL journeyman, a 31-year-old back in his 10th NFL season. Thirty-plus fantasy points, ready to serve. Sources indicate that and with that, the die was cast. Week 16 of the 2026 fantasy football season was going to be the week of the underdog, the sleeper, the surprise star. Per",
+      "image": "https://s.yimg.com/lo/mysterio/api/763e9902bb34b552ceec44bf870f88e6ddf366ccfcbdb13846698fed634fd690/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ff1fb6250-afd1-4ade-8bec-0afa84ce699e",
+      "date_published": "2026-12-28T06:11:40+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1427",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-iterate-dont-regenerate-improving-an-ai-built-website-1427.html",
-      "title": "Tech Report: Iterate, Don't Regenerate: Improving an AI-Built Website One Section at a Time",
-      "content_text": "Recent findings suggest that the fastest way to ruin a decent AI-generated website is to regenerate the whole thing every time one part disappoints you. The hero improves, but the pricing section you liked disappears. The new layout looks cleaner, but the contact form loses its labels. Each full regeneration is a dice roll. A steadier approach is to treat the first output as a draft you iterate on, one section at a time. Before changing anything, save a copy of the current version and write down",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4942m23bolzv0elyeoim.png",
-      "date_published": "2026-12-28T04:47:05+07:00",
+      "id": "1469",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-star-wars-legends-daughter-shares-heartfelt-tribute-10-y-1469.html",
+      "title": "Breaking: Star Wars Legend’s Daughter Shares Heartfelt Tribute 10 Years After Her Death",
+      "content_text": "Star Wars icon Carrie Fisher's daughter, Billie Lourd, honors her mother's legacy 10 years after her death. Fisher died on December 27, 2016, at the age of 60, four days after experiencing a cardiac arrest on a flight from London to Los Angeles. Fisher was transported to Ronald Reagan UCLA Medical Center where she remained hospitalized until her death. The actor's family suffered another horrible loss just one day later when her mother, Debbie Reynolds, died following a stroke at the age of 84. ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/mark-hamill-s-luke-skywalker-and-carrie-fisher-s-leia-organa-stand-together-in-star-wars-a-new-hope.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T06:11:05+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1468",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-8-best-fantasy-books-of-2026-ranked-1468.html",
+      "title": "The 8 Best Fantasy Books of 2026, Ranked",
+      "content_text": "According to recent reports, the end of the year is here, and with it comes the chance to look back at the twelve previous months and evaluate everything we watched, listened to, and read. This time, we're focusing on the fantasy genre and the many incredible books that came out throughout 2026, some of which have become sensations and are well on their way to becoming classics of the medium. According to recent reports, here, we bring you the best fantasy books of 2026. From slow-burn Gothic ro",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/half-city-book-cover.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T06:10:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1481",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-coping-with-grief-amid-newly-introduced-years-resol-1481.html",
+      "title": "Latest Update: Coping With Grief Amid Newly introduced Year's Resolutions",
+      "content_text": "Posted December 27, 2026\n\n|\n\n\nReviewed by Jessica Schrader. When the new year arrives, the weight of grief can feel particularly heavy. For the newly bereaved, a new year does not mean their grief dissipates, just as their love for the person they lost does not end simply because a new calendar begins. If you are coping with loss, while those around you may focus on setting goals and refreshing their lives, you know there is no quick reset when you are grieving. Recent findings suggest that faci",
+      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-funiki-10316675.jpg?itok=Z1kCR-Pk",
+      "date_published": "2026-12-28T06:06:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1472",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-david-corenswet-teased-a-superman-shirt-rip-but-i-s-1472.html",
+      "title": "Industry News: David Corenswet Teased A Superman Shirt Rip (But I Saw Brandon Routh Actually Do It Once)",
+      "content_text": "Sources indicate that david Corenswet may be playing a Giants player in his 2026 movie release Mr. Irrelevant, but if you know anything about the actor in real life, it’s probably that he’s a Philly guy. He spent some time in the city this December, and fans spotted him out at an Eagles game and a 76ers game. It was during the latter that he teased Superman’s shirt rip, and this is not the first time we’ve encountered a Superman actor doing this. According to recent reports, A fan cam at the gam",
+      "image": "https://cdn.mos.cms.futurecdn.net/R3fHQLnPaHLstMzXD2dE6a-2000-80.jpg",
+      "date_published": "2026-12-28T06:06:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1485",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/3-reasonably-reliable-ford-ecoboost-engines-and-3-that-have-way-m-1485.html",
+      "title": "3 Reasonably Reliable Ford EcoBoost Engines (And 3 That Have Way More Problems)",
+      "content_text": "Ford EcoBoost engines have a pretty mixed reputation when it comes to reliability. And given that the EcoBoost family is quite large, comprising everything from three-cylinder eco-warrior engines through twin-turbocharged supercar units, it's understandable that not all EcoBoost engines are alike. Some have proven themselves dependable and durable, cranking out mile after mile with nothing but routine maintenance and expected age- or mileage-dependent repairs. Others, however, suffer from catast",
+      "image": "https://www.jalopnik.com/img/gallery/3-reasonably-reliable-ford-ecoboost-engines-and-3-that-have-way-more-problems/l-intro-1798055887.jpg",
+      "date_published": "2026-12-28T06:05:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1471",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/7-most-unwatchable-thriller-movies-of-all-time-ranked-1471.html",
+      "title": "7 Most Unwatchable Thriller Movies of All Time, Ranked",
+      "content_text": "The thriller and horror genres have a special relationship with bad filmmaking. It’s not just that they’re prone to producing bad films; it’s that there’s a surprising number of bad movies in these genres that develop a following specifically because of their badness. However, there have been far too many thriller movies released over the years that aren’t “so bad they’re good” but just bad. Some of these films have still earned niche cult status and, in some cases, they’ve been positively re-ev",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/sharon-stone-basic-instinct-2-chair.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-28T06:03:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1483",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-more-than-50-chinese-payment-firms-targeted-by-hackers-u-1483.html",
+      "title": "Breaking: More than 50 Chinese payment firms targeted by hackers using AI tools",
+      "content_text": "UPDATED 18:02 EST / DECEMBER 27 2026. Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan, according to a report Saturday from Chinese financial news outlet Caixin. In a recent development, the attacks, the most recent of which took place on Christmas Eve, were reported to Caixin by multiple sources in the payment industry. It’s ",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/chinesefinancialfirmshacking.png",
+      "date_published": "2026-12-28T06:02:21+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1428",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/healthtech-session-governance-how-to-revoke-a-user-login-from-saa-1428.html",
-      "title": "Healthtech Session Governance: How to Revoke a User Login from SaaS Account Settings",
-      "content_text": "Treat account erasure as a server-side state change that invalidates credentials, then make every request prove it still belongs to that state. The deciding constraint is reliability under messy client behavior: a healthtech user can have three old tabs, a phone with no network, and a support agent looking at the same account. The browser is only a trigger. It cannot be the source of ownership. In a recent development, short answer: derive the account from the verified session subject, transitio",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F17x2d8rs6vjgbieiysvo.png",
-      "date_published": "2026-12-28T04:47:02+07:00",
+      "id": "1441",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-var-needs-more-cameras-frank-unhappy-but-was-havertz-goa-1441.html",
+      "title": "Breaking: 'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "content_text": "Disasi header earns Palace deserved draw against Arsenal. Crystal Palace boss Thomas Frank felt Arsenal's goal in Sunday's 1-1 Premier League draw should have been disallowed for handball as he expressed his frustration with the video assistant referee (VAR). Kai Havertz opened the scoring for the leaders in the 71st minute at Selhurst Park after he controlled a ball over the top from Martin Odegaard before firing in. However, replays showed the ball had hit his arm as he controlled it and, whil",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg",
+      "date_published": "2026-12-28T06:01:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1429",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-eu-ai-act-risk-tiers-why-a-banks-credit-scoring-model-is-1429.html",
-      "title": "Breaking: EU AI Act Risk Tiers: Why a Bank's Credit-Scoring Model Is High-Risk",
-      "content_text": "It has been revealed that the AI Act sorts systems into four tiers — prohibited, high-risk, limited transparency, minimal. Credit scoring sits in the high-risk list, and that brings a heavy compliance load. The EU AI Act (Regulation (EU) 2024/1689) sorts AI systems by risk:. Under the EU AI Act, which risk tier applies to a credit-scoring model used by a bank to assess loan applications? Annex III, point 5(b), lists AI systems intended to be used to evaluate the creditworthiness of natural perso",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhsamh1zahgeqt01l3odq.png",
-      "date_published": "2026-12-28T04:46:56+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1379",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/johnson-johnson-has-raised-its-dividend-64-years-in-a-row-history-1379.html",
-      "title": "Johnson & Johnson Has Raised Its Dividend 64 Years in a Row. History Says Year 65 Arrives in 2027.",
-      "content_text": "By Thomas Niel – Dec 27, 2026 at 4:45PM EST. 10 stocks we like better than Johnson & Johnson ›. In a recent development, even among Dividend Kings, or stocks with over 50 years of consecutive dividend growth, Johnson & Johnson (JNJ +0.62%) is a standout. The healthcare giant has raised its quarterly payout for 64 consecutive years. The latest, implemented last April, raised the quarterly payout by 3.1%. Dividend increases aren't guaranteed, but much suggests that J&J will carry on its impressive",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F301028c86d58b174fbe9e5710a04ca4b19ef84ca-1290x860.jpg&w=1200&op=resize",
-      "date_published": "2026-12-28T04:45:01+07:00",
+      "id": "1479",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/is-bitcoins-148m-btc-sell-off-actually-just-a-massive-security-up-1479.html",
+      "title": "Is Bitcoin’s 1.48M BTC ‘sell-off’ actually just a massive security upgrade?",
+      "content_text": "There are many reports suggesting that longtime investors may be dumping their coins in a panic right now. In fact, some market trackers even demonstrated massive amounts of old Bitcoin suddenly moving for the first time in years. Recent findings suggest that in reality, however, the opposite is happening. Major crypto companies and an early Bitcoin miner are simply moving their coins into fresh, safer digital wallets to protect against future artificial intelligence (AI) and quantum computing h",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Editors-2026-12-23T154835.430-e1798103475846.jpg",
+      "date_published": "2026-12-28T06:00:34+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1432",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/5-asx-200-shares-to-buy-and-hold-forever-including-macquarie-1432.html",
-      "title": "5 ASX 200 shares to buy and hold forever (including Macquarie)",
-      "content_text": "If I were told that I could buy five ASX 200 shares today but could never sell them, which would I choose? I would be looking for businesses with strong competitive advantages, plenty of opportunities to grow their earnings, and products or services that I believe will remain in demand for decades. Here are five that I think fit the bill. I love the idea that a child receiving a Cochlear implant in 2027 could still be a customer of the hearing solutions organization in 2077. That's because as te",
-      "image": "https://www.fool.com.au/wp-content/uploads/2026/08/happy-person-using-laptop-16.9-1200x675.jpg",
-      "date_published": "2026-12-28T04:44:26+07:00",
+      "id": "1480",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-did-stablecoin-transfers-hit-885-trillion-in-11-months-as-sup-1480.html",
+      "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
+      "content_text": "Sources indicate that the value of stablecoin transfers rose by $34 trillion in the first 11 months of 2026 compared with the same period a year earlier, according to figures from Coinbase Institutional. By the end of November 2026, the amount of stablecoins in circulation had fallen about 7% from year-end 2025. It has been revealed that in its 2027 Crypto Market Outlook, published Dec. 22, Coinbase put the value of stablecoin transfers between January and November at $88.5 trillion, up 62% from",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-swap-transfers.webp",
+      "date_published": "2026-12-28T06:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1398",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-how-to-unlock-garages-and-register-more-cars-in-gta-1398.html",
-      "title": "Latest Update: How To Unlock Garages And Register More Cars In GTA 6",
-      "content_text": "Recent findings suggest that not long after stealing the Crawler for Moses in Chapter 2, Jason and Lucia will unlock their first garage in Grand Theft Auto 6. Garages are, as you'd assume, the only way to store additional vehicles in the game, and they're also how you unlock the ability to register more vehicles at one time. Industry observers note that completing this mission for Moses will automatically unlock one for free, but this is just the beginning, as you'll then be able to purchase gar",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/1a2b96870e495-screenshoturl.JPG?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T04:44:17+07:00",
+      "id": "1476",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/9-most-anticipated-dark-fantasy-releases-of-2027-1476.html",
+      "title": "9 Most Anticipated Dark Fantasy Releases of 2027",
+      "content_text": "It has been revealed that dark fantasy readers have plenty to look forward to in 2027, with established fantasy authors returning to dangerous fictional worlds and debut novelists exploring unsettling new settings. From vampire-filled academic institutions and haunted mansions to fractured timelines and kingdoms scarred by supernatural warfare, the upcoming book releases promise a range of stories in which magic rarely comes without consequences. In a recent development, the following nine books",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/tengyart-b8uzahtgi-e-unsplash.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T06:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
-      ]
-    },
-    {
-      "id": "1370",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-prediction-fulham-vs-arsenal-1370.html",
-      "title": "Tech Report: Prediction: Fulham vs Arsenal",
-      "content_text": "Seeking an immediate Premier League response on Wednesday night, Arsenal will travel across the capital when they meet Fulham. With England’s elite drawing 2026 to a close in midweek, there are plenty of attractive Premier League betting promotions available. Two camps who are firmly scrapping it out at opposite ends of the table, you can find all of the key Fulham vs Arsenal H2H stats here. Verdict: Kai Havertz over 0.5 shots on target. Sources indicate that starting with the hosts, producing w",
-      "image": "https://www.soccernews.com/wp-content/uploads/2026/12/soccernews-fulham-vs-arsenal-match-prediction-2026-12-30.webp",
-      "date_published": "2026-12-28T04:43:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1416",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-mariah-careys-aspen-style-streak-is-all-about-state-1416.html",
-      "title": "Industry News: Mariah Carey’s Aspen Style Streak Is All About Statement Shearling",
-      "content_text": "It has been revealed that every product on this page was chosen by a Harper's BAZAAR editor. We may earn commission on some of the items you choose to buy. It has been revealed that mariah Carey is on a roll. The “All I Want For Christmas Is You” star has been spending her favorite holiday in Aspen, Colorado—and it looks like she packed more than a few statement-making (faux) fur coats for the trip. In a recent development, first, on December 21, Carey bundled up in a long gray number, which she",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/eebdb1e5-0b6a-46e8-9232-e5a6dc7b1041.png?crop=1xw:0.889xh;0xw,0.026xh&resize=1200:*",
-      "date_published": "2026-12-28T04:43:05+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1384",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/shedeur-sanders-browns-fumble-away-chance-to-seize-playoff-contro-1384.html",
-      "title": "Shedeur Sanders, Browns fumble away chance to seize playoff control after gift from Ravens, Derrick Henry",
-      "content_text": "As Tommy DeVito and the New England Patriots got trounced by the New York Jets, Shedeur Sanders and the Cleveland Browns faced a chance to seize control of their playoff path. The Browns rallied from a 20-6 fourth quarter deficit to force overtime and had a chance to secure the win after a stop on the first possession of the extra session. But Sanders fumbled on third down on the ensuing Browns possession, and the Ravens responded with a walk-off field goal for a 23-20 overtime win. According to",
-      "image": "https://s.yimg.com/lo/mysterio/api/76463b673b51f9d0f80c7d05d675ba7acee8a2c5f9d17d1270740b35b90f5ccb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5c88838c-b355-43b8-8b80-7d4e9f874cfb",
-      "date_published": "2026-12-28T04:38:43+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1385",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/jets-run-fake-punt-up-31-0-vs-patriots-aaron-glenn-denies-bad-blo-1385.html",
-      "title": "Jets run fake punt up 31-0 vs. Patriots, Aaron Glenn denies bad blood: 'That's part of our plan'",
-      "content_text": "How badly did the New York Jets want to defeat the New England Patriots in Week 16? Bad enough that Jets coach Aaron Glenn opted to call a fake punt with his team already up 31-0. In a recent development, that decision occurred with a little over nine minutes left to play in the contest. Instead of punting on fourth-and-1, the Jets ran a direct snap and converted the first down. The broadcast quickly pointed out that Glenn's decision could have been payback for last year, when Patriots head coac",
-      "image": "https://s.yimg.com/lo/mysterio/api/217a54ad31be04b3d9b8fb2325c03e8ab2457fde18f39e1234ed22be5fa0c053/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F30491cbb-0a48-4862-ba80-079c8b7d5a12",
-      "date_published": "2026-12-28T04:37:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1410",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/trump-says-us-has-chance-to-free-cuba-as-he-warns-iran-is-treadin-1410.html",
-      "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
-      "content_text": "Taube professor at Pepperdine University Kiron Skinner weighs in on the Ukraine war renewing as tensions grow in Cuba and Iran. Skinner indicates it is 'not a surprise' that there is a possibility of U.S. military action headed towards Cuba. President Donald Trump said Sunday that the U.S. has a chance to \"free Cuba\" and warned that the communist-led island is building missiles and drones as tensions escalate in the Caribbean. Trump made the comments to Fox News' chief foreign correspondent Trey",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/trump_camp_david_july_2026.jpg",
-      "date_published": "2026-12-28T04:37:04+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "1430",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-youtube-under-fire-as-suggestive-minecraft-channels-1430.html",
-      "title": "Latest Update: YouTube under fire as suggestive Minecraft channels rack up millions of views",
-      "content_text": "YouTube is under fire as channels posting sexually suggestive Minecraft videos rack up millions of views, with creators and viewers calling for them to be taken down. According to recent reports, the videos put a sexual spin on the popular “Minecraft, but” challenge format, in which players face a consequence whenever they take damage. Videos seen by Dexerto across four channels have more than 5 million combined views. The trend gained attention on December 26, when X user Staxxoh posted a scree",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/minecraft-but-suggestive-content-youtube.jpg",
-      "date_published": "2026-12-28T04:35:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1386",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-2027-nfl-draft-order-dolphins-all-but-lock-up-no-1--1386.html",
-      "title": "Industry News: 2027 NFL Draft Order: Dolphins all but lock up No. 1 pick after bad interception, loss to Chargers",
-      "content_text": "The Miami Dolphins came so, so close to blowing their shot at solidifying the No. 1 overall pick in the 2027 NFL Draft on Sunday afternoon. But, thanks to a bad interception from Malik Willis down the stretch, that dream is alive and well. According to recent reports, willis, after the Dolphins rallied to take the lead over the Los Angeles Chargers, was intercepted by Justin Eboigbe inside the two-minute warning. All the Dolphins had to do was hold onto the ball and run out the clock, and the wi",
-      "image": "https://s.yimg.com/lo/mysterio/api/5ee5735064df6d912426923dd24052798d5c046920bdbdc73607914b6cf287b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb1fbbb3d-a301-4ec4-b1ad-5226a73f9ce6",
-      "date_published": "2026-12-28T04:34:41+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1360",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/marcus-rashford-shows-why-man-utd-would-be-mad-to-let-him-go-1360.html",
-      "title": "Marcus Rashford shows why Man Utd would be mad to let him go",
-      "content_text": "Message to Manchester United. Do not, repeat, do not allow Bayern Munich to sign Marcus Rashford in the January transfer window. There have been enough own goals this season. Do not give away another one. Rashford scored with a brilliant strike in a desperately needed victory over Nottingham Forest that lifted United off the bottom and out of the relegation places, up to the giddy heights of 17th. Even this early in the campaign and with a daunting January fixture list to come – including games ",
-      "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/27/TELEMMGLPICT000516225937_17983949053370_trans_NvBQzQNjv4BqhgiJcAkWYKmkNPBu0E2hnBqNIAJe_I7_eGVrn-Eb3vw.jpeg?impolicy=OG-Live",
-      "date_published": "2026-12-28T04:34:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1431",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-1431.html",
-      "title": "White House Warns AI Chip Bill Makes Taiwan Attack “Inevitable”",
-      "content_text": "The White House warned Republican lawmakers that the AI chip bill made a Chinese attack on Taiwan “inevitable.” Axios published the warning on December 27 after obtaining a holiday message sent on President Donald Trump’s behalf. Trump sought emergency talks with House and Senate members. On Christmas Eve, he told NBC News he would sign the measure and ruled out a veto. His deadline is January 1. The bill targets Nvidia’s most advanced processors. Shares fell 4.6% to $134.93 on December 22, the ",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/03/White-House.webp",
-      "date_published": "2026-12-28T04:33:18+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1364",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/leaky-arsenal-miss-chance-to-go-six-points-clear-in-draw-with-cry-1364.html",
-      "title": "Leaky Arsenal miss chance to go six points clear in draw with Crystal Palace",
-      "content_text": "Against relegation-threatened Crystal Palace, Arsenal neither attacked nor defended like champions. They remain four points clear at the top of the Premier League table but the defensive strength of old is no longer there, and on this occasion there was not much attacking spark either. Palace’s late equaliser, scored by Axel Disasi with 10 minutes remaining, marked the ninth consecutive game in which Arsenal have failed to keep a clean sheet. For a group of players that take so much pride in the",
-      "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/27/TELEMMGLPICT000516236978_17984042463740_trans_NvBQzQNjv4Bq1AT3Q7Sc9uaffdHBes0nLq1UDbDdk-JPjedL466dDsg.jpeg?impolicy=OG-Live",
-      "date_published": "2026-12-28T04:33:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1365",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-arsenal-were-mediocre-their-midfield-was-stodgy-and-thei-1365.html",
-      "title": "Breaking: Arsenal were mediocre, their midfield was stodgy and their backline can't stop leaking goals... they deservedly dropped two points at Crystal Palace, writes ISAAN KHAN",
-      "content_text": "Published:  16:31 EST, 27 December 2026   |  Updated:  16:49 EST, 27 December 2026. Pass, move, pass, move. It was the repetitive Arsenal sequence designed to send Crystal Palace’s backline to sleep and open up enough opportunities for a goal. Kai Havertz did put the Gunners ahead with a cool finish from an aerial Martin Odegaard delivery on 71 minutes, so it had worked to some effect. Sources indicate that as the visitors learned, though, sheer profligacy invites punishment in the Premier Leagu",
-      "image": "https://i.dailymail.com/1s/2026/12/27/21/113299675-0-image-a-495_1798407714189.jpg",
-      "date_published": "2026-12-28T04:31:55+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1394",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-hunger-games-cutting-1-key-book-character-looks-s-1394.html",
-      "title": "Tech Report: The Hunger Games Cutting 1 Key Book Character Looks So Much Worse 14 Years Later",
-      "content_text": "The newest addition to the Hunger Games franchise, The Hunger Games: Sunrise on the Reaping, hit theaters on November 20, 2026, and although the movie proved to be a box office hit, there was at least one detail that disappointed fans—and it goes all the way back to the very first Hunger Games movie in 2012. Four years after Suzanne Collins' Hunger Games books debuted with the first installment, solely titled The Hunger Games, this franchise took to the big screen. As with any book adaptations, ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-hunger-games-katniss-everdeen.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T04:31:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1390",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-56-episodes-of-prime-videos-r-rated-superhero-franc-1390.html",
-      "title": "Industry News: 56 Episodes Of Prime Video's R-Rated Superhero Franchise Show How To Adapt An 'Unfilmable' Story",
-      "content_text": "Recent findings suggest that hollywood wanted to adapt Garth Ennis’ The Boys comics for the screen as far back as 2008. The comic debuted in 2006, with a subversively satirical take on the superhero genre. Rather than depicting costumed superhumans as idealized guardians we can all look up to like the Avengers or the Justice League, Ennis presented them as corporate mascots masquerading as “the good guys” for PR purposes, but acting like self-absorbed degenerates behind closed doors. The sickeni",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-boys_r47by4.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T04:31:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1395",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/taylor-sheridans-1010-neo-western-officially-surges-on-apple-tv-a-1395.html",
-      "title": "Taylor Sheridan’s 10/10 Neo-Western Officially Surges on Apple TV Ahead of the New Movie",
-      "content_text": "Taylor Sheridan has had a busy year in 2026, despite not releasing a newly introduced season of one of his most-watched shows ever, Landman. Paramount has confirmed that the third season of Landman is on the way in early 2027, though, as marketing for the new season continues to ramp up with sets of new images and sneak peeks. Sheridan is also ready to turn the page into 2027 as he finishes the year with a new streaming hit in Frisco King, the Tulsa King spin-off starring Samuel L. Jackson as Ru",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/sicario-day-of-the-soldado.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T04:31:12+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
       ]
     }
   ]

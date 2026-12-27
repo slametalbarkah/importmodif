@@ -3,216 +3,224 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/importmodif/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/importmodif/"/>
-  <updated>2026-12-27T21:57:57Z</updated>
+  <updated>2026-12-27T23:33:56Z</updated>
   <id>https://slametalbarkah.github.io/importmodif/</id>
   <entry>
-    <title>Anand says international law must be respected amid U.S., Cuba tensions</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/anand-says-international-law-must-be-respected-amid-us-cuba-tensi-1433.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/anand-says-international-law-must-be-respected-amid-us-cuba-tensi-1433.html</id>
-    <updated>2026-12-27T21:57:48Z</updated>
-    <summary>Industry observers note that canada is weighing in on the growing tensions between the U.S. and Cuba, calling on “all parties” to find a diplomatic solution. Foreign Affairs Minister Anita Anand made the call on Sunday, saying the federal government was following the developments...</summary>
+    <title>Industry News: ‘Tracker’ Officially Returns to CBS in 2027, But There’s a Catch</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-tracker-officially-returns-to-cbs-in-2027-but-there-1463.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-tracker-officially-returns-to-cbs-in-2027-but-there-1463.html</id>
+    <updated>2026-12-27T23:31:13Z</updated>
+    <summary>Sources indicate that justin Hartley was already a major star thanks to his roles in This Is Us and Smallville, but the last few years have been huge for him, with his role as Colter Shaw in Tracker making him a breakout star. CBS released the first season of Tracker at the start...</summary>
   </entry>
   <entry>
-    <title>Tech Report: New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4--1403.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4--1403.html</id>
-    <updated>2026-12-27T21:55:10Z</updated>
-    <summary>Sources indicate that as the all-electric BMW M3 inches its way towards production, the testing – and teasing! – schedules remain as intense as ever. In its latest video, BMW’s M division pits a preproduction prototype of its sporty newly introduced EV against a M4 GT4 EVO. Sourc...</summary>
+    <title>DC Is Bringing Back Green Lantern’s Classic Love Interest With One Absolutely Devilish Twist</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/dc-is-bringing-back-green-lanterns-classic-love-interest-with-one-1462.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/dc-is-bringing-back-green-lanterns-classic-love-interest-with-one-1462.html</id>
+    <updated>2026-12-27T23:31:13Z</updated>
+    <summary>Warning: contains spoilers for "Training Complete," appearing in Tales of the Green Lantern Corps: Training Day #1! DC is bringing back a classic Green Lantern love interest, but with a devilish twist. Hal Jordan had several lovers in his day, and none have been more impactful th...</summary>
   </entry>
   <entry>
-    <title>Magnetic Atoms Reveal Hidden Loop Currents in Quantum Material</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/magnetic-atoms-reveal-hidden-loop-currents-in-quantum-material-1417.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/magnetic-atoms-reveal-hidden-loop-currents-in-quantum-material-1417.html</id>
-    <updated>2026-12-27T21:55:38Z</updated>
-    <summary>Using individual magnetic atoms as microscopic probes, researchers have developed a powerful new way to investigate hidden electronic states in quantum materials. Physicists have found some of the strongest evidence yet for a quantum phenomenon that has evaded direct experimental...</summary>
+    <title>10 JRPG Companions Who Are Must-Haves In Your Party</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/10-jrpg-companions-who-are-must-haves-in-your-party-1474.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/10-jrpg-companions-who-are-must-haves-in-your-party-1474.html</id>
+    <updated>2026-12-27T23:31:15Z</updated>
+    <summary>It has been revealed that for as long as JRPG's have existed, the main character is usually the
+        strongest in the game. Naturally, because it'd be rough to make the one
+        character you can't sub out the sandbag of the team. That remarked, in some JRPGs, there's tha...</summary>
   </entry>
   <entry>
-    <title>How to Add a Tenant Custom Domain During Node.js Onboarding: Ownership Checks</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-to-add-a-tenant-custom-domain-during-nodejs-onboarding-owners-1422.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/how-to-add-a-tenant-custom-domain-during-nodejs-onboarding-owners-1422.html</id>
-    <updated>2026-12-27T21:56:22Z</updated>
-    <summary>A logistics tenant should not become active just because someone typed a domain into a form. The useful trade-off is quick feedback versus credible evidence: make TXT proof the ownership gate, then treat MX, SPF, DKIM, and DMARC observations as deliverability signals that can cha...</summary>
+    <title>A free news JSON feed with no key: one story grouped across left, centre and right</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/a-free-news-json-feed-with-no-key-one-story-grouped-across-left-c-1493.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/a-free-news-json-feed-with-no-key-one-story-grouped-across-left-c-1493.html</id>
+    <updated>2026-12-27T23:32:27Z</updated>
+    <summary>Most news APIs ask for a key before you can test anything. I wanted to see if a small open source project could publish its data instead, with no key, no login and no rate limit page to read first. NeutralWire groups one story from left, centre and right outlets on one page. The ...</summary>
   </entry>
   <entry>
-    <title>How Sentry caught my agent turning “faster” into “25% faster”</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-sentry-caught-my-agent-turning-faster-into-25-faster-1423.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/how-sentry-caught-my-agent-turning-faster-into-25-faster-1423.html</id>
-    <updated>2026-12-27T21:56:24Z</updated>
-    <summary>Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Would you budget for fewer servers after upgrading Python? Industry observers note that I built EchoProof AI to check the evidence behind engineering decisions. I gave it four ...</summary>
+    <title>One rushed rewrite, and a bug that stayed hidden for 16 days</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/one-rushed-rewrite-and-a-bug-that-stayed-hidden-for-16-days-1494.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/one-rushed-rewrite-and-a-bug-that-stayed-hidden-for-16-days-1494.html</id>
+    <updated>2026-12-27T23:32:27Z</updated>
+    <summary>We run a team of coding agents. Every minute, a small supervisor program checks whether any of them has stalled. On 6 December we replaced that supervisor with a new version in Rust. On 8 December it skipped 8 checks because the previous check was still running. On 22 December it...</summary>
   </entry>
   <entry>
-    <title>Hover and press F: adding a no-right-click flag to a canvas minesweeper-style game</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/hover-and-press-f-adding-a-no-right-click-flag-to-a-canvas-minesw-1424.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/hover-and-press-f-adding-a-no-right-click-flag-to-a-canvas-minesw-1424.html</id>
-    <updated>2026-12-27T21:56:25Z</updated>
-    <summary>Industry observers note that mole Sweep is a small Minesweeper-style puzzle on JumpBud: dig the safe patches of a meadow, flag the hidden moles. It already had four ways to flag a patch: right-click, long-press, a Dig/Flag mode button, and arrow keys + F. Search data said that wa...</summary>
+    <title>Latest Update: My Agent Booked 07:00. I Asked for 07:20.</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-my-agent-booked-0700-i-asked-for-0720-1495.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-my-agent-booked-0700-i-asked-for-0720-1495.html</id>
+    <updated>2026-12-27T23:32:28Z</updated>
+    <summary>Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Sources indicate that four model calls. Five tool calls. All nine succeeded. I got a valid receipt for the wrong time. 好，明早七点过二十分动身。
+Okay, let’s leave tomorrow morning at twent...</summary>
   </entry>
   <entry>
-    <title>The Greatest Sci-Fi Miniseries Will Rip Your Heart Out 5 Years Later</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/the-greatest-sci-fi-miniseries-will-rip-your-heart-out-5-years-la-1393.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/the-greatest-sci-fi-miniseries-will-rip-your-heart-out-5-years-la-1393.html</id>
-    <updated>2026-12-27T21:55:06Z</updated>
-    <summary>Recent findings suggest that science fiction television highlights are often fantastic escapes from reality. Whether they're transporting you to a dystopian setting (like The Handmaid's Tale or The Last of Us) or just to a universe very different from our own (Severance and Stran...</summary>
+    <title>Building HomeCostCalcPro: renovation calculators with shareable URL state</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/building-homecostcalcpro-renovation-calculators-with-shareable-ur-1497.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/building-homecostcalcpro-renovation-calculators-with-shareable-ur-1497.html</id>
+    <updated>2026-12-27T23:32:28Z</updated>
+    <summary>I built HomeCostCalcPro because estimating renovation materials usually means juggling a tape measure, a spreadsheet, and a calculator app, then losing the numbers when someone asks how you got them. A drywall estimate is not just length times width. You need ceiling height, whet...</summary>
   </entry>
   <entry>
-    <title>Incident Readiness After Running JS Jobs 1.0.0-1.5.9 on PHP Below 8.1</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/incident-readiness-after-running-js-jobs-100-159-on-php-below-81-1425.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/incident-readiness-after-running-js-jobs-100-159-on-php-below-81-1425.html</id>
-    <updated>2026-12-27T21:56:25Z</updated>
-    <summary>In a recent development, CVE-2026-156691 may require an investigation if a site ran a vulnerable JS Jobs release on PHP below 8.1. No reviewed source confirms exploitation, yet teams should preserve evidence before patching removes some traces. In a recent development, joomla's C...</summary>
+    <title>Ariana Grande &amp; Ricky Alvarez Cozy Up in Sweet Slideshow of Newly introduced Photos</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/ariana-grande-ricky-alvarez-cozy-up-in-sweet-slideshow-of-newly-i-1442.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/ariana-grande-ricky-alvarez-cozy-up-in-sweet-slideshow-of-newly-i-1442.html</id>
+    <updated>2026-12-27T23:30:04Z</updated>
+    <summary>It has been revealed that ariana Grande put her relationship with Ricky Alvarez on display for the holiday season. The pop star posted a slideshow flush with personal snapshots full of love and cheer just ahead of the new year. Recent findings suggest that “a hundred slides and w...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-crypto-market-today-dec-27-bitcoin-holds-near-50000-a-1378.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-crypto-market-today-dec-27-bitcoin-holds-near-50000-a-1378.html</id>
-    <updated>2026-12-27T21:55:00Z</updated>
-    <summary>By RJ Fulton – Dec 27, 2026 at 4:47PM EST. Cryptocurrency markets posted modest gains Sunday as Bitcoin continued hovering near the $50,000 mark, with investors searching for direction following a volatile year. Bitcoin (BTC +0.66%) rose 1.02% to $49,799.82, while Ethereum (ETH +...</summary>
+    <title>Fole: an accordion you play by breathing</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/fole-an-accordion-you-play-by-breathing-1498.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/fole-an-accordion-you-play-by-breathing-1498.html</id>
+    <updated>2026-12-27T23:32:28Z</updated>
+    <summary>Presage SmartSpectra SDK Challenge: Round Two Submission. This is a submission for the Presage SmartSpectra SDK Challenge: Round Two. In a recent development, you sit in front of your webcam and breathe, and an accordion on the screen plays. Breathe in and the bellows open. Breat...</summary>
   </entry>
   <entry>
-    <title>Industry News: Inspecting Realtime Application Channels (and Collaborative Reconnect Authorization)</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-inspecting-realtime-application-channels-and-collab-1426.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-inspecting-realtime-application-channels-and-collab-1426.html</id>
-    <updated>2026-12-27T21:56:25Z</updated>
-    <summary>Short answer: inspect the channel from a backend endpoint, authorize every lookup, and treat reconnect as a state-recovery event. For a fintech collaboration app, presence accuracy matters more than shaving a few milliseconds from a happy-path publish. I use the channel metadata ...</summary>
+    <title>Latest Update: Concern a Scoped Realtime Connection Token for Collaborative Property Apps — 3 Checks</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-concern-a-scoped-realtime-connection-token-for-coll-1499.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-concern-a-scoped-realtime-connection-token-for-coll-1499.html</id>
+    <updated>2026-12-27T23:32:28Z</updated>
+    <summary>Recent findings suggest that give a tenant or maintenance coordinator a short-lived connection token for exactly the rooms their current work order permits. In a collaborative app, this scoped realtime connection is the first control to get right. Infrai fits the issuing step whe...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Iterate, Don't Regenerate: Improving an AI-Built Website One Section at a Time</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-iterate-dont-regenerate-improving-an-ai-built-website-1427.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-iterate-dont-regenerate-improving-an-ai-built-website-1427.html</id>
-    <updated>2026-12-27T21:56:25Z</updated>
-    <summary>Recent findings suggest that the fastest way to ruin a decent AI-generated website is to regenerate the whole thing every time one part disappoints you. The hero improves, but the pricing section you liked disappears. The new layout looks cleaner, but the contact form loses its l...</summary>
+    <title>Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/two-wins-and-no-clean-sheets-in-nine-arsenal-keep-giving-title-ri-1440.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/two-wins-and-no-clean-sheets-in-nine-arsenal-keep-giving-title-ri-1440.html</id>
+    <updated>2026-12-27T23:30:01Z</updated>
+    <summary>Disasi header earns Palace deserved draw against Arsenal. Arsenal are so synonymous with solid defences and clean sheets that their fans have sung "1-0 to the Arsenal" for decades. Right now, however, the solid backline that their supporters have come to expect has deserted the G...</summary>
   </entry>
   <entry>
-    <title>Healthtech Session Governance: How to Revoke a User Login from SaaS Account Settings</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/healthtech-session-governance-how-to-revoke-a-user-login-from-saa-1428.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/healthtech-session-governance-how-to-revoke-a-user-login-from-saa-1428.html</id>
-    <updated>2026-12-27T21:56:25Z</updated>
-    <summary>Treat account erasure as a server-side state change that invalidates credentials, then make every request prove it still belongs to that state. The deciding constraint is reliability under messy client behavior: a healthtech user can have three old tabs, a phone with no network, ...</summary>
+    <title>Latest Update: One Big Change The Upcoming Harry Potter Series Made I Don’t Think Anyone Will Complain About</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-one-big-change-the-upcoming-harry-potter-series-mad-1466.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-one-big-change-the-upcoming-harry-potter-series-mad-1466.html</id>
+    <updated>2026-12-27T23:31:14Z</updated>
+    <summary>The Harry Potter TV series finally made its debut amid streaming schedule, and the Wizarding World is back in full force. Of course, this time, fans are being treated to a more “faithful” adaptation, which features scenes from the books that aren't in the films. There are also br...</summary>
   </entry>
   <entry>
-    <title>Breaking: EU AI Act Risk Tiers: Why a Bank's Credit-Scoring Model Is High-Risk</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-eu-ai-act-risk-tiers-why-a-banks-credit-scoring-model-is-1429.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-eu-ai-act-risk-tiers-why-a-banks-credit-scoring-model-is-1429.html</id>
-    <updated>2026-12-27T21:56:25Z</updated>
-    <summary>It has been revealed that the AI Act sorts systems into four tiers — prohibited, high-risk, limited transparency, minimal. Credit scoring sits in the high-risk list, and that brings a heavy compliance load. The EU AI Act (Regulation (EU) 2024/1689) sorts AI systems by risk:. Unde...</summary>
+    <title>Trump warns latest chip export restrictions could spur China to invade Taiwan, trigger World War III — indicates Taiwan 'is China,' demands emergency meeting with Congress</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/trump-warns-latest-chip-export-restrictions-could-spur-china-to-i-1496.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/trump-warns-latest-chip-export-restrictions-could-spur-china-to-i-1496.html</id>
+    <updated>2026-12-27T23:32:28Z</updated>
+    <summary>According to recent reports, U.S. President Donald Trump has warned Republican lawmakers that latest restrictions on exports of advanced processors and semiconductor production equipment to China have made a Chinese attack on Taiwan inevitable and could eventually lead to World W...</summary>
   </entry>
   <entry>
-    <title>Johnson &amp; Johnson Has Raised Its Dividend 64 Years in a Row. History Says Year 65 Arrives in 2027.</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/johnson-johnson-has-raised-its-dividend-64-years-in-a-row-history-1379.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/johnson-johnson-has-raised-its-dividend-64-years-in-a-row-history-1379.html</id>
-    <updated>2026-12-27T21:55:00Z</updated>
-    <summary>By Thomas Niel – Dec 27, 2026 at 4:45PM EST. 10 stocks we like better than Johnson &amp; Johnson ›. In a recent development, even among Dividend Kings, or stocks with over 50 years of consecutive dividend growth, Johnson &amp; Johnson (JNJ +0.62%) is a standout. The healthcare giant has ...</summary>
+    <title>Renting in NYC? Divide Your Yearly Income by 40 for Your Top Rent</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/renting-in-nyc-divide-your-yearly-income-by-40-for-your-top-rent-1488.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/renting-in-nyc-divide-your-yearly-income-by-40-for-your-top-rent-1488.html</id>
+    <updated>2026-12-27T23:32:12Z</updated>
+    <summary>Before you look at Newly introduced York City apartments, work out the highest rent most landlords will approve. It’s your yearly income divided by 40, so $100,000 gets you up to $2,500 a month. To go higher, add a roommate’s income or a guarantor who earns 80 times the rent and ...</summary>
   </entry>
   <entry>
-    <title>5 ASX 200 shares to buy and hold forever (including Macquarie)</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/5-asx-200-shares-to-buy-and-hold-forever-including-macquarie-1432.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/5-asx-200-shares-to-buy-and-hold-forever-including-macquarie-1432.html</id>
-    <updated>2026-12-27T21:57:17Z</updated>
-    <summary>If I were told that I could buy five ASX 200 shares today but could never sell them, which would I choose? I would be looking for businesses with strong competitive advantages, plenty of opportunities to grow their earnings, and products or services that I believe will remain in ...</summary>
+    <title>Forget Ham: Give Grilled Cheese Heartier Flavor With This Italian Meat</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/forget-ham-give-grilled-cheese-heartier-flavor-with-this-italian--1491.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/forget-ham-give-grilled-cheese-heartier-flavor-with-this-italian--1491.html</id>
+    <updated>2026-12-27T23:32:26Z</updated>
+    <summary>We may receive a commission on purchases made from links. There are endless ways to customize a grilled cheese, including international styles worth trying, and while we'd always encourage a little experimentation, there's also beauty in simplicity; sometimes, bread, cheese, and ...</summary>
   </entry>
   <entry>
-    <title>Latest Update: How To Unlock Garages And Register More Cars In GTA 6</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-how-to-unlock-garages-and-register-more-cars-in-gta-1398.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-how-to-unlock-garages-and-register-more-cars-in-gta-1398.html</id>
-    <updated>2026-12-27T21:55:08Z</updated>
-    <summary>Recent findings suggest that not long after stealing the Crawler for Moses in Chapter 2, Jason and Lucia will unlock their first garage in Grand Theft Auto 6. Garages are, as you'd assume, the only way to store additional vehicles in the game, and they're also how you unlock the ...</summary>
+    <title>Breaking: Netflix's 17-Minute Horror-Romance Deserves Its Masterpiece Status</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-netflixs-17-minute-horror-romance-deserves-its-masterpie-1465.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-netflixs-17-minute-horror-romance-deserves-its-masterpie-1465.html</id>
+    <updated>2026-12-27T23:31:14Z</updated>
+    <summary>Industry observers note that faith Roswell is a Senior Writer on Screen Rant's Classic TV team. Since earning her degree in Creative Writing over a decade ago, Faith has written articles on film and TV from a variety of different angles. Faith now combines her knowledge of psycho...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Prediction: Fulham vs Arsenal</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-prediction-fulham-vs-arsenal-1370.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-prediction-fulham-vs-arsenal-1370.html</id>
-    <updated>2026-12-27T21:54:22Z</updated>
-    <summary>Seeking an immediate Premier League response on Wednesday night, Arsenal will travel across the capital when they meet Fulham. With England’s elite drawing 2026 to a close in midweek, there are plenty of attractive Premier League betting promotions available. Two camps who are fi...</summary>
+    <title>Breaking: There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-there-is-1-big-obvious-risk-facing-the-stock-market-in-2-1456.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-there-is-1-big-obvious-risk-facing-the-stock-market-in-2-1456.html</id>
+    <updated>2026-12-27T23:31:01Z</updated>
+    <summary>By Ben Gran – Dec 27, 2026 at 6:15PM EST. 10 stocks we like better than SPDR S&amp;P 500 ETF Trust ›. If I had to tell investors one thing to keep in mind about stock market risks in 2027, it would be this: the biggest risk to stocks is the artificial intelligence (AI) boom. Specific...</summary>
   </entry>
   <entry>
-    <title>Industry News: Mariah Carey’s Aspen Style Streak Is All About Statement Shearling</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-mariah-careys-aspen-style-streak-is-all-about-state-1416.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-mariah-careys-aspen-style-streak-is-all-about-state-1416.html</id>
-    <updated>2026-12-27T21:55:37Z</updated>
-    <summary>It has been revealed that every product on this page was chosen by a Harper's BAZAAR editor. We may earn commission on some of the items you choose to buy. It has been revealed that mariah Carey is on a roll. The “All I Want For Christmas Is You” star has been spending her favori...</summary>
+    <title>Coinbase Confirms Hack Amid Reports of $80 Million Theft</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/coinbase-confirms-hack-amid-reports-of-80-million-theft-1500.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/coinbase-confirms-hack-amid-reports-of-80-million-theft-1500.html</id>
+    <updated>2026-12-27T23:33:04Z</updated>
+    <summary>Coinbase, America’s largest cryptocurrency exchange, has become the latest digital assets business targeted by hackers. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. In a recent development, jeff Lu...</summary>
   </entry>
   <entry>
-    <title>Shedeur Sanders, Browns fumble away chance to seize playoff control after gift from Ravens, Derrick Henry</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/shedeur-sanders-browns-fumble-away-chance-to-seize-playoff-contro-1384.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/shedeur-sanders-browns-fumble-away-chance-to-seize-playoff-contro-1384.html</id>
-    <updated>2026-12-27T21:55:02Z</updated>
-    <summary>As Tommy DeVito and the New England Patriots got trounced by the New York Jets, Shedeur Sanders and the Cleveland Browns faced a chance to seize control of their playoff path. The Browns rallied from a 20-6 fourth quarter deficit to force overtime and had a chance to secure the w...</summary>
+    <title>Breaking: Fantasy Football Booms and Busts: Unsung heroes outshine superstars in Week 16 playoff semifinals</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-fantasy-football-booms-and-busts-unsung-heroes-outshine--1452.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-fantasy-football-booms-and-busts-unsung-heroes-outshine--1452.html</id>
+    <updated>2026-12-27T23:31:01Z</updated>
+    <summary>Industry observers note that it was mid-afternoon on Saturday, and Samaje Perine was having the game of his life at Indianapolis. Twenty-three touches, 166 total yards, a couple of touchdowns. A shocking breakout from an NFL journeyman, a 31-year-old back in his 10th NFL season. ...</summary>
   </entry>
   <entry>
-    <title>Jets run fake punt up 31-0 vs. Patriots, Aaron Glenn denies bad blood: 'That's part of our plan'</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/jets-run-fake-punt-up-31-0-vs-patriots-aaron-glenn-denies-bad-blo-1385.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/jets-run-fake-punt-up-31-0-vs-patriots-aaron-glenn-denies-bad-blo-1385.html</id>
-    <updated>2026-12-27T21:55:02Z</updated>
-    <summary>How badly did the New York Jets want to defeat the New England Patriots in Week 16? Bad enough that Jets coach Aaron Glenn opted to call a fake punt with his team already up 31-0. In a recent development, that decision occurred with a little over nine minutes left to play in the ...</summary>
+    <title>Breaking: Star Wars Legend’s Daughter Shares Heartfelt Tribute 10 Years After Her Death</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-star-wars-legends-daughter-shares-heartfelt-tribute-10-y-1469.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-star-wars-legends-daughter-shares-heartfelt-tribute-10-y-1469.html</id>
+    <updated>2026-12-27T23:31:14Z</updated>
+    <summary>Star Wars icon Carrie Fisher's daughter, Billie Lourd, honors her mother's legacy 10 years after her death. Fisher died on December 27, 2016, at the age of 60, four days after experiencing a cardiac arrest on a flight from London to Los Angeles. Fisher was transported to Ronald R...</summary>
   </entry>
   <entry>
-    <title>Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/trump-says-us-has-chance-to-free-cuba-as-he-warns-iran-is-treadin-1410.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/trump-says-us-has-chance-to-free-cuba-as-he-warns-iran-is-treadin-1410.html</id>
-    <updated>2026-12-27T21:55:24Z</updated>
-    <summary>Taube professor at Pepperdine University Kiron Skinner weighs in on the Ukraine war renewing as tensions grow in Cuba and Iran. Skinner indicates it is 'not a surprise' that there is a possibility of U.S. military action headed towards Cuba. President Donald Trump said Sunday tha...</summary>
+    <title>The 8 Best Fantasy Books of 2026, Ranked</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/the-8-best-fantasy-books-of-2026-ranked-1468.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/the-8-best-fantasy-books-of-2026-ranked-1468.html</id>
+    <updated>2026-12-27T23:31:14Z</updated>
+    <summary>According to recent reports, the end of the year is here, and with it comes the chance to look back at the twelve previous months and evaluate everything we watched, listened to, and read. This time, we're focusing on the fantasy genre and the many incredible books that came out ...</summary>
   </entry>
   <entry>
-    <title>Latest Update: YouTube under fire as suggestive Minecraft channels rack up millions of views</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-youtube-under-fire-as-suggestive-minecraft-channels-1430.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-youtube-under-fire-as-suggestive-minecraft-channels-1430.html</id>
-    <updated>2026-12-27T21:56:38Z</updated>
-    <summary>YouTube is under fire as channels posting sexually suggestive Minecraft videos rack up millions of views, with creators and viewers calling for them to be taken down. According to recent reports, the videos put a sexual spin on the popular “Minecraft, but” challenge format, in wh...</summary>
+    <title>Latest Update: Coping With Grief Amid Newly introduced Year's Resolutions</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-coping-with-grief-amid-newly-introduced-years-resol-1481.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-coping-with-grief-amid-newly-introduced-years-resol-1481.html</id>
+    <updated>2026-12-27T23:31:18Z</updated>
+    <summary>Posted December 27, 2026
+
+|
+
+
+Reviewed by Jessica Schrader. When the new year arrives, the weight of grief can feel particularly heavy. For the newly bereaved, a new year does not mean their grief dissipates, just as their love for the person they lost does not end simply because...</summary>
   </entry>
   <entry>
-    <title>Industry News: 2027 NFL Draft Order: Dolphins all but lock up No. 1 pick after bad interception, loss to Chargers</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-2027-nfl-draft-order-dolphins-all-but-lock-up-no-1--1386.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-2027-nfl-draft-order-dolphins-all-but-lock-up-no-1--1386.html</id>
-    <updated>2026-12-27T21:55:03Z</updated>
-    <summary>The Miami Dolphins came so, so close to blowing their shot at solidifying the No. 1 overall pick in the 2027 NFL Draft on Sunday afternoon. But, thanks to a bad interception from Malik Willis down the stretch, that dream is alive and well. According to recent reports, willis, aft...</summary>
+    <title>Industry News: David Corenswet Teased A Superman Shirt Rip (But I Saw Brandon Routh Actually Do It Once)</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-david-corenswet-teased-a-superman-shirt-rip-but-i-s-1472.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-david-corenswet-teased-a-superman-shirt-rip-but-i-s-1472.html</id>
+    <updated>2026-12-27T23:31:15Z</updated>
+    <summary>Sources indicate that david Corenswet may be playing a Giants player in his 2026 movie release Mr. Irrelevant, but if you know anything about the actor in real life, it’s probably that he’s a Philly guy. He spent some time in the city this December, and fans spotted him out at an...</summary>
   </entry>
   <entry>
-    <title>Marcus Rashford shows why Man Utd would be mad to let him go</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/marcus-rashford-shows-why-man-utd-would-be-mad-to-let-him-go-1360.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/marcus-rashford-shows-why-man-utd-would-be-mad-to-let-him-go-1360.html</id>
-    <updated>2026-12-27T21:53:54Z</updated>
-    <summary>Message to Manchester United. Do not, repeat, do not allow Bayern Munich to sign Marcus Rashford in the January transfer window. There have been enough own goals this season. Do not give away another one. Rashford scored with a brilliant strike in a desperately needed victory ove...</summary>
+    <title>3 Reasonably Reliable Ford EcoBoost Engines (And 3 That Have Way More Problems)</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/3-reasonably-reliable-ford-ecoboost-engines-and-3-that-have-way-m-1485.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/3-reasonably-reliable-ford-ecoboost-engines-and-3-that-have-way-m-1485.html</id>
+    <updated>2026-12-27T23:31:21Z</updated>
+    <summary>Ford EcoBoost engines have a pretty mixed reputation when it comes to reliability. And given that the EcoBoost family is quite large, comprising everything from three-cylinder eco-warrior engines through twin-turbocharged supercar units, it's understandable that not all EcoBoost ...</summary>
   </entry>
   <entry>
-    <title>White House Warns AI Chip Bill Makes Taiwan Attack “Inevitable”</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-1431.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-1431.html</id>
-    <updated>2026-12-27T21:57:17Z</updated>
-    <summary>The White House warned Republican lawmakers that the AI chip bill made a Chinese attack on Taiwan “inevitable.” Axios published the warning on December 27 after obtaining a holiday message sent on President Donald Trump’s behalf. Trump sought emergency talks with House and Senate...</summary>
+    <title>7 Most Unwatchable Thriller Movies of All Time, Ranked</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/7-most-unwatchable-thriller-movies-of-all-time-ranked-1471.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/7-most-unwatchable-thriller-movies-of-all-time-ranked-1471.html</id>
+    <updated>2026-12-27T23:31:15Z</updated>
+    <summary>The thriller and horror genres have a special relationship with bad filmmaking. It’s not just that they’re prone to producing bad films; it’s that there’s a surprising number of bad movies in these genres that develop a following specifically because of their badness. However, th...</summary>
   </entry>
   <entry>
-    <title>Leaky Arsenal miss chance to go six points clear in draw with Crystal Palace</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/leaky-arsenal-miss-chance-to-go-six-points-clear-in-draw-with-cry-1364.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/leaky-arsenal-miss-chance-to-go-six-points-clear-in-draw-with-cry-1364.html</id>
-    <updated>2026-12-27T21:53:56Z</updated>
-    <summary>Against relegation-threatened Crystal Palace, Arsenal neither attacked nor defended like champions. They remain four points clear at the top of the Premier League table but the defensive strength of old is no longer there, and on this occasion there was not much attacking spark e...</summary>
+    <title>Breaking: More than 50 Chinese payment firms targeted by hackers using AI tools</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-more-than-50-chinese-payment-firms-targeted-by-hackers-u-1483.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-more-than-50-chinese-payment-firms-targeted-by-hackers-u-1483.html</id>
+    <updated>2026-12-27T23:31:18Z</updated>
+    <summary>UPDATED 18:02 EST / DECEMBER 27 2026. Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan, according to a repor...</summary>
   </entry>
   <entry>
-    <title>Breaking: Arsenal were mediocre, their midfield was stodgy and their backline can't stop leaking goals... they deservedly dropped two points at Crystal Palace, writes ISAAN KHAN</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-arsenal-were-mediocre-their-midfield-was-stodgy-and-thei-1365.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-arsenal-were-mediocre-their-midfield-was-stodgy-and-thei-1365.html</id>
-    <updated>2026-12-27T21:53:58Z</updated>
-    <summary>Published:  16:31 EST, 27 December 2026   |  Updated:  16:49 EST, 27 December 2026. Pass, move, pass, move. It was the repetitive Arsenal sequence designed to send Crystal Palace’s backline to sleep and open up enough opportunities for a goal. Kai Havertz did put the Gunners ahea...</summary>
+    <title>Breaking: 'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-var-needs-more-cameras-frank-unhappy-but-was-havertz-goa-1441.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-var-needs-more-cameras-frank-unhappy-but-was-havertz-goa-1441.html</id>
+    <updated>2026-12-27T23:30:01Z</updated>
+    <summary>Disasi header earns Palace deserved draw against Arsenal. Crystal Palace boss Thomas Frank felt Arsenal's goal in Sunday's 1-1 Premier League draw should have been disallowed for handball as he expressed his frustration with the video assistant referee (VAR). Kai Havertz opened t...</summary>
   </entry>
   <entry>
-    <title>Tech Report: The Hunger Games Cutting 1 Key Book Character Looks So Much Worse 14 Years Later</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-hunger-games-cutting-1-key-book-character-looks-s-1394.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-hunger-games-cutting-1-key-book-character-looks-s-1394.html</id>
-    <updated>2026-12-27T21:55:06Z</updated>
-    <summary>The newest addition to the Hunger Games franchise, The Hunger Games: Sunrise on the Reaping, hit theaters on November 20, 2026, and although the movie proved to be a box office hit, there was at least one detail that disappointed fans—and it goes all the way back to the very firs...</summary>
+    <title>Is Bitcoin’s 1.48M BTC ‘sell-off’ actually just a massive security upgrade?</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/is-bitcoins-148m-btc-sell-off-actually-just-a-massive-security-up-1479.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/is-bitcoins-148m-btc-sell-off-actually-just-a-massive-security-up-1479.html</id>
+    <updated>2026-12-27T23:31:17Z</updated>
+    <summary>There are many reports suggesting that longtime investors may be dumping their coins in a panic right now. In fact, some market trackers even demonstrated massive amounts of old Bitcoin suddenly moving for the first time in years. Recent findings suggest that in reality, however,...</summary>
   </entry>
   <entry>
-    <title>Industry News: 56 Episodes Of Prime Video's R-Rated Superhero Franchise Show How To Adapt An 'Unfilmable' Story</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-56-episodes-of-prime-videos-r-rated-superhero-franc-1390.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-56-episodes-of-prime-videos-r-rated-superhero-franc-1390.html</id>
-    <updated>2026-12-27T21:55:05Z</updated>
-    <summary>Recent findings suggest that hollywood wanted to adapt Garth Ennis’ The Boys comics for the screen as far back as 2008. The comic debuted in 2006, with a subversively satirical take on the superhero genre. Rather than depicting costumed superhumans as idealized guardians we can a...</summary>
+    <title>How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-did-stablecoin-transfers-hit-885-trillion-in-11-months-as-sup-1480.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/how-did-stablecoin-transfers-hit-885-trillion-in-11-months-as-sup-1480.html</id>
+    <updated>2026-12-27T23:31:18Z</updated>
+    <summary>Sources indicate that the value of stablecoin transfers rose by $34 trillion in the first 11 months of 2026 compared with the same period a year earlier, according to figures from Coinbase Institutional. By the end of November 2026, the amount of stablecoins in circulation had fa...</summary>
   </entry>
   <entry>
-    <title>Taylor Sheridan’s 10/10 Neo-Western Officially Surges on Apple TV Ahead of the New Movie</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/taylor-sheridans-1010-neo-western-officially-surges-on-apple-tv-a-1395.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/taylor-sheridans-1010-neo-western-officially-surges-on-apple-tv-a-1395.html</id>
-    <updated>2026-12-27T21:55:07Z</updated>
-    <summary>Taylor Sheridan has had a busy year in 2026, despite not releasing a newly introduced season of one of his most-watched shows ever, Landman. Paramount has confirmed that the third season of Landman is on the way in early 2027, though, as marketing for the new season continues to ...</summary>
+    <title>9 Most Anticipated Dark Fantasy Releases of 2027</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/9-most-anticipated-dark-fantasy-releases-of-2027-1476.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/9-most-anticipated-dark-fantasy-releases-of-2027-1476.html</id>
+    <updated>2026-12-27T23:31:16Z</updated>
+    <summary>It has been revealed that dark fantasy readers have plenty to look forward to in 2027, with established fantasy authors returning to dangerous fictional worlds and debut novelists exploring unsettling new settings. From vampire-filled academic institutions and haunted mansions to...</summary>
   </entry>
 </feed>
