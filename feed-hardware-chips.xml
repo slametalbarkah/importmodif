@@ -5,9 +5,23 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:45:16 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 19:45:16 +0700</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:46:51 +0700</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 01:46:51 +0700</pubDate>
     
+            <item>
+                <title>Breaking: How we test Intel, AMD, and NVIDIA multi-monitor drivers without plugging in a single cable</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-we-test-intel-amd-and-nvidia-multi-monitor-drivers-w-1335.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-we-test-intel-amd-and-nvidia-multi-monitor-drivers-w-1335.html</guid>
+                <pubDate>Mon, 28 Dec 2026 01:37:30 +0700</pubDate>
+                <description>One of the weirdest parts of building justOS from scratch is writing display drivers for hardware we don't own. Right now, multi-monitor support sits at 96% written on justos.dev/status — now tracking development builds after 0.19.0 (Dolomites). In QEMU with virtio-gpu, you can r...</description>
+            </item>
+            <item>
+                <title>MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/msis-rtx-5070-gaming-laptop-gets-massive-900-price-cut-at-best-bu-1339.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/msis-rtx-5070-gaming-laptop-gets-massive-900-price-cut-at-best-bu-1339.html</guid>
+                <pubDate>Mon, 28 Dec 2026 01:25:00 +0700</pubDate>
+                <description>Finding a reasonably priced gaming laptop has become increasingly difficult due to the ongoing global memory crisis. Thankfully, Best Buy has a pretty compelling deal on the MSI Cyborg A15 AI, slashing $900 off its original $2,099 price and bringing it down to $1,199. This makes ...</description>
+            </item>
             <item>
                 <title>Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/prediction-a-25000-investment-in-nvidia-made-now-will-be-worth-th-1179.html</link>
@@ -28,13 +42,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the--1191.html</guid>
                 <pubDate>Sun, 27 Dec 2026 19:00:00 +0700</pubDate>
                 <description>Wooting 60HE v2The Wooting 60HE v2 doesn't offer anything drastically latest—no TMR switches, for instance, instead sticking with Hall effect—but it has everything you might want from a gaming keyboard and pairs this with a fantastic typing feel. It's a small keyboard but is very...</description>
-            </item>
-            <item>
-                <title>Breaking: Trump's intel chief backs feds' strategy to ensure New York City subway safety</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-trumps-intel-chief-backs-feds-strategy-to-ensure-new-yor-955.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-trumps-intel-chief-backs-feds-strategy-to-ensure-new-yor-955.html</guid>
-                <pubDate>Sun, 27 Dec 2026 00:44:10 +0700</pubDate>
-                <description>In a recent development, new York City Councilwoman Vickie Paladino joins 'Fox News Live' to react to a new FBI task force targeting violent subway crime after the fatal beating of Jacky Liang. She calls for changes to New York's youth offender laws and accuses Mayor Zohran Mamda...</description>
             </item>
 </channel>
 </rss>

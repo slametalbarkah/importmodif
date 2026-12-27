@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Parallelism</title>
+    <meta name="description" content="A model with hundreds of billions of parameters does not fit on one GPU, and even one that fits would train too slowly. Week 3 is about spreading the work.">
+    <meta name="keywords" content="lecture, parallelism, paradigm, data, tensor, pipeline">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/lecture-15-the-4d-parallelism-paradigm-data-tensor-pipeline-and-s-1341.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Parallelism">
+    <meta property="og:description" content="A model with hundreds of billions of parameters does not fit on one GPU, and even one that fits would train too slowly. Week 3 is about spreading the work.">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fleurkm7jsvcqi1znpssp.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/lecture-15-the-4d-parallelism-paradigm-data-tensor-pipeline-and-s-1341.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-28T01:45:16+07:00">
+    <meta name="pubdate" content="2026-12-28T01:34:48+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Parallelism", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fleurkm7jsvcqi1znpssp.png"], "datePublished": "2026-12-28T01:34:48+07:00", "dateModified": "2026-12-28T01:45:16+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/lecture-15-the-4d-parallelism-paradigm-data-tensor-pipeline-and-s-1341.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Parallelism", "item": "https://slametalbarkah.github.io/importmodif/artikel/lecture-15-the-4d-parallelism-paradigm-data-tensor-pipeline-and-s-1341.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Pa?", "acceptedAnswer": {"@type": "Answer", "text": "A model with hundreds of billions of parameters does not fit on one GPU, and even one that fits would train too slowly. Week 3 is about spreading the work. The central skill is choosing how to split, because every choice trades memory, communication and complexity."}}, {"@type": "Question", "name": "What are the key details about Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Pa?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, diagram: FIG 1 · Data parallelism replicates the model, tensor parallelism splits layers, pipeline parallelism splits the layer stack, and sequence or context parallelism splits the token dimension. See the animated version."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-28T01:34:48+07:00">
+    <meta property="article:modified_time" content="2026-12-28T01:45:16+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Parallelism">
+    <meta name="twitter:description" content="A model with hundreds of billions of parameters does not fit on one GPU, and even one that fits would train too slowly. Week 3 is about spreading the work.">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fleurkm7jsvcqi1znpssp.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Parallelism</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-28T01:34:48+07:00">28 Dec 2026, 01:34 (11 mins ago)</time> &bull; ⏱️ 3 min read (515 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Parallelism%20https://slametalbarkah.github.io/importmodif/artikel/lecture-15-the-4d-parallelism-paradigm-data-tensor-pipeline-and-s-1341.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Parallelism&url=https://slametalbarkah.github.io/importmodif/artikel/lecture-15-the-4d-parallelism-paradigm-data-tensor-pipeline-and-s-1341.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A model with hundreds of billions of parameters does not fit on one GPU, and even one that fits would train too slowly.</li><li style='margin-bottom:6px;'>In a recent development, diagram: FIG 1 · Data parallelism replicates the model, tensor parallelism splits layers, pipeline parallelism splits the layer stack, and sequence or context parallelism splits the token dimension.</li><li style='margin-bottom:6px;'>Real frameworks, such as Megatron-LM, DeepSpeed and PyTorch's distributed tools, combine several of these.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1341"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1341"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1341"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Parallelism" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fleurkm7jsvcqi1znpssp.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1341">A model with hundreds of billions of parameters does not fit on one GPU, and even one that fits would train too slowly. Week 3 is about spreading the work. The central skill is choosing how to split, because every choice trades memory, communication and complexity.</p>
+<p>In a recent development, diagram: FIG 1 · Data parallelism replicates the model, tensor parallelism splits layers, pipeline parallelism splits the layer stack, and sequence or context parallelism splits the token dimension. See the animated version.</p>
+<p>Real frameworks, such as Megatron-LM, DeepSpeed and PyTorch's distributed tools, combine several of these. The total number of GPUs is the product of the degrees: world size = DP × TP × PP (× CP).</p>
+<p>Sources indicate that you learned in Week 1 that links differ by an order of magnitude. Use that.</p>
+<p>In a recent development, diagram: FIG 4 · Tensor parallelism communicates inside every layer, so it needs the fastest links. Data parallelism communicates gradients once per step, and pipeline parallelism sends activations between neighbouring stages. See the animated version.</p>
+<p>Diagram: FIG 2 · Tensor parallelism needs frequent all-reduces, so it stays within a node's NVLink domain. Pipeline stages span nodes with modest traffic, and data-parallel replicas sync once per step. See the animated version.</p>
+<p>For 64 GPUs on 8-GPU nodes, a common layout is TP = 8 (one node), PP = 4 (four nodes per replica) and DP = 2 (two replicas). Good launchers assign ranks so that the fastest-varying dimension (TP) maps to GPUs within a node.</p>
+<p id="sec-mid-1341">In a simple pipeline, the first stage starts working immediately, but later stages must wait for activations, and at the end the early stages sit idle while the last ones finish. Splitting the batch into m micro-batches keeps stages busy. With p stages, the idle fraction is.</p>
+<p>In a recent development, diagram: FIG 3 · In a simple pipeline with p stages and m micro-batches, the idle fraction is (p−1)/(m+p−1): about 43% for p=4, m=4, 16% for m=16 and 4.5% for m=64. See the animated version.</p>
+<p>It has been revealed that for p = 4, that is 43% with 4 micro-batches, 16% with 16 and 4.5% with 64. More micro-batches mean smaller bubbles but more activations in flight, so memory rises. Schedules such as 1F1B (one forward, one backward) limit that memory, and interleaved schedules assign several non-adjacent layer chunks to each GPU to shrink the bubble further.</p>
+<p>According to recent reports, this script computes the rank layout for a TP × PP × DP grid and the bubble for several micro-batch counts. It is plain Python, so you can try shapes before using a cluster.</p>
+<p>In PyTorch you express the same grid with a device mesh, which also gives you the process groups for each dimension.</p>
+<p>Choosing degrees is empirical: start from memory (does a replica fit?), put TP inside the node, add PP only if you must, fill the rest with DP, and then profile for stragglers and bubbles.</p>
+<p>Lecture 16: DeepSpeed ZeRO and PyTorch FSDP-2.</p>
+<p id="sec-end-1341">Originally published at https://sureshpallapothu.in/blog/ai-adv-day-15-4d-parallelism, where this post includes animated diagrams.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="what-sofias-live-transit-data-really-highlights-1054.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">What Sofia&#x27;s live transit data really highlights</a></li><li><a href="breaking-shah-rukh-khan-speaks-out-as-king-loses-sequence-amid-pr-1161.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/suresh_kumar_de3920bedd1c/lecture-15-the-4d-parallelism-paradigm-data-tensor-pipeline-and-sequence-parallelism-bmd" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="hubspot-hidden-pricing-2026-onboarding-seats-credits-guide-1340.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1340. HubSpot Hidden Pricing (2026): Onboarding, Seats &amp; Cred</a></div>
+        <div><a href="ffmpeg-asubboost-decay-turns-it-into-a-50-hz-comb-wet0-is-silence-1343.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1343. FFmpeg asubboost: decay turns it into a 50 Hz comb, wet &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-shah-rukh-khan-speaks-out-as-king-loses-sequence-amid-pr-1161.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1161. Breaking: Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks
+        </a>
+        
+        <a href="what-sofias-live-transit-data-really-highlights-1054.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1054. What Sofia's live transit data really highlights
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="curve-finance-pool-manipulation-attempt-ends-with-attacker-losing-1345.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1345. Curve Finance Pool Manipulation Attempt Ends With Attacker Losing $63,000</a></li><li style="margin-bottom:5px;"><a href="man-united-v-nottingham-forest-live-tielemans-and-rashford-lift-r-1256.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1256. Man United v Nottingham Forest LIVE: Tielemans and Rashford lift Red Devils off bottom in crucial win</a></li><li style="margin-bottom:5px;"><a href="avengers-doomsday-breaks-into-mcus-box-office-top-5-in-just-12-da-1284.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1284. Avengers: Doomsday Breaks Into MCU’s Box Office Top 5 In Just 12 Days</a></li><li style="margin-bottom:5px;"><a href="crystal-palace-vs-arsenal-live-premier-league-match-stream-latest-1267.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1267. Crystal Palace vs Arsenal LIVE: Premier League match stream, latest score, goal updates and fan reaction</a></li><li style="margin-bottom:5px;"><a href="breaking-emma-watson-earns-masters-degree-from-oxford-as-harry-po-1249.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1249. Breaking: Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’</a></li><li style="margin-bottom:5px;"><a href="industry-news-deadly-stampede-ahead-of-tiakola-concert-in-cameroo-1251.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1251. Industry News: Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21</a></li><li style="margin-bottom:5px;"><a href="accors-biggest-shareholder-wants-its-ceo-replaced-1319.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1319. Accor’s Biggest Shareholder Wants Its CEO Replaced</a></li><li style="margin-bottom:5px;"><a href="latest-update-tesla-cybercab-owner-indicates-the-car-driving-off--1351.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1351. Latest Update: Tesla Cybercab owner indicates the car driving off solo, hinting at Musk’s car sharing pitch</a></li><li style="margin-bottom:5px;"><a href="industry-news-fantastic-fours-galactus-actor-addresses-possible-m-1289.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1289. Industry News: Fantastic Four’s Galactus Actor Addresses Possible MCU Return Ahead Of Avengers: Secret Wars</a></li><li style="margin-bottom:5px;"><a href="forensic-breakdown-tg-rizzu-sync-pypi-0-day-centaur-sdk-py-mal-20-1331.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1331. Forensic Breakdown: tg-rizzu-sync (PyPI 0-day), centaur-sdk-py (MAL-2026-22366) &amp; fanza-baileys</a></li><li style="margin-bottom:5px;"><a href="latest-update-red-pencil-marks-on-ivory-creative-director-portfol-1332.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1332. Latest Update: Red Pencil Marks on Ivory: Creative Director Portfolio Tutorial</a></li><li style="margin-bottom:5px;"><a href="doj-notes-trump-critics-are-trying-to-judge-shop-to-block-capital-1314.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1314. DOJ notes Trump critics are trying to &#x27;judge-shop&#x27; to block capital construction projects</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
