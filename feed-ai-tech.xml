@@ -5,9 +5,16 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:27:37 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 06:27:37 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:27:22 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 11:27:22 +0700</pubDate>
     
+            <item>
+                <title>🏆 The HYNAWEB OSS Showcase Winner: How a 13-Year-Old Built a Multi-Model AI Engine on a $160 Laptop</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/the-hynaweb-oss-showcase-winner-how-a-13-year-old-built-a-multi-m-1152.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/the-hynaweb-oss-showcase-winner-how-a-13-year-old-built-a-multi-m-1152.html</guid>
+                <pubDate>Sun, 27 Dec 2026 11:20:50 +0700</pubDate>
+                <description>A few weeks ago, HYNAWEB hosted our first community event: The OSS Showcase. We asked the community to bring their favorite hidden gems—tools built by solo devs, students, and indie hackers who just wanted to solve a problem without the bloat. The response was incredible. We saw ...</description>
+            </item>
             <item>
                 <title>How to check an x402 endpoint before your AI agent pays it: lessons from 234 paid calls</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-check-an-x402-endpoint-before-your-ai-agent-pays-it-lesson-1055.html</link>
@@ -105,13 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-track-competitor-google-ads-in-google-sheets-with-861.html</guid>
                 <pubDate>Sat, 26 Dec 2026 19:23:13 +0700</pubDate>
                 <description>Industry observers note that this guide uses an Apify Actor that turns a domain, an advertiser ID or a brand name into flat JSON ad rows, then builds a daily competitor-ad monitor in n8n with Google Sheets and Slack. I built the Actor, Google Ads Transparency Scraper — Competitor...</description>
-            </item>
-            <item>
-                <title>Industry News: Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassin</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-nvidia-engineer-rejects-free-geforce-gpu-sharing-dr-856.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-nvidia-engineer-rejects-free-geforce-gpu-sharing-dr-856.html</guid>
-                <pubDate>Sat, 26 Dec 2026 19:15:00 +0700</pubDate>
-                <description>It has been revealed that alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s newly introduced open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual ma...</description>
             </item>
 </channel>
 </rss>

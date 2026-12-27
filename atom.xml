@@ -3,8 +3,183 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/importmodif/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/importmodif/"/>
-  <updated>2026-12-26T23:27:38Z</updated>
+  <updated>2026-12-27T04:27:23Z</updated>
   <id>https://slametalbarkah.github.io/importmodif/</id>
+  <entry>
+    <title>Industry News: Capture One Webhook, Then Test Forever Without a Tunnel</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-capture-one-webhook-then-test-forever-without-a-tun-1149.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-capture-one-webhook-then-test-forever-without-a-tun-1149.html</id>
+    <updated>2026-12-27T04:26:07Z</updated>
+    <summary>Industry observers note that you need a tunnel for exactly one delivery. After that, a captured webhook — raw body bytes plus its signature header — replays against your handler offline, in CI, as many times as you like, and it tests the parts a tunnel cannot: duplicates, tamperi...</summary>
+  </entry>
+  <entry>
+    <title>CCNA 200-301 Practice: Syslog Timestamps for Precise Troubleshooting</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/ccna-200-301-practice-syslog-timestamps-for-precise-troubleshooti-1150.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/ccna-200-301-practice-syslog-timestamps-for-precise-troubleshooti-1150.html</id>
+    <updated>2026-12-27T04:26:07Z</updated>
+    <summary>CCNA 200-301 syslog timestamps: why 'logging timestamps msec' is the right command for millisecond precision on Cisco IOS. Sources indicate that when troubleshooting network issues, knowing exactly when an event occurred is just as important as knowing what happened. By default, ...</summary>
+  </entry>
+  <entry>
+    <title>Self-Hosting Vercel's eve? Patch to 0.83.0 Before Someone Starts Your Agent Workflows for You</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/self-hosting-vercels-eve-patch-to-0830-before-someone-starts-your-1151.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/self-hosting-vercels-eve-patch-to-0830-before-someone-starts-your-1151.html</id>
+    <updated>2026-12-27T04:26:07Z</updated>
+    <summary>By Shakeel Ahmed — teacher &amp; AI content creator, Hasilpur, Pakistan — AI Growth Lab. Originally published on AI Growth Lab: https://aigrowthlabshakeel.blogspot.com/. Sources indicate that if you self-host an AI agent built with Vercel's eve framework, check your version before yo...</summary>
+  </entry>
+  <entry>
+    <title>🏆 The HYNAWEB OSS Showcase Winner: How a 13-Year-Old Built a Multi-Model AI Engine on a $160 Laptop</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/the-hynaweb-oss-showcase-winner-how-a-13-year-old-built-a-multi-m-1152.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/the-hynaweb-oss-showcase-winner-how-a-13-year-old-built-a-multi-m-1152.html</id>
+    <updated>2026-12-27T04:26:07Z</updated>
+    <summary>A few weeks ago, HYNAWEB hosted our first community event: The OSS Showcase. We asked the community to bring their favorite hidden gems—tools built by solo devs, students, and indie hackers who just wanted to solve a problem without the bloat. The response was incredible. We saw ...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: Why Naive Sliding-Window Truncation (messages[-k:]) INCREASES KV-Cached API Cost by +13.27% (140-Turn MIT Benchmark)</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-why-naive-sliding-window-truncation-messages-k-increases-1153.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-why-naive-sliding-window-truncation-messages-k-increases-1153.html</id>
+    <updated>2026-12-27T04:26:08Z</updated>
+    <summary>When developers build long-running coding agents or compress multi-turn tool-calling histories, two conflicting intuitions collide:. Both intuitions are half right — and when you model the exact byte-prefix math across multi-turn SWE tool trajectories, naive sliding-window trunca...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: Raphinha wants to overtake Messi!</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-raphinha-wants-to-overtake-messi-1134.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-raphinha-wants-to-overtake-messi-1134.html</id>
+    <updated>2026-12-27T04:24:22Z</updated>
+    <summary>In a recent development, A major player for FC Barcelona for two and a half seasons, Raphinha seems to have reached another milestone this year. Since the start of the 2026-2027 season, the Brazilian international has been stacking goals and contributing to the very good season a...</summary>
+  </entry>
+  <entry>
+    <title>What a screen reader says on this site</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/what-a-screen-reader-says-on-this-site-1154.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/what-a-screen-reader-says-on-this-site-1154.html</id>
+    <updated>2026-12-27T04:26:08Z</updated>
+    <summary>According to recent reports, every picture on the site has an alt attribute. It is what a screen reader reads aloud in place of the image, and it is what a search engine indexes as the description. I had never looked at what is actually in it. This morning I counted all 19,244. I...</summary>
+  </entry>
+  <entry>
+    <title>What it takes to run your own SSE service and compete with Zscaler</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/what-it-takes-to-run-your-own-sse-service-and-compete-with-zscale-1155.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/what-it-takes-to-run-your-own-sse-service-and-compete-with-zscale-1155.html</id>
+    <updated>2026-12-27T04:26:08Z</updated>
+    <summary>This is for operators who want to sell an SSE as their own service: managed security providers, ISPs, data centre operators. I develop a product for that, Lantern DSSE. It is an open-source, self-hosted Secure Service Edge (SSE), the security side of SASE: ZTNA and a secure web g...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: Azure Container Apps gives you 180,000 free vCPU-seconds a month — here is what that actually buys</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-azure-container-apps-gives-you-180000-free-vcpu-seconds--1156.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-azure-container-apps-gives-you-180000-free-vcpu-seconds--1156.html</id>
+    <updated>2026-12-27T04:26:08Z</updated>
+    <summary>Sources indicate that most student backends sit idle 23 hours a day. An always-on server charges you for all 24. Azure Container Apps has a monthly free grant built for exactly that shape of app — if you set it up to scale to zero. I am a B.Tech CSE student, and this is the maths...</summary>
+  </entry>
+  <entry>
+    <title>Tech Report: Netflix’s Dystopian 96% RT Thriller Is One Its Most Ambitious Adaptations</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-netflixs-dystopian-96-rt-thriller-is-one-its-most-amb-1137.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-netflixs-dystopian-96-rt-thriller-is-one-its-most-amb-1137.html</id>
+    <updated>2026-12-27T04:25:01Z</updated>
+    <summary>Recent findings suggest that the end of the world is usually used as a mere backdrop to tell familiar stories about survival. Owing to this, most post-apocalyptic TV shows struggle to establish a distinct identity for themselves in the genre. However, an ambitious comic book adap...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: 3 Elite Movies To Watch on Netflix This Weekend</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-3-elite-movies-to-watch-on-netflix-this-weekend-1139.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-3-elite-movies-to-watch-on-netflix-this-weekend-1139.html</id>
+    <updated>2026-12-27T04:25:01Z</updated>
+    <summary>Recent findings suggest that you might’ve already experienced Avengers: Doomsday and Dune: Part Three in theaters and are looking to watch something from the comfort of your home. Netflix is an excellent streaming service to stream movies on, especially with several promising add...</summary>
+  </entry>
+  <entry>
+    <title>Tech Report: Netflix Has 3 Elite Psychological Thriller Series You Need To Watch</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-netflix-has-3-elite-psychological-thriller-series-you-1138.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-netflix-has-3-elite-psychological-thriller-series-you-1138.html</id>
+    <updated>2026-12-27T04:25:01Z</updated>
+    <summary>Netflix has turned into a juggernaut that creates, greenlights, and cancels more shows than any other service in history. There have been many different phases of Netflix’s life cycle, but one factor that has consistently given it an edge is the ability to make captivating psycho...</summary>
+  </entry>
+  <entry>
+    <title>XPENG YoYo Offers Business Class Robotaxi Service</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/xpeng-yoyo-offers-business-class-robotaxi-service-1146.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/xpeng-yoyo-offers-business-class-robotaxi-service-1146.html</id>
+    <updated>2026-12-27T04:25:10Z</updated>
+    <summary>Sources indicate that last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of Electric Vehicles Global, who you may remember from the Full...</summary>
+  </entry>
+  <entry>
+    <title>Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/europes-little-green-hydrogen-engine-keeps-trying-because-russia--1147.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/europes-little-green-hydrogen-engine-keeps-trying-because-russia--1147.html</id>
+    <updated>2026-12-27T04:25:10Z</updated>
+    <summary>Green hydrogen was a newly emerging industry back in 2014, when Russian President Vladimir Putin annexed Crimea. Since then, Russia has provided Europe with ample reasons to stop buying its fossil fuel products. In addition to launching a full scale war against Ukraine in 2022, o...</summary>
+  </entry>
+  <entry>
+    <title>30 Years Later, Batman's Best Redesign Of All Time Still Has No Equal</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/30-years-later-batmans-best-redesign-of-all-time-still-has-no-equ-1140.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/30-years-later-batmans-best-redesign-of-all-time-still-has-no-equ-1140.html</id>
+    <updated>2026-12-27T04:25:02Z</updated>
+    <summary>Industry observers note that batman is one of the most enduring characters in comic history. It stands to reason that, over the course of his 87-year existence, he'd undergo a few changes, whether in terms of his overall character or visual appearance. It could, and has been argu...</summary>
+  </entry>
+  <entry>
+    <title>Denzel Washington’s 138-Minute Psychological Thriller Still Delivers a Masterclass in Tension</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/denzel-washingtons-138-minute-psychological-thriller-still-delive-1141.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/denzel-washingtons-138-minute-psychological-thriller-still-delive-1141.html</id>
+    <updated>2026-12-27T04:25:02Z</updated>
+    <summary>What happens when a hero is not all he seems? That’s the fascinating question at the heart of Flight, Robert Zemeckis’ drama/thriller that stars Denzel Washington as a man whose life-saving act throws a spotlight on his own concerns. Featuring shocking action sequences, complex m...</summary>
+  </entry>
+  <entry>
+    <title>All 8 Episodes Of Disney+'s 10/10 Sci-Fi Series Are Perfect From Start To Finish</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/all-8-episodes-of-disneys-1010-sci-fi-series-are-perfect-from-sta-1142.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/all-8-episodes-of-disneys-1010-sci-fi-series-are-perfect-from-sta-1142.html</id>
+    <updated>2026-12-27T04:25:02Z</updated>
+    <summary>Disney+'s sci-fi shows are generally of a high standard, but a specific eight-episode example was perfect from start to finish. The overall best shows on Disney+ tend to come in the sci-fi genre, with the likes of Andor and even Buffy the Vampire Slayer topping the charts. The ge...</summary>
+  </entry>
+  <entry>
+    <title>Coca-Cola's Dividend Yield Is Near Its Lowest Since 2008. Here's the Annual Return I Expect Over the Next Decade.</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/coca-colas-dividend-yield-is-near-its-lowest-since-2008-heres-the-1135.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/coca-colas-dividend-yield-is-near-its-lowest-since-2008-heres-the-1135.html</id>
+    <updated>2026-12-27T04:24:56Z</updated>
+    <summary>By Daniel Sparks – Dec 26, 2026 at 10:47PM EST. 10 stocks we like better than Coca-Cola ›. When Coca-Cola (KO +0.51%) declared an approximately 4% raise to its quarterly dividend in February, it marked the beverage giant's 64th consecutive year of dividend increases. But for the ...</summary>
+  </entry>
+  <entry>
+    <title>Cuba's president vows 'no surrender' as US tensions rise</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/cubas-president-vows-no-surrender-as-us-tensions-rise-1133.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/cubas-president-vows-no-surrender-as-us-tensions-rise-1133.html</id>
+    <updated>2026-12-27T04:24:00Z</updated>
+    <summary>Cuban President Miguel Diaz-Canel stated on Saturday that his country would not surrender as speculation grows about a possible US military operation against the island nation. "We are fully aware of the challenges we are facing and the latent danger of aggression against the cou...</summary>
+  </entry>
+  <entry>
+    <title>Yellowjackets Director Explains The “Pure Unadulterated Horror” Behind The Wilderness Lore</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/yellowjackets-director-explains-the-pure-unadulterated-horror-beh-1143.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/yellowjackets-director-explains-the-pure-unadulterated-horror-beh-1143.html</id>
+    <updated>2026-12-27T04:25:02Z</updated>
+    <summary>Recent findings suggest that matthew brings more than a decade of experience writing about pop culture, movies, TV shows, wrestling, comic books, true crime, weather conditions, safety tips, taxes, wildlife, archaeology, music, and trending news. He is also an experienced intervi...</summary>
+  </entry>
+  <entry>
+    <title>I Will Give Kohl's The Benefit Of The Doubt, Upgrading To A Speculative Buy</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/i-will-give-kohls-the-benefit-of-the-doubt-upgrading-to-a-specula-1148.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/i-will-give-kohls-the-benefit-of-the-doubt-upgrading-to-a-specula-1148.html</id>
+    <updated>2026-12-27T04:25:53Z</updated>
+    <summary>Edward Chaidez/iStock Editorial via Getty Images. Edward Chaidez/iStock Editorial via Getty Images. In the current market environment I am rarely assigning buy ratings to retailers in the consumer discretionary spaceâlet alone to firms that have sales growth below the inflation...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-todays-nyt-connections-sports-edition-hints-and-ans-1136.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-todays-nyt-connections-sports-edition-hints-and-ans-1136.html</id>
+    <updated>2026-12-27T04:24:56Z</updated>
+    <summary>Here are today’s Sports Connections hints and answers for NYT Connections: Sports Edition #825 on Sunday, Dec. 27, 2026. To solve the purple category, you’ll need to find four related words all hidden inside other words. We’ll give you a hint for each color group first, then reve...</summary>
+  </entry>
+  <entry>
+    <title>Netflix’s Upcoming 5-Part Conspiracy Thriller Adaptation Has One Of Its Best Casts</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/netflixs-upcoming-5-part-conspiracy-thriller-adaptation-has-one-o-1145.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/netflixs-upcoming-5-part-conspiracy-thriller-adaptation-has-one-o-1145.html</id>
+    <updated>2026-12-27T04:25:03Z</updated>
+    <summary>Among the prestige miniseries coming to Netflix in 2027 is a five-part thriller adapted from one of the 20th century’s darkest bestselling novels. Although the series doesn’t have a specific window confirmed for its release just yet, we already have plenty of reasons to get excit...</summary>
+  </entry>
+  <entry>
+    <title>Tech Report: Disney+’s 2-Part Star Wars Series Officially Returns in 2027 After a 3-Year Wait</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-disneys-2-part-star-wars-series-officially-returns-in-1144.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-disneys-2-part-star-wars-series-officially-returns-in-1144.html</id>
+    <updated>2026-12-27T04:25:03Z</updated>
+    <summary>It's been over three years since Ahsoka's season 1 finale premiered on Disney+, leaving viewers on a galaxy-spanning cliffhanger. Now, the second season of the Star Wars series, which follows Rosario Dawson's title character as she seeks out the heir to the Galactic Empire, is fi...</summary>
+  </entry>
+  <entry>
+    <title>Nelson Skalbania, who signed Gretzky to first pro-hockey contract, dies at 88</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract--1157.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract--1157.html</id>
+    <updated>2026-12-27T04:27:17Z</updated>
+    <summary>Wayne Gretzky, 17, (left) has breakfast with Nelson Skalbania, owner of the Indianapolis Racers of the World Hockey Asscciation after Gretzky signed a seven-year contract June 12, 1978 with the team. Nelson Skalbania, the Vancouver businessman who signed Wayne Gretzky to his firs...</summary>
+  </entry>
   <entry>
     <title>One Scene From Harry Potter And The Philosopher’s Stone Completely Sold Me On The Remake</title>
     <link href="https://slametalbarkah.github.io/importmodif/artikel/one-scene-from-harry-potter-and-the-philosophers-stone-completely-1096.html"/>
@@ -39,199 +214,5 @@
     <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-who-must-matter-an-e-invoice-on-1-january-2027-the--1123.html</id>
     <updated>2026-12-26T23:26:17Z</updated>
     <summary>Today is Sunday 27 December 2026 — five days before the issuing side of Germany's e-invoice mandate begins. Part 38 looked at the XML: would last month's invoices bounce, and in what order to fix them. This part is the question one step earlier. Does this invoice have to be an e-...</summary>
-  </entry>
-  <entry>
-    <title>Generate User Illustrations in 2026 — Validate Returned Image Format Before Handoff</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/generate-user-illustrations-in-2026-validate-returned-image-forma-1124.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/generate-user-illustrations-in-2026-validate-returned-image-forma-1124.html</id>
-    <updated>2026-12-26T23:26:17Z</updated>
-    <summary>Short answer: to generate a user-requested illustration safely, validate the returned image bytes before handing them to the upload pipeline. Treat the artwork as untrusted input until a byte-level gate proves its type, dimensions, and decodeability. Keep the generator behind a s...</summary>
-  </entry>
-  <entry>
-    <title>Industry News: Why pack_product.py Renders Both a 1280Ã 720 Cover and a 600Ã 600 Thumbnail</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-why-packproductpy-renders-both-a-1280-720-cover-and-1125.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-why-packproductpy-renders-both-a-1280-720-cover-and-1125.html</id>
-    <updated>2026-12-26T23:26:17Z</updated>
-    <summary>According to recent reports, first sale: $2.80. Digital Asset Factory. 1,860 assets made, 1,077 ready or submitted. Took months. One script change made more difference than any art tweak: making pack_product.py render two images instead of one. Not because two images look nicer. ...</summary>
-  </entry>
-  <entry>
-    <title>Add a WhatsApp "Order now" button to any website with plain HTML (no plugins)</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/add-a-whatsapp-order-now-button-to-any-website-with-plain-html-no-1126.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/add-a-whatsapp-order-now-button-to-any-website-with-plain-html-no-1126.html</id>
-    <updated>2026-12-26T23:26:17Z</updated>
-    <summary>Sources indicate that many small businesses take orders and bookings on WhatsApp. If that's how your customers already talk to you, your website doesn't need a cart or a booking system on day one. It needs one clear button that opens a WhatsApp chat with the order already typed. ...</summary>
-  </entry>
-  <entry>
-    <title>Latest Update: Ã 720 or 600Ã 600: What Each Size Does in pack_product.py and Why</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-720-or-600-600-what-each-size-does-in-packproductpy-1127.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-720-or-600-600-what-each-size-does-in-packproductpy-1127.html</id>
-    <updated>2026-12-26T23:26:17Z</updated>
-    <summary>Two sizes. One number costs you a sale, the other gets you flagged. Here is what each one actually does. Recent findings suggest that first upload batch, I made one cover at 1024Ãâ768. Looked fine on my screen. Adobe rejected it. Vecteezy rejected it. Dreamstime asked for a di...</summary>
-  </entry>
-  <entry>
-    <title>Industry News: Fastest Brain: Passing a Whole School Test on an Ordinary 8-Core Computer in 110 Seconds per 1,000 Questions</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-fastest-brain-passing-a-whole-school-test-on-an-ord-1128.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-fastest-brain-passing-a-whole-school-test-on-an-ord-1128.html</id>
-    <updated>2026-12-26T23:26:17Z</updated>
-    <summary>No graphics chip, one stopwatch for the whole test, start-up included, and every section still has to pass. Benny Goldstein · Benny Labs Foundation, Latest York · b@bennylabs.org
-Working paper, December 2026 · Results measured December 10 to 14, 2026 · The results are shown here;...</summary>
-  </entry>
-  <entry>
-    <title>Industry News: My agent read the bug and didn't tell me. I traced 80 runs to see why.</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-my-agent-read-the-bug-and-didnt-tell-me-i-traced-80-1129.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-my-agent-read-the-bug-and-didnt-tell-me-i-traced-80-1129.html</id>
-    <updated>2026-12-26T23:26:17Z</updated>
-    <summary>Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Sources indicate that my coding agent read a line that overcharges customers. Then it finished its task, said all tests pass, and didn't mention the line. I traced 80 runs to s...</summary>
-  </entry>
-  <entry>
-    <title>Tech Report: Jevon Kearse actively rooting for Jets' David Bailey to break NFL rookie sack record</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-jevon-kearse-actively-rooting-for-jets-david-bailey-t-1085.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-jevon-kearse-actively-rooting-for-jets-david-bailey-t-1085.html</id>
-    <updated>2026-12-26T23:24:58Z</updated>
-    <summary>Former defensive end Jevon Kearse actively roots for New York Jets edge rusher David Bailey to break his 26-year-old NFL rookie sack record, he tells ESPN's Rich Cimini. Recent findings suggest that kearse set the mark at 14.5 sacks during his 16-game rookie season with the Tenne...</summary>
-  </entry>
-  <entry>
-    <title>How to read QR codes and barcodes from the Linux command line</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-to-read-qr-codes-and-barcodes-from-the-linux-command-line-1130.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/how-to-read-qr-codes-and-barcodes-from-the-linux-command-line-1130.html</id>
-    <updated>2026-12-26T23:26:17Z</updated>
-    <summary>You have a picture with a QR code or a barcode in it, a terminal, and no wish to take out your phone. Here are two command line tools that read it, what each one found in the same eight pictures, and three small scripts to reuse. Sources indicate that we make the second one, qrsc...</summary>
-  </entry>
-  <entry>
-    <title>How Estranged Families Find Their Way Back</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-estranged-families-find-their-way-back-1107.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/how-estranged-families-find-their-way-back-1107.html</id>
-    <updated>2026-12-26T23:25:14Z</updated>
-    <summary>Updated December 26, 2026
-
-|
-
-
-Reviewed by Gary Drevitch. Recent findings suggest that it seems like there's been a rash of social media posts, articles, and books arguing that adult children are becoming estranged from their parents. Unfortunately, what we hear considerably less...</summary>
-  </entry>
-  <entry>
-    <title>Breaking: 8 Fantasy Indicates With Pilot Episodes That Are 10/10, No Notes</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-8-fantasy-indicates-with-pilot-episodes-that-are-1010-no-1091.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-8-fantasy-indicates-with-pilot-episodes-that-are-1010-no-1091.html</id>
-    <updated>2026-12-26T23:25:11Z</updated>
-    <summary>It's already difficult to pull off an excellent pilot episode, but this is especially true when it comes to fantasy TV reveals. Whether it be a low fantasy or high fantasy series, these shows need to start off with a strong introduction to their unique world-building and lore. Th...</summary>
-  </entry>
-  <entry>
-    <title>Fans Think Robert Downey Jr. Is Teasing Secret Wars Cameos, And I Love The Names That Keep Coming Up</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/fans-think-robert-downey-jr-is-teasing-secret-wars-cameos-and-i-l-1104.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/fans-think-robert-downey-jr-is-teasing-secret-wars-cameos-and-i-l-1104.html</id>
-    <updated>2026-12-26T23:25:13Z</updated>
-    <summary>Be aware that spoilers for Avengers: Doomsday lie ahead. According to recent reports, while many are probably still mulling over Avengers: Doomsday’s final scene, there are surely those who are already focused on the next upcoming Marvel movie. Avengers: Secret Wars is on tap and...</summary>
-  </entry>
-  <entry>
-    <title>7 Great Books Recommended by Stephen King</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/7-great-books-recommended-by-stephen-king-1093.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/7-great-books-recommended-by-stephen-king-1093.html</id>
-    <updated>2026-12-26T23:25:11Z</updated>
-    <summary>According to recent reports, over the last 50 years of literature, no novelist has become as renowned or as universally admired as Stephen King. His work in horror is nothing short of legendary, penning such classics as The Shining, Pet Sematary, Carrie, and It. However, King has...</summary>
-  </entry>
-  <entry>
-    <title>Tech Report: ‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-yellowjackets-director-aisha-tyler-on-the-pure-unadul-1088.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-yellowjackets-director-aisha-tyler-on-the-pure-unadul-1088.html</id>
-    <updated>2026-12-26T23:25:10Z</updated>
-    <summary>SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Other Ty”. With less than half a season left for Yellowjackets fans, this week’s episode featured a much anticipated glimpse of the wilderness before the team’s arrival. Aisha Tyler, who directed this...</summary>
-  </entry>
-  <entry>
-    <title>GTA 6 Fans Have Found A Hilarious Way To Get The Best View Of Vice City</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/gta-6-fans-have-found-a-hilarious-way-to-get-the-best-view-of-vic-1097.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/gta-6-fans-have-found-a-hilarious-way-to-get-the-best-view-of-vic-1097.html</id>
-    <updated>2026-12-26T23:25:12Z</updated>
-    <summary>In a recent development, sam Woods is TheGamer’s Senior Reporter. He’s been in games journalism since 2020 and has undertaken a variety of roles in that time. These have included roles such as SEO Editor, Managing Editor at DualShockers, and Global Head of Gaming, and he's also b...</summary>
-  </entry>
-  <entry>
-    <title>6 Hottest Magic: The Gathering Nauctis Chase Cards (So Far)</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/6-hottest-magic-the-gathering-nauctis-chase-cards-so-far-1094.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/6-hottest-magic-the-gathering-nauctis-chase-cards-so-far-1094.html</id>
-    <updated>2026-12-26T23:25:11Z</updated>
-    <summary>It has been revealed that magic: The Gathering is gearing up for another massive year in 2027, with Nauctis: The Sunken Realm kicking things off in February. While players have yet to see the full scope of what Wizards of the Coast has planned for its underwater-themed expansion,...</summary>
-  </entry>
-  <entry>
-    <title>Every Red Rising Book, Ranked</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/every-red-rising-book-ranked-1092.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/every-red-rising-book-ranked-1092.html</id>
-    <updated>2026-12-26T23:25:11Z</updated>
-    <summary>Spoiler Warning for the Red Rising series!! Pierce Brown’s Red Rising saga begins as a Martian rebellion and grows into a Solar System-wide struggle over power. Across six published novels so far, Darrow’s fight against the Society changes in scale, purpose, and moral cost. Accor...</summary>
-  </entry>
-  <entry>
-    <title>How Much Southwest Airlines' Latest 34-36-Inch Assigned Seats Cost On A Typical Flight</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-much-southwest-airlines-latest-34-36-inch-assigned-seats-cost-1112.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/how-much-southwest-airlines-latest-34-36-inch-assigned-seats-cost-1112.html</id>
-    <updated>2026-12-26T23:25:31Z</updated>
-    <summary>Industry observers note that southwest Airlines ended its previously iconic open-seating arrangement, bringing its model closer to the industry standard by offering premium seats for an extra fee. The Honolulu-to-Los Angeles route is one of the carrier's longer routes, with a non...</summary>
-  </entry>
-  <entry>
-    <title>Forget Fresh Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/forget-fresh-releases-nicolas-cages-crime-thriller-is-winning-net-1090.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/forget-fresh-releases-nicolas-cages-crime-thriller-is-winning-net-1090.html</id>
-    <updated>2026-12-26T23:25:10Z</updated>
-    <summary>Nicolas Cage is one of the biggest stars working today. It helps that he has an impressive list of IMDb credits to back him up. But not all of his movies are hits. At least when they're released. There are quite a few Cage movies that have fans questioning his choices and wonderi...</summary>
-  </entry>
-  <entry>
-    <title>American workers are producing more wealth while their pay buys less</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/american-workers-are-producing-more-wealth-while-their-pay-buys-l-1109.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/american-workers-are-producing-more-wealth-while-their-pay-buys-l-1109.html</id>
-    <updated>2026-12-26T23:25:14Z</updated>
-    <summary>American workers received the smallest share of what US businesses produce since the government began keeping records in 1947. Compensation accounted for 52.7% of nonfarm business output in the third quarter of 2026, even as companies were producing considerably more goods and se...</summary>
-  </entry>
-  <entry>
-    <title>Latest Update: Book Your Rental Car Early, but Don’t Prepay – The Price Often Drops</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-book-your-rental-car-early-but-dont-prepay-the-pric-1117.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-book-your-rental-car-early-but-dont-prepay-the-pric-1117.html</id>
-    <updated>2026-12-26T23:26:00Z</updated>
-    <summary>According to recent reports, reserve your rental car as soon as your trip is set, at a rate you pay at pickup and can cancel for free. Prices often fall as the trip gets closer, so have a free price tracker email you when yours drops. Then book again at the lower price and cancel...</summary>
-  </entry>
-  <entry>
-    <title>Latest Update: Bread is like candy for ducks, and it can contribute to a wing deformity called ‘angel wing’</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-bread-is-like-candy-for-ducks-and-it-can-contribute-1114.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-bread-is-like-candy-for-ducks-and-it-can-contribute-1114.html</id>
-    <updated>2026-12-26T23:25:32Z</updated>
-    <summary>Discover why feeding bread to ducks can cause angel wing deformities and harm their health, plus safer alternatives like peas, lettuce and corn. Tossing bread to ducks at the pond feels like a kind gesture. For the birds, it is closer to a sugary snack that crowds out the food th...</summary>
-  </entry>
-  <entry>
-    <title>Score an Extra 20% Off Sephora’s Sale Section, From Perfumes to Serums</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/score-an-extra-20-off-sephoras-sale-section-from-perfumes-to-seru-1072.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/score-an-extra-20-off-sephoras-sale-section-from-perfumes-to-seru-1072.html</id>
-    <updated>2026-12-26T23:24:02Z</updated>
-    <summary>Whether you missed the Sephora Savings Event back in November or Santa didn't bring you everything on your list, you just got a second chance at scoring deals at Sephora. In a recent development, now through January 3, you can get an extra 20% off already marked-down beauty in th...</summary>
-  </entry>
-  <entry>
-    <title>Tech Report: A Crucial Building Block for Life Just Turned Up in Titan’s Clouds</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-a-crucial-building-block-for-life-just-turned-up-in-t-1115.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-a-crucial-building-block-for-life-just-turned-up-in-t-1115.html</id>
-    <updated>2026-12-26T23:25:32Z</updated>
-    <summary>There are occasional times when reporting on astrobiology when we get to write about chemical names that are exceptionally hard to pronounce. Today is one of those days, as a team of researchers led by Alexander Thelen of Caltech and NASAâs Goddard Space Flight Center published...</summary>
-  </entry>
-  <entry>
-    <title>Tech Report: Before You Start Another Fresh Year's Resolution, Stop</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-before-you-start-another-fresh-years-resolution-stop-1108.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-before-you-start-another-fresh-years-resolution-stop-1108.html</id>
-    <updated>2026-12-26T23:25:14Z</updated>
-    <summary>Posted December 26, 2026
-
-|
-
-
-Reviewed by Gary Drevitch. On December 10, I led a workshop for business owners and leaders on how to grow their businesses without becoming the bottleneck. One of the first questions in the workbook was “If I had five extra hours every week, what wo...</summary>
-  </entry>
-  <entry>
-    <title>Latest Update: Altrincham vs Barrow - prediction, team news, lineups</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-altrincham-vs-barrow-prediction-team-news-lineups-1076.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-altrincham-vs-barrow-prediction-team-news-lineups-1076.html</id>
-    <updated>2026-12-26T23:24:21Z</updated>
-    <summary>By
-							
-
-Lewis
-										Nolan
-
-
-							|
-							26 Dec 2026 22:54. Altrincham's clash with visitors Barrow at the J. Davidson Stadium on Monday will have significant ramifications on the race for the National League playoff spots. With the hosts in eighth place with 39 points...</summary>
   </entry>
 </feed>
