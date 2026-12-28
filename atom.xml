@@ -3,224 +3,233 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/importmodif/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/importmodif/"/>
-  <updated>2026-12-27T23:33:56Z</updated>
+  <updated>2026-12-28T04:54:38Z</updated>
   <id>https://slametalbarkah.github.io/importmodif/</id>
   <entry>
-    <title>Industry News: ‘Tracker’ Officially Returns to CBS in 2027, But There’s a Catch</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-tracker-officially-returns-to-cbs-in-2027-but-there-1463.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-tracker-officially-returns-to-cbs-in-2027-but-there-1463.html</id>
-    <updated>2026-12-27T23:31:13Z</updated>
-    <summary>Sources indicate that justin Hartley was already a major star thanks to his roles in This Is Us and Smallville, but the last few years have been huge for him, with his role as Colter Shaw in Tracker making him a breakout star. CBS released the first season of Tracker at the start...</summary>
+    <title>Delete one row, and OFFSET can skip a different one</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/delete-one-row-and-offset-can-skip-a-different-one-1540.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/delete-one-row-and-offset-can-skip-a-different-one-1540.html</id>
+    <updated>2026-12-28T04:52:58Z</updated>
+    <summary>Read page one. Someone deletes a row from it. Read page two. You've just skipped a row, and nothing told you. In a recent development, I fixed exactly this in Memos, an open source notes app you host yourself. The PR is usememos/memos#6666. It has been revealed that memos saves a...</summary>
   </entry>
   <entry>
-    <title>DC Is Bringing Back Green Lantern’s Classic Love Interest With One Absolutely Devilish Twist</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/dc-is-bringing-back-green-lanterns-classic-love-interest-with-one-1462.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/dc-is-bringing-back-green-lanterns-classic-love-interest-with-one-1462.html</id>
-    <updated>2026-12-27T23:31:13Z</updated>
-    <summary>Warning: contains spoilers for "Training Complete," appearing in Tales of the Green Lantern Corps: Training Day #1! DC is bringing back a classic Green Lantern love interest, but with a devilish twist. Hal Jordan had several lovers in his day, and none have been more impactful th...</summary>
+    <title>Architecture of Referral, Reward, and Settlement Systems: Preventing Abuse While Preserving Growth</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/architecture-of-referral-reward-and-settlement-systems-preventing-1542.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/architecture-of-referral-reward-and-settlement-systems-preventing-1542.html</id>
+    <updated>2026-12-28T04:52:59Z</updated>
+    <summary>Recent findings suggest that A referral link can capture attribution, but it cannot prove that a referral is legitimate or economically valuable. To prevent abuse while keeping rewards dependable, referral systems need a server-owned lifecycle from attribution through qualificati...</summary>
   </entry>
   <entry>
-    <title>10 JRPG Companions Who Are Must-Haves In Your Party</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/10-jrpg-companions-who-are-must-haves-in-your-party-1474.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/10-jrpg-companions-who-are-must-haves-in-your-party-1474.html</id>
-    <updated>2026-12-27T23:31:15Z</updated>
-    <summary>It has been revealed that for as long as JRPG's have existed, the main character is usually the
-        strongest in the game. Naturally, because it'd be rough to make the one
-        character you can't sub out the sandbag of the team. That remarked, in some JRPGs, there's tha...</summary>
+    <title>Breaking: How to Ship a Vite, Next.js, or Bolt Web App to the iOS App Store Without a Mac (4.2, PrivacyInfo &amp; Cloud Xcode CI)</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-ship-a-vite-nextjs-or-bolt-web-app-to-the-ios-app-1543.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-ship-a-vite-nextjs-or-bolt-web-app-to-the-ios-app-1543.html</id>
+    <updated>2026-12-28T04:52:59Z</updated>
+    <summary>Windows and Linux web developers run into the same wall when trying to launch a React, Vite, Lovable, Bolt, or Google AI Studio app on mobile: Xcode only runs on macOS, and renting a cloud Mac GUI still leaves you wrestling with Apple 4.2 rejections, PrivacyInfo.xcprivacy, signin...</summary>
   </entry>
   <entry>
-    <title>A free news JSON feed with no key: one story grouped across left, centre and right</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/a-free-news-json-feed-with-no-key-one-story-grouped-across-left-c-1493.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/a-free-news-json-feed-with-no-key-one-story-grouped-across-left-c-1493.html</id>
-    <updated>2026-12-27T23:32:27Z</updated>
-    <summary>Most news APIs ask for a key before you can test anything. I wanted to see if a small open source project could publish its data instead, with no key, no login and no rate limit page to read first. NeutralWire groups one story from left, centre and right outlets on one page. The ...</summary>
+    <title>Scanning 3,121 Perpetual Contracts Across 5 Exchanges for Delta-Neutral Funding Arbitrage in Python</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/scanning-3121-perpetual-contracts-across-5-exchanges-for-delta-ne-1544.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/scanning-3121-perpetual-contracts-across-5-exchanges-for-delta-ne-1544.html</id>
+    <updated>2026-12-28T04:53:00Z</updated>
+    <summary>If you sort perpetual futures funding rates on a typical free crypto dashboard, half of the top rows are mathematical mirages. It has been revealed that today (2026-12-28), we ran a concurrent Python scan across 3,121 active USDT perpetual contracts on five venues: Binance (517),...</summary>
   </entry>
   <entry>
-    <title>One rushed rewrite, and a bug that stayed hidden for 16 days</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/one-rushed-rewrite-and-a-bug-that-stayed-hidden-for-16-days-1494.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/one-rushed-rewrite-and-a-bug-that-stayed-hidden-for-16-days-1494.html</id>
-    <updated>2026-12-27T23:32:27Z</updated>
-    <summary>We run a team of coding agents. Every minute, a small supervisor program checks whether any of them has stalled. On 6 December we replaced that supervisor with a new version in Rust. On 8 December it skipped 8 checks because the previous check was still running. On 22 December it...</summary>
+    <title>A Static Crystal Knowledge Center: Structuring 10 Stone Guides Without a CMS</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/a-static-crystal-knowledge-center-structuring-10-stone-guides-wit-1545.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/a-static-crystal-knowledge-center-structuring-10-stone-guides-wit-1545.html</id>
+    <updated>2026-12-28T04:53:00Z</updated>
+    <summary>Our shop has a set of stone guides - amethyst, clear quartz, included quartz, green phantom quartz, shell stone, tiger's eye, tourmaline - plus sizing and care notes. Building them as a static knowledge center turned out to be mostly an information-architecture problem. Notes fro...</summary>
   </entry>
   <entry>
-    <title>Latest Update: My Agent Booked 07:00. I Asked for 07:20.</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-my-agent-booked-0700-i-asked-for-0720-1495.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-my-agent-booked-0700-i-asked-for-0720-1495.html</id>
-    <updated>2026-12-27T23:32:28Z</updated>
-    <summary>Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Sources indicate that four model calls. Five tool calls. All nine succeeded. I got a valid receipt for the wrong time. 好，明早七点过二十分动身。
-Okay, let’s leave tomorrow morning at twent...</summary>
+    <title>Modelling a Small Bead Catalogue: Count, Diameter and Spares as Separate Fields</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/modelling-a-small-bead-catalogue-count-diameter-and-spares-as-sep-1546.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/modelling-a-small-bead-catalogue-count-diameter-and-spares-as-sep-1546.html</id>
+    <updated>2026-12-28T04:53:01Z</updated>
+    <summary>We sell loose crystal beads in named lots, and our first data model got it wrong: we stored a single "size" string. It broke the moment someone asked "how many 8 mm rounds do I need for a 16 cm wrist?". These are the notes from rebuilding the catalogue behind LuneGem. Each bead l...</summary>
   </entry>
   <entry>
-    <title>Building HomeCostCalcPro: renovation calculators with shareable URL state</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/building-homecostcalcpro-renovation-calculators-with-shareable-ur-1497.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/building-homecostcalcpro-renovation-calculators-with-shareable-ur-1497.html</id>
-    <updated>2026-12-27T23:32:28Z</updated>
-    <summary>I built HomeCostCalcPro because estimating renovation materials usually means juggling a tape measure, a spreadsheet, and a calculator app, then losing the numbers when someone asks how you got them. A drywall estimate is not just length times width. You need ceiling height, whet...</summary>
+    <title>How to Track Competitor Shopify Catalogs, Tech Stacks, and Hiring Signals via API</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-to-track-competitor-shopify-catalogs-tech-stacks-and-hiring-s-1547.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/how-to-track-competitor-shopify-catalogs-tech-stacks-and-hiring-s-1547.html</id>
+    <updated>2026-12-28T04:53:01Z</updated>
+    <summary>Disclosure: I maintain the Spinode APIs and Apify Actors used in this tutorial. Recent findings suggest that A price cut tells you something about a competitor. A price cut in the same week that the company adds a marketing tool and opens new sales roles tells you more. In this t...</summary>
   </entry>
   <entry>
-    <title>Ariana Grande &amp; Ricky Alvarez Cozy Up in Sweet Slideshow of Newly introduced Photos</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/ariana-grande-ricky-alvarez-cozy-up-in-sweet-slideshow-of-newly-i-1442.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/ariana-grande-ricky-alvarez-cozy-up-in-sweet-slideshow-of-newly-i-1442.html</id>
-    <updated>2026-12-27T23:30:04Z</updated>
-    <summary>It has been revealed that ariana Grande put her relationship with Ricky Alvarez on display for the holiday season. The pop star posted a slideshow flush with personal snapshots full of love and cheer just ahead of the new year. Recent findings suggest that “a hundred slides and w...</summary>
+    <title>Tech Report: What Should Our Next App Be? A Google Play Store Experiment.</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-what-should-our-next-app-be-a-google-play-store-exper-1548.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-what-should-our-next-app-be-a-google-play-store-exper-1548.html</id>
+    <updated>2026-12-28T04:53:01Z</updated>
+    <summary>By DONGMO FEUDJIO Divin Virlence, Junior Data Scientist at My MobApp Studio. My MobApp Studio wants to publish a new app, first on the Google Play Store. Before we commit our marketing, design and engineering teams, we need to know how substantial the market is, where the downloa...</summary>
   </entry>
   <entry>
-    <title>Fole: an accordion you play by breathing</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/fole-an-accordion-you-play-by-breathing-1498.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/fole-an-accordion-you-play-by-breathing-1498.html</id>
-    <updated>2026-12-27T23:32:28Z</updated>
-    <summary>Presage SmartSpectra SDK Challenge: Round Two Submission. This is a submission for the Presage SmartSpectra SDK Challenge: Round Two. In a recent development, you sit in front of your webcam and breathe, and an accordion on the screen plays. Breathe in and the bellows open. Breat...</summary>
+    <title>Why CVE-2026-160415 Is a Network-Service Vulnerability, Not a Browser Prompt</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/why-cve-2026-160415-is-a-network-service-vulnerability-not-a-brow-1549.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/why-cve-2026-160415-is-a-network-service-vulnerability-not-a-brow-1549.html</id>
+    <updated>2026-12-28T04:53:01Z</updated>
+    <summary>CVE-2026-160415 is easy to misclassify if an analyst focuses on the Volumio web interface. The flaw is in an unauthenticated Socket.IO event on port 3000. Exploitation depends on network reachability to that service, not on persuading a user to click a button. According to recent...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Concern a Scoped Realtime Connection Token for Collaborative Property Apps — 3 Checks</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-concern-a-scoped-realtime-connection-token-for-coll-1499.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-concern-a-scoped-realtime-connection-token-for-coll-1499.html</id>
-    <updated>2026-12-27T23:32:28Z</updated>
-    <summary>Recent findings suggest that give a tenant or maintenance coordinator a short-lived connection token for exactly the rooms their current work order permits. In a collaborative app, this scoped realtime connection is the first control to get right. Infrai fits the issuing step whe...</summary>
+    <title>GTA 6 Mission: South Leonida Real Estate</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/gta-6-mission-south-leonida-real-estate-1517.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/gta-6-mission-south-leonida-real-estate-1517.html</id>
+    <updated>2026-12-28T04:51:50Z</updated>
+    <summary>Following up the Mami Knows Best mission in
+        Grand Theft Auto 6, Lucia builds her bond with her mother Mia, but in the least appealing
+        way possible: at the throat of the M7 gangsters. Sources indicate that mia already pissed off this gang by destroying one of the...</summary>
   </entry>
   <entry>
-    <title>Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/two-wins-and-no-clean-sheets-in-nine-arsenal-keep-giving-title-ri-1440.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/two-wins-and-no-clean-sheets-in-nine-arsenal-keep-giving-title-ri-1440.html</id>
-    <updated>2026-12-27T23:30:01Z</updated>
-    <summary>Disasi header earns Palace deserved draw against Arsenal. Arsenal are so synonymous with solid defences and clean sheets that their fans have sung "1-0 to the Arsenal" for decades. Right now, however, the solid backline that their supporters have come to expect has deserted the G...</summary>
+    <title>I replaced color sliders with eight pots of paint, then had to score the result with CIEDE2000</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/i-replaced-color-sliders-with-eight-pots-of-paint-then-had-to-sco-1550.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/i-replaced-color-sliders-with-eight-pots-of-paint-then-had-to-sco-1550.html</id>
+    <updated>2026-12-28T04:53:01Z</updated>
+    <summary>Most color games hand you three RGB sliders. I wanted something closer to actually standing in front of a palette, so the game I built (a small browser thing called Color Matching Game) gives you eight pots: red, orange, yellow, green, blue, purple, white, black. You tap them, th...</summary>
   </entry>
   <entry>
-    <title>Latest Update: One Big Change The Upcoming Harry Potter Series Made I Don’t Think Anyone Will Complain About</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-one-big-change-the-upcoming-harry-potter-series-mad-1466.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-one-big-change-the-upcoming-harry-potter-series-mad-1466.html</id>
-    <updated>2026-12-27T23:31:14Z</updated>
-    <summary>The Harry Potter TV series finally made its debut amid streaming schedule, and the Wizarding World is back in full force. Of course, this time, fans are being treated to a more “faithful” adaptation, which features scenes from the books that aren't in the films. There are also br...</summary>
+    <title>Fixing Google Play's 'Currency Differences with Prominent Display Price' Subscription Rejection (Billing 9.1.0 + R8)</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/fixing-google-plays-currency-differences-with-prominent-display-p-1551.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/fixing-google-plays-currency-differences-with-prominent-display-p-1551.html</id>
+    <updated>2026-12-28T04:53:01Z</updated>
+    <summary>One of the trickiest Google Play Console rejections hitting indie and Capacitor apps in 2026 looks like this:. It has been revealed that concern found: Violation of Subscriptions policy — Currency differences with prominent display price. Ensure that currency displayed is consist...</summary>
   </entry>
   <entry>
-    <title>Trump warns latest chip export restrictions could spur China to invade Taiwan, trigger World War III — indicates Taiwan 'is China,' demands emergency meeting with Congress</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/trump-warns-latest-chip-export-restrictions-could-spur-china-to-i-1496.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/trump-warns-latest-chip-export-restrictions-could-spur-china-to-i-1496.html</id>
-    <updated>2026-12-27T23:32:28Z</updated>
-    <summary>According to recent reports, U.S. President Donald Trump has warned Republican lawmakers that latest restrictions on exports of advanced processors and semiconductor production equipment to China have made a Chinese attack on Taiwan inevitable and could eventually lead to World W...</summary>
+    <title>Before ‘Deadwood,’ This Epic Western Was the Greatest and Now It’s Streaming for Free</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/before-deadwood-this-epic-western-was-the-greatest-and-now-its-st-1509.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/before-deadwood-this-epic-western-was-the-greatest-and-now-its-st-1509.html</id>
+    <updated>2026-12-28T04:51:47Z</updated>
+    <summary>In a recent development, if you've watched Deadwood a few times through and are looking for a Western television drama that's a bit more traditional in scope and scale, your next great Western binge is easy to find. If you haven't yet seen Lonesome Dove, the iconic 1989 CBS minis...</summary>
   </entry>
   <entry>
-    <title>Renting in NYC? Divide Your Yearly Income by 40 for Your Top Rent</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/renting-in-nyc-divide-your-yearly-income-by-40-for-your-top-rent-1488.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/renting-in-nyc-divide-your-yearly-income-by-40-for-your-top-rent-1488.html</id>
-    <updated>2026-12-27T23:32:12Z</updated>
-    <summary>Before you look at Newly introduced York City apartments, work out the highest rent most landlords will approve. It’s your yearly income divided by 40, so $100,000 gets you up to $2,500 a month. To go higher, add a roommate’s income or a guarantor who earns 80 times the rent and ...</summary>
+    <title>Stephen Curry hyperextends knee vs. Timberwolves, plays through wild Warriors rally sparked by Yaxel Lendeborg</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/stephen-curry-hyperextends-knee-vs-timberwolves-plays-through-wil-1505.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/stephen-curry-hyperextends-knee-vs-timberwolves-plays-through-wil-1505.html</id>
+    <updated>2026-12-28T04:51:42Z</updated>
+    <summary>Sunday night was a roller coaster in San Francisco. Golden State star Stephen Curry injured his knee in the game's final minutes against the Minnesota Timberwolves only to return to take part in a wild finish to a 105-104 Warriors win over the Minnesota Timberwolves sparked by ro...</summary>
   </entry>
   <entry>
-    <title>Forget Ham: Give Grilled Cheese Heartier Flavor With This Italian Meat</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/forget-ham-give-grilled-cheese-heartier-flavor-with-this-italian--1491.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/forget-ham-give-grilled-cheese-heartier-flavor-with-this-italian--1491.html</id>
-    <updated>2026-12-27T23:32:26Z</updated>
-    <summary>We may receive a commission on purchases made from links. There are endless ways to customize a grilled cheese, including international styles worth trying, and while we'd always encourage a little experimentation, there's also beauty in simplicity; sometimes, bread, cheese, and ...</summary>
+    <title>GTA 6 Mission: Mami Knows Best</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/gta-6-mission-mami-knows-best-1519.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/gta-6-mission-mami-knows-best-1519.html</id>
+    <updated>2026-12-28T04:51:51Z</updated>
+    <summary>Industry observers note that family is crucial. If there’s one thing to take away from
+        Grand Theft Auto 6, it’s just that, as Lucia and Jason are all about getting their family
+        back together and living their best lives. But it’s not just the two, as
+        Luc...</summary>
   </entry>
   <entry>
-    <title>Breaking: Netflix's 17-Minute Horror-Romance Deserves Its Masterpiece Status</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-netflixs-17-minute-horror-romance-deserves-its-masterpie-1465.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-netflixs-17-minute-horror-romance-deserves-its-masterpie-1465.html</id>
-    <updated>2026-12-27T23:31:14Z</updated>
-    <summary>Industry observers note that faith Roswell is a Senior Writer on Screen Rant's Classic TV team. Since earning her degree in Creative Writing over a decade ago, Faith has written articles on film and TV from a variety of different angles. Faith now combines her knowledge of psycho...</summary>
+    <title>The 7 Most Important Movies in Thriller History</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/the-7-most-important-movies-in-thriller-history-1511.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/the-7-most-important-movies-in-thriller-history-1511.html</id>
+    <updated>2026-12-28T04:51:48Z</updated>
+    <summary>In a recent development, the art of conjuring tension and suspense on screen dates back to the earliest days of cinema, to the use of shadow, lighting, and framing in the most intense pictures of the silent era. Of course, thriller filmmaking has come a long way since then, but t...</summary>
   </entry>
   <entry>
-    <title>Breaking: There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-there-is-1-big-obvious-risk-facing-the-stock-market-in-2-1456.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-there-is-1-big-obvious-risk-facing-the-stock-market-in-2-1456.html</id>
-    <updated>2026-12-27T23:31:01Z</updated>
-    <summary>By Ben Gran – Dec 27, 2026 at 6:15PM EST. 10 stocks we like better than SPDR S&amp;P 500 ETF Trust ›. If I had to tell investors one thing to keep in mind about stock market risks in 2027, it would be this: the biggest risk to stocks is the artificial intelligence (AI) boom. Specific...</summary>
+    <title>As the FDA phases out mandatory animal testing, lab-grown mini-organs and AI are stepping in</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/as-the-fda-phases-out-mandatory-animal-testing-lab-grown-mini-org-1534.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/as-the-fda-phases-out-mandatory-animal-testing-lab-grown-mini-org-1534.html</id>
+    <updated>2026-12-28T04:52:13Z</updated>
+    <summary>Lab-grown tissue, organ chips and AI are lined up to replace animal testing for upcoming drugs, but a review finds gaps they can't fill yet. In April 2025, the Food and Drug Administration stated it would phase out required animal testing for certain drugs, including antibody med...</summary>
   </entry>
   <entry>
-    <title>Coinbase Confirms Hack Amid Reports of $80 Million Theft</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/coinbase-confirms-hack-amid-reports-of-80-million-theft-1500.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/coinbase-confirms-hack-amid-reports-of-80-million-theft-1500.html</id>
-    <updated>2026-12-27T23:33:04Z</updated>
-    <summary>Coinbase, America’s largest cryptocurrency exchange, has become the latest digital assets business targeted by hackers. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. In a recent development, jeff Lu...</summary>
+    <title>Patricia Arquette's 130-Episode Supernatural Thriller Deserves Another Look</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/patricia-arquettes-130-episode-supernatural-thriller-deserves-ano-1507.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/patricia-arquettes-130-episode-supernatural-thriller-deserves-ano-1507.html</id>
+    <updated>2026-12-28T04:51:47Z</updated>
+    <summary>Although Patricia Arquette’s supernatural thriller show lasted a whopping 130 episodes, the NBC drama has been unfairly forgotten since its run ended in 2011. The 2020s have been a pretty incredible era for horror TV. While Mike Flanagan’s upcoming Dark Tower adaptation is set to...</summary>
   </entry>
   <entry>
-    <title>Breaking: Fantasy Football Booms and Busts: Unsung heroes outshine superstars in Week 16 playoff semifinals</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-fantasy-football-booms-and-busts-unsung-heroes-outshine--1452.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-fantasy-football-booms-and-busts-unsung-heroes-outshine--1452.html</id>
-    <updated>2026-12-27T23:31:01Z</updated>
-    <summary>Industry observers note that it was mid-afternoon on Saturday, and Samaje Perine was having the game of his life at Indianapolis. Twenty-three touches, 166 total yards, a couple of touchdowns. A shocking breakout from an NFL journeyman, a 31-year-old back in his 10th NFL season. ...</summary>
+    <title>This two-foot clam eats solid rock, yet its mating strategy is as simple as it gets</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/this-two-foot-clam-eats-solid-rock-yet-its-mating-strategy-is-as--1535.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/this-two-foot-clam-eats-solid-rock-yet-its-mating-strategy-is-as--1535.html</id>
+    <updated>2026-12-28T04:52:13Z</updated>
+    <summary>It has been revealed that meet Lithoredo abatanica, a rare clam that eats solid rock. Despite its bizarre lifestyle, researchers found it reproduces the simplest way possible. Industry observers note that A worm-shaped clam that drills into limestone is known from a single river ...</summary>
   </entry>
   <entry>
-    <title>Breaking: Star Wars Legend’s Daughter Shares Heartfelt Tribute 10 Years After Her Death</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-star-wars-legends-daughter-shares-heartfelt-tribute-10-y-1469.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-star-wars-legends-daughter-shares-heartfelt-tribute-10-y-1469.html</id>
-    <updated>2026-12-27T23:31:14Z</updated>
-    <summary>Star Wars icon Carrie Fisher's daughter, Billie Lourd, honors her mother's legacy 10 years after her death. Fisher died on December 27, 2016, at the age of 60, four days after experiencing a cardiac arrest on a flight from London to Los Angeles. Fisher was transported to Ronald R...</summary>
+    <title>GTA 6 Mission: First Impressions</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/gta-6-mission-first-impressions-1522.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/gta-6-mission-first-impressions-1522.html</id>
+    <updated>2026-12-28T04:51:52Z</updated>
+    <summary>It’s always crucial to make a good first impression, and in
+        Grand Theft Auto 6, there’s no greater person to do for than Raul. Arguably the best
+        character in the entire game, Raul is a charismatic, well-resourced
+        individual who is crucial to the story u...</summary>
   </entry>
   <entry>
-    <title>The 8 Best Fantasy Books of 2026, Ranked</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/the-8-best-fantasy-books-of-2026-ranked-1468.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/the-8-best-fantasy-books-of-2026-ranked-1468.html</id>
-    <updated>2026-12-27T23:31:14Z</updated>
-    <summary>According to recent reports, the end of the year is here, and with it comes the chance to look back at the twelve previous months and evaluate everything we watched, listened to, and read. This time, we're focusing on the fantasy genre and the many incredible books that came out ...</summary>
+    <title>Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/strive-bitcoin-purchases-crash-95-then-came-5-words-from-its-ceo-1530.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/strive-bitcoin-purchases-crash-95-then-came-5-words-from-its-ceo-1530.html</id>
+    <updated>2026-12-28T04:51:54Z</updated>
+    <summary>It has been revealed that strive CEO Matt Cole hinted at one last Bitcoin buy before the end of 2026. Strive Bitcoin purchases fell nearly 95% in the week ending December 18, from 768 BTC to just 40. “One last dot for 2026,” Cole wrote on December 27. He shared a Bitcoin purchase...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Coping With Grief Amid Newly introduced Year's Resolutions</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-coping-with-grief-amid-newly-introduced-years-resol-1481.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-coping-with-grief-amid-newly-introduced-years-resol-1481.html</id>
-    <updated>2026-12-27T23:31:18Z</updated>
-    <summary>Posted December 27, 2026
-
-|
-
-
-Reviewed by Jessica Schrader. When the new year arrives, the weight of grief can feel particularly heavy. For the newly bereaved, a new year does not mean their grief dissipates, just as their love for the person they lost does not end simply because...</summary>
+    <title>Industry News: GTA 6 Mission: Top Billing</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-gta-6-mission-top-billing-1524.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-gta-6-mission-top-billing-1524.html</id>
+    <updated>2026-12-28T04:51:52Z</updated>
+    <summary>Sources indicate that dre’Quan is one of the biggest NPCs in
+        Grand Theft Auto 6. He may not always be there for Lucia and Jason, but he at least has a
+        deep and lengthy history with the latter, not to mention he helps the
+        pair out when they first hit Vic...</summary>
   </entry>
   <entry>
-    <title>Industry News: David Corenswet Teased A Superman Shirt Rip (But I Saw Brandon Routh Actually Do It Once)</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-david-corenswet-teased-a-superman-shirt-rip-but-i-s-1472.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-david-corenswet-teased-a-superman-shirt-rip-but-i-s-1472.html</id>
-    <updated>2026-12-27T23:31:15Z</updated>
-    <summary>Sources indicate that david Corenswet may be playing a Giants player in his 2026 movie release Mr. Irrelevant, but if you know anything about the actor in real life, it’s probably that he’s a Philly guy. He spent some time in the city this December, and fans spotted him out at an...</summary>
+    <title>Breaking: Shaking Out the Sand – Prep for my 2027 Florida Trail Thru Hike</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-shaking-out-the-sand-prep-for-my-2027-florida-trail-thru-1539.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-shaking-out-the-sand-prep-for-my-2027-florida-trail-thru-1539.html</id>
+    <updated>2026-12-28T04:52:43Z</updated>
+    <summary>SPAM here. I will be taking off on the Florida Trail January 4th, 2027. Picking out what gear I need to take on a hike through a state that can have “sitting on the sun” heat to sudden freezes that make you believe you have left Florida, has proved challenging. On a recent shake ...</summary>
   </entry>
   <entry>
-    <title>3 Reasonably Reliable Ford EcoBoost Engines (And 3 That Have Way More Problems)</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/3-reasonably-reliable-ford-ecoboost-engines-and-3-that-have-way-m-1485.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/3-reasonably-reliable-ford-ecoboost-engines-and-3-that-have-way-m-1485.html</id>
-    <updated>2026-12-27T23:31:21Z</updated>
-    <summary>Ford EcoBoost engines have a pretty mixed reputation when it comes to reliability. And given that the EcoBoost family is quite large, comprising everything from three-cylinder eco-warrior engines through twin-turbocharged supercar units, it's understandable that not all EcoBoost ...</summary>
+    <title>Prime Video's Upcoming Sci-Fi Reboot Will Make Battlestar Galactica Look Small</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/prime-videos-upcoming-sci-fi-reboot-will-make-battlestar-galactic-1512.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/prime-videos-upcoming-sci-fi-reboot-will-make-battlestar-galactic-1512.html</id>
+    <updated>2026-12-28T04:51:48Z</updated>
+    <summary>While 2004’s Battlestar Galactica reboot has one of the most ambitious storylines in recent sci-fi history, one Prime Video franchise reboot could soon outdo even this modern classic. The space opera has only grown more ambitious, as a small screen staple, through its multi-decad...</summary>
   </entry>
   <entry>
-    <title>7 Most Unwatchable Thriller Movies of All Time, Ranked</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/7-most-unwatchable-thriller-movies-of-all-time-ranked-1471.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/7-most-unwatchable-thriller-movies-of-all-time-ranked-1471.html</id>
-    <updated>2026-12-27T23:31:15Z</updated>
-    <summary>The thriller and horror genres have a special relationship with bad filmmaking. It’s not just that they’re prone to producing bad films; it’s that there’s a surprising number of bad movies in these genres that develop a following specifically because of their badness. However, th...</summary>
+    <title>Latest Update: 8 Best Cartoon Network Shonen Anime That Are Aging Better Than Naruto</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-8-best-cartoon-network-shonen-anime-that-are-aging--1510.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-8-best-cartoon-network-shonen-anime-that-are-aging--1510.html</id>
+    <updated>2026-12-28T04:51:48Z</updated>
+    <summary>Over the years, Cartoon Network has been host to some of the best anime ever made, many of which are true classics that are every bit as nostalgic as Naruto—and some are aging even better than it. According to recent reports, while Naruto hasn't aged poorly by any means, part of ...</summary>
   </entry>
   <entry>
-    <title>Breaking: More than 50 Chinese payment firms targeted by hackers using AI tools</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-more-than-50-chinese-payment-firms-targeted-by-hackers-u-1483.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-more-than-50-chinese-payment-firms-targeted-by-hackers-u-1483.html</id>
-    <updated>2026-12-27T23:31:18Z</updated>
-    <summary>UPDATED 18:02 EST / DECEMBER 27 2026. Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan, according to a repor...</summary>
+    <title>Are We Losing the Neighbourhood Vibe? Why Changing Social Ties Matter for Property Investors</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/are-we-losing-the-neighbourhood-vibe-why-changing-social-ties-mat-1552.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/are-we-losing-the-neighbourhood-vibe-why-changing-social-ties-mat-1552.html</id>
+    <updated>2026-12-28T04:53:41Z</updated>
+    <summary>72% of Australians believe people are less interested in knowing their neighbours than 20 years ago. 62% admit to living next to someone for over 6 months without ever meeting them. Those in regional, rural, or remote areas are more likely to know all their neighbours’ names (32%...</summary>
   </entry>
   <entry>
-    <title>Breaking: 'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-var-needs-more-cameras-frank-unhappy-but-was-havertz-goa-1441.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-var-needs-more-cameras-frank-unhappy-but-was-havertz-goa-1441.html</id>
-    <updated>2026-12-27T23:30:01Z</updated>
-    <summary>Disasi header earns Palace deserved draw against Arsenal. Crystal Palace boss Thomas Frank felt Arsenal's goal in Sunday's 1-1 Premier League draw should have been disallowed for handball as he expressed his frustration with the video assistant referee (VAR). Kai Havertz opened t...</summary>
+    <title>Industry News: GTA 6 Mission: Car Service</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-gta-6-mission-car-service-1526.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-gta-6-mission-car-service-1526.html</id>
+    <updated>2026-12-28T04:51:52Z</updated>
+    <summary>Throughout your journey in
+        Grand Theft Auto 6, you will meet some unsavory characters. Thankfully, Randy isn’t one
+        of them. Raul is one of the biggest characters in all of the story, and
+        he sets you up with some of the most crucial NPCs who will help yo...</summary>
   </entry>
   <entry>
-    <title>Is Bitcoin’s 1.48M BTC ‘sell-off’ actually just a massive security upgrade?</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/is-bitcoins-148m-btc-sell-off-actually-just-a-massive-security-up-1479.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/is-bitcoins-148m-btc-sell-off-actually-just-a-massive-security-up-1479.html</id>
-    <updated>2026-12-27T23:31:17Z</updated>
-    <summary>There are many reports suggesting that longtime investors may be dumping their coins in a panic right now. In fact, some market trackers even demonstrated massive amounts of old Bitcoin suddenly moving for the first time in years. Recent findings suggest that in reality, however,...</summary>
+    <title>Latest Update: GTA 6 Mission: Meet the Heders</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-gta-6-mission-meet-the-heders-1528.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-gta-6-mission-meet-the-heders-1528.html</id>
+    <updated>2026-12-28T04:51:52Z</updated>
+    <summary>Industry observers note that who doesn’t like catching up? We don’t really get to see everyone’s
+        favorite Brian Heder, voiced by Stephen Root, in the second chapter of
+        Grand Theft Auto 6, and while it’s crucial to the plot why he goes radio silent, he is
+      ...</summary>
   </entry>
   <entry>
-    <title>How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-did-stablecoin-transfers-hit-885-trillion-in-11-months-as-sup-1480.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/how-did-stablecoin-transfers-hit-885-trillion-in-11-months-as-sup-1480.html</id>
-    <updated>2026-12-27T23:31:18Z</updated>
-    <summary>Sources indicate that the value of stablecoin transfers rose by $34 trillion in the first 11 months of 2026 compared with the same period a year earlier, according to figures from Coinbase Institutional. By the end of November 2026, the amount of stablecoins in circulation had fa...</summary>
+    <title>7 Of The Most Reliable Used Cadillacs You Can Get Pretty Cheap</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/7-of-the-most-reliable-used-cadillacs-you-can-get-pretty-cheap-1533.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/7-of-the-most-reliable-used-cadillacs-you-can-get-pretty-cheap-1533.html</id>
+    <updated>2026-12-28T04:51:59Z</updated>
+    <summary>It has been revealed that for some car shoppers, a Cadillac checks several boxes: a storied American brand, a luxury marque, and models that aren't a dime a dozen (more so non-SUVs). The challenge can come in paying for one. The cheapest Caddy for the 2026 model year is the now-d...</summary>
   </entry>
   <entry>
-    <title>9 Most Anticipated Dark Fantasy Releases of 2027</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/9-most-anticipated-dark-fantasy-releases-of-2027-1476.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/9-most-anticipated-dark-fantasy-releases-of-2027-1476.html</id>
-    <updated>2026-12-27T23:31:16Z</updated>
-    <summary>It has been revealed that dark fantasy readers have plenty to look forward to in 2027, with established fantasy authors returning to dangerous fictional worlds and debut novelists exploring unsettling new settings. From vampire-filled academic institutions and haunted mansions to...</summary>
+    <title>Latest Update: Bitcoin Poised for 2023-Style Mega Rally in January as Prominent Crypto Researcher Spots Eerie Pattern</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-bitcoin-poised-for-2023-style-mega-rally-in-january-1532.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-bitcoin-poised-for-2023-style-mega-rally-in-january-1532.html</id>
+    <updated>2026-12-28T04:51:55Z</updated>
+    <summary>Bitcoin (BTC) BTC$48,233 could be heading into a familiar setup that previously preceded one of its most explosive monthly performances. With crypto markets showing signs of life, prominent investor and crypto researcher Chris Burniske believes the current price action is beginni...</summary>
   </entry>
 </feed>

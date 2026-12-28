@@ -5,9 +5,44 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:33:55 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 06:33:55 +0700</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:54:37 +0700</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 11:54:37 +0700</pubDate>
     
+            <item>
+                <title>Breaking: How to Ship a Vite, Next.js, or Bolt Web App to the iOS App Store Without a Mac (4.2, PrivacyInfo &amp; Cloud Xcode CI)</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-ship-a-vite-nextjs-or-bolt-web-app-to-the-ios-app-1543.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-ship-a-vite-nextjs-or-bolt-web-app-to-the-ios-app-1543.html</guid>
+                <pubDate>Mon, 28 Dec 2026 11:51:37 +0700</pubDate>
+                <description>Windows and Linux web developers run into the same wall when trying to launch a React, Vite, Lovable, Bolt, or Google AI Studio app on mobile: Xcode only runs on macOS, and renting a cloud Mac GUI still leaves you wrestling with Apple 4.2 rejections, PrivacyInfo.xcprivacy, signin...</description>
+            </item>
+            <item>
+                <title>Tech Report: What Should Our Next App Be? A Google Play Store Experiment.</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-what-should-our-next-app-be-a-google-play-store-exper-1548.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-what-should-our-next-app-be-a-google-play-store-exper-1548.html</guid>
+                <pubDate>Mon, 28 Dec 2026 11:50:31 +0700</pubDate>
+                <description>By DONGMO FEUDJIO Divin Virlence, Junior Data Scientist at My MobApp Studio. My MobApp Studio wants to publish a new app, first on the Google Play Store. Before we commit our marketing, design and engineering teams, we need to know how substantial the market is, where the downloa...</description>
+            </item>
+            <item>
+                <title>Fixing Google Play's 'Currency Differences with Prominent Display Price' Subscription Rejection (Billing 9.1.0 + R8)</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/fixing-google-plays-currency-differences-with-prominent-display-p-1551.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/fixing-google-plays-currency-differences-with-prominent-display-p-1551.html</guid>
+                <pubDate>Mon, 28 Dec 2026 11:50:01 +0700</pubDate>
+                <description>One of the trickiest Google Play Console rejections hitting indie and Capacitor apps in 2026 looks like this:. It has been revealed that concern found: Violation of Subscriptions policy — Currency differences with prominent display price. Ensure that currency displayed is consist...</description>
+            </item>
+            <item>
+                <title>As the FDA phases out mandatory animal testing, lab-grown mini-organs and AI are stepping in</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/as-the-fda-phases-out-mandatory-animal-testing-lab-grown-mini-org-1534.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/as-the-fda-phases-out-mandatory-animal-testing-lab-grown-mini-org-1534.html</guid>
+                <pubDate>Mon, 28 Dec 2026 11:47:09 +0700</pubDate>
+                <description>Lab-grown tissue, organ chips and AI are lined up to replace animal testing for upcoming drugs, but a review finds gaps they can't fill yet. In April 2025, the Food and Drug Administration stated it would phase out required animal testing for certain drugs, including antibody med...</description>
+            </item>
+            <item>
+                <title>XPENG Chip Unit Signs Heavy-Duty Physical AI Partnership</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership-1541.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership-1541.html</guid>
+                <pubDate>Mon, 28 Dec 2026 10:59:03 +0700</pubDate>
+                <description>XPENG’s chip commercialization unit, 极睿智芯, has signed a three-way framework agreement with Senior Intelligent Driving (斯年智驾) and JOYNEXT (均联智行) to develop high-compute domain controllers and heavy-duty Physical AI systems for L4 autonomous operation. XPENG announced the agreement...</description>
+            </item>
             <item>
                 <title>Breaking: More than 50 Chinese payment firms targeted by hackers using AI tools</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-more-than-50-chinese-payment-firms-targeted-by-hackers-u-1483.html</link>
@@ -82,41 +117,6 @@ Reviewed by Jessica Schrader. According to recent reports, one of my all-time fa
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-1407.html</guid>
                 <pubDate>Mon, 28 Dec 2026 04:00:12 +0700</pubDate>
                 <description>Young US workers were losing ground in occupations now considered most exposed to artificial intelligence before ChatGPT arrived. In the most AI-exposed occupations, the ratio of workers aged 20 to 24 to those aged 35 to 44 was 15% below its 2014–2019 average in 2022. By 2025, it...</description>
-            </item>
-            <item>
-                <title>Google Antigravity Remote Agents Can Now Deploy Live Apps to Cloud Run: 10 No Cost Apps, but Docs Still Require AI Pro or Ultra</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/google-antigravity-remote-agents-can-now-deploy-live-apps-to-clou-1333.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/google-antigravity-remote-agents-can-now-deploy-live-apps-to-clou-1333.html</guid>
-                <pubDate>Mon, 28 Dec 2026 01:38:01 +0700</pubDate>
-                <description>Google has closed the last manual step in agent-built software, at least on paper. Varun Mohan, who leads Antigravity at Google DeepMind, posted on X on December 26, 2026 that all Antigravity owners can now deploy apps straight from their remote agents hosted on Google Cloud. The...</description>
-            </item>
-            <item>
-                <title>Breaking: EthBench Benchmark : Ethereum Foundation Evaluates AI Coding Models on Potential Protocol Upgrades</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-ethbench-benchmark-ethereum-foundation-evaluates-ai-codi-1346.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-ethbench-benchmark-ethereum-foundation-evaluates-ai-codi-1346.html</guid>
-                <pubDate>Mon, 28 Dec 2026 01:36:45 +0700</pubDate>
-                <description>Evaluating whether artificial intelligence can genuinely assist with core infrastructure engineering is difficult when public benchmarks risk rewarding memorization rather than reasoning. On December 23, 2026, the Ethereum Foundation addressed that gap by releasing the first vers...</description>
-            </item>
-            <item>
-                <title>Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/google-adding-cryptanalysis-safeguards-to-gemini-neon-and-carbon-1336.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/google-adding-cryptanalysis-safeguards-to-gemini-neon-and-carbon-1336.html</guid>
-                <pubDate>Mon, 28 Dec 2026 01:35:44 +0700</pubDate>
-                <description>On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cl...</description>
-            </item>
-            <item>
-                <title>How North Korean hackers allegedly tricked top US AI chatbots into powering a massive social engineering scam</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/how-north-korean-hackers-allegedly-tricked-top-us-ai-chatbots-int-1279.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/how-north-korean-hackers-allegedly-tricked-top-us-ai-chatbots-int-1279.html</guid>
-                <pubDate>Mon, 28 Dec 2026 01:24:26 +0700</pubDate>
-                <description>If you try to use chatbots for malign or illegal purposes, safeguards in the leading models are supposed to put a stop to that pretty rapidly. But to date, these have not been foolproof. And an alarming upcoming report details how foreign hackers lifted over $400 million in crypt...</description>
-            </item>
-            <item>
-                <title>The crucial ChatGPT security settings you should be using</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/the-crucial-chatgpt-security-settings-you-should-be-using-1244.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/the-crucial-chatgpt-security-settings-you-should-be-using-1244.html</guid>
-                <pubDate>Mon, 28 Dec 2026 01:15:00 +0700</pubDate>
-                <description>Sources indicate that chatGPT quietly hoovers up your conversations, memories and location. Seven toggles buried in Settings hand the data back. ChatGPT competes with the likes of Gemini and Meta AI on the daily. The rise of AI has created genuine cause for concern on an environm...</description>
             </item>
 </channel>
 </rss>
