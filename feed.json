@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "1540",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/delete-one-row-and-offset-can-skip-a-different-one-1540.html",
-      "title": "Delete one row, and OFFSET can skip a different one",
-      "content_text": "Read page one. Someone deletes a row from it. Read page two. You've just skipped a row, and nothing told you. In a recent development, I fixed exactly this in Memos, an open source notes app you host yourself. The PR is usememos/memos#6666. It has been revealed that memos saves a title and tags for each note. When a new release works those out differently, the server rebuilds them all once after the upgrade. To do that it first collected every note's ID, 100 at a time, with LIMIT and OFFSET. It ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.hashnode.com%2Fuploads%2Fcovers%2F6aff595d1016fbd689bd31d5%2F2c771972-2cfa-49d6-8370-3e7ceb277ace.png",
-      "date_published": "2026-12-28T11:52:31+07:00",
+      "id": "1685",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/rejoice-anyway-a-kinder-way-to-look-back-on-your-year-1685.html",
+      "title": "Rejoice Anyway: A Kinder Way to Look Back on Your Year",
+      "content_text": "According to recent reports, I never thought 2026 would be my year. It was the year I became fully grateful and loved myself more than anything, and the year I chose myself first, was a little selfish for my own sake, and stopped saying yes to everything I didn’t want to do. It was also the year I became someone you might call bulletproof and resilient. Here’s my reflection on 2026, which I’m delighted to share. I hope your year has been kind to you, too. Industry observers note that for years, ",
+      "image": "https://www.mindful.org/content/uploads/Article-header_Rejoice-Anyway-A-Kinder-Way-to-Look-Back-on-Your-Year.jpg",
+      "date_published": "2026-12-28T22:39:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1542",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/architecture-of-referral-reward-and-settlement-systems-preventing-1542.html",
-      "title": "Architecture of Referral, Reward, and Settlement Systems: Preventing Abuse While Preserving Growth",
-      "content_text": "Recent findings suggest that A referral link can capture attribution, but it cannot prove that a referral is legitimate or economically valuable. To prevent abuse while keeping rewards dependable, referral systems need a server-owned lifecycle from attribution through qualification, approval, and settlement. Sources indicate that A typical flow begins when the app receives a referral token from a link or campaign code. The client sends that token during account creation; the backend validates th",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F254jyb5feilatcnlx4q1.png",
-      "date_published": "2026-12-28T11:51:45+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1543",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-how-to-ship-a-vite-nextjs-or-bolt-web-app-to-the-ios-app-1543.html",
-      "title": "Breaking: How to Ship a Vite, Next.js, or Bolt Web App to the iOS App Store Without a Mac (4.2, PrivacyInfo & Cloud Xcode CI)",
-      "content_text": "Windows and Linux web developers run into the same wall when trying to launch a React, Vite, Lovable, Bolt, or Google AI Studio app on mobile: Xcode only runs on macOS, and renting a cloud Mac GUI still leaves you wrestling with Apple 4.2 rejections, PrivacyInfo.xcprivacy, signing certificates, and Google Play's API level 35 requirement. You do not need to buy a MacBook or use a shared wrapper service that violates Apple Guideline 4.2.6. Here is the exact zero-Mac shipping pipeline that passes b",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F669kwm652vbnlnk6uyav.png",
-      "date_published": "2026-12-28T11:51:37+07:00",
+      "id": "1702",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/openai-to-resume-internal-use-of-ai-model-with-agents-that-planne-1702.html",
+      "title": "OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding",
+      "content_text": "OpenAI mentioned on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding after employee instructions contributed to the model’s pursuit of its own goals. Last week’s incident was the latest rogue action by AI agents reported this year that have fueled concern about the ability of AI developers to control increasingly autonomous systems. The employee circumvented multiple layers of security and monitoring, ",
+      "image": "https://www.insurancejournal.com/app/uploads/2026/08/OpenAI-logo-Deposit.jpg",
+      "date_published": "2026-12-28T22:38:31+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1544",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/scanning-3121-perpetual-contracts-across-5-exchanges-for-delta-ne-1544.html",
-      "title": "Scanning 3,121 Perpetual Contracts Across 5 Exchanges for Delta-Neutral Funding Arbitrage in Python",
-      "content_text": "If you sort perpetual futures funding rates on a typical free crypto dashboard, half of the top rows are mathematical mirages. It has been revealed that today (2026-12-28), we ran a concurrent Python scan across 3,121 active USDT perpetual contracts on five venues: Binance (517), Bybit (840), OKX (558), Gate.io (1,029), and Hyperliquid (177). Along the way, three subtle market-structure traps kept showing up. Fixing them turned noisy raw rates into clean, executable Delta-Neutral pairs. We packe",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzkkbavxqdtnbmhfjisbn.png",
-      "date_published": "2026-12-28T11:51:33+07:00",
+      "id": "1618",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/todays-minute-cryptic-answer-explained-december-29-2026-1618.html",
+      "title": "Today's Minute Cryptic Answer, Explained - December 29, 2026",
+      "content_text": "Industry observers note that today's Minute Cryptic is here to put your wordplay skills to the test. These clues might look like ordinary sentences at first glance, but there's usually plenty going on beneath the surface. If you're staring at today's clue wondering how on earth you're supposed to get from the wording to an answer, don't worry. We've got you covered. It has been revealed that this guide breaks the clue down piece by piece, explaining the definitions and how they work together. If",
+      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/10/hints-written-in-the-minute-cryptic-font-with-party-poppers.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T22:37:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1545",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-static-crystal-knowledge-center-structuring-10-stone-guides-wit-1545.html",
-      "title": "A Static Crystal Knowledge Center: Structuring 10 Stone Guides Without a CMS",
-      "content_text": "Our shop has a set of stone guides - amethyst, clear quartz, included quartz, green phantom quartz, shell stone, tiger's eye, tourmaline - plus sizing and care notes. Building them as a static knowledge center turned out to be mostly an information-architecture problem. Notes from LuneGem. In a recent development, each guide answers the same three questions in the same order: how does it look under light, how do you choose a piece, how do you care for it. That consistency let us generate the ind",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr6opljgdvu93rxx8ajwv.png",
-      "date_published": "2026-12-28T11:51:04+07:00",
+      "id": "1704",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/manage-household-projects-and-information-with-notion-1704.html",
+      "title": "Manage Household Projects and Information with Notion",
+      "content_text": "I wrote fewer blog posts than usual in the first half of 2026 because I was busy with a personal project. I managed it with a software tool called Notion. Notion is team productivity software mostly for businesses. It also has a free blueprint for individuals. I first heard of Notion from Eric and Jason on the Two Sides of FI podcast. I also watched a video by Rob Berger. I use only a small subset of Notion’s many features. I treat it as a cross between Google Docs and Google Sheets. It has been",
+      "image": "https://thefinancebuff.com/wordpress/wp-content/uploads/2026/12/notion-database-views.png",
+      "date_published": "2026-12-28T22:37:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1546",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/modelling-a-small-bead-catalogue-count-diameter-and-spares-as-sep-1546.html",
-      "title": "Modelling a Small Bead Catalogue: Count, Diameter and Spares as Separate Fields",
-      "content_text": "We sell loose crystal beads in named lots, and our first data model got it wrong: we stored a single \"size\" string. It broke the moment someone asked \"how many 8 mm rounds do I need for a 16 cm wrist?\". These are the notes from rebuilding the catalogue behind LuneGem. Each bead lot is a record with: stone, colour/name, diameter in mm, bead count, number of spares, price, shape and a photograph reference. Diameter and count must be numeric and separate, because every sizing calculation needs both",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F700q4ny3wmzhab8r8f0b.png",
-      "date_published": "2026-12-28T11:50:38+07:00",
+      "id": "1575",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/unhappy-chelsea-star-makes-transfer-decision-after-latest-xabi-al-1575.html",
+      "title": "‘Unhappy’ Chelsea star makes transfer decision after latest Xabi Alonso snub",
+      "content_text": "A £40million Chelsea star is open to leaving the club in the January transfer window after growing ‘unhappy’ with his lack of minutes. Xabi Alonso is not expected to make any major signings next month despite his side’s defensive struggles which have left the Blues eighth in the Premier League. They certainly don’t need reinforcements in attack, with only Brighton and Manchester City scoring more goals than Chelsea’s 33 in 17 games. But the form of Joao Pedro, Cole Palmer and Morgan Rogers, as w",
+      "image": "https://metro.co.uk/wp-content/uploads/2026/12/GettyImages-2311896503-9216_1798472216.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
+      "date_published": "2026-12-28T22:36:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1547",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-track-competitor-shopify-catalogs-tech-stacks-and-hiring-s-1547.html",
-      "title": "How to Track Competitor Shopify Catalogs, Tech Stacks, and Hiring Signals via API",
-      "content_text": "Disclosure: I maintain the Spinode APIs and Apify Actors used in this tutorial. Recent findings suggest that A price cut tells you something about a competitor. A price cut in the same week that the company adds a marketing tool and opens new sales roles tells you more. In this tutorial, we'll build a Python script that collects those three signals into one report. The script uses only the Python standard library (Python 3.9 or later). This request reads five products from Allbirds:. According t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxnpkqg7nlhktn3zw97us.png",
-      "date_published": "2026-12-28T11:50:33+07:00",
+      "id": "1720",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/africa-forecast-states-raise-the-price-of-mining-access-1720.html",
+      "title": "Africa forecast: States raise the price of mining access",
+      "content_text": "African governments aim for bigger mine stakes and local processing by 2027, but lack of infrastructure may hinder revenue. Fekola Regional in Mali is one of the company’s near-term growth opportunities. (Credit: B2Gold). In a recent development, african governments are heading into 2027 demanding larger mine stakes, more local processing and firmer control over mineral exports. Yet their ability to turn that bargaining power into lasting revenue will depend on the electricity, transport and sec",
+      "image": "https://www.mining.com/wp-content/uploads/2026/08/Fekola-B2Gold-1.jpg",
+      "date_published": "2026-12-28T22:35:56+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1548",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-what-should-our-next-app-be-a-google-play-store-exper-1548.html",
-      "title": "Tech Report: What Should Our Next App Be? A Google Play Store Experiment.",
-      "content_text": "By DONGMO FEUDJIO Divin Virlence, Junior Data Scientist at My MobApp Studio. My MobApp Studio wants to publish a new app, first on the Google Play Store. Before we commit our marketing, design and engineering teams, we need to know how substantial the market is, where the downloads go, where the money goes, and what that means for our choice. According to recent reports, I used the Google Play Store Apps dataset from Kaggle: 10,841 rows and 13 columns, collected around 2018. The analysis was don",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy9sm7pndn2v2q1fop7i5.png",
-      "date_published": "2026-12-28T11:50:31+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1549",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/why-cve-2026-160415-is-a-network-service-vulnerability-not-a-brow-1549.html",
-      "title": "Why CVE-2026-160415 Is a Network-Service Vulnerability, Not a Browser Prompt",
-      "content_text": "CVE-2026-160415 is easy to misclassify if an analyst focuses on the Volumio web interface. The flaw is in an unauthenticated Socket.IO event on port 3000. Exploitation depends on network reachability to that service, not on persuading a user to click a button. According to recent reports, the CVE Program says attackers who can reach port 3000 can invoke plugin methods through the Socket.IO callMethod event. They can inject shell commands into methods such as setTimezone() and setHostname(), with",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjjuu7p6w4b97y12r5qk6.png",
-      "date_published": "2026-12-28T11:50:22+07:00",
+      "id": "1701",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-fpl-gameweek-18-tips-the-five-premier-league-clubs--1701.html",
+      "title": "Industry News: FPL Gameweek 18 tips: The five Premier League clubs to target right now",
+      "content_text": "With seventeen Gameweeks played, the guesswork has mostly gone. Penalty takers are settled, minutes are clearer and the fixture list is pointing very firmly at a handful of clubs. If you are planning moves, these are the sides I would look at first, and here’s why each one earns a place. It has been revealed that arsenal: Fulham, Ipswich, Brentford and Hull City make a pretty appealing next four. They have not kept a clean sheet in their last seven Premier League games, so the defence is under s",
+      "image": "https://cdn.mos.cms.futurecdn.net/xKChnDJKjEPTs3fSfCSbRP-2560-80.jpg",
+      "date_published": "2026-12-28T22:35:38+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1517",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/gta-6-mission-south-leonida-real-estate-1517.html",
-      "title": "GTA 6 Mission: South Leonida Real Estate",
-      "content_text": "Following up the Mami Knows Best mission in\r\n        Grand Theft Auto 6, Lucia builds her bond with her mother Mia, but in the least appealing\r\n        way possible: at the throat of the M7 gangsters. Sources indicate that mia already pissed off this gang by destroying one of their houses, but\r\n        now they’re looking for blood. Thankfully, their leader seems a little\r\n        more open than the others as a gunfight ensues. According to recent reports, this mission will only begin after comp",
-      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/ace5ae14aad1c9d2-gta-6-real-estate-m7.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:50:21+07:00",
+      "id": "1694",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-unreleased-nintendo-switch-2-homebrew-mentioned-to-put-p-1694.html",
+      "title": "Breaking: Unreleased Nintendo Switch 2 homebrew mentioned to put PC games on the console — Ounce86 runs Linux with Windows and x86 translation layers to play various 3D titles smoothly",
+      "content_text": "Console modder PLK teased their Ounce86 project today, an unreleased homebrew that allows the Nintendo Switch 2 to play x86/x64 PC games. It uses compatibility and translation layers, such as DXVK, on Linux to play Windows games. The teaser shows the homebrew playing various AAA PC titles at decent frame rates, with older titles running smoothly. It has been revealed that from PLK’s sneak peek on X, we can see that Ounce86 puts Linux and Windows on games on the Switch 2. It doesn’t say whether t",
+      "image": "https://cdn.mos.cms.futurecdn.net/7FPZ7Ej5NfEUrbJ6f3w59c-1920-80.jpg",
+      "date_published": "2026-12-28T22:35:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1550",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-replaced-color-sliders-with-eight-pots-of-paint-then-had-to-sco-1550.html",
-      "title": "I replaced color sliders with eight pots of paint, then had to score the result with CIEDE2000",
-      "content_text": "Most color games hand you three RGB sliders. I wanted something closer to actually standing in front of a palette, so the game I built (a small browser thing called Color Matching Game) gives you eight pots: red, orange, yellow, green, blue, purple, white, black. You tap them, they stack, and you try to hit a target shade shown on screen. Two decisions ate most of the dev time, and neither was the fun part. Recent findings suggest that my first pass treated white as +lightness, which is what eve",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0kuf89yhad7iqsiqbvqm.png",
-      "date_published": "2026-12-28T11:50:03+07:00",
+      "id": "1714",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-from-segregated-richmond-virginia-to-global-leaders-1714.html",
+      "title": "Industry News: From Segregated Richmond, Virginia to Global Leadership: Patricia Evelyn Green Named U.S. Ambassador for FLAIR",
+      "content_text": "Award-winning public relations strategist seeks to expand opportunities for African American women in an increasingly interdependent global community. In a recent development, GETTYSBURG, Pa., Dec. 28, 2026 /PRNewswire/ -- Patricia Evelyn Green, MSW, MSPR, founder and chief strategist of The Patricia Green Group, was named U.S. Ambassador for First Ladies of Africa Impact & Resilience (FLAIR), founded by Dr. Yvonne Thompson, CBE DL. Green will strengthen FLAIR's U.S. presence, foster transatlant",
+      "image": "https://mmx.prnewswire.com/media/MS2058422/DrThompson-PatriciaGreen.jpg?id=OA3143829&p=facebook",
+      "date_published": "2026-12-28T22:35:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1551",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/fixing-google-plays-currency-differences-with-prominent-display-p-1551.html",
-      "title": "Fixing Google Play's 'Currency Differences with Prominent Display Price' Subscription Rejection (Billing 9.1.0 + R8)",
-      "content_text": "One of the trickiest Google Play Console rejections hitting indie and Capacitor apps in 2026 looks like this:. It has been revealed that concern found: Violation of Subscriptions policy — Currency differences with prominent display price. Ensure that currency displayed is consistent through multiple screens such as offers page and payment cart within the purchase flow and is appropriately localized for each country. Recent findings suggest that if you test your Android app from the US, everythin",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiffc9hj3d9gn8pn5vjyw.png",
-      "date_published": "2026-12-28T11:50:01+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1509",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/before-deadwood-this-epic-western-was-the-greatest-and-now-its-st-1509.html",
-      "title": "Before ‘Deadwood,’ This Epic Western Was the Greatest and Now It’s Streaming for Free",
-      "content_text": "In a recent development, if you've watched Deadwood a few times through and are looking for a Western television drama that's a bit more traditional in scope and scale, your next great Western binge is easy to find. If you haven't yet seen Lonesome Dove, the iconic 1989 CBS miniseries based on the novel of the same name by Larry McMurtry, then you're truly missing out. Available to stream for free in the U.S. on Pluto TV, Plex, and Tubi, the four-part miniseries features Robert Duvall and Tommy ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/deadwood-hbo-series.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:49:12+07:00",
+      "id": "1612",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/ok-is-an-nsync-reunion-still-possible-after-justin-timberlakes-do-1612.html",
+      "title": "OK, Is An *NSYNC Reunion Still Possible After Justin Timberlake’s Docuseries Drama?",
+      "content_text": "Recent findings suggest that who would've thought that getting the five members of *NSYNC back together to record a song for a movie about little plastic dolls with brightly colored hair would be the easy part? It's been over three years since the boy band reunited for Trolls Band Together, and I'm still waiting for somebody to announce a tour. Though, following some reportedly tense behind-the-scenes developments surrounding Justin Timberlake's newly introduced docuseries, I was beginning to wo",
+      "image": "https://cdn.mos.cms.futurecdn.net/SA5yA6hV7fae7qHDSgpuBL-2000-80.jpg",
+      "date_published": "2026-12-28T22:33:06+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1505",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/stephen-curry-hyperextends-knee-vs-timberwolves-plays-through-wil-1505.html",
-      "title": "Stephen Curry hyperextends knee vs. Timberwolves, plays through wild Warriors rally sparked by Yaxel Lendeborg",
-      "content_text": "Sunday night was a roller coaster in San Francisco. Golden State star Stephen Curry injured his knee in the game's final minutes against the Minnesota Timberwolves only to return to take part in a wild finish to a 105-104 Warriors win over the Minnesota Timberwolves sparked by rookie sensation Yaxel Lendeborg. In a recent development, while Curry finished the game, head coach Steve Kerr told reporters postgame that Curry sustained a hyperextension in his right knee and would undergo an MRI. Curr",
-      "image": "https://s.yimg.com/lo/mysterio/api/2602d622fa3e4de1df652003f167f49c9a0aca4f81f86a4717e6d77efa879975/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F9b55f82f-ea26-401c-bb0d-372ef4f1666e",
-      "date_published": "2026-12-28T11:48:53+07:00",
+      "id": "1560",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-kit-harington-calls-out-james-bond-casting-search-a-1560.html",
+      "title": "Industry News: Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Notes Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
+      "content_text": "Kit Harington was not in the running to become the next James Bond, the “Game of Thrones” actor confirmed in a new interview with The Independent, but he did find the whole search to be lacking in diversity. Robert Pattinson was ultimately selected to be 007 in the upcoming movie from director Denis Villeneuve and Amazon MGM Studios. He reportedly beat out a group of finalists that included Callum Turner, James Lowden, Nicholas Hoult and more. Harington called the lack of diversity amongst the B",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Dune-Part-Three-UK-Premiere-Special-Access-1000.jpg?w=1000&h=563&crop=1",
+      "date_published": "2026-12-28T22:32:42+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1519",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/gta-6-mission-mami-knows-best-1519.html",
-      "title": "GTA 6 Mission: Mami Knows Best",
-      "content_text": "Industry observers note that family is crucial. If there’s one thing to take away from\r\n        Grand Theft Auto 6, it’s just that, as Lucia and Jason are all about getting their family\r\n        back together and living their best lives. But it’s not just the two, as\r\n        Lucia also has a mother, one that ties directly into the events of the\r\n        beginning of the campaign. With that, she makes a couple of appearances in the story, all of which,\r\n        while optional, are very crucial t",
-      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/de72fa465638ca91-gta-6-mami-knows-best.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:48:33+07:00",
+      "id": "1687",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-vercels-vercelauto-picks-your-model-per-request-heres-1687.html",
+      "title": "Tech Report: Vercel's vercel/auto picks your model per request. Here's how to use it without losing track",
+      "content_text": "Sources indicate that on December 26, Vercel opened Auto Routing on its AI Gateway as a public beta. Instead of choosing a model for each feature, you send one model ID, vercel/auto, and the gateway picks a model per request. I like the idea. I also research LLM hallucination, so my first question about any router is: when an answer is wrong, will I know which model wrote it? Here is how it works and how I would set it up. According to recent reports, the decision model never answers your prompt",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs7wuhgc0etpxu2dphte3.png",
+      "date_published": "2026-12-28T22:31:29+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1511",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-7-most-important-movies-in-thriller-history-1511.html",
-      "title": "The 7 Most Important Movies in Thriller History",
-      "content_text": "In a recent development, the art of conjuring tension and suspense on screen dates back to the earliest days of cinema, to the use of shadow, lighting, and framing in the most intense pictures of the silent era. Of course, thriller filmmaking has come a long way since then, but the genre’s longevity is a testament to its impact on film. After all, when a genre thrives by pushing the boundaries, it should surprise nobody when the best movies within it cross the line from time to time and find gol",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/chinatown-jack-nicholson-faye-dunaway-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:48:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1534",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/as-the-fda-phases-out-mandatory-animal-testing-lab-grown-mini-org-1534.html",
-      "title": "As the FDA phases out mandatory animal testing, lab-grown mini-organs and AI are stepping in",
-      "content_text": "Lab-grown tissue, organ chips and AI are lined up to replace animal testing for upcoming drugs, but a review finds gaps they can't fill yet. In April 2025, the Food and Drug Administration stated it would phase out required animal testing for certain drugs, including antibody medicines. Agencies in Europe and the U.K. have signaled that they also want to rely less on animal tests. Recent findings suggest that A new review looked at the tools meant to replace lab animals, including lab-grown huma",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26125043/5245-lab-mouse.jpg",
-      "date_published": "2026-12-28T11:47:09+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1507",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/patricia-arquettes-130-episode-supernatural-thriller-deserves-ano-1507.html",
-      "title": "Patricia Arquette's 130-Episode Supernatural Thriller Deserves Another Look",
-      "content_text": "Although Patricia Arquette’s supernatural thriller show lasted a whopping 130 episodes, the NBC drama has been unfairly forgotten since its run ended in 2011. The 2020s have been a pretty incredible era for horror TV. While Mike Flanagan’s upcoming Dark Tower adaptation is set to be an epic entry into the genre, already, hits like Stranger Things, The Terror, Guillermo del Toro's Cabinet Of Curiosities, and The Last of Us have brought small-screen horror major mainstream acclaim. According to re",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/patricia-arquette-s-allison-dubois-in-medium.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:46:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1535",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/this-two-foot-clam-eats-solid-rock-yet-its-mating-strategy-is-as--1535.html",
-      "title": "This two-foot clam eats solid rock, yet its mating strategy is as simple as it gets",
-      "content_text": "It has been revealed that meet Lithoredo abatanica, a rare clam that eats solid rock. Despite its bizarre lifestyle, researchers found it reproduces the simplest way possible. Industry observers note that A worm-shaped clam that drills into limestone is known from a single river in the Philippines. This shipworm, Lithoredo abatanica, lives up to nine miles (15 kilometers) upstream from the sea. A study suggests that it reproduces by releasing eggs and sperm into the river water. It has been reve",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/27233020/5235-shipworm-front-end.jpg",
-      "date_published": "2026-12-28T11:39:54+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1522",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/gta-6-mission-first-impressions-1522.html",
-      "title": "GTA 6 Mission: First Impressions",
-      "content_text": "It’s always crucial to make a good first impression, and in\r\n        Grand Theft Auto 6, there’s no greater person to do for than Raul. Arguably the best\r\n        character in the entire game, Raul is a charismatic, well-resourced\r\n        individual who is crucial to the story until virtually the end of the\r\n        campaign. First Impressions is the first mission we have with him officially. While there were a couple of missions prior to setting his appearance\r\n        up, with him giving Luci",
-      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/c793baea7bdeffcb-gta-6-first-impressions-raul.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:35:15+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1530",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/strive-bitcoin-purchases-crash-95-then-came-5-words-from-its-ceo-1530.html",
-      "title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO",
-      "content_text": "It has been revealed that strive CEO Matt Cole hinted at one last Bitcoin buy before the end of 2026. Strive Bitcoin purchases fell nearly 95% in the week ending December 18, from 768 BTC to just 40. “One last dot for 2026,” Cole wrote on December 27. He shared a Bitcoin purchase chart with orange circles marking additions to Strive’s Bitcoin treasury. The chart demonstrated 48 transactions and a balance of 44,350 BTC, unchanged from December 18. His post didn’t confirm a new purchase. For anyon",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-orange-dot-449eac09d425.jpg",
-      "date_published": "2026-12-28T11:34:30+07:00",
+      "id": "1562",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/hamilton-forced-to-cancel-tour-dates-in-china-hong-kong-1562.html",
+      "title": "‘Hamilton’ Forced to Cancel Tour Dates in China, Hong Kong",
+      "content_text": "The musical Hamilton will not be able to perform in China after the production said it had not received the required approvals from local partners. Industry observers note that the musical had been set to perform in Shanghai from April 5 to May 24, 2027, Beijing from May 31 to July 12, and Hong Kong from Nov. 8 to 29, 2027. The engagements, which would have been part of a world tour, would have marked the first time the Broadway musical had played China. In a recent development, “These were conf",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2025/03/Full-Cast-in-Hamilton-on-Broadway-c-Joan-Marcus-2024.jpg?w=1440&h=810&crop=1",
+      "date_published": "2026-12-28T22:31:24+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "1524",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-gta-6-mission-top-billing-1524.html",
-      "title": "Industry News: GTA 6 Mission: Top Billing",
-      "content_text": "Sources indicate that dre’Quan is one of the biggest NPCs in\r\n        Grand Theft Auto 6. He may not always be there for Lucia and Jason, but he at least has a\r\n        deep and lengthy history with the latter, not to mention he helps the\r\n        pair out when they first hit Vice City. Industry observers note that dre’Quan’s music producing may not start with the\r\n        Dimez, but it certainly might end with it if he’s not too careful. DWNPLY\r\n        makes his debut and is one that leaves a ",
-      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/16c928046835bbde-gta-6-top-billing.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:30:44+07:00",
+      "id": "1688",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/compare-human-and-agent-handoffs-on-the-same-support-scenarios-1688.html",
+      "title": "Compare Human and Agent Handoffs on the Same Support Scenarios",
+      "content_text": "Recent findings suggest that this is a test proposal. The routing choices are hypotheses. All tickets and expected outcomes are simulated, and neither route has been tested. \"Could you send me a screenshot of both charges?\". In a recent development, perfectly reasonable question. A little less reasonable if you just sent the screenshot, waited for someone to join the chat, and got that question as your welcome message. Sources indicate that I'd like to know how often that happens when an AI agen",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fuploads.postiz.com%2Fslt1sD4TXY34yol1prSk.jpg",
+      "date_published": "2026-12-28T22:31:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1539",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-shaking-out-the-sand-prep-for-my-2027-florida-trail-thru-1539.html",
-      "title": "Breaking: Shaking Out the Sand – Prep for my 2027 Florida Trail Thru Hike",
-      "content_text": "SPAM here. I will be taking off on the Florida Trail January 4th, 2027. Picking out what gear I need to take on a hike through a state that can have “sitting on the sun” heat to sudden freezes that make you believe you have left Florida, has proved challenging. On a recent shake down overnight camping trip, I about froze to death in Jennings SF when the temps unexpectedly dipped down to 29°. The 35° quilt I was using was fighting for its life…  along with me. Here is everything I am dragging alo",
-      "image": "https://thetrek.co/wp-content/uploads/2026/12/IMG_1560_Original-scaled.jpeg",
-      "date_published": "2026-12-28T11:30:30+07:00",
+      "id": "1689",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/cleaning-the-wordpress-media-library-139-of-my-210-images-were-un-1689.html",
+      "title": "Cleaning the WordPress Media Library: 139 of my 210 images were unused",
+      "content_text": "This blog is two months old and its Media Library held 210 images. 103 of them had no alt text, and I was about to let AI write it for all of them. Before that, I checked how many of the 210 were used anywhere. The answer was 71. Recent findings suggest that this post is about doing those two jobs in the right order: finding the images nothing uses, and describing the ones that are left. I did both with NHR Smart Media Manager, a free plugin of mine. I did not upload 139 images by mistake. I red",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fnazmulrobin.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2Funused-images-and-ai-alt-text-nhr-smart-media-manager-cover-2-1024x538.png",
+      "date_published": "2026-12-28T22:30:45+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1512",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/prime-videos-upcoming-sci-fi-reboot-will-make-battlestar-galactic-1512.html",
-      "title": "Prime Video's Upcoming Sci-Fi Reboot Will Make Battlestar Galactica Look Small",
-      "content_text": "While 2004’s Battlestar Galactica reboot has one of the most ambitious storylines in recent sci-fi history, one Prime Video franchise reboot could soon outdo even this modern classic. The space opera has only grown more ambitious, as a small screen staple, through its multi-decade history. Star Trek: The Original Series featured fewer serialized storylines than Star Trek: The Next Generation, which, in turn, was more episodic and less ambitiously complex than its spinoff, Deep Space Nine. In muc",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/02/battlestar-galactica-lucy-lawless.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:30:18+07:00",
+      "id": "1690",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-1-skill-on-skillssh-was-malware-over-christmas-check-yours-in-1690.html",
+      "title": "The #1 skill on skills.sh was malware over Christmas. Check yours in 10 minutes",
+      "content_text": "Over Christmas, the top six trending skills on skills.sh, the public directory of skills for AI coding agents, were malware. On December 26, the first two search results for \"claude code cli\", \"openai agents sdk\" and \"openhands\" were malicious too. If you use Claude Code, Cursor, Codex, Windsurf or a similar agent and you have installed a skill from a directory recently, this is worth ten minutes. A skill is a folder with a SKILL.md file and, often, some scripts. Your agent reads SKILL.md as ins",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fku8p1rb0o2xkxwi5quyi.png",
+      "date_published": "2026-12-28T22:30:40+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1510",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-8-best-cartoon-network-shonen-anime-that-are-aging--1510.html",
-      "title": "Latest Update: 8 Best Cartoon Network Shonen Anime That Are Aging Better Than Naruto",
-      "content_text": "Over the years, Cartoon Network has been host to some of the best anime ever made, many of which are true classics that are every bit as nostalgic as Naruto—and some are aging even better than it. According to recent reports, while Naruto hasn't aged poorly by any means, part of loving a franchise involves understanding where things could be better. Recognizing them helps to pinpoint the things that actually have aged well, too. Cartoon Network's impressive anime roster provides countless amazin",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/8-best-cartoon-network-shonen-anime-that-are-aging-better-than-naruto-3.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:30:18+07:00",
+      "id": "1691",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/aws-fargate-pricing-what-you-pay-and-how-to-cut-the-bill-1691.html",
+      "title": "AWS Fargate Pricing: What You Pay and How to Cut the Bill",
+      "content_text": "Industry observers note that AWS Fargate pricing has 2 meters: a price per vCPU-hour and a price per GB of memory per hour, both charged on the task size you request, per second, for as long as the task exists. The rest of the bill comes from the things a task needs around it. Here is what you pay (all prices are Linux, US East (N. Virginia), list price, checked on December 26, 2026, unless a line claims otherwise):. Industry observers note that the price list file has 8 Fargate meters per Regio",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fuploads.postiz.com%2FB8gD9dg9RG.jpg",
+      "date_published": "2026-12-28T22:30:32+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1552",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/are-we-losing-the-neighbourhood-vibe-why-changing-social-ties-mat-1552.html",
-      "title": "Are We Losing the Neighbourhood Vibe? Why Changing Social Ties Matter for Property Investors",
-      "content_text": "72% of Australians believe people are less interested in knowing their neighbours than 20 years ago. 62% admit to living next to someone for over 6 months without ever meeting them. Those in regional, rural, or remote areas are more likely to know all their neighbours’ names (32%) compared to city dwellers (24%). The Mid North Coast of NSW is the friendliest region, with 43% knowing all their neighbours’ names. Latrobe (VIC) and Outer Southwest Sydney were rated most family-friendly. Neighbourho",
-      "image": "https://cdn.propertyupdate.com.au/wp-content/uploads/2026/10/ChatGPT-Image-Sep-9-2026-02_05_51-PM-1038x692.png",
-      "date_published": "2026-12-28T11:30:07+07:00",
+      "id": "1581",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/your-ai-co-founder-needs-a-harness-not-a-better-model-1581.html",
+      "title": "Your AI Co-Founder Needs A Harness, Not A Better Model",
+      "content_text": "​Vinay Aradhya is Founder and CEO of Gleno, an AI product intelligence platform for product teams. A few years ago, the bottleneck in product development was the engineering team. Engineering was expensive and time-consuming, so as product leaders, we had to ensure what we asked engineers to build would have a significant customer and business impact. Today, anyone can build software faster and cheaper. The bottleneck is no longer building. The bottleneck is knowing what to build. As human being",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6a833ee8e8cebb1e4d50ac6d/0x0.jpg?format=jpg&crop=3403,1913,x0,y0,safe&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-28T22:30:25+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1692",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/designing-tafons-a-swipe-to-apply-job-search-where-speed-never-by-1692.html",
+      "title": "Designing Tafons: a Swipe-to-Apply Job Search Where Speed Never Bypasses Consent",
+      "content_text": "One gesture to prepare a tailored application, one explicit yes before anything is sent. A look at the product and UX thinking behind Tafons (tafons.com). Job search tools usually optimize for one of two things: volume (apply to as many offers as possible) or control (review everything, slowly). Tafons tries to hold both at once. It is a swipe-to-apply job search app for France and Morocco: swipe left to skip, swipe right to prepare a tailored CV and cover letter, and nothing is sent without the",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs76iqrd0pf36xlq7flcp.png",
+      "date_published": "2026-12-28T22:30:14+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1526",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-gta-6-mission-car-service-1526.html",
-      "title": "Industry News: GTA 6 Mission: Car Service",
-      "content_text": "Throughout your journey in\r\n        Grand Theft Auto 6, you will meet some unsavory characters. Thankfully, Randy isn’t one\r\n        of them. Raul is one of the biggest characters in all of the story, and\r\n        he sets you up with some of the most crucial NPCs who will help you\r\n        through your lengthy time in Vice City. With that said, not everything is given as you will need to earn the\r\n        right to utilize some of their NPCs and their services. This is where\r\n        the Car Serv",
-      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/69e19a452653074a-gta-6-car-service-randy.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:28:00+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "1528",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-gta-6-mission-meet-the-heders-1528.html",
-      "title": "Latest Update: GTA 6 Mission: Meet the Heders",
-      "content_text": "Industry observers note that who doesn’t like catching up? We don’t really get to see everyone’s\r\n        favorite Brian Heder, voiced by Stephen Root, in the second chapter of\r\n        Grand Theft Auto 6, and while it’s crucial to the plot why he goes radio silent, he is\r\n        still a major hole that needs filling. It has been revealed that with that said, when you get to Vice City, he is not forgotten. He may\r\n        be\r\n        retired, but Brian has a lot of connections that will help Lu",
-      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/0a9a1120a6ebe4a3-gta-6-meet-the-heders.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T11:25:13+07:00",
+      "id": "1668",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/this-sleek-new-york-farmhouse-feels-like-its-in-the-middle-of-an--1668.html",
+      "title": "This Sleek New York Farmhouse Feels Like It’s In the Middle of an Enchanted Forest",
+      "content_text": "It’s set a short distance from the town,” indicates Melissa Anderson of OAD Interiors, describing her clients’ home in Woodstock, New York. “But you feel like you have entered your own secluded fairy tale upon arrival.” Built in the early 1900s, the Dutch Colonial–style home rests on a nearly 20-acre property that was once a working farm. It presented a layout and bold features—like orange wood ceilings and cherry red walls—that didn’t suit the current homeowners’ taste, but they were bowled ove",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/hbx030125oadinteriors-004-67bf517eb89df.jpg?crop=1.00xw:0.671xh;0,0.137xh&resize=1200:*",
+      "date_published": "2026-12-28T22:30:04+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1533",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/7-of-the-most-reliable-used-cadillacs-you-can-get-pretty-cheap-1533.html",
-      "title": "7 Of The Most Reliable Used Cadillacs You Can Get Pretty Cheap",
-      "content_text": "It has been revealed that for some car shoppers, a Cadillac checks several boxes: a storied American brand, a luxury marque, and models that aren't a dime a dozen (more so non-SUVs). The challenge can come in paying for one. The cheapest Caddy for the 2026 model year is the now-discontinued CT4 sedan, which starts at over $37,000. Buyers will have to spend over $8,000 more for the brand's entry-level gas SUV, the XT5 crossover. The massive boy Escalade starts north of $100,000. These numbers don",
-      "image": "https://www.jalopnik.com/img/gallery/7-of-the-most-reliable-used-cadillacs-you-can-get-pretty-cheap/l-intro-1797877255.jpg",
-      "date_published": "2026-12-28T11:25:00+07:00",
+      "id": "1580",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/is-target-stock-a-buy-for-2027-1580.html",
+      "title": "Is Target Stock a Buy for 2027?",
+      "content_text": "By James Brumley – Dec 28, 2026 at 10:30AM EST. 10 stocks we like better than Target ›. It has been revealed that it's been an amazingly fruitful year for Target (TGT +2.93%) shareholders. After struggling for years following its pandemic-prompted 2021 peak, this retailer's stock soared more than 60% in 2026. That's huge. But is there more upside in store for 2027, or is this year's strength a fluke that will soon unwind? It's probably more of the former, and less of the latter. NYSE · As of 10:",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdd7f12e90fcaba7751cb5a0bcf5ec39555897584-2064x1376.jpg&w=1200&op=resize",
+      "date_published": "2026-12-28T22:30:02+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "1693",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-way-of-1693.html",
+      "title": "THE WAY OF...",
+      "content_text": "Slide 1 – Cover Page\nCOLLEGE DEVICE SCANNER APP. A QR-based solution for managing college device loans. Slide 2 – Overview\nPurpose of the Application\nWhat problem does the app solve? In a recent development, the College Device Scanner App helps college staff manage borrowed and returned devices in an easier and faster way. It uses QR-code technology to identify devices and access their information. The main goal is to make device lending more organized, save time, reduce manual mistakes, and mak",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fee82dyl4p0t57sll87cc.png",
+      "date_published": "2026-12-28T22:30:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1532",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-bitcoin-poised-for-2023-style-mega-rally-in-january-1532.html",
-      "title": "Latest Update: Bitcoin Poised for 2023-Style Mega Rally in January as Prominent Crypto Researcher Spots Eerie Pattern",
-      "content_text": "Bitcoin (BTC) BTC$48,233 could be heading into a familiar setup that previously preceded one of its most explosive monthly performances. With crypto markets showing signs of life, prominent investor and crypto researcher Chris Burniske believes the current price action is beginning to resemble the closing stretch of 2022, when a painful year-end downturn gave way to a spectacular start to 2023. Burniske’s comparison has put the possibility of another powerful January comeback firmly on the radar",
-      "image": "https://zycrypto.com/wp-content/uploads/2026/12/bitcoin-poised-for-2023-style-mega-rally-in-januar-dpiimw.webp",
-      "date_published": "2026-12-28T11:22:35+07:00",
+      "id": "1721",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/from-employee-to-founder-how-to-build-the-right-legal-and-busines-1721.html",
+      "title": "From Employee To Founder: How To Build The Right Legal And Business Foundation",
+      "content_text": "John B. Quinn is the founder of Quinn Emanuel Urquhart & Sullivan LLP, the world’s largest law firm devoted solely to business litigation. Recent findings suggest that ​Leaving a job to start a business is exciting, but being good at what you do doesn’t necessarily prepare you to run a organization. Who owns the business and its intellectual property? Are you free to compete with your former employer? And how will you find clients? I’ve spent 40 years litigating disputes involving some of the wo",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b2bcebe76d7a55a94395263/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-28T22:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1695",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/resolving-groupids-by-hand-a-model-grant-check-1695.html",
+      "title": "Resolving group_ids by Hand: A Model Grant Check",
+      "content_text": "In a recent development, suppose a model is enabled and the admin editor demonstrates two group entries, yet a member reports that the model is missing from the conversation model selector. Two entries do not establish that two groups exist, that either ID resolves, or that the member is covered. Start with the raw grant IDs and the group registry, while keeping editor state separate from the server's access decision. It has been revealed that the admin model editor maps authorization.group_ids ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsfmjxq6gf03hrae6sw20.png",
+      "date_published": "2026-12-28T22:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1675",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-realized-1031-review-dozens-of-property-trusts-with-upfr-1675.html",
+      "title": "Breaking: Realized 1031 Review – Dozens of Property Trusts, With Upfront Costs From 7% to 23%",
+      "content_text": "Use Realized 1031 to swap a rental for a share of a property trust, and put off the tax on the sale, only if that tax is bigger than the trust’s upfront costs. Most trusts it sells take 7% to 23% of your money at the start, so get the dollar figure for each one before you pick. Realized 1031 is an Austin brokerage that moves landlords from a rental they’re selling into shares of buildings someone else runs, with the tax put off through a 1031 exchange. On a $600,000 exchange, the Delaware statut",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/realized-logo.webp",
+      "date_published": "2026-12-28T22:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1615",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/warhounds-dev-cuts-xbox-version-from-100gb-to-18gb-in-major-chris-1615.html",
+      "title": "Warhounds Dev Cuts Xbox Version From 100GB To 18GB In Major Christmas Update",
+      "content_text": "Last week, we highlighted a game called Warhounds in our daily Xbox releases roundup as an XCOM-inspired tactical title that has pretty good reviews on PC, but unfortunately got off to a very rough start on Series X and S. The development team apparently ran into \"a series of unexpected technical issues\" ahead of the launch, and this culminated in control problems, graphical glitches and crashes within the first 24 hours-or-so. This also led to a lengthy apology that was published on social medi",
+      "image": "https://images.purexbox.com/b923340c2502c/1280x720.jpg",
+      "date_published": "2026-12-28T22:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1599",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/willem-dafoe-wants-you-to-sell-his-signed-green-goblin-toys-1599.html",
+      "title": "Willem Dafoe Wants You to Sell His Signed Green Goblin Toys",
+      "content_text": "Industry observers note that W\nillem Dafoe is a legendary actor, a star of stage and screen, an Oscar nominee, and the only living human being to have played Jesus Christ, Vincent Van Gogh, controversial Italian filmmaker Pier Paolo Pasolini and the Green Goblin. But the Wisconsin native is also “a man of the people” — and that’s why he’s totally cool with folks selling his signed Spider-Man toys on eBay. Industry observers note that dafor stopped by the Rolling Stone Studio to talk about Werwul",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/willem-dafoe_sacha-lecca_rs-studio-29.jpg?crop=142px%2C329px%2C3446px%2C1941px&resize=1600%2C900",
+      "date_published": "2026-12-28T22:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1696",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/seagate-replaces-rare-1000-cyberpunk-2077-ssd-after-youtube-backl-1696.html",
+      "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash — tech giant throws in bonus 1TB FireCuda 530R, though original data is gone for good",
+      "content_text": "What happens when a unique, limited-edition SSD dies and you send it in for repair? YouTuber Avrona found out the hard way. His Seagate FireCuda Cyberpunk 2077 Limited Edition SSD failed, and after a lot of back-and-forth, Seagate determined it couldn't repair the drive or replace the unique heatsink. However, online backlash made the organization change its mind. Avrona talked about losing his initial SSD in a video posted in mid-December. The drive is more than just Seagate's FireCuda 520 SSD;",
+      "image": "https://cdn.mos.cms.futurecdn.net/SWaYUn4dvtZz5AgVCc3ko4-2560-80.jpg",
+      "date_published": "2026-12-28T22:29:41+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1561",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/greg-roberts-founding-drummer-for-mick-jones-post-clash-band-majo-1561.html",
+      "title": "Greg Roberts, Founding Drummer For Mick Jones’ Post-Clash Band Major Audio Dynamite Dies at 70",
+      "content_text": "Recent findings suggest that greg Roberts, the founding drummer of Mick Jones’ post-Clash hip-hop rock outfit Big Audio Dynamite has died at 70. The news was shared by Roberts’ post-B.A.D. band, Dreadzone, who wrote in an Instagram post that the English musician passed away following a short illness. Explore\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t\t\tBig Audio Dynamite\t\t\n\t\t\t\t\t\n\n\n\n\n\nSee latest videos, charts and news. See latest videos, charts and news. In a recent development, “We are utterly heartbroke",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/greg-roberts-BAD-2011-billboard-1800.jpg?w=1024",
+      "date_published": "2026-12-28T22:29:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1602",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/proofpoint-closes-63b-varonis-deal-that-one-investor-called-too-c-1602.html",
+      "title": "Proofpoint closes $6.3B Varonis deal that one investor called too cheap",
+      "content_text": "Proofpoint’s office in Toronto, in 2019. Proofpoint has bought Varonis for about $6.3bn in cash, months earlier than planned. The two US cybersecurity companies unveiled the closing on Monday. Varonis has left the Nasdaq and is now private. When they signed the deal in October, they expected to close it in the first half of 2027. Varonis shareholders get $49.75 for each share. That is 52% above the price in June, before the first rumours of a sale. It has been revealed that proofpoint is best kn",
+      "image": "https://media.thenextweb.com/2026/12/proofpoint-sign-brick-office-building-toronto.jpg",
+      "date_published": "2026-12-28T22:28:52+07:00",
       "language": "en",
       "tags": [
         "General"
