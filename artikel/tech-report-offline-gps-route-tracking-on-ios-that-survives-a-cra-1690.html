@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Offline GPS route tracking on iOS that survives a crash</title>
+    <meta name="description" content="Recent findings suggest that advenShare is an app for off-road racing and overland teams. People press Record at the edge of a desert, drive for hours with">
+    <meta name="keywords" content="tech, offline, route, tracking, survives, crash">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-offline-gps-route-tracking-on-ios-that-survives-a-cra-1690.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: Offline GPS route tracking on iOS that survives a crash">
+    <meta property="og:description" content="Recent findings suggest that advenShare is an app for off-road racing and overland teams. People press Record at the edge of a desert, drive for hours with">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj51yri58goxh8ogd4c3p.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/tech-report-offline-gps-route-tracking-on-ios-that-survives-a-cra-1690.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-28T22:44:42+07:00">
+    <meta name="pubdate" content="2026-12-28T22:42:01+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Offline GPS route tracking on iOS that survives a crash", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj51yri58goxh8ogd4c3p.png"], "datePublished": "2026-12-28T22:42:01+07:00", "dateModified": "2026-12-28T22:44:42+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-offline-gps-route-tracking-on-ios-that-survives-a-cra-1690.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Offline GPS route tracking on iOS that survives a crash", "item": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-offline-gps-route-tracking-on-ios-that-survives-a-cra-1690.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Offline GPS route tracking on iOS that survives a crash?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that advenShare is an app for off-road racing and overland teams. People press Record at the edge of a desert, drive for hours with no signal, and expect the route to be on the server afterwards. Sometimes there is no network when they press Record. Sometimes the app is kille"}}, {"@type": "Question", "name": "What are the key details about Tech Report: Offline GPS route tracking on iOS that survives a crash?", "acceptedAnswer": {"@type": "Answer", "text": "The short answer to how the iOS app handles that: a recorded point is never sent straight to the network. Every accepted GPS fix is written to a local SQLite table first, and a separate sync loop uploads rows in batches of up to 500 and deletes them only when the server acknowledges them by id. If t"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-28T22:42:01+07:00">
+    <meta property="article:modified_time" content="2026-12-28T22:44:42+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Offline GPS route tracking on iOS that survives a crash">
+    <meta name="twitter:description" content="Recent findings suggest that advenShare is an app for off-road racing and overland teams. People press Record at the edge of a desert, drive for hours with">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj51yri58goxh8ogd4c3p.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚠️ Warning</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Offline GPS route tracking on iOS that survives a crash</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-28T22:42:01+07:00">28 Dec 2026, 22:42 (4 mins ago)</time> &bull; ⏱️ 5 min read (1097 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Offline GPS route tracking on iOS that survives a crash%20https://slametalbarkah.github.io/importmodif/artikel/tech-report-offline-gps-route-tracking-on-ios-that-survives-a-cra-1690.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Offline GPS route tracking on iOS that survives a crash&url=https://slametalbarkah.github.io/importmodif/artikel/tech-report-offline-gps-route-tracking-on-ios-that-survives-a-cra-1690.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that advenShare is an app for off-road racing and overland teams.</li><li style='margin-bottom:6px;'>The short answer to how the iOS app handles that: a recorded point is never sent straight to the network.</li><li style='margin-bottom:6px;'>The recorder has one write path, online or offline.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1690"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1690"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1690"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Offline GPS route tracking on iOS that survives a crash" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj51yri58goxh8ogd4c3p.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1690">Recent findings suggest that advenShare is an app for off-road racing and overland teams. People press Record at the edge of a desert, drive for hours with no signal, and expect the route to be on the server afterwards. Sometimes there is no network when they press Record. Sometimes the app is killed halfway.</p>
+<p>The short answer to how the iOS app handles that: a recorded point is never sent straight to the network. Every accepted GPS fix is written to a local SQLite table first, and a separate sync loop uploads rows in batches of up to 500 and deletes them only when the server acknowledges them by id. If the route could not be created on the server, it records under a temporary id and is registered later. A small state record in UserDefaults lets the next launch resume a recording that was cut off less than 10 minutes ago, or close it properly if it is older.</p>
+<p>The recorder has one write path, online or offline.</p>
+<p>According to recent reports, two details matter. The timestamp is the one Core Location put on the fix, not the time of the write, so a point uploaded hours late still sits in the right place on the timeline. And the row id is generated on the phone, which makes acknowledgement by id possible later.</p>
+<p>While recording, CLLocationManager runs with kCLLocationAccuracyBest, a distanceFilter of 5 metres, pausesLocationUpdatesAutomatically off and allowsBackgroundLocationUpdates on, with the location background mode declared.</p>
+<p>In a recent development, not every fix becomes a point. A fix is dropped if its horizontal accuracy is worse than 15 metres, or if it is less than 3 metres from the last accepted point. For the first 90 seconds of a route those limits are relaxed to 50 metres and 1.5 metres, so the start of a route is not lost while the GPS stabilises.</p>
+<p>In a recent development, iOS can also deliver several fixes in one didUpdateLocations call. The location manager publishes the newest one and hands the rest to the recorder, which sorts them by timestamp and runs them through the same filter.</p>
+<p>According to recent reports, A route needs a server id, and creating one is an HTTP request. If that request fails, recording starts anyway under a local id.</p>
+<p>Points are stored against temp_… exactly like any other route. When the socket reconnects, the app retries the create call with the original start time. On success, one SQL UPDATE rewrites the route id on every stored row from the temporary id to the real one. A failed registration retries with exponential backoff: 2, 4, 8, 16, 32 seconds, then capped at 60.</p>
+<p>The list of pending registrations lives in memory, but it is rebuilt at launch from the database: any temp_ route id still in the table becomes a pending registration, with its start location and start time taken from its earliest stored point.</p>
+<p>According to recent reports, if the user presses Stop while still offline, the route cannot be ended on the server because it does not exist there yet. The temporary id is added to a set persisted in UserDefaults, and the end event is sent after registration.</p>
+<p>Sync is triggered when the socket connects, when the app returns to the foreground, when recording stops, and by a 30-second timer that cancels itself once the table is empty.</p>
+<p id="sec-mid-1690">Each pass reads the oldest 500 rows for the signed-in user, with two exclusions:.</p>
+<p>The batch is emitted over the socket, and the server replies with an acknowledgement listing the ids it stored. Only those rows are deleted. If exactly 500 came back, another pass runs half a second later. If no acknowledgement arrives in 30 seconds, the rows stay where they are and the pass retries with the same capped backoff.</p>
+<p>Ending a route waits for the same loop: the stop handler polls every 2 seconds until the store has no rows left for that route and no sync is in flight, then emits the end event.</p>
+<p>Sources indicate that the points are already on disk. What dies with the process is the knowledge that a recording was in progress. I added recovery about a month after offline tracking.</p>
+<p>It has been revealed that each time a point is accepted, the recorder saves a small Codable struct to UserDefaults: the real or temporary route id, whether it was offline, the start time, the start coordinate and the time of this enhancement. Stop clears it.</p>
+<p>Two seconds after launch, the recorder looks for that record and decides by its age:.</p>
+<p>Under 10 minutes, the route resumes under the same id. The app switches back to high-accuracy updates, ignores fixes for 5 seconds while the GPS settles, then continues recording from the current location. It gives up if there is no fix or the reported accuracy is worse than 1,000 metres.</p>
+<p>Between 10 minutes and 24 hours, the route is not resumed. Its stored points are synced and it is ended on the server, or queued to end after registration if it only ever had a temporary id. Past 24 hours the record is discarded as untrustworthy.</p>
+<p>Recent findings suggest that the active route is not uploaded while it is being recorded. Its points sync after Stop. The sync loop never races the recorder or the id rewrite, but the server has nothing for a route until the recording ends. Live position sharing with teammates is a separate socket event.</p>
+<p>A rejected batch does not say which route was at fault. The app blames the first route in the oldest batch. A foreign-key error from the server deletes that route's local points at once, since the route does not exist there. Any other rejection puts the route on a skip list for 5 minutes, and after 3 rejections its points are deleted. Timeouts and disconnects never count toward that limit. This is deliberate data loss so that one bad route cannot block everything behind it.</p>
+<p>According to recent reports, several offline routes in a row broke the first version. The early history is mostly fixes for multiple queued routes: registering them one at a time and waiting for a sync to finish before the next. Duplicate routes came later, fixed by a single guard so that two code paths cannot create a route at the same time when the network flickers.</p>
+<p>Recovery leaves a gap. Nothing is recorded between the kill and the user reopening the app, and the resumed trail on screen starts from the current location.</p>
+<p id="sec-end-1690">Originally published at asjadanwar.com.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="strive-bitcoin-purchases-crash-95-then-came-5-words-from-its-ceo-1530.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO</a></li><li><a href="tech-report-fpl-gameweek-18-tips-the-five-premier-league-clubs-to-1570.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: FPL Gameweek 18 tips: The five Premier League clubs to target right now</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/asjadanwar/offline-gps-route-tracking-on-ios-that-survives-a-crash-539j" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-make-a-solana-yield-bot-auditable-before-making-it-fast-1689.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1689. Breaking: Make a Solana Yield Bot Auditable Before Maki</a></div>
+        <div><a href="bobby-kerr-sunderland-legend-and-fa-cup-winning-captain-dies-aged-1568.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1568. Bobby Kerr: Sunderland legend and FA Cup-winning captai &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="seagate-replaces-rare-1000-cyberpunk-2077-ssd-after-youtube-backl-1694.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1694. Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash — tech giant throws in bonus 1TB FireCuda 530R, though original data is gone for good
+        </a>
+        
+        <a href="tech-report-fig-credit-union-certificate-review-free-monthly-with-1680.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1680. Tech Report: FIG Credit Union Certificate Review – Free Monthly Withdrawals, but Other CDs Pay More
+        </a>
+        
+        <a href="tech-report-day-02-kilimanjaro-northern-circuit-1677.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1677. Tech Report: DAY 02 – Kilimanjaro Northern Circuit
+        </a>
+        
+        <a href="tech-report-how-to-hunt-rabbits-everything-you-need-to-know-about-1674.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1674. Tech Report: How to Hunt Rabbits: Everything You Need to Know About the Best Small Game Hunt of Winter
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="all-about-the-emily-in-paris-casts-real-life-partners-1668.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1668. All About the ‘Emily in Paris’ Cast’s Real-Life Partners</a></li><li style="margin-bottom:5px;"><a href="breaking-make-a-solana-yield-bot-auditable-before-making-it-fast-1689.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1689. Breaking: Make a Solana Yield Bot Auditable Before Making It Fast</a></li><li style="margin-bottom:5px;"><a href="tech-report-offline-gps-route-tracking-on-ios-that-survives-a-cra-1690.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1690. Tech Report: Offline GPS route tracking on iOS that survives a crash</a></li><li style="margin-bottom:5px;"><a href="bobby-kerr-sunderland-legend-and-fa-cup-winning-captain-dies-aged-1568.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1568. Bobby Kerr: Sunderland legend and FA Cup-winning captain dies aged 79</a></li><li style="margin-bottom:5px;"><a href="how-i-built-a-zero-install-4k-screenshot-mockup-irreversible-priv-1691.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1691. How I Built a Zero-Install 4K Screenshot Mockup &amp; Irreversible Privacy Blur Studio in Pure HTML5 Canvas</a></li><li style="margin-bottom:5px;"><a href="i-got-tired-of-messy-copy-paste-from-chatgpt-claude-so-i-built-a--1693.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1693. I Got Tired of Messy Copy-Paste From ChatGPT &amp; Claude — So I Built a 100% Local AI Chat to PDF &amp; Obsidian Studio</a></li><li style="margin-bottom:5px;"><a href="industry-news-an-empty-ethereum-wallet-could-still-give-an-old-ap-1638.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1638. Industry News: An empty Ethereum wallet could still give an old app access to your next Dai deposit</a></li><li style="margin-bottom:5px;"><a href="i-rented-a-remote-mac-mini-for-xcode-ci-and-claude-code-full-setu-1695.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1695. I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls</a></li><li style="margin-bottom:5px;"><a href="sbli-life-insurance-review-apply-online-and-skip-the-exam-if-you--1676.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1676. SBLI Life Insurance Review – Apply Online and Skip the Exam if You Qualify</a></li><li style="margin-bottom:5px;"><a href="rags-to-rich-lookups-1696.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1696. RAGs to Rich Lookups</a></li><li style="margin-bottom:5px;"><a href="latest-update-a-duplicate-looking-model-grant-is-not-proof-of-red-1698.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1698. Latest Update: A Duplicate-Looking Model Grant Is Not Proof of Redundant Access</a></li><li style="margin-bottom:5px;"><a href="toyota-reveals-a-closer-look-at-the-next-corolla-video-1629.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1629. Toyota reveals a closer look at the next Corolla [Video]</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

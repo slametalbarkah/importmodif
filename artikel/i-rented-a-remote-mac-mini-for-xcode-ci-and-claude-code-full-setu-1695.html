@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls</title>
+    <meta name="description" content="According to recent reports, disclosure up front: I work on remote-Mac infrastructure for iOS builds, self-hosted CI and coding-agent workloads. This is ge">
+    <meta name="keywords" content="rented, remote, mini, xcode, claude, code">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/i-rented-a-remote-mac-mini-for-xcode-ci-and-claude-code-full-setu-1695.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls">
+    <meta property="og:description" content="According to recent reports, disclosure up front: I work on remote-Mac infrastructure for iOS builds, self-hosted CI and coding-agent workloads. This is ge">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4oqdfot1zrm47djylnr2.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/i-rented-a-remote-mac-mini-for-xcode-ci-and-claude-code-full-setu-1695.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-28T22:44:43+07:00">
+    <meta name="pubdate" content="2026-12-28T22:40:01+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4oqdfot1zrm47djylnr2.png"], "datePublished": "2026-12-28T22:40:01+07:00", "dateModified": "2026-12-28T22:44:43+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/i-rented-a-remote-mac-mini-for-xcode-ci-and-claude-code-full-setu-1695.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/importmodif/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls", "item": "https://slametalbarkah.github.io/importmodif/artikel/i-rented-a-remote-mac-mini-for-xcode-ci-and-claude-code-full-setu-1695.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math,?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, disclosure up front: I work on remote-Mac infrastructure for iOS builds, self-hosted CI and coding-agent workloads. This is general, vendor-neutral technical guidance — every command and comparison works with any provider. Public prices are used as market samples and can"}}, {"@type": "Question", "name": "What are the key details about I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math,?", "acceptedAnswer": {"@type": "Answer", "text": "Apple's toolchain is still Apple-silicon-and-macOS-only: Xcode, the iOS Simulator, xcodebuild, code signing, TestFlight, and most UI-test tooling require a Mac. Meanwhile, two workloads have sharply increased demand for always-on Macs:."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-28T22:40:01+07:00">
+    <meta property="article:modified_time" content="2026-12-28T22:44:43+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls">
+    <meta name="twitter:description" content="According to recent reports, disclosure up front: I work on remote-Mac infrastructure for iOS builds, self-hosted CI and coding-agent workloads. This is ge">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4oqdfot1zrm47djylnr2.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-28T22:40:01+07:00">28 Dec 2026, 22:40 (6 mins ago)</time> &bull; ⏱️ 6 min read (1261 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls%20https://slametalbarkah.github.io/importmodif/artikel/i-rented-a-remote-mac-mini-for-xcode-ci-and-claude-code-full-setu-1695.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls&url=https://slametalbarkah.github.io/importmodif/artikel/i-rented-a-remote-mac-mini-for-xcode-ci-and-claude-code-full-setu-1695.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, disclosure up front: I work on remote-Mac infrastructure for iOS builds, self-hosted CI and coding-agent workloads.</li><li style='margin-bottom:6px;'>Apple's toolchain is still Apple-silicon-and-macOS-only: Xcode, the iOS Simulator, xcodebuild, code signing, TestFlight, and most UI-test tooling require a Mac.</li><li style='margin-bottom:6px;'>A rented dedicated (bare-metal) Mac mini gives you a real machine reserved for your workload, often with admin/root access, a stable macOS version, SSH and screen sharing, and the ability to wipe and reinstall it when you're done — without buying hardware or managing a rack.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1695"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1695"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1695"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4oqdfot1zrm47djylnr2.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1695">According to recent reports, disclosure up front: I work on remote-Mac infrastructure for iOS builds, self-hosted CI and coding-agent workloads. This is general, vendor-neutral technical guidance — every command and comparison works with any provider. Public prices are used as market samples and can change; verify before you buy.</p>
+<p>Apple's toolchain is still Apple-silicon-and-macOS-only: Xcode, the iOS Simulator, xcodebuild, code signing, TestFlight, and most UI-test tooling require a Mac. Meanwhile, two workloads have sharply increased demand for always-on Macs:.</p>
+<p>A rented dedicated (bare-metal) Mac mini gives you a real machine reserved for your workload, often with admin/root access, a stable macOS version, SSH and screen sharing, and the ability to wipe and reinstall it when you're done — without buying hardware or managing a rack. Confirm the exact permissions, remote-access method and wipe policy in writing before ordering.</p>
+<p>In a recent development, public late-2026 list prices give a rough market band: entry M4 16 GB dedicated machines around $108–159/month; MacStadium M4 16/256 around $149/month; Scaleway M4 around €149/month; AWS EC2 Mac dedicated hosts roughly $900/month+ (enterprise pricing, not directly comparable for individuals); new daily-rental entrants start around $17–19 per 24 hours. Prices and configurations change rapidly — always compare RAM, SSD, traffic, IP, included Xcode, and support, not just the headline number.</p>
+<p>Not every "cloud Mac" is a dedicated machine. Ask three questions before paying:.</p>
+<p>For Xcode builds and agents, bare metal matters because build times stay consistent (no noisy-neighbor CPU stealing), you can keep caches warm, and you control the macOS/Xcode version.</p>
+<p>Xcode + indexing + a simulator + browser + an agent can comfortably exceed 16 GB under load.</p>
+<p>Storage is easy to underestimate: Xcode plus several simulator runtimes, DerivedData, CoreSimulator data, and archives can consume tens of GB. Prefer 512 GB if you keep multiple Xcode versions or runtimes, or confirm expandable storage.</p>
+<p>A quick but important distinction: the physical machine location (for example, a datacenter in Dubai, Frankfurt or Virginia) and the geolocation of an add-on IP (for example, US cities) are not necessarily the same thing. Ask the vendor in writing for the machine's datacenter and the egress IP city before ordering.</p>
+<p>According to recent reports, use dedicated IPs only for legitimate development, testing, and normal business. Do not use them to bypass platform risk controls, run mass accounts, or evade regional restrictions — that gets IPs and accounts banned and may violate terms.</p>
+<p>According to recent reports, providers commonly offer monthly, quarterly and half-year terms, and the longer prepaid term usually carries a lower equivalent monthly rate. Treat the "equivalent/month" figure as simple division for comparison only. Setup fees, deposits, prepaid services and add-ons (such as a dedicated IP) are usually extra and may be excluded from discounts; inventory, datacenter node, delivery time and the final total are confirmed in the order. Always verify live pricing and the exact billing, renewal and refund terms before publishing a comparison or making a purchase.</p>
+<p>Hosted macOS CI is billed per minute (GitHub Actions' standard macOS runner is listed around $0.062/min, rounded up per job). A Japanese developer's public calculation put the free-tier break-even around ~670 macOS minutes/month — roughly one 20-minute build per day. On the self-hosted side, one team documented three Mac minis with multiple runners at roughly ~$64/month in amortization plus power (a large-team case whose GitHub bill was ~$4,191/month; treat the absolute number as case-specific, not universal).</p>
+<p>The honest method: rent a monthly/daily machine, run your own repo's clean full build and incremental build five times each, record minutes and memory pressure, then compare against your actual monthly build count and concurrency.</p>
+<p>In a recent development, host, port, username, and the remote-desktop client come from your delivery email. Never paste passwords, private keys, or API tokens into tickets or public comments.</p>
+<p>Security baseline: key-only SSH where possible, restrict ports, prefer a private tunnel/gateway over exposing every port, enable the macOS firewall (and FileVault if supported), and keep Apple IDs, certificates, and API keys in a controlled place. For the GUI, use the provider's VNC/screen-sharing/browser console, or install an open-source remote desktop such as RustDesk yourself if the vendor permits it (this is a general suggestion, not a preinstall claim).</p>
+<p>If xcodes or the App Store fails on Apple ID/network, download the .xip from Apple Developer Downloads, unzip it to /Applications/Xcode.app, then accept the license and download the runtime.</p>
+<p id="sec-mid-1695">Industry observers note that use the simulator name from xcrun simctl — it changes with the Xcode version. Record clean-build and incremental-build times on the same commit as your baseline.</p>
+<p>In your repo: Settings → Actions → Runners → Newly introduced self-hosted runner → macOS / ARM64, then follow GitHub's generated commands (the token is short-lived — never commit it).</p>
+<p>Example workflow (adjust runner labels to your setup):.</p>
+<p>Start with one or two concurrent runners and scale only after you observe memory and simulator contention.</p>
+<p>Recent findings suggest that compliance note: Claude Code requires your own valid Claude subscription (Pro/Max/Team/Enterprise) or an Anthropic Console API key; the free initiative does not include it. Confirm Anthropic's Terms of Service and regional availability for your account. Providers do not supply or resell shared Claude accounts.</p>
+<p>It has been revealed that keep agents on a dedicated git worktree/branch, have them run xcodebuild and xcrun simctl themselves, and verify the exact branch/commit before accepting changes. Scope SSH keys and mount only the directories the agent needs.</p>
+<p>Sources indicate that is a dedicated Mac the same as a "cloud Mac desktop"? Not necessarily. Ask whether it's a physical machine reserved for you, whether other tenants share CPU/memory, and whether you get admin rights.</p>
+<p>Recent findings suggest that can I use it from Windows/Linux? Yes — SSH for the terminal and a VNC/screen-sharing client for the GUI; editors like VS Code work over Remote-SSH.</p>
+<p>It has been revealed that can I archive and upload to App Store Connect? Yes, with your own Apple Developer account, certificates, and provisioning profiles; signing and compliance remain your responsibility.</p>
+<p>Sources indicate that do I need a US IP? Only if your workflow requires a fixed US egress or network-environment testing; ordinary builds work fine on the shared IP.</p>
+<p>In a recent development, what happens to data at the end? A reputable vendor wipes and reinstalls the machine. Export code, certs, keys, and caches yourself first and revoke tokens/SSH keys.</p>
+<p>Industry observers note that can it run local LLMs? Larger configs (e.g., M6 32 GB/512 GB) can run quantized small models, but throughput depends on the model and quantization — benchmark it yourself rather than trusting a vendor's demo tokens/sec.</p>
+<p>Third-party figures belong to their authors and reflect their own setups; team-scale numbers are case studies, not universal benchmarks.</p>
+<p>Sources indicate that I work on remote-Mac infrastructure for iOS builds, CI/CD and AI-agent workloads. This article is general technical guidance and does not rank or endorse any vendor; public prices and third-party figures are attributed to their sources and may change. Apple, Mac, Mac mini, Xcode, iOS, Claude, GitHub and other product names are trademarks of their respective owners; they are used here in a descriptive, nominative sense and imply no endorsement or affiliation.</p>
+<p>All commands are examples — adapt host, port, paths and tokens to your environment, and never commit secrets.</p>
+<p id="sec-end-1695">One thing I didn't cover in depth is benchmarking on your own repo. Comment your team size, typical build minutes, and whether you need a simulator and an agent at the same time — I'll suggest a starting RAM/SSD config and a benchmark proposal. The same checklist works for any vendor.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="breaking-how-to-ship-a-vite-nextjs-or-bolt-web-app-to-the-ios-app-1543.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: How to Ship a Vite, Next.js, or Bolt Web App to the iOS App Store Without a Mac (4.2, PrivacyInfo &amp; Cloud Xcode CI)</a></li><li><a href="the-architect-behind-claude-code-reveals-the-three-things-anthrop-1643.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The architect behind Claude Code reveals the three things Anthropic looks for in a good hire—and why people with low ego are a must</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/hzdcom/i-rented-a-remote-mac-mini-for-xcode-ci-and-claude-code-full-setup-cost-math-and-pitfalls-1kj7" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="industry-news-an-empty-ethereum-wallet-could-still-give-an-old-ap-1638.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1638. Industry News: An empty Ethereum wallet could still giv</a></div>
+        <div><a href="sbli-life-insurance-review-apply-online-and-skip-the-exam-if-you--1676.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1676. SBLI Life Insurance Review – Apply Online and Skip the  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="the-architect-behind-claude-code-reveals-the-three-things-anthrop-1643.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1643. The architect behind Claude Code reveals the three things Anthropic looks for in a good hire—and why people with low ego are a must
+        </a>
+        
+        <a href="breaking-how-to-ship-a-vite-nextjs-or-bolt-web-app-to-the-ios-app-1543.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1543. Breaking: How to Ship a Vite, Next.js, or Bolt Web App to the iOS App Store Without a Mac (4.2, PrivacyInfo & Cloud Xcode CI)
+        </a>
+        
+        <a href="google-antigravity-remote-agents-can-now-deploy-live-apps-to-clou-1333.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1333. Google Antigravity Remote Agents Can Now Deploy Live Apps to Cloud Run: 10 No Cost Apps, but Docs Still Require AI Pro or Ultra
+        </a>
+        
+        <a href="anthropic-disables-hidden-claude-desktop-device-inspection-test-f-1697.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1697. Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="all-about-the-emily-in-paris-casts-real-life-partners-1668.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1668. All About the ‘Emily in Paris’ Cast’s Real-Life Partners</a></li><li style="margin-bottom:5px;"><a href="breaking-make-a-solana-yield-bot-auditable-before-making-it-fast-1689.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1689. Breaking: Make a Solana Yield Bot Auditable Before Making It Fast</a></li><li style="margin-bottom:5px;"><a href="tech-report-offline-gps-route-tracking-on-ios-that-survives-a-cra-1690.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1690. Tech Report: Offline GPS route tracking on iOS that survives a crash</a></li><li style="margin-bottom:5px;"><a href="bobby-kerr-sunderland-legend-and-fa-cup-winning-captain-dies-aged-1568.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1568. Bobby Kerr: Sunderland legend and FA Cup-winning captain dies aged 79</a></li><li style="margin-bottom:5px;"><a href="how-i-built-a-zero-install-4k-screenshot-mockup-irreversible-priv-1691.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1691. How I Built a Zero-Install 4K Screenshot Mockup &amp; Irreversible Privacy Blur Studio in Pure HTML5 Canvas</a></li><li style="margin-bottom:5px;"><a href="i-got-tired-of-messy-copy-paste-from-chatgpt-claude-so-i-built-a--1693.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1693. I Got Tired of Messy Copy-Paste From ChatGPT &amp; Claude — So I Built a 100% Local AI Chat to PDF &amp; Obsidian Studio</a></li><li style="margin-bottom:5px;"><a href="industry-news-an-empty-ethereum-wallet-could-still-give-an-old-ap-1638.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1638. Industry News: An empty Ethereum wallet could still give an old app access to your next Dai deposit</a></li><li style="margin-bottom:5px;"><a href="i-rented-a-remote-mac-mini-for-xcode-ci-and-claude-code-full-setu-1695.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1695. I rented a remote Mac mini for Xcode CI and Claude Code — full setup, cost math, and pitfalls</a></li><li style="margin-bottom:5px;"><a href="sbli-life-insurance-review-apply-online-and-skip-the-exam-if-you--1676.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1676. SBLI Life Insurance Review – Apply Online and Skip the Exam if You Qualify</a></li><li style="margin-bottom:5px;"><a href="rags-to-rich-lookups-1696.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1696. RAGs to Rich Lookups</a></li><li style="margin-bottom:5px;"><a href="latest-update-a-duplicate-looking-model-grant-is-not-proof-of-red-1698.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1698. Latest Update: A Duplicate-Looking Model Grant Is Not Proof of Redundant Access</a></li><li style="margin-bottom:5px;"><a href="toyota-reveals-a-closer-look-at-the-next-corolla-video-1629.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1629. Toyota reveals a closer look at the next Corolla [Video]</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
