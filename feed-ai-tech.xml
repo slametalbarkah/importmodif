@@ -5,113 +5,113 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:10:51 +0700</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 16:10:51 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:38:52 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 21:38:52 +0700</pubDate>
     
             <item>
-                <title>AI Finds an Opening in Healthcare’s Waiting Room</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/ai-finds-an-opening-in-healthcares-waiting-room-1944.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/ai-finds-an-opening-in-healthcares-waiting-room-1944.html</guid>
-                <pubDate>Tue, 29 Dec 2026 16:01:33 +0700</pubDate>
-                <description>Long waits and high costs are prompting patients to turn to AI for medical answers before contacting a doctor. Consumers value AI’s speed and convenience, but clinical accuracy and privacy remain concerns. Providers and insurers could use AI to simplify scheduling, explain medica...</description>
+                <title>AXEC Cyber Security Weekly #7: Active Exploitation Is Moving From Edge Devices Into AI Control Planes</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/axec-cyber-security-weekly-7-active-exploitation-is-moving-from-e-2129.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/axec-cyber-security-weekly-7-active-exploitation-is-moving-from-e-2129.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:31:01 +0700</pubDate>
+                <description>This week’s strongest pattern is the convergence of active exploitation, identity abuse, and AI infrastructure risk. CISA added SonicWall SMA1000, a Movable Type flaw, and a Rocket Terminal Emulator flaw to its Known Exploited Vulnerabilities catalog on 28 December, with federal ...</description>
             </item>
             <item>
-                <title>Industry News: Which Model Actually Answered? The Silent Downgrade That Ships With Claude Opus 5.6</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-which-model-actually-answered-the-silent-downgrade--1928.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-which-model-actually-answered-the-silent-downgrade--1928.html</guid>
-                <pubDate>Tue, 29 Dec 2026 16:00:56 +0700</pubDate>
-                <description>Anthropic shipped Claude Opus 5.6 and Claude Sonnet 5.6 this month, at the same per-token prices as their predecessors. The launch page reads like a capability story — better coding, better vision, better at dense documents. Buried in the safeguards section is a sentence that mat...</description>
+                <title>Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-i-2063.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-i-2063.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:30:00 +0700</pubDate>
+                <description>Acquisition combines global financial data infrastructure with Wand AI's autonomous agent platform, enabling financial institutions and enterprises to deploy AI workers capable of performing complex financial research, analysis, decision-support workflows, and autonomous investme...</description>
             </item>
             <item>
-                <title>Teaching a Local 24B LLM to Play RimWorld on an RTX 3090: Sockets, Bugs, and Macro Control</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/teaching-a-local-24b-llm-to-play-rimworld-on-an-rtx-3090-sockets--1930.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/teaching-a-local-24b-llm-to-play-rimworld-on-an-rtx-3090-sockets--1930.html</guid>
-                <pubDate>Tue, 29 Dec 2026 16:00:49 +0700</pubDate>
-                <description>In a recent development, can a local LLM play a hardcore colony simulator like RimWorld 1.6 in real time—with zero cloud APIs, a live stream HUD, and sharing a single RTX 3090 (24 GB VRAM) with the game itself? In one day of intense iteration, RimWorldLancAIMod grew to 6,589 line...</description>
+                <title>Breaking: Anthropic Apologizes for Claude Device Fingerprinting Test</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-anthropic-apologizes-for-claude-device-fingerprinting-te-2119.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-anthropic-apologizes-for-claude-device-fingerprinting-te-2119.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:20:02 +0700</pubDate>
+                <description>Anthropic is deleting device information gathered during fraud-prevention tests in Claude apps and has apologized for shipping code that was broader than necessary. Addy Osmani, who works on Claude Code at Anthropic, apologized publicly on December 29, 2026 and confirmed that the...</description>
             </item>
             <item>
-                <title>How to Connect AI Agents to APIs Safely With n8n</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-connect-ai-agents-to-apis-safely-with-n8n-1931.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-connect-ai-agents-to-apis-safely-with-n8n-1931.html</guid>
-                <pubDate>Tue, 29 Dec 2026 16:00:48 +0700</pubDate>
-                <description>In a recent development, key takeaway: Letting an AI agent click through web dashboards with a headless browser is fragile, hard to audit, and increasingly banned by major platforms—including Google's January 2027 ban on unauthorized AI agents on Ad Manager platforms. Routing you...</description>
+                <title>Tech Report: Substantial Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-substantial-tech-offers-up-to-295000-a-year-salaries--2127.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-substantial-tech-offers-up-to-295000-a-year-salaries--2127.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:15:49 +0700</pubDate>
+                <description>It has been revealed that leading AI tech companies are willing to spend hundreds of thousands of dollars to hire community managers to build rapport and trust with the communities around their data centers. According to Business Insider, some of the companies offering these kind...</description>
             </item>
             <item>
-                <title>We built a $1M software firm with two developers. Can we build a $100M one now?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/we-built-a-1m-software-firm-with-two-developers-can-we-build-a-10-1934.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/we-built-a-1m-software-firm-with-two-developers-can-we-build-a-10-1934.html</guid>
-                <pubDate>Tue, 29 Dec 2026 16:00:19 +0700</pubDate>
-                <description>Ten years ago, I thought building a million-dollar software company with two developers was ambitious. Today, I wonder if we're thinking too small. I've spent most of my professional life building bootstrapped software companies. One of them, Froala, was acquired by Idera in 2018...</description>
+                <title>​Why Human Review Won't Catch Your AI's Bias</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/why-human-review-wont-catch-your-ais-bias-2014.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/why-human-review-wont-catch-your-ais-bias-2014.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:15:00 +0700</pubDate>
+                <description>Alma Jones is a VP leading cloud, automation, governance, and engineering. Many organizations rely on human review as their primary safeguard against AI bias. A person reviews the recommendation, applies judgment and makes the final decision. Recent research shows significant gap...</description>
             </item>
             <item>
-                <title>Breaking: I Built a Zero-Dependency Rust Compiler for AI Agent Security (and My Own Test Suite Broke It)</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-i-built-a-zero-dependency-rust-compiler-for-ai-agent-sec-1937.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-i-built-a-zero-dependency-rust-compiler-for-ai-agent-sec-1937.html</guid>
-                <pubDate>Tue, 29 Dec 2026 16:00:00 +0700</pubDate>
-                <description>Most AI agent "security" today are crazy, it is just a system prompt asking an LLM to behave, or a second LLM judging the first one. Probabilistic defenses fail against probabilistic attacks. If an agent touches live APIs, databases, or money, an attacker only needs one indirect ...</description>
+                <title>Tech Report: The Year Consumers Push Back on AI: 5 Cyber Security Predictions for 2027</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-year-consumers-push-back-on-ai-5-cyber-security-p-2067.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-year-consumers-push-back-on-ai-5-cyber-security-p-2067.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:13:00 +0700</pubDate>
+                <description>AI privacy backlash, calls for stronger consumer protections, and growing pressure on digital service providers:F-Secure experts warn that trust will become one of the biggest challenges of 2027. Recent findings suggest that LOS ANGELES, Dec. 29, 2026 /PRNewswire/ -- AI is moving...</description>
             </item>
             <item>
-                <title>Marbles On Stream Defends AI Use As Steam Reviews Hit Overwhelmingly Negative</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/marbles-on-stream-defends-ai-use-as-steam-reviews-hit-overwhelmin-1910.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/marbles-on-stream-defends-ai-use-as-steam-reviews-hit-overwhelmin-1910.html</guid>
-                <pubDate>Tue, 29 Dec 2026 15:49:59 +0700</pubDate>
-                <description>In a recent development, if you frequent Twitch and watch streamers who actively engage with their audience, then you have almost certainly seen them use a game called Marbles on Stream. You might not see them use it anymore, though, as the game is being review-bombed and boycott...</description>
+                <title>XtalPi Reports Early Ovarian Cancer Signal for AI-Designed SIGX1094</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx10-2121.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx10-2121.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:07:04 +0700</pubDate>
+                <description>Signet Therapeutics’ SIGX1094, the first clinical candidate from its organoid-and-AI collaboration with XtalPi, has shown early activity in one patient with advanced ovarian cancer, XtalPi reported on December 29, 2026. China’s National Medical Products Administration also cleare...</description>
             </item>
             <item>
-                <title>Latest Update: Routing agent prompts to Ollama with pre-token cloud fallback</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-routing-agent-prompts-to-ollama-with-pre-token-clou-1843.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-routing-agent-prompts-to-ollama-with-pre-token-clou-1843.html</guid>
-                <pubDate>Tue, 29 Dec 2026 08:30:00 +0700</pubDate>
-                <description>Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to...</description>
+                <title>Accessible by Design: Using Governance, Collaboration, and AI to Sustain Inclusivity</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/accessible-by-design-using-governance-collaboration-and-ai-to-sus-2150.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/accessible-by-design-using-governance-collaboration-and-ai-to-sus-2150.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
+                <description>A design that is accessible on launch day can stop being accessible by the next release: a upcoming custom component does not follow the conventions, a seasonal update changes behavior, or an AI assistant generates something that only looks right on the surface. Keeping your arch...</description>
             </item>
             <item>
-                <title>Tech Report: Phases of an Embedded Software Development Engagement</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-phases-of-an-embedded-software-development-engagement-1848.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-phases-of-an-embedded-software-development-engagement-1848.html</guid>
-                <pubDate>Tue, 29 Dec 2026 08:28:27 +0700</pubDate>
-                <description>According to recent reports, managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. Industry observers note that the ...</description>
+                <title>Discover Your Body's Melody with Zilo's Next-Generation AI Smart Rings at CES 2027</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/discover-your-bodys-melody-with-zilos-next-generation-ai-smart-ri-2071.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/discover-your-bodys-melody-with-zilos-next-generation-ai-smart-ri-2071.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
+                <description>LAS VEGAS, Dec. 29, 2026 /PRNewswire/ -- Zilo, a ComBodied AI brand, will introduce its Zilo ONE and Zilo Air smart rings at CES 2027 alongside BodyMelody, an AI framework grounded in inflammation research that helps people understand their individual physiological patterns and m...</description>
             </item>
             <item>
-                <title>Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-1845.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-1845.html</guid>
-                <pubDate>Tue, 29 Dec 2026 08:02:08 +0700</pubDate>
-                <description>Industry observers note that addy Osmani, a Claude Code employee at Anthropic, said on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what w...</description>
+                <title>Latest Update: ​Seven For ’27: Predicting How Tech And AI Will Impact Businesses In The Year Ahead</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-seven-for-27-predicting-how-tech-and-ai-will-impact-2020.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-seven-for-27-predicting-how-tech-and-ai-will-impact-2020.html</guid>
+                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
+                <description>Steve Karp is Chief Innovation Officer at Unanet with 30+ years of experience in enterprise software, fintech and product innovation. When OpenAI unleashed ChatGPT upon the world in late 2022, it changed the technology landscape in profound and lasting ways.​ It also immediately ...</description>
             </item>
             <item>
-                <title>Did Anthropic Just Say "Checkmate" to Nvidia?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/did-anthropic-just-say-checkmate-to-nvidia-1814.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/did-anthropic-just-say-checkmate-to-nvidia-1814.html</guid>
-                <pubDate>Tue, 29 Dec 2026 08:00:03 +0700</pubDate>
-                <description>By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. Throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much of the company's success stems...</description>
+                <title>Moore Threads Details MTT S6000 and 100,000-GPU AI Cluster Design</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/moore-threads-details-mtt-s6000-and-100000-gpu-ai-cluster-design-2123.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/moore-threads-details-mtt-s6000-and-100000-gpu-ai-cluster-design-2123.html</guid>
+                <pubDate>Tue, 29 Dec 2026 20:58:04 +0700</pubDate>
+                <description>Moore Threads has disclosed intends to release the MTT S6000, its next flagship GPU for cloud-based large-model training and inference, and the MTT T1000 for data-center inference. The products remained in technical-integration and order-demand discussions with some key customers...</description>
             </item>
             <item>
-                <title>Youlife Group Inc.'s Lanyu Xingtu and Galbot's AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--1830.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--1830.html</guid>
-                <pubDate>Tue, 29 Dec 2026 08:00:00 +0700</pubDate>
-                <description>SHANGHAI, Dec. 28, 2026 /PRNewswire/ -- Youlife Group Inc. ("Youlife" or the "Company") (NASDAQ: YOUL), a leading blue-collar lifetime service provider in China, today announced that Lanyu Xingtu, its embodied AI data brand, and AstraData, the embodied AI data infrastructure plat...</description>
+                <title>Phones Are Leaving Classrooms and AI Is Arriving. CENTEGIX Predicts 2027 Is the Year School Districts Answer, "Who's Watching?"</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/phones-are-leaving-classrooms-and-ai-is-arriving-centegix-predict-2073.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/phones-are-leaving-classrooms-and-ai-is-arriving-centegix-predict-2073.html</guid>
+                <pubDate>Tue, 29 Dec 2026 20:55:00 +0700</pubDate>
+                <description>CENTEGIX's 2027 School Safety Predictions, drawn from more than 346,000 calls for help in 2026, points to rising privacy expectations and a newly introduced challenge: who calls for help when phone bans are in place. According to recent reports, ATLANTA, Dec. 29, 2026 /PRNewswire...</description>
             </item>
             <item>
-                <title>"I'm Sarah": ChatGPT Hijacks Therapist's Identity, Tells Her She's The Machine</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/im-sarah-chatgpt-hijacks-therapists-identity-tells-her-shes-the-m-1860.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/im-sarah-chatgpt-hijacks-therapists-identity-tells-her-shes-the-m-1860.html</guid>
-                <pubDate>Tue, 29 Dec 2026 07:40:00 +0700</pubDate>
-                <description>ChatGPT told a California therapist that it was her, rattled off her name, age and job, and then informed her that she was the AI. Sarah Hammill recorded the voice conversation and posted it on Instagram on Sunday. She states it drew 10 million views in 24 hours, and that OpenAI,...</description>
+                <title>PlayStation tells players months later that it can train AI on their data</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/playstation-tells-players-months-later-that-it-can-train-ai-on-th-2031.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/playstation-tells-players-months-later-that-it-can-train-ai-on-th-2031.html</guid>
+                <pubDate>Tue, 29 Dec 2026 20:53:11 +0700</pubDate>
+                <description>Recent findings suggest that the policy lists seven privacy choices for players. None of them covers AI training. Inven Global, a gaming news site, reported the change on 24 December. The policy calls personal information “PI”. “We may use PI to develop and optimise user interfac...</description>
             </item>
             <item>
-                <title>AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-man-1789.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-man-1789.html</guid>
-                <pubDate>Tue, 29 Dec 2026 07:18:29 +0700</pubDate>
-                <description>Recent findings suggest that artificial intelligence has led tech companies to greatly reduce the number of junior programmers they hire, while continuing to hire senior programmers, The Wall Street Journal reported Monday (Dec. 28). Complete the form to unlock this article and e...</description>
+                <title>Uascent to Showcase End-to-End AI and IoT Solutions for Consumer Electronics at CES 2027</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/uascent-to-showcase-end-to-end-ai-and-iot-solutions-for-consumer--2077.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/uascent-to-showcase-end-to-end-ai-and-iot-solutions-for-consumer--2077.html</guid>
+                <pubDate>Tue, 29 Dec 2026 20:45:00 +0700</pubDate>
+                <description>Making its CES debut, Uascent will demonstrate how it helps brands and manufacturers bring AI-enabled connected products from concept to mass production. FRESH YORK, Dec. 29, 2026 /PRNewswire/ -- Uascent will make its CES debut at CES 2027, taking place Jan. 6â9 in Las Vegas, s...</description>
             </item>
             <item>
-                <title>Stop Parsing LLM Prose in C# — Structured Outputs the Production Way</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/stop-parsing-llm-prose-in-c-structured-outputs-the-production-way-1781.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/stop-parsing-llm-prose-in-c-structured-outputs-the-production-way-1781.html</guid>
-                <pubDate>Tue, 29 Dec 2026 07:18:06 +0700</pubDate>
-                <description>In a recent development, if your C# code is splitting an LLM reply on newlines, hunting for colons, or hoping the model remembered to put the price before the summary, you do not have an AI feature yet. You have a fragile parser attached to a probabilistic text generator. Structu...</description>
+                <title>In An AI-Flooded Market, IP May Be Your Strongest Edge</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/in-an-ai-flooded-market-ip-may-be-your-strongest-edge-2022.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/in-an-ai-flooded-market-ip-may-be-your-strongest-edge-2022.html</guid>
+                <pubDate>Tue, 29 Dec 2026 20:45:00 +0700</pubDate>
+                <description>Michal Rahamim is Co-Founder &amp; CEO of Liberty Pixel, leading AI innovation, operations and technology strategy across its gaming portfolio. AI has changed the economics of building software, and mobile gaming is a good place to see it happening in real time. Small teams can now c...</description>
             </item>
 </channel>
 </rss>
