@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "2277",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-fewer-bets-deeper-conviction-lessons-learned-from-managi-2277.html",
-      "title": "Breaking: Fewer Bets, Deeper Conviction: Lessons Learned From Managing Three Venture Funds",
-      "content_text": "Victor Orlovski is founder of R136 Ventures, a Silicon Valley-based VC firm focused on scaling mid- and late-stage B2B and fintech startups. It has been revealed that when we looked at the results of our first venture capital fund, a small number of companies had driven most of the return. Everything else together mattered much less. Industry observers note that this is pretty common in venture capital. Many investors recognize this as the “power law,” and most of us have seen the charts, but wh",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b32d20fd6f44617d3be39a8/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-30T00:45:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2209",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/francesca-eastwood-shares-final-photo-she-took-of-her-dad-clint-e-2209.html",
-      "title": "Francesca Eastwood Shares Final Photo She Took Of Her Dad Clint Eastwood Before His Death",
-      "content_text": "Industry observers note that francesca Eastwood has shared the “last photo” she took of her dad Clint Eastwood shortly before his death on December 22. The poignant image, which you can see above and below, highlights her dad smiling outside on a sunny day. “This is the last photo I took on a film camera he gave me,” she wrote on Instagram alongside the photo. “My dad doesn’t just belong to me he belongs to the whole world,” she continued. “I share him with all the people who carry him in their ",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Clint-Francesca-eastwood.jpg?w=1024",
-      "date_published": "2026-12-30T00:42:34+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2243",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-webb-captures-the-remarkable-transformation-of-a-dy-2243.html",
-      "title": "Industry News: Webb captures the remarkable transformation of a dying star",
-      "content_text": "The James Webb Space Telescope captures a glowing cosmic bow tie that may reveal the dramatic final stages in the life of a star. Today’s Image of the Day features an extraordinary celestial structure that appears to be the product of a star approaching the end of its life. Resembling a glowing cosmic bow tie, the nebula features brilliant orange clouds framed by deep red ridges of gas. At the center of this remarkably symmetrical structure is a small point of light that may hold the key to its ",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29123331/planetary-nebula.jpg",
-      "date_published": "2026-12-30T00:40:13+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2257",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/three-step-cloud-config-audit-2257.html",
-      "title": "Three-Step Cloud Config Audit",
-      "content_text": "Look for instances that are running but doing nothing. Check your monitoring dashboards for CPU and memory usage over the last week. If a server sits at near-zero activity for most of the day, it is not working; it is just costing you money. This often happens with development servers that stay on overnight or with test environments that are forgotten after a sprint. You do not need to delete them immediately, but you must address the state. Ask yourself if this resource is needed twenty-four ho",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feu2luyffzi3mbi4714xm.png",
-      "date_published": "2026-12-30T00:39:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "2258",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-96-less-gpu-energy-and-all-the-evidence-still-there-m-2258.html",
-      "title": "Tech Report: 96% less GPU energy, and all the evidence still there: measuring agent memory with an energy counter",
-      "content_text": "According to recent reports, I build CAP-Shield alone, in Sweden. It is a memory layer for AI agents that never calls a language model itself: it stores what your agent remembers and, for each question, picks what the model should read within a token budget. Your agent and your model do the answering. This post is about how I measure it, because most numbers in this space are hard to compare, and I wanted mine to be checkable. I measured with the GPU's own energy counter (NVML), RTX 4070, llama3",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy7t4j6k0ikmh5pn55w7a.png",
-      "date_published": "2026-12-30T00:38:40+07:00",
+      "id": "2319",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/amd-vs-nvidia-heres-the-deciding-factor-on-which-is-the-better-bu-2319.html",
+      "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
+      "content_text": "By Keithen Drury – Dec 29, 2026 at 6:05PM EST. 10 stocks we like better than Advanced Micro Devices ›. Industry observers note that the debate over whether investors should buy AMD (AMD -1.48%) or Nvidia (NVDA -1.23%) has raged since the artificial intelligence boom kicked off in 2023. While Nvidia's graphics processing units were superior at the start of the megatrend and it has maintained its market share dominance in data center processors, it has experienced its own unique set of problems in",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F078badde214c593a0eaa2ca9e24e01c0cbcf9b5f-5120x2880.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T06:05:02+07:00",
       "language": "en",
       "tags": [
         "Hardware & Chips"
       ]
     },
     {
-      "id": "2247",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-6-lip-and-cheek-tint-elle-editors-love-2247.html",
-      "title": "The $6 Lip and Cheek Tint ELLE Editors Love",
-      "content_text": "Sources indicate that every item on this page was chosen by an ELLE editor. We may earn commission on some of the items you choose to buy. It’s rare to find a product that the entire ELLE beauty team likes. We have vastly different tastes: Some prefer full glam, while others like minimal makeup. A couple of us have blush blindness, and some would rather load up on bronzer. Everyone has a different opinion on lip liner. So when a unicorn product comes along that everyone gives their seal of appro",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/eb76c304-ad3c-42a4-aeaa-120e38ad72d9.jpg?crop=1xw:0.906xh;0xw,0.033xh&resize=1200:*",
-      "date_published": "2026-12-30T00:38:37+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2259",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/another-ml-researcher-fine-tuned-qwen25-coder-15b-on-megabit-the--2259.html",
-      "title": "Another ML Researcher Fine-Tuned Qwen2.5-Coder-1.5B On MegaBit. The Fix Was Two Token Rows.",
-      "content_text": "He trained the model, ran the test, and got nothing back. In a recent development, not bad answers. No tool calls at all. The model would write a sentence about checking a file, or spit out raw JSON with no wrapper, and stop. Zero properly tagged calls. Sources indicate that so he did what anyone would do. He went looking for the bug in his own code. It has been revealed that danyal Khan is a BS AI student and ML researcher. Before he blamed the model, he checked the data. According to recent re",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6j5048obnghqsy51l3ua.png",
-      "date_published": "2026-12-30T00:38:10+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2260",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/we-checked-1713-corporate-domains-for-llmstxt-mcp-cards-robotstxt-2260.html",
-      "title": "We Checked 1,713 Corporate Domains for /llms.txt, MCP Cards, robots.txt, and DNS SPF: Here Is What Changed",
-      "content_text": "Front-end browser extensions and opinion surveys give a distorted picture of how companies wire their marketing stacks and prepare for AI search. To measure real infrastructure directly, we ran a polite live HTTP, robots.txt, /llms.txt, MCP manifest, and DNS TXT check across 1,713 active public corporate domains. We grouped the 1,713 active domains into four cohorts:. We did not bypass bot walls: WAF 403 blocks, rate limits, and timeouts were recorded honestly and excluded from HTML denominators",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F37f03fyr3ga0n7inxffq.png",
-      "date_published": "2026-12-30T00:38:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2261",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-til-getting-the-real-error-behind-androids-generic--2261.html",
-      "title": "Industry News: TIL: Getting the Real Error Behind Android's Generic \"App Not Installed\" Dialog",
-      "content_text": "In a recent development, when you tap a local .apk file directly on an Android phone and something goes wrong, the default system installer is famously unhelpful. Almost every failure collapses into one of two vague messages:. Those prompts hide whether the file is corrupted, signed with a different key, compiled for the wrong CPU architecture, or actually a multi-split bundle wearing the wrong extension. Today I reminded myself how much faster it is to stop guessing on the phone screen and let ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0w7mvfpvba3upvqsff3i.png",
-      "date_published": "2026-12-30T00:37:43+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "2263",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-measured-the-ai-fashion-show-trend-frame-by-frame-with-ffmpeg-2263.html",
-      "title": "I Measured the AI Fashion Show Trend Frame by Frame With ffmpeg",
-      "content_text": "The AI fashion show trend is a December 2026 TikTok trend. One photo becomes a clip where you sit in the front row of a runway show and the camera finds you. Industry observers note that watch it on your phone and two questions come up: is it really one take, and what does the camera do? Here's the answer up front: 302 frames and no cut. The highest scene score, ffmpeg's 0-to-1 number for how different a frame is from the one before it, is 0.134, well below a real edit. I measured a TikTok post ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvbjaeglo43plzpm0ig0b.png",
-      "date_published": "2026-12-30T00:37:31+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "2180",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-everton-vs-man-city-prediction-visitors-to-keep-a-c-2180.html",
-      "title": "Industry News: Everton vs Man City prediction: Visitors to keep a clean sheet after team news revision",
-      "content_text": "Despite the off-pitch uncertainty surrounding the club, Manchester City are continuing to put pressure on Arsenal in the race for the Premier League title. City won 2-1 away at Newcastle United in their last outing and are now just four points behind the Gunners, who dropped points against Crystal Palace. Everton were booed off by their supporters after losing 2-0 at home to Sunderland and are now on a six-game winless run in the Premier League. Everton vs Man City kicks off at 8.15pm GMT on Tue",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/29170032/Everton-vs-Manchester-City.jpg",
-      "date_published": "2026-12-30T00:36:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2264",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-refund-you-cant-prove-is-not-a-refund-failing-closed-on-a-gatew-2264.html",
-      "title": "A refund you can't prove is not a refund: failing closed on a gateway reply, and a retry that won't pay twice",
-      "content_text": "It has been revealed that I work on the backend of a mobility/fintech platform. This is a design note about refunding a card payment: a small operation with a surprising number of ways to lie to you. Built and tested on a release-candidate branch; not in production. Pattern note, not an incident report. Charging a card feels atomic, and refunding feels like the same thing in reverse. It isn't. A refund is a short conversation with the card processor that moves through states: the request is reco",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fham5fuzzsg5eb1nmcfvk.png",
-      "date_published": "2026-12-30T00:36:56+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2266",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/video-encoding-in-the-browser-with-webcodecs-av1-won-on-quality-p-2266.html",
-      "title": "Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEVC",
-      "content_text": "In a recent development, chrome's WebCodecs VideoEncoder lets a web page compress video itself, with no server and no WebAssembly FFmpeg. I asked it for the same 4 seconds of 720p animation in every codec it offers, at the same 2 Mbps target, then decoded each result back with VideoDecoder and measured how close it came to the original frames (PSNR). Short answer: in Chrome 159 on a Windows laptop, AV1 gave the sharpest picture (35.0 dB) in 18% fewer bytes than H.264 (33.2 dB). VP9 by default us",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpevjm4sqw029bdincpjl.jpg",
-      "date_published": "2026-12-30T00:36:42+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2267",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-modelling-a-water-purifierbidet-visit-care-firm-in-pl-2267.html",
-      "title": "Tech Report: Modelling a water purifier·bidet visit-care firm in plain JS: 3 tracks, coder visit slots, leak loss",
-      "content_text": "A water purifier, bidet, air purifier and coffee machine visit-care company — a rental-care agency or home-care provider — does not have one revenue line. It has three, and each leaks differently: the monthly visit-check and filter-replacement retainer per unit, the one-off services of dismantle deep-cleaning, relocation re-installation and leak/breakdown A/S repair call-outs, and the filter·consumable·parts line. Then there are the losses the price list never shows: contract churn, price conces",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1dabv6wexgo6ri6yk0s9.png",
-      "date_published": "2026-12-30T00:36:36+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2254",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-british-museum-chair-defends-taking-private-sponsor-2254.html",
-      "title": "Industry News: British Museum Chair Defends Taking Private Sponsorships: ‘The Taxpayer’s Not Going to Cough Up’",
-      "content_text": "The historic Bayeux Tapestry exhibition has been a boon for the British Museum, both in sold-out tickets and public image, which has taken several hits in recent years. These notably include a 2023 scandal over a staff member accused of stealing and selling artifacts, contested artworks in its collection such as the Parthenon marbles and colonial-era items, as well as accepting controversial private donations. It has been revealed that speaking about the latter to the New York Times, British Mus",
-      "image": "https://www.artnews.com/wp-content/uploads/2024/04/GettyImages-1741290765.jpg?w=1024",
-      "date_published": "2026-12-30T00:36:33+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2186",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-romano-reveals-man-utds-stance-on-loaning-dorgu-in-ja-2186.html",
-      "title": "Tech Report: Romano Reveals Man Utd's Stance on Loaning Dorgu in January",
-      "content_text": "Manchester United are expected to be busy on both the incoming and outgoing fronts in the January transfer window, as they look to tweak Mauricio Pochettino's squad ahead of the second half of the season. Industry observers note that the Red Devils comfortably saw off Nottingham Forest on Sunday afternoon, moving them out of the relegation zone for the first time in over a month. While they're moving in the right direction regarding their pursuit of Premier League survival, the Old Trafford hier",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/11/mauricio-pochettino-looks-glum-after-manchester-united-lose-4-0-at-home-to-brentford.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T00:36:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2185",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-sky-sports-arsenal-considering-shock-january-move-f-2185.html",
-      "title": "Latest Update: Sky Sports: Arsenal Considering Shock January Move For Amad Diallo",
-      "content_text": "Arsenal are intent on bolstering their forward line in the January transfer window, as they look to provide Mikel Arteta with more attacking firepower for the second half of the season. Industry observers note that the Gunners are in a commanding position in the Premier League table, four points clear of Manchester City in second place, although some alarming recent performances have raised doubts about Arteta's team's ability to last the course in multiple competitions. Harbouring dreams of an ",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/10/mixcollage-27-oct-2026-09-35-pm-6821.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T00:36:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2184",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/newcastle-make-lucrative-offer-to-sign-mateo-kovacic-in-january-2184.html",
-      "title": "Newcastle 'Make Lucrative Offer' to Sign Mateo Kovacic in January",
-      "content_text": "Newcastle United are looking to bolster their squad in the January transfer window, and Matthias Jaissle has identified what he wants to be able to get it done. The Magpies have had a mixed season so far under the German manager, who replaced Eddie Howe in the summer just weeks before the campaign began, and at the moment find themselves 10th in the table following a defeat to Enzo Maresca's side on Boxing Day. The boss wants to see reinforcements brought into the side to help him take the team ",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/09/mixcollage-14-sep-2026-09-38-pm-6678.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T00:36:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2183",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-thomas-frank-loves-him-crystal-palace-eyeing-move-t-2183.html",
-      "title": "Latest Update: Thomas Frank Loves Him: Crystal Palace Eyeing Move to Sign Conor Gallagher",
-      "content_text": "Crystal Palace are planning to be active in the January transfer window as they look to strengthen their squad and avoid relegation. The Eagles have seen their performances improve in recent weeks under Thomas Frank, since he replaced Pierre Sage, and they have been able to go unbeaten in their last four Premier League games, including a draw with Arsenal and win over Man Utd, while also reaching the EFL Cup semi-finals. But now there is hope that they can reinforce their squad with some added q",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-28-dec-2026-07-53-am-5211.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T00:36:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2268",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/essential-market-validation-playbook-for-saas-leaders-2268.html",
-      "title": "Essential Market Validation Playbook for SaaS Leaders.",
-      "content_text": "How to test customer demand, understand buying behaviour and build a SaaS business around problems people are willing to pay to solve. It has been revealed that A SaaS product can look promising during development meetings and still struggle to attract its first paying customers. The idea might sound useful, the features might be technically impressive, and the team might be confident about its potential. But none of these factors guarantees that businesses are willing to pay for it. This is exa",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5t57d9nfp72drzng5g19.png",
-      "date_published": "2026-12-30T00:36:12+07:00",
+      "id": "2320",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/why-micron-stock-keeps-falling-2320.html",
+      "title": "Why Micron Stock Keeps Falling",
+      "content_text": "By Johnny Rice – Dec 29, 2026 at 6:05PM EST. 10 stocks we like better than Micron Technology ›. Micron Technology (MU -4.54%) stock fell 4.5% on Tuesday, Dec. 29, 2026, after a latest forecast said the run-up in memory chip prices is about to lose some steam. The S&P 500 and the Nasdaq Composite fell 0.3% and 0.6%, respectively. NASDAQ · As of 4:00 PM ET 12/29/26. In a press release this morning, the research firm TrendForce noted it expects prices for DRAM -- the advanced memory AI servers are ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1d0bf32608683d386a8318411892f45ba5032732-1280x853.png&w=1200&op=resize",
+      "date_published": "2026-12-30T06:05:01+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "2172",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/can-iraqs-crackdown-on-kataib-hezbollah-help-lebanon-2172.html",
-      "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-      "content_text": "To the casual observer, recent protests and violence in Lebanon and Iraq look similar. Recent findings suggest that in both countries, a paramilitary group supported by Iran and going by the name Hezbollah is challenging the government. And in both countries, that government is trying to disarm or sideline the group. Industry observers note that because of this, some have said the outcome in one country could offer lessons for the other. But others point out major differences in the details of w",
-      "image": "https://static.dw.com/image/80299984_6.jpg",
-      "date_published": "2026-12-30T00:33:59+07:00",
+      "id": "2285",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-suki-ewers-mazzy-star-co-founder-dies-at-66-2285.html",
+      "title": "Tech Report: Suki Ewers, Mazzy Star Co-Founder, Dies at 66",
+      "content_text": "In a recent development, suki Ewers, a founding member of Mazzy Star who served as a guitarist, keyboardist and multi-instrumentalist with the group, has died, the group announced on Tuesday. She was 66. The band didn’t disclose a cause of death. It has been revealed that “We have lost a true artist,” the group said in a social media post, revealing that Ewers died on Sunday. “Yesterday morning we said goodbye to the amazingly talented Suki Ewers. She brought so much beauty and joy to so many pe",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Suki-Ewers-Getty-H-2026.jpg?w=1296&h=730&crop=1",
+      "date_published": "2026-12-30T06:04:37+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2255",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/gianfranco-benedetti-dealer-who-carried-arte-povera-to-the-world--2255.html",
-      "title": "Gianfranco Benedetti, Dealer Who Carried Arte Povera to the World, Has Died at 77",
-      "content_text": "Gianfranco Benedetti, an integral figure in the global expansion of the postwar Italian art movement known as Arte Povera, died on Christmas Eve at the age of 77. His death was revealed by Galleria Christian Stein, the Milan-based gallery for which he worked since 1971, and Magazzino Italian Art, the private museum in upstate New York whose collection owes in part to Benedetti’s consultation and relationship with collectors Nancy Olnick and George Spanu. Benedetti was born in Alcamo, Sicily, in ",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/12/IMG20261227113608265.jpg?w=1024",
-      "date_published": "2026-12-30T00:33:57+07:00",
+      "id": "2364",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-i-filtered-593-raw-sec-edgar-form-d-filings-down-to-100-opera-2364.html",
+      "title": "How I Filtered 593 Raw SEC EDGAR Form D Filings Down to 100 Operating Startups (+ Live DNS/MX Checks) in Python",
+      "content_text": "Every day, US companies that raise private capital file Form D with the SEC. Unlike Crunchbase or press releases, Form D hits efts.sec.gov and sec.gov/Archives for free, with no API key, and before most funding rounds hit the news. The catch? Raw Form D is mostly noise: roughly 80%+ of filings are hedge funds, VC funds, SPVs, blocker entities, and duplicate amendments (D/A). Here is the exact zero-dependency Python pipeline I built to turn 593 raw December 2026 Form D filings into 100 clean, ope",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmckkyfkzpcjpwuypjk3y.png",
+      "date_published": "2026-12-30T06:04:33+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "2366",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/modelling-a-construction-equipment-rental-fleet-in-plain-js-3-tra-2366.html",
+      "title": "Modelling a construction-equipment rental fleet in plain JS: 3 tracks, utilisation, downtime",
+      "content_text": "A construction-equipment rental company does not have one revenue line. It has three, and each behaves differently: equipment rental (excavator and heavy-machinery daily hire, forklift and aerial-work-platform daily hire, generator and compressor daily hire, plus long-term monthly contracts billed per unit-month), operator-attended work (operator-included daily hire, site contracting and works jobs, night, holiday and emergency call-outs), and transport, maintenance and parts (haulage and return",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh5xrijz0big4rekom8rj.png",
+      "date_published": "2026-12-30T06:04:11+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2188",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/iraola-remains-confident-in-liverpool-attack-despite-costly-misse-2188.html",
-      "title": "Iraola remains confident in Liverpool attack despite costly missed chances",
-      "content_text": "Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Andoni Iraola urged his Liverpool team to keep creating chances amid their recent struggles in front of goal in the Premier League ahead of taking on Aston Villa. Liverpool make the trip to Villa Park on Wednesday to take on Unai Emery's side who are unbeaten in their last 13 Premier League games (W7 D6). The Reds arrive into the clash following a 1-1 draw with Hull City, with John Egan's 60th-minute go",
-      "image": "https://www.soccernews.com/og/og-image.png",
-      "date_published": "2026-12-30T00:33:37+07:00",
+      "id": "2339",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-china-is-using-7300-tons-of-molten-salt-to-make-roo-2339.html",
+      "title": "Industry News: China is using 7,300 tons of molten salt to make room for wind and solar",
+      "content_text": "A coal-fired power plant in China can now go for more than six hours without sending a single kilowatt-hour of electricity to the grid, freeing up space for wind and solar – all while continuing to heat people’s homes. State-owned power giant China Datang Corporation confirmed that China’s first “zero-power” grid connection project came online on December 5 at its Wangtan coal-fired power plant in Tangshan, in northern China’s Hebei province. So why not just shut down the coal-fired unit when th",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/37c0ee7c-54ea-4c54-8395-af1a85b1760c.jpeg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2026-12-30T06:03:57+07:00",
       "language": "en",
       "tags": [
-        "General"
+        "Business & Policy"
       ]
     },
     {
-      "id": "2224",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-best-places-to-take-photos-in-silver-palace-2224.html",
-      "title": "Latest Update: Best Places To Take Photos In Silver Palace",
-      "content_text": "Recent findings suggest that being a detective in Silver Palace means you're always looking for clues, but it's worth looking up from them every now and then. Silvernia is, after all, a very lovely Victorian city surrounded by water, where the flowers are in bloom just a few streets away from your next crime scene. According to recent reports, some of the most beautiful locations in the city are at their best after dark, when the whole street is lit up, while others are better viewed on a cloudl",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/silver-palace-an-image-showing-gucia-near-the-umi-branch-in-silver-palace.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T00:31:41+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2281",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/ftse-100-edges-higher-to-extend-winning-streak-2281.html",
-      "title": "FTSE 100 edges higher to extend winning streak",
-      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. London’s FTSE 100 drifted in and out of positive territory to end marginally higher in a tepid start to another holiday-shortened week, with geopolitical nerves keeping a lid on sentiment. Financial markets in London were closed on Monday. They will shut early on Thursday and remain closed on Friday. In a recent development, the FTSE 100 index edged up 7.47 points, 0.1%, at 1",
-      "image": "https://static.independent.co.uk/2026/12/29/17/d206609de3c11ea51d2e669838fa085eY29udGVudHNlYXJjaGFwaSwxNzk4NjUxMjA1-2.34323554.jpg?width=1200&height=800&crop=1200:800",
-      "date_published": "2026-12-30T00:31:15+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2245",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/nearly-100-baskin-robbins-locations-have-closed-as-fans-question--2245.html",
-      "title": "Nearly 100 Baskin-Robbins Locations Have Closed As Fans Question Prices &amp; Quality",
-      "content_text": "If you grew up on Baskin-Robbins mint chip ice cream, this one hits hard. The iconic ice cream chain is less prevalent than it used to be, and I, for one, am not happy about it. According to ScrapeTable, nearly 100 locations have closed this year—over 15 in November alone. According to recent reports, unfortunately for those with a keen sense of nostalgia, these closures reflect a broader trend among chain restaurants: they’re struggling. If it seems like many of your favorite childhood chains a",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/ac01f1e9-0e98-4a60-a130-dc3c779a96be.jpeg?crop=0.507xw:0.532xh;0.293xw,0.219xh&resize=1200:*",
-      "date_published": "2026-12-30T00:30:48+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2256",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/usgs-cameras-captured-record-setting-klauea-volcanic-eruption-2256.html",
-      "title": "USGS Cameras Captured Record-Setting Kīlauea Volcanic Eruption",
-      "content_text": "In Hawaiʻi, Kīlauea’s latest summit eruption lasted just two hours on December 28—setting a record for the shortest fountaining episode of its ongoing sequence while delivering its highest peak lava effusion rate. Industry observers note that episode 59 of Kīlauea’s ongoing summit eruption began around 6:15 a.m. HST on December 28 and ended at 8:15 a.m., driven by continuous lava fountaining from the southwest vent. Despite its brevity, the event was intense, launching molten lava roughly 650 fe",
-      "image": "https://petapixel.com/assets/uploads/2026/12/USGS-LiveCam-Kilauea-Eruption-Dec-28-2026-PetaPixel-Cover.jpg",
-      "date_published": "2026-12-30T00:30:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2212",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-cbs-confirmed-the-end-of-fire-countrys-perplexing-r-2212.html",
-      "title": "Latest Update: CBS Confirmed The End of Fire Country's Perplexing Run",
-      "content_text": "It always felt like Fire Country was playing with fire. From the moment it premiered on CBS, Max Thieriot stood out as a leading man to watch out for, helping the series carve out an oddly fascinating space on network television. It was loud, melodramatic, and unapologetically over-the-top, and audiences have not been able to look away. According to recent reports, while the series has been marked by wild character exits and creative swings, it wasn't those that astounded the most in Fire Countr",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-design-2026-12-28t162404-935.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T00:30:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2210",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/nathan-fillions-the-rookie-is-officially-2026s-most-watched-serie-2210.html",
-      "title": "Nathan Fillion’s ‘The Rookie’ Is Officially 2026’s Most-Watched Series",
-      "content_text": "Industry observers note that out of all the roles Nathan Fillion has taken on throughout his career, not many have had the same impact as John Nolan, who he’s played for almost 10 years now on The Rookie. Fillion suited up as John Nolan for the first time all the way back in 2018, and he’s soon to do so again when the ninth season of The Rookie arrives on ABC early in the new year. Although there’s still over a week until the Season 9 premiere of The Rookie, this hasn’t stopped fans from asking ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-rookie-nathan-fillion-seson-8.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T00:30:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2193",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/alphabet-vs-apple-which-ai-stock-is-the-better-buy-for-2027-and-b-2193.html",
-      "title": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
-      "content_text": "By Patrick Sanders – Dec 29, 2026 at 12:30PM EST. 10 stocks we like better than Alphabet ›. Sources indicate that I have a lot of confidence in Alphabet (GOOG -0.88%) (GOOGL -1.02%) and Apple (AAPL -0.33%) -- two stocks that I've identified as my top two picks among the \"Magnificent Seven\" stocks. But as much as I like Apple's prospects for incorporating artificial intelligence (AI) into its products, I think investors are getting a much better deal right now by purchasing Alphabet stock. Recent",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbead1e33b915a320977b10aec29937933f19267b-1290x860.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T00:30:02+07:00",
+      "id": "2367",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/blocking-gptbot-does-not-remove-you-from-chatgpt-search-16-ai-cra-2367.html",
+      "title": "Blocking GPTBot does not remove you from ChatGPT search. 16 AI crawlers, sorted by what they do",
+      "content_text": "A lot of robots.txt files have a block like this, added when \"stop AI training on my content\" was the advice of the month:. Industry observers note that that is a fine choice. But GPTBot is OpenAI's training crawler. The one that indexes pages for ChatGPT's search answers is a different bot, OAI-SearchBot. If you block everything with \"AI\" in its name, you may be opting out of being quoted when you only meant to opt out of training. In a recent development, I keep a list of these for a tool I bu",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjlmg9zrztbdd46huimlw.png",
+      "date_published": "2026-12-30T06:03:08+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
+      ]
+    },
+    {
+      "id": "2368",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/oxlint-vs-eslint-the-same-bugs-until-oxlint-goes-quiet-2368.html",
+      "title": "Oxlint vs ESLint: the same bugs, until Oxlint goes quiet",
+      "content_text": "ESLint finds 111 floating promises in Excalidraw's source. Oxlint, with the same rule switched on, finds 54. Delete one line from tsconfig.json and Oxlint finds all 111, each at the line and column ESLint gives. Sources indicate that so on bugs caught, Oxlint vs ESLint is a tie, as long as Oxlint's type-aware rules run. They're the rules that ask TypeScript what a value is, and they catch the missing await your agent left in. They are off by default, and when they don't run, the lint step can st",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ffullstack.school%2Fdevto%2Fcover%2Foxlint-vs-eslint.png",
+      "date_published": "2026-12-30T06:02:07+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2369",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-displayport-vs-hdmi-for-gaming-laptop-which-should-you-u-2369.html",
+      "title": "Breaking: DisplayPort vs HDMI for Gaming Laptop: Which Should You Use?",
+      "content_text": "Originally published on geekblender.com. It has been revealed that the DisplayPort vs HDMI for gaming laptop decision usually starts with a simple question: which port on your laptop can deliver the resolution, refresh rate, and features of your external monitor? Neither connector is universally better. A laptop may have a full-size HDMI port, a USB-C port with DisplayPort video, or both. The graphics hardware and monitor determine which connection is practical. This guide focuses on connecting ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fek30mt7lmw8ma5elef01.png",
+      "date_published": "2026-12-30T06:00:32+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "2344",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/algorand-faces-resistance-at-011-needs-a-breakout-here-to-establi-2344.html",
+      "title": "Algorand faces resistance at $0.11 – Needs a breakout HERE to establish uptrend",
+      "content_text": "In a recent development, on Monday, the 28th of December, Algorand [ALGO] rallied by 4.2% for the day as Bitcoin [BTC] tried to climb back above $50k. In recent hours of trading, a BTC setback has affected crypto market sentiment. As a result, ALGO’s upward momentum has stalled and begun to turn bearish. It was not wholly tied to BTC, as the altcoin faced resistance at a local supply zone around $0.11. According to recent reports, algorand has been working toward digital security in a quantum ag",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/ALGO-Featured-e1798544146264.webp",
+      "date_published": "2026-12-30T06:00:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2334",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/fantasy-books-better-than-the-stormlight-archive-2334.html",
+      "title": "Fantasy Books Better Than The Stormlight Archive",
+      "content_text": "Industry observers note that brandon Sanderson's The Stormlight Archive is an extraordinary achievement in modern epic fantasy. Its immense scope, intricate magic, memorable characters, and carefully planted revelations have made Roshar one of the genre's most compelling worlds. Calling another series \"better\" is inevitably subjective, and this list is not an argument against Sanderson's work, as it is amazing and well worth reading. Rather, these books excel in different areas, as some offer ol",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-stormlight-archive-by-brandon-sanderson-artwork.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T06:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2332",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/did-cliff-booth-die-his-fate-final-line-in-the-further-mis-advent-2332.html",
+      "title": "Did Cliff Booth Die? His Fate & Final Line In The Further Mis-Adventures Of Cliff Booth Explained",
+      "content_text": "Warning: This article contains SPOILERS for The Further Mis-Adventures of Cliff Booth.Brad Pitt returns for more misadventures as Cliff Booth in the fittingly titled The Further Mis-Adventures of Cliff Booth, but the movie leaves his ultimate fate rather ambiguous. Set eight years after Once Upon A Time... in Hollywood's ending saw Cliff and Rick Dalton killing members of the Manson Family, Cliff is now mostly out of the stuntman business, instead working various jobs: bartender, fixer, movie th",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/cliff-booth-brad-pitt-in-a-burning-bar-in-the-further-mis-adventures-of-cliff-booth-96272631d7424ef2e4eaab5585030840.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T06:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2329",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-nathan-fillions-rookie-spinoff-crossover-further-fran-2329.html",
+      "title": "Tech Report: Nathan Fillion’s Rookie Spinoff Crossover & Further Franchise Returns Get Newly introduced Details From Star",
+      "content_text": "Will The Rookie be crossing over with its newest spinoff? Sources indicate that franchise newcomer Jay Ellis, who stars as Alex Holland in The Rookie: North, has offered new details on Nathan Fillion's potential return on the upcoming spinoff, as well as the crossover potential it holds. The Rookie: North's story follows Alex as a newcomer to the Pierce County Police Department in Washington, joining after a harrowing break-in that gives him a newfound goal in life. While the show is centered ar",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/nolan-in-the-rookie-6.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T06:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2349",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/why-the-ge9xs-fan-diameter-is-such-a-breakthrough-for-aviation-2349.html",
+      "title": "Why The GE9X’s Fan Diameter Is Such A Breakthrough For Aviation",
+      "content_text": "It has been revealed that the General Electric GE9X is not just famous because it is larger. Rather, the aircraft is becoming exceptionally noteworthy for its massive fan blade, which pushes jet-engine efficiency to its absolute limits. It is entering a new bracket of engine efficiency, changing how aerospace engineers think about thrust generation to begin with. Instead of relying on smaller fans that accelerate a small mass of air promptly, the GE9X moves air much more slowly, boosting overall",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/05/ge9x.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T06:00:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2370",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/shared-hosting-to-cloud-hosting-migration-checklist-2370.html",
+      "title": "Shared Hosting to Cloud Hosting Migration Checklist",
+      "content_text": "Originally published on techialogy.com. A shared hosting to cloud hosting migration checklist helps you move a website without discovering critical dependencies after the domain changes. The task is not simply copying folders. You need a working copy of the application, a recoverable database, a clear DNS plan, and a way to catch problems before visitors encounter them. For a WordPress publisher or small business, a structured move can turn a stressful change into a series of manageable checks. ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fje2u9s65q5v0ie1sdmqw.png",
+      "date_published": "2026-12-30T06:00:19+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2371",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/cut-cloudflare-r2-storage-costs-move-cold-data-keep-the-abort-rul-2371.html",
+      "title": "Cut Cloudflare R2 Storage Costs: Move Cold Data, Keep the Abort Rule",
+      "content_text": "Before R2 Standard storage rises to $0.0185 per GB-month (one gigabyte kept for one month), cut R2 storage costs by finding the bytes nobody reads.[1]. Quick start: Find the Standard bytes in prefixes you read less than once a month, and move them to Infrequent Access with a lifecycle rule. Save the current rules first: replacing them drops R2’s default 7-day abort rule. The number is the total bytes of Standard objects under backups/; on R2, set the AWS CLI region to auto first.[2]. How we test",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbcab3q8gppz2w2sw0c82.png",
+      "date_published": "2026-12-30T06:00:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2375",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/attitude-is-everything-jim-rohn-2375.html",
+      "title": "Attitude is Everything | Jim Rohn",
+      "content_text": "The process of human change begins within us. We all have tremendous potential. We all desire good results from our efforts. Most of us are willing to work hard and pay the price that success and happiness demand. Each of us has the ability to put our unique human potential into action and to acquire the desired result. But the one thing that determines the level of our potential, that produces the intensity of our activity, and that predicts the quality of the result we receive is our attitude.",
+      "image": "https://cdn.propertyupdate.com.au/wp-content/uploads/2025/09/ChatGPT-Image-Aug-19-2025-01_42_57-PM-1038x692.png",
+      "date_published": "2026-12-30T06:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2358",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/metlife-pet-insurance-review-one-policy-for-three-pets-but-pricey-2358.html",
+      "title": "MetLife Pet Insurance Review – One Policy for Three Pets, but Pricey for One",
+      "content_text": "In a recent development, get a quote from MetLife Pet Insurance if you have two or three dogs or cats, because its Family Initiative puts them all on one policy with one deductible. With just one pet, compare other insurers first, since MetLife’s quotes tend to run higher than most. Look elsewhere if you need the insurer to pay your vet directly. Industry observers note that two dogs and a cat can share one MetLife policy, called a Family Proposal, that the tech giant says costs less than three ",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/metlife-logo.webp",
+      "date_published": "2026-12-30T06:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2350",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-yellowstones-bison-survive-winter-from-coats-that-keep-snow-f-2350.html",
+      "title": "How Yellowstone’s bison survive winter, from coats that keep snow from melting to heads that plow through it",
+      "content_text": "Discover how Yellowstone's bison survive brutal winter storms using thick insulating coats, powerful snow-clearing heads, and energy-saving adaptations. When a blizzard rolls across Yellowstone, many animals look for shelter. Bison often stay right where they are, standing in the open with snow piling up on their backs. Recent findings suggest that that snow is a clue to how they survive. A bison’s winter coat insulates so well that body heat does not escape to melt it, the National Park Service",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29174954/bison-winter-survival-yellowstone-shutterstock_1m.jpg",
+      "date_published": "2026-12-30T06:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2325",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/dabble-promo-code-yahoobonus-up-to-50-deposit-match-tuesday-nhl-p-2325.html",
+      "title": "Dabble Promo Code YAHOOBONUS: Up to $50 Deposit Match + Tuesday NHL Player Picks",
+      "content_text": "In a recent development, the Dabble promo code YAHOOBONUS gives you a 100% deposit match up to $50, paid as bonus cash. Use it on the three NHL predictions below for Tuesday's lineup of games. Use Dabble promo code YAHOOBONUS for 100% deposit match up to $50. BONUS CASH. NON-WITHDRAWABLE. CONDITIONS APPLY. SEE T&CS. Applicable to US customers only. Must be 18+ (21+ in MA, IL, AZ, VA & 19+ in NE) and present in a US state where Dabble operates. Concerned with your play? Call 1-800-GAMBLER or visi",
+      "image": "https://s.yimg.com/lo/mysterio/api/e12a220636c993d191a4a7fb0da833e5435e1182b177a2a38addd6a3e42ddca6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fyahoo-feature-images-dabble-promo-code-120826_9474.jpg",
+      "date_published": "2026-12-30T06:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2283",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/what-apples-icloud-link-checks-could-mean-for-your-security-2283.html",
+      "title": "What Apple's iCloud link checks could mean for your security",
+      "content_text": "Apple will check public iCloud links for \"harmful content\" in iOS 27.3 — but the organization won't say what counts. Apple is cracking down on harmful iCloud links, and it could have major consequences for your security. With the firm's iOS 27.3 update, Apple will now audit any public iCloud link for \"harmful content.\" The policy applies to iOS, iPadOS, macOS and visionOS devices, and includes links to photos in iCloud Photos and files in your iCloud Drive. Typically, you have two privacy option",
+      "image": "https://www.engadget.com/img/gallery/what-apples-icloud-link-checks-could-mean-for-your-security/l-intro-1797612019.jpg",
+      "date_published": "2026-12-30T06:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "2374",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost--2374.html",
+      "title": "21 Million Consumers Let AI Triage Bills While Hidden Terms Cost Providers Cash",
+      "content_text": "Roughly 21 million adults in the United States living paycheck to paycheck have turned to artificial intelligence to decide which bill gets paid first when cash runs short, according to the PYMNTS Intelligence report “Pay Me First: How AI Picks Which Bills Win,” the December edition of the Paycheck-to-Paycheck Report. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. Many billers are losing the contest before a human e",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/bills-AI-consumer-spending.jpeg",
+      "date_published": "2026-12-30T05:59:22+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2304",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-daniel-farke-pleased-to-see-leeds-uniteds-hunger-agai-2304.html",
+      "title": "Tech Report: Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City",
+      "content_text": "A Dominic Calvert-Lewin penalty, and goals from James Justin, Nico Elvedi and two from Anton Stach saw the Whites to a victory which takes them to 30 points this season and puts them fourth in the Premier League. And despite the margin of victory, manager Farke was keen to stress how hard Hull are to beat. Did you know with a Digital subscription to Yorkshire Post, you can get access to all of our premium content, as well as benefiting from fewer ads, loyalty rewards and much more. \"Every point ",
+      "image": "https://www.yorkshirepost.co.uk/webimg/b25lY21zOjhkYzY2YWVjLWExZDQtNDkzNS05ODA3LTliNWJlYWMyYTZkNTo2MGM5ZWZlZi02Y2E1LTRhYzItYWM0MC1iMDQ0MmFmNmUwYmY=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
+      "date_published": "2026-12-30T05:58:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2327",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/elizabeth-holmes-gets-new-hearing-as-legal-team-tries-to-overturn-2327.html",
+      "title": "Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction",
+      "content_text": "Recent findings suggest that theranos founder Elizabeth Holmes‘ request to overturn her conviction of fraud is moving forward after the federal judge overseeing her case set a upcoming hearing for Feb. 19 on Tuesday, according to People. Her lawyers are appealing to Judge Edward Davila to vacate the three counts of wire fraud and one of wire fraud conspiracy that led to her nine-year prison sentence. Holmes was convicted of duping investors into giving her manufacturer Theranos money to fund a d",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/elizabeth-holmes-bid-to-overturn-continues.jpg?w=1600&h=900&crop=1",
+      "date_published": "2026-12-30T05:58:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2372",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-2372.html",
+      "title": "An AI checker called 300 words 100% AI and the full essay around them 100% human",
+      "content_text": "Industry observers note that freddie deBoer gave an AI checker about 300 words from his own old essay, and it said a machine wrote every one of them. He states he never uses AI for his writing. I would not change a word to fix that score, and what happened to the rest of his essay indicates why. According to recent reports, the obvious remedy is to rewrite the flagged part and check again. But deBoer also gave the checker the whole essay, about 5,000 words with the flagged part still inside. It ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9slu73a4q12o4d1xwmw7.png",
+      "date_published": "2026-12-30T05:58:07+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2373",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-i-rebuilt-my-city-as-a-driving-game-167-drives-late-2373.html",
+      "title": "Industry News: I Rebuilt My City as a Driving Game. 167 Drives Later, Only 10 Cars Have Parked.",
+      "content_text": "It has a Roman gate, live rain and a police roadblock. It also has exactly one parking space. Recent findings suggest that there is a Roman gate in Trier called the Porta Nigra. It is more than 1,800 years old, people travel a long way to see it, and you can't drive a car through it. Recent findings suggest that this is completely reasonable. I would like the city to know that I respect it. Narrator: They did not respect it. They opened a code editor. Play it here: Porta Nigra Drive. Industry ob",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftqq8t3idonxkt8kltyia.png",
+      "date_published": "2026-12-30T05:57:37+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2360",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/lively-hsa-review-2027-fees-investing-and-interest-rates-2360.html",
+      "title": "Lively HSA Review 2027: Fees, Investing and Interest Rates",
+      "content_text": "A health savings account (HSA) can be one of the best places to put money for medical costs, now or in retirement. But the provider you pick decides what you pay in fees, what your cash earns and how you invest. Lively is a well-known option you can open on your own, with or without an employer. Recent findings suggest that we checked Livelyâs pricing page, help center, outside ratings and IRS rules on December 29, 2026. We didnât open an account for this review, so itâs based on those sou",
+      "image": "https://wellkeptwallet.com/wp-content/uploads/2026/12/lively-hsa-review-featured.jpg",
+      "date_published": "2026-12-30T05:57:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2336",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-hbos-the-wire-casts-20-year-reunion-turns-into-a-racial--2336.html",
+      "title": "Breaking: HBO's The Wire Cast’s 20-Year Reunion Turns Into A Racial Profiling Nightmare",
+      "content_text": "The Wire celebrated a major milestone with a reunion photoshoot, but the momentous occasion turned into an ironic moment of racial profiling for the cast. Sources indicate that premiering in 2002 with stars Dominic West, Idris Elba, John Doman, Lawrence Gilliard Jr., Frankie R. Faison, Wood Harris, Deirdre Lovejoy, Andre Royo, Sonja Sohn, Wendell Pierce and Lance Reddick, The Wire takes place in Baltimore, Maryland, and centers on the city's relationship with the police and how law enforcement a",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/the-wire_e52dab.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T05:55:48+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2303",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/colchester-united-boss-danny-cowley-praises-jack-payne-after-craw-2303.html",
+      "title": "Colchester United boss Danny Cowley praises Jack Payne after Crawley Town win, Blackwell frustrated",
+      "content_text": "Payne scored twice and made another, as the U’s claimed a vital victory to move five points clear of the relegation zone. Recent findings suggest that colchester boss Cowley mentioned: “I thought Jack was terrific – he was really good tonight. We knew the magnitude of the game. Did you know with an ad-lite subscription to SussexWorld, you get 70% fewer ads while viewing the news that matters to you. “We let ourselves down at Barnet on Boxing Day and I’m not used to my teams playing poorly twice ",
+      "image": "https://www.sussexexpress.co.uk/webimg/b25lY21zOjIzNTgyOTYwLTNlODMtNDhjYy05Yzc4LTFlMzIyMzNiMjFmMzo0YTYwYzQxNy0xOGI4LTQ2ZDctYjQ4MS05YzlkZDY1YjBiYjY=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
+      "date_published": "2026-12-30T05:55:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2330",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-we-officially-ranked-the-8-best-movies-set-in-space-2330.html",
+      "title": "Industry News: We Officially Ranked the 8 Best Movies Set in Space",
+      "content_text": "In a recent development, movies set in space always invite a sense of wonder and adventure. From distant galaxies and mysterious alien civilizations to dangerous missions and the challenges of surviving beyond Earth, these films take audiences on extraordinary journeys. One of cinema's biggest franchises is set in a galaxy far, far away and most of the audience loves it. The movies that play in this particular sandbox often use its setting for something personal or something spectacular, and mos",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/moon.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T05:55:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
       ]
     }
   ]
