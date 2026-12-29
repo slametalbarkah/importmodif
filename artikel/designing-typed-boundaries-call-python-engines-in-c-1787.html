@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designing Typed Boundaries: Call Python engines in C#</title>
+    <meta name="description" content="Sources indicate that blazor applications often require heavy computation that web browsers cannot handle efficiently. Scientific engines in Python excel a">
+    <meta name="keywords" content="designing, typed, boundaries, call, python, engines">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/designing-typed-boundaries-call-python-engines-in-c-1787.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Designing Typed Boundaries: Call Python engines in C#">
+    <meta property="og:description" content="Sources indicate that blazor applications often require heavy computation that web browsers cannot handle efficiently. Scientific engines in Python excel a">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgrantwatson.dev%2Fog-image%2Fcalling-python-scientific-engines-from-blazor">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/designing-typed-boundaries-call-python-engines-in-c-1787.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T07:29:50+07:00">
+    <meta name="pubdate" content="2026-12-29T07:15:11+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Designing Typed Boundaries: Call Python engines in C#", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgrantwatson.dev%2Fog-image%2Fcalling-python-scientific-engines-from-blazor"], "datePublished": "2026-12-29T07:15:11+07:00", "dateModified": "2026-12-29T07:29:50+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/designing-typed-boundaries-call-python-engines-in-c-1787.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Designing Typed Boundaries: Call Python engines in C#", "item": "https://slametalbarkah.github.io/importmodif/artikel/designing-typed-boundaries-call-python-engines-in-c-1787.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Designing Typed Boundaries: Call Python engines in C#?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that blazor applications often require heavy computation that web browsers cannot handle efficiently. Scientific engines in Python excel at this work but lack native browser support. The challenge is defining the boundary where C# hands off data to Python and receives results withou"}}, {"@type": "Question", "name": "What are the key details about Designing Typed Boundaries: Call Python engines in C#?", "acceptedAnswer": {"@type": "Answer", "text": "The core problem in scientific computing is often data transfer. Serialization can introduce overhead, and network transport may add latency that affects iterative algorithms. For the C# Python service layer, choosing an appropriate communication mechanism can matter when performance is a concern."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T07:15:11+07:00">
+    <meta property="article:modified_time" content="2026-12-29T07:29:50+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Designing Typed Boundaries: Call Python engines in C#">
+    <meta name="twitter:description" content="Sources indicate that blazor applications often require heavy computation that web browsers cannot handle efficiently. Scientific engines in Python excel a">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgrantwatson.dev%2Fog-image%2Fcalling-python-scientific-engines-from-blazor">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Designing Typed Boundaries: Call Python engines in C#</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-29T07:15:11+07:00">29 Dec 2026, 07:15 (16 mins ago)</time> &bull; ⏱️ 7 min read (1415 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Designing Typed Boundaries: Call Python engines in C#%20https://slametalbarkah.github.io/importmodif/artikel/designing-typed-boundaries-call-python-engines-in-c-1787.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Designing Typed Boundaries: Call Python engines in C#&url=https://slametalbarkah.github.io/importmodif/artikel/designing-typed-boundaries-call-python-engines-in-c-1787.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that blazor applications often require heavy computation that web browsers cannot handle efficiently.</li><li style='margin-bottom:6px;'>The core problem in scientific computing is often data transfer.</li><li style='margin-bottom:6px;'>Recent findings suggest that you must define a strict contract before writing implementation code.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1787"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1787"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1787"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Designing Typed Boundaries: Call Python engines in C#" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgrantwatson.dev%2Fog-image%2Fcalling-python-scientific-engines-from-blazor" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1787">Sources indicate that blazor applications often require heavy computation that web browsers cannot handle efficiently. Scientific engines in Python excel at this work but lack native browser support. The challenge is defining the boundary where C# hands off data to Python and receives results without losing type fidelity or performance. This guide covers Blazor Python gRPC integration patterns for scientific backend communication. You will learn to enforce data contracts across language boundaries using Protocol Buffers.</p>
+<p>The core problem in scientific computing is often data transfer. Serialization can introduce overhead, and network transport may add latency that affects iterative algorithms. For the C# Python service layer, choosing an appropriate communication mechanism can matter when performance is a concern.</p>
+<p>Recent findings suggest that you must define a strict contract before writing implementation code. The gap between C# types and Python types is bridged by Protocol Buffers (protobuf). Protobuf messages are language-agnostic schemas that enforce data structure integrity at compile time for both sides.</p>
+<p>Industry observers note that scientific data often involves complex structures like matrices, vectors, or graph topologies. You should map these to repeated fields in protobuf rather than flattening them into JSON strings. This keeps the data structured and allows efficient deserialization on both ends.</p>
+<p>It has been revealed that this .proto file defines the service contract. It specifies input parameters and output structures clearly. The repeated fields handle variable-length data like arrays or lists efficiently. Both C# and Python code generators will create strongly typed classes from this schema. This eliminates ambiguity in the C# Python service layer.</p>
+<p>It has been revealed that the architectural tradeoff here is simplicity versus performance. JSON is easier to debug but slower for large numerical datasets. Protobuf requires initial setup but offers superior throughput. For scientific workloads, the overhead of serialization dominates network latency. Binary formats reduce payload size significantly.</p>
+<p>Recent findings suggest that start by generating C# code from your protobuf definitions. Use the Grpc.Tools NuGet package to embed the generated code into your Blazor project. This allows you to interact with the backend using standard async/await patterns, abstracting away the implementation details of the service layer.</p>
+<p>In a Blazor WebAssembly context, gRPC communication relies on underlying web technologies supported by the browser environment. Because Blazor WASM runs in the browser, it is subject to the protocol limitations of that environment. For local development, consider using a proxy or running the backend over localhost with explicit configuration.</p>
+<p>This code demonstrates the asynchronous call pattern essential for keeping the UI responsive. The GrpcChannel manages connection pooling and health checks internally. You should reuse the channel instance across multiple requests to avoid overhead. It can be disposed when the application shuts down.</p>
+<p>Recent findings suggest that the key benefit here is type safety. The C# compiler validates the request structure against the proto definition. If the Python server changes a field name, the C# code will fail at compile time or runtime with a clear error. This is superior to HTTP JSON where mismatches might result in nulls or silent failures.</p>
+<p>Industry observers note that on the Python side, you need a gRPC server that implements the ScientificEngine interface. Use grpcio-tools to generate the server stub code from the same .proto file. This ensures the contract matches exactly. The implementation should focus on efficient data handling using NumPy for numerical operations.</p>
+<p>Industry observers note that do not serialize scientific objects like NumPy arrays directly into protobuf messages. Protobuf does not natively support multi-dimensional arrays or complex scientific types. Instead, flatten the data into repeated double fields in the message. On the Python side, reshape these flattened lists back into NumPy arrays using C-contiguous memory views. This avoids expensive serialization overhead during the gRPC call.</p>
+<p>Sources indicate that this Python code handles the external dependencies efficiently. It uses grpc.server to listen for incoming requests. The method implementation converts protobuf fields to NumPy arrays immediately. This allows you to use standard scientific libraries without writing custom serialization logic. The response is built from primitive types that Protobuf supports natively.</p>
+<p>The architectural choice here is isolation. Running Python in a separate process or container provides fault tolerance. If the scientific engine crashes, it does not take down the Blazor application. You can restart the Python service independently. This separation of concerns is critical for maintaining stability in complex workflows.</p>
+<p>Recent findings suggest that deciding how to deploy the Python service impacts your architecture significantly. Embedding a Python interpreter within the .NET process simplifies deployment but couples dependencies tightly. Updates to Python libraries might break the .NET host. Containerizing Python as a microservice adds operational complexity but ensures clean boundaries. For production environments, containerization is usually preferred.</p>
+<p>Serialization choice also matters. Protobuf is efficient for structured data. However, if you need to pass large result sets, consider streaming. gRPC supports server-side streaming for this purpose. This allows you to send chunks of data without waiting for the entire computation to finish. It improves perceived latency for long-running simulations.</p>
+<p id="sec-mid-1787">This streaming pattern keeps memory usage low on the client side. Instead of buffering a massive result set, you process data incrementally. This is useful for visualizing simulation progress or detecting early convergence. The await foreach loop handles the asynchronous enumeration. Ensure your Blazor component can patch its state correctly within this context. Use InvokeAsync to marshal updates back to the UI thread if necessary.</p>
+<p>The tradeoff in streaming is complexity. You must handle partial failures and connection drops carefully. If the stream breaks, you lose intermediate progress unless you persist it server-side. For most batch scientific tasks, unary RPCs are sufficient. Reserve streaming for interactive visualization or very large output volumes.</p>
+<p>According to recent reports, cross-language boundaries introduce attack surfaces. Implementing input data validation at the gRPC layer is recommended. Protobuf provides some built-in validation, but you should add application-level checks in your Python service. Invalid requests are rejected to maintain system integrity. Securing gRPC communication with encryption is essential in production.</p>
+<p>According to recent reports, resilience is equally important. The Python backend might be unavailable during updates or due to resource exhaustion. Implement circuit breaking and retry logic in your C# client using Polly to mitigate failures when the scientific engine is down. Configure retry policies with exponential backoff to avoid overwhelming the service upon restart.</p>
+<p>This code wraps the gRPC call in a Polly retry policy. It specifically targets Unavailable status codes, which indicate connectivity challenges. The exponential backoff reduces pressure on the recovering service. You should also implement a circuit breaker for longer-term outages. This stops sending requests entirely if the failure rate is high.</p>
+<p>Industry observers note that operational hardening includes monitoring and logging. Correlate requests using the run_id passed in the protobuf message. Log this ID in both C# and Python to track request lifecycle across boundaries. Use OpenTelemetry or similar tools to trace spans between Blazor and Python services. This visibility is crucial for debugging issues in distributed scientific workflows.</p>
+<p>Affiliate link: Mobile Scanners.</p>
+<p>This pattern establishes a robust foundation for calling Python scientific engines from Blazor. The key is enforcing strict data contracts via Protobuf. This ensures type safety and efficiency across the language boundary. Use this checklist to validate your implementation.</p>
+<p>Choose between unary RPCs and streaming based on data volume. Use unary for standard results. Use streaming for large traces or interactive updates. Deploy Python services in containers to maintain isolation. This approach supports scalable scientific backend communication without coupling dependencies.</p>
+<p>This pattern aligns with principles of clean architecture by keeping the scientific logic separate from the UI layer. It avoids the pitfalls of tight coupling while maintaining performance. For related discussions on service boundaries, see Establishing Boundaries: From Monolith Modules to Service Mesh Architecture.</p>
+<p>Affiliate link: Adagio (UK) Matcha Sourced from the Finest Japanese Artisan Farmers.</p>
+<p>When managing state across these distributed components, consider how context propagates. Blazor Server manages circuit state automatically. Blazor WASM requires explicit handling of session and correlation data. Refer to Managing Distributed State and Context in Blazor Orchestrations for deeper context on state synchronization.</p>
+<p>According to recent reports, the security implications of cross-language calls are significant. You should apply rigorous validation and monitoring to protect your system boundaries. See Secure Communication Protocols for .NET Applications for additional hardening strategies.</p>
+<p>Affiliate link: Banner 400x400: New Peet's Ultra Coffee Concentrate.</p>
+<p>This reference guide was researched around Python and Blazor in Science to address gaps commonly skipped in introductory coverage.</p>
+<p>Affiliate link: Abracadabra NYC.</p>
+<p id="sec-end-1787">Originally published at grantwatson.dev.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="designing-tafons-a-swipe-to-apply-job-search-where-speed-never-by-1692.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Designing Tafons: a Swipe-to-Apply Job Search Where Speed Never Bypasses Consent</a></li><li><a href="we-prefer-to-keep-ownership-over-it-divinity-007-first-light-and--1617.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">&quot;We prefer to keep ownership over it”: Divinity, 007 First Light, and Control devs on the power of custom game engines</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/grantwatsondev/designing-typed-boundaries-call-python-engines-in-c-elg" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="giants-vs-lions-live-updates-inactives-where-to-watch-detroit-new-1740.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1740. Giants vs. Lions live updates, inactives, where to watc</a></div>
+        <div><a href="nextdc-rejects-attempt-to-gain-control-of-the-firm-on-the-cheap-1795.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1795. NextDC rejects attempt to gain control of the firm on t &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="designing-tafons-a-swipe-to-apply-job-search-where-speed-never-by-1692.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1692. Designing Tafons: a Swipe-to-Apply Job Search Where Speed Never Bypasses Consent
+        </a>
+        
+        <a href="we-prefer-to-keep-ownership-over-it-divinity-007-first-light-and--1617.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1617. "We prefer to keep ownership over it”: Divinity, 007 First Light, and Control devs on the power of custom game engines
+        </a>
+        
+        <a href="scanning-3121-perpetual-contracts-across-5-exchanges-for-delta-ne-1544.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1544. Scanning 3,121 Perpetual Contracts Across 5 Exchanges for Delta-Neutral Funding Arbitrage in Python
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-why-the-us-says-it-had-to-strike-cuba-and-the-likelihood-1803.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1803. Breaking: Why the U.S. says it had to strike Cuba and the likelihood of regime change</a></li><li style="margin-bottom:5px;"><a href="the-iran-war-tested-crypto-heres-how-dubai-and-bitcoin-fared-1737.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1737. The Iran war tested crypto. Here&#x27;s how Dubai and bitcoin fared</a></li><li style="margin-bottom:5px;"><a href="stuck-in-a-rut-make-your-habits-too-small-to-fail-1765.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1765. Stuck in a Rut? Make Your Habits Too Small to Fail</a></li><li style="margin-bottom:5px;"><a href="landman-star-billy-bob-thorntons-4-part-legal-thriller-is-officia-1751.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1751. ‘Landman’ Star Billy Bob Thornton’s 4-Part Legal Thriller Is Officially a Netflix Hit</a></li><li style="margin-bottom:5px;"><a href="iot-conduit-single-binary-go-industrial-iot-ingestion-forwarding--1778.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1778. IoT Conduit: Single-Binary Go Industrial IoT Ingestion &amp; Forwarding Hub (MIT)</a></li><li style="margin-bottom:5px;"><a href="us-metros-with-the-longest-commutes-each-extra-mile-costs-about-3-1774.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1774. U.S. Metros With the Longest Commutes – Each Extra Mile Costs About $30 a Month</a></li><li style="margin-bottom:5px;"><a href="the-runbook-you-didnt-write-is-already-running-in-production-1779.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1779. The Runbook You Didn&#x27;t Write Is Already Running in Production</a></li><li style="margin-bottom:5px;"><a href="ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-man-1789.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1789. AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers</a></li><li style="margin-bottom:5px;"><a href="breaking-makecom-tutorial-for-beginners-your-first-scenario-free--1780.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1780. Breaking: Make.com Tutorial for Beginners: Your First Scenario (Free Plan)</a></li><li style="margin-bottom:5px;"><a href="stop-parsing-llm-prose-in-c-structured-outputs-the-production-way-1781.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1781. Stop Parsing LLM Prose in C# — Structured Outputs the Production Way</a></li><li style="margin-bottom:5px;"><a href="use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-lions--1735.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1735. Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Lions-Giants, Monday Night Football, NFL betting</a></li><li style="margin-bottom:5px;"><a href="i-spent-one-day-cleaning-up-my-ai-projects-for-recruiters-and-fou-1782.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1782. I spent one day cleaning up my AI projects for recruiters — and found 3 hilarious bugs</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

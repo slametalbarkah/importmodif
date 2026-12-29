@@ -5,9 +5,16 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:41:47 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 22:41:47 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:31:42 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 07:31:42 +0700</pubDate>
     
+            <item>
+                <title>Latest Update: Singapore charges Megaspeed over Nvidia server shipments</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-singapore-charges-megaspeed-over-nvidia-server-ship-1768.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-singapore-charges-megaspeed-over-nvidia-server-ship-1768.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:30:45 +0700</pubDate>
+                <description>UPDATED 18:30 EST / DECEMBER 28 2026. Singapore Sunday charged Megaspeed with illegally supplying servers powered by Nvidia Corp. chips to another company. It has been revealed that megaspeed, the neocloud at the center of the Alice Huang scandal, was charged under a local anti-m...</description>
+            </item>
             <item>
                 <title>You Can Build This Open-Source Film Processor at Home</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/you-can-build-this-open-source-film-processor-at-home-1684.html</link>
@@ -42,34 +49,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/singapore-charges-former-nvidia-customer-megaspeed-over-162-milli-1504.html</guid>
                 <pubDate>Mon, 28 Dec 2026 11:04:59 +0700</pubDate>
                 <description>Singapore charged former Nvidia customer Megaspeed on Monday with conspiring to transfer 576 servers worth $161.84 million that authorities allege were proceeds of fraud. According to recent reports, megaspeed faces two charges under Singapore's Corruption, Drug Trafficking and O...</description>
-            </item>
-            <item>
-                <title>Trump warns latest chip export restrictions could spur China to invade Taiwan, trigger World War III — indicates Taiwan 'is China,' demands emergency meeting with Congress</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/trump-warns-latest-chip-export-restrictions-could-spur-china-to-i-1496.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/trump-warns-latest-chip-export-restrictions-could-spur-china-to-i-1496.html</guid>
-                <pubDate>Mon, 28 Dec 2026 06:20:28 +0700</pubDate>
-                <description>According to recent reports, U.S. President Donald Trump has warned Republican lawmakers that latest restrictions on exports of advanced processors and semiconductor production equipment to China have made a Chinese attack on Taiwan inevitable and could eventually lead to World W...</description>
-            </item>
-            <item>
-                <title>4 cool ways to use your Android phone with your Googlebook laptop</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/4-cool-ways-to-use-your-android-phone-with-your-googlebook-laptop-1436.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/4-cool-ways-to-use-your-android-phone-with-your-googlebook-laptop-1436.html</guid>
-                <pubDate>Mon, 28 Dec 2026 06:00:00 +0700</pubDate>
-                <description>Google's fresh laptops can feel like a true extension of your phone. We may receive a commission on purchases made from links. One of the coolest Googlebook features is the ability to link it with your compatible Android phone. Once linked, your phone pops up on screen as if it's...</description>
-            </item>
-            <item>
-                <title>Breaking: How we test Intel, AMD, and NVIDIA multi-monitor drivers without plugging in a single cable</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-we-test-intel-amd-and-nvidia-multi-monitor-drivers-w-1335.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-we-test-intel-amd-and-nvidia-multi-monitor-drivers-w-1335.html</guid>
-                <pubDate>Mon, 28 Dec 2026 01:37:30 +0700</pubDate>
-                <description>One of the weirdest parts of building justOS from scratch is writing display drivers for hardware we don't own. Right now, multi-monitor support sits at 96% written on justos.dev/status — now tracking development builds after 0.19.0 (Dolomites). In QEMU with virtio-gpu, you can r...</description>
-            </item>
-            <item>
-                <title>MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/msis-rtx-5070-gaming-laptop-gets-massive-900-price-cut-at-best-bu-1339.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/msis-rtx-5070-gaming-laptop-gets-massive-900-price-cut-at-best-bu-1339.html</guid>
-                <pubDate>Mon, 28 Dec 2026 01:25:00 +0700</pubDate>
-                <description>Finding a reasonably priced gaming laptop has become increasingly difficult due to the ongoing global memory crisis. Thankfully, Best Buy has a pretty compelling deal on the MSI Cyborg A15 AI, slashing $900 off its original $2,099 price and bringing it down to $1,199. This makes ...</description>
             </item>
 </channel>
 </rss>

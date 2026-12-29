@@ -5,9 +5,72 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:41:47 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 22:41:47 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:31:42 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 07:31:42 +0700</pubDate>
     
+            <item>
+                <title>AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-man-1789.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-man-1789.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:18:29 +0700</pubDate>
+                <description>Recent findings suggest that artificial intelligence has led tech companies to greatly reduce the number of junior programmers they hire, while continuing to hire senior programmers, The Wall Street Journal reported Monday (Dec. 28). Complete the form to unlock this article and e...</description>
+            </item>
+            <item>
+                <title>Stop Parsing LLM Prose in C# — Structured Outputs the Production Way</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/stop-parsing-llm-prose-in-c-structured-outputs-the-production-way-1781.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/stop-parsing-llm-prose-in-c-structured-outputs-the-production-way-1781.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:18:06 +0700</pubDate>
+                <description>In a recent development, if your C# code is splitting an LLM reply on newlines, hunting for colons, or hoping the model remembered to put the price before the summary, you do not have an AI feature yet. You have a fragile parser attached to a probabilistic text generator. Structu...</description>
+            </item>
+            <item>
+                <title>I spent one day cleaning up my AI projects for recruiters — and found 3 hilarious bugs</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/i-spent-one-day-cleaning-up-my-ai-projects-for-recruiters-and-fou-1782.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/i-spent-one-day-cleaning-up-my-ai-projects-for-recruiters-and-fou-1782.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:17:45 +0700</pubDate>
+                <description>Recent findings suggest that hi DEV! I'm Osmar (@henzen3d) — an Applied AI &amp; Automation Engineer based in Brazil (UTC-3), building self-hosted LLM platforms, MCP servers, and local-first tools. Recent findings suggest that today I finally sat down to polish my GitHub profile for ...</description>
+            </item>
+            <item>
+                <title>Container vs microVM vs Zero Trust sandbox for AI agents</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/container-vs-microvm-vs-zero-trust-sandbox-for-ai-agents-1783.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/container-vs-microvm-vs-zero-trust-sandbox-for-ai-agents-1783.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:17:03 +0700</pubDate>
+                <description>A container, a microVM and a Zero Trust sandbox are three different answers to "where should my AI agent's code run?". A container shares the host's kernel. A microVM gives the agent its own kernel behind a hypervisor. A Zero Trust sandbox is a microVM plus the controls that deci...</description>
+            </item>
+            <item>
+                <title>Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-th-1739.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-th-1739.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:01:02 +0700</pubDate>
+                <description>By Lee Bailey – Dec 28, 2026 at 7:01PM EST. 10 stocks we like better than Amazon ›. Most of the buzz around AI has centered on Nvidia's (NVDA +0.01%) graphics processing units (GPUs). They can perform many calculations simultaneously, which is useful for training an AI model and ...</description>
+            </item>
+            <item>
+                <title>Financial Conduct Authority warns consumers not to hand over control to AI agents</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/financial-conduct-authority-warns-consumers-not-to-hand-over-cont-1788.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/financial-conduct-authority-warns-consumers-not-to-hand-over-cont-1788.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:01:00 +0700</pubDate>
+                <description>The City watchdog has urged consumers to “stay in control” of their financial decisions as more Brits debate allowing AI agents to act on their behalf. One in eight UK adults said they would be comfortable allowing a personal AI agent to invest for them without approving every tr...</description>
+            </item>
+            <item>
+                <title>Donut Robotics to show off a humanoid robot customers control with their brain waves</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/donut-robotics-to-show-off-a-humanoid-robot-customers-control-wit-1767.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/donut-robotics-to-show-off-a-humanoid-robot-customers-control-wit-1767.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:38:24 +0700</pubDate>
+                <description>UPDATED 18:38 EST / DECEMBER 28 2026. Japanese humanoid robot developer Donut Robotics Co. Ltd. today confirmed that it will demonstrate a version of its cinnamon 2 humanoid that consumers can control with their brain waves at CES 2027 in Las Vegas next week. With the demonstrati...</description>
+            </item>
+            <item>
+                <title>Latest Update: AWS and OpenAI Launch Managed Agents Service</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-aws-and-openai-launch-managed-agents-service-1790.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-aws-and-openai-launch-managed-agents-service-1790.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:33:44 +0700</pubDate>
+                <description>Sources indicate that amazon Web Services (AWS) has introduced Amazon Bedrock Managed Agents for OpenAI (BMA) in preview, saying in a Monday (Dec. 28) blog post that this enables customers to build agents with OpenAI models, keep the inference and session state on Amazon Bedrock ...</description>
+            </item>
+            <item>
+                <title>Goldman sees no US recession if AI spending slumps, but stocks are the weak link</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-1796.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-1796.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:33:33 +0700</pubDate>
+                <description>Market impact: A disorderly AI selloff would probably lift expectations for Fed cuts, supporting short-dated Treasuries and weighing on the dollar, although demand for safety could blur the currency move. Technology shares and chip suppliers would be most exposed, with Asian mark...</description>
+            </item>
             <item>
                 <title>OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/openai-to-resume-internal-use-of-ai-model-with-agents-that-planne-1702.html</link>
@@ -49,69 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-openai-focuses-on-revenue-after-missing-internal-targ-1707.html</guid>
                 <pubDate>Mon, 28 Dec 2026 22:14:11 +0700</pubDate>
                 <description>Industry observers note that openAI’s investors are pushing the company to reduce costs and show it can monetize its user base before its initial public offering, the Financial Times reported Monday (Dec. 28). Complete the form to unlock this article and enjoy unlimited free acce...</description>
-            </item>
-            <item>
-                <title>Breaking: Trump refuses to sign tougher AI export control bill — but will let it become law</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-trump-refuses-to-sign-tougher-ai-export-control-bill-but-1553.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-trump-refuses-to-sign-tougher-ai-export-control-bill-but-1553.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:13:10 +0700</pubDate>
-                <description>Trump claims the bill will ‘damage’ US relations with China. Trump claims the bill will ‘damage’ US relations with China. It has been revealed that president Donald Trump claims he won’t sign an export control bill limiting China’s access to advanced AI chips, but will allow it t...</description>
-            </item>
-            <item>
-                <title>Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/anthropic-disables-hidden-claude-desktop-device-inspection-test-f-1697.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/anthropic-disables-hidden-claude-desktop-device-inspection-test-f-1697.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:05:00 +0700</pubDate>
-                <description>It has been revealed that anthropic has disabled a previously undisclosed device-inspection tool in Claude Desktop following outcry on social media. The tool, called Umber Finch, ran 153 system queries and generated a 136-field report in an offline test conducted in Windows by Li...</description>
-            </item>
-            <item>
-                <title>Industry News: Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-aniai-raises-15m-in-series-a-round-to-scale-robot-g-1643.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-aniai-raises-15m-in-series-a-round-to-scale-robot-g-1643.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:05:00 +0700</pubDate>
-                <description>Foodservice robotics manufacturer enters mass production; stackable Alpha Grill brings automation to mid- and high-volume kitchens without a remodel. Industry observers note that NEW YORK, Dec. 28, 2026 /PRNewswire/ -- Aniai, a manufacturer of robotics and automation for foodserv...</description>
-            </item>
-            <item>
-                <title>United Financial Credit Union Reports Faster Decisions and Same-Day Loan Funding Since Going Live With Algebrik AI</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/united-financial-credit-union-reports-faster-decisions-and-same-d-1644.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/united-financial-credit-union-reports-faster-decisions-and-same-d-1644.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:01:00 +0700</pubDate>
-                <description>Instant auto-decisions, same-day funding on loans, almost instant account opening and an estimated 83â92% cut in monthly reporting time. NEW YORK, Dec. 28, 2026 /PRNewswire/ -- Algebrik AI Inc., the company behind Algebrik One, the world's first cloud-native, AI-powered, digita...</description>
-            </item>
-            <item>
-                <title>Crypto stocks lose 50% in 2026 as investors pivot to AI – The biggest losers are…</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/crypto-stocks-lose-50-in-2026-as-investors-pivot-to-ai-the-bigges-1633.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/crypto-stocks-lose-50-in-2026-as-investors-pivot-to-ai-the-bigges-1633.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:56 +0700</pubDate>
-                <description>As the entire crypto market rides through one of its toughest quarters of 2026, the cryptocurrency-related stocks were no exception. Even as the broader U.S. stock market continued to deliver positive returns, the crypto stock took the opposite turn. The impact of the bear market...</description>
-            </item>
-            <item>
-                <title>Breaking: ​How Always-On AI Agents Will Reshape Finance</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-always-on-ai-agents-will-reshape-finance-1722.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-how-always-on-ai-agents-will-reshape-finance-1722.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:23 +0700</pubDate>
-                <description>​​Gregg Mojica is Founder &amp; CEO at Kinter.ai. In a recent development, most AI tools used in finance today are reactive: they wait for someone to ask a question, give an answer and then stop. Agents can connect to systems like Slack and NetSuite and take actions in those systems,...</description>
-            </item>
-            <item>
-                <title>Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/google-ads-guide-how-to-set-up-run-and-optimize-campaigns-via-sej-1670.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/google-ads-guide-how-to-set-up-run-and-optimize-campaigns-via-sej-1670.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:13 +0700</pubDate>
-                <description>Google Ads is the largest search advertising platform and an opportunity for brands to reach a significant audience quickly. In a recent development, in its May 2026 forecast, EMARKETER projected that Google would account for 48.5% of U.S. search ad spending in 2026. Across all i...</description>
-            </item>
-            <item>
-                <title>​The AI ROI Trap: When Saving Time Becomes The Whole Strategy</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/the-ai-roi-trap-when-saving-time-becomes-the-whole-strategy-1724.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/the-ai-roi-trap-when-saving-time-becomes-the-whole-strategy-1724.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:00 +0700</pubDate>
-                <description>Stéphane Gervais is Founder &amp; CEO of ApexTransform, advising global leaders on AI strategy, digital trust and enterprise transformation. In a recent development, in 2022, while leading strategic innovation at an industrial technology company, I worked with a French public water u...</description>
-            </item>
-            <item>
-                <title>The architect behind Claude Code reveals the three things Anthropic looks for in a good hire—and why people with low ego are a must</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/the-architect-behind-claude-code-reveals-the-three-things-anthrop-1639.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/the-architect-behind-claude-code-reveals-the-three-things-anthrop-1639.html</guid>
-                <pubDate>Mon, 28 Dec 2026 21:46:47 +0700</pubDate>
-                <description>Anthropic is one of the biggest innovators in the trillion-dollar AI industry, having gone public earlier this year at a staggering $1.5 trillion valuation and cemented Claude as one of the most capable assistants on the market. As one of the hottest employers of the AI wave, it ...</description>
             </item>
 </channel>
 </rss>
