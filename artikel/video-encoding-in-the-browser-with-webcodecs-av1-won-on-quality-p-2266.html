@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEVC</title>
+    <meta name="description" content="In a recent development, chrome's WebCodecs VideoEncoder lets a web page compress video itself, with no server and no WebAssembly FFmpeg. I asked it for th">
+    <meta name="keywords" content="video, encoding, browser, webcodecs, quality, byte">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/video-encoding-in-the-browser-with-webcodecs-av1-won-on-quality-p-2266.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEVC">
+    <meta property="og:description" content="In a recent development, chrome's WebCodecs VideoEncoder lets a web page compress video itself, with no server and no WebAssembly FFmpeg. I asked it for th">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpevjm4sqw029bdincpjl.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/video-encoding-in-the-browser-with-webcodecs-av1-won-on-quality-p-2266.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T00:45:35+07:00">
+    <meta name="pubdate" content="2026-12-30T00:36:42+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEV", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpevjm4sqw029bdincpjl.jpg"], "datePublished": "2026-12-30T00:36:42+07:00", "dateModified": "2026-12-30T00:45:35+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/video-encoding-in-the-browser-with-webcodecs-av1-won-on-quality-p-2266.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEV", "item": "https://slametalbarkah.github.io/importmodif/artikel/video-encoding-in-the-browser-with-webcodecs-av1-won-on-quality-p-2266.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 u?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, chrome's WebCodecs VideoEncoder lets a web page compress video itself, with no server and no WebAssembly FFmpeg. I asked it for the same 4 seconds of 720p animation in every codec it offers, at the same 2 Mbps target, then decoded each result back with VideoDecoder and measu"}}, {"@type": "Question", "name": "What are the key details about Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 u?", "acceptedAnswer": {"@type": "Answer", "text": "VideoEncoder.isConfigSupported() at 1920x1080, 4 Mbps, 30 fps (the 720p encodes below also all worked):."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T00:36:42+07:00">
+    <meta property="article:modified_time" content="2026-12-30T00:45:35+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEVC">
+    <meta name="twitter:description" content="In a recent development, chrome's WebCodecs VideoEncoder lets a web page compress video itself, with no server and no WebAssembly FFmpeg. I asked it for th">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpevjm4sqw029bdincpjl.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEVC</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T00:36:42+07:00">30 Dec 2026, 00:36 (10 mins ago)</time> &bull; ⏱️ 2 min read (300 words, 📖 Standard, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEVC%20https://slametalbarkah.github.io/importmodif/artikel/video-encoding-in-the-browser-with-webcodecs-av1-won-on-quality-p-2266.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEVC&url=https://slametalbarkah.github.io/importmodif/artikel/video-encoding-in-the-browser-with-webcodecs-av1-won-on-quality-p-2266.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, chrome's WebCodecs VideoEncoder lets a web page compress video itself, with no server and no WebAssembly FFmpeg.</li><li style='margin-bottom:6px;'>VideoEncoder.isConfigSupported() at 1920x1080, 4 Mbps, 30 fps (the 720p encodes below also all worked):.</li><li style='margin-bottom:6px;'>Industry observers note that the laptop's GPU can encode H.264 and HEVC in FFmpeg, but Chrome didn't offer either through WebCodecs.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2266"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2266"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2266"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEVC" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpevjm4sqw029bdincpjl.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2266">In a recent development, chrome's WebCodecs VideoEncoder lets a web page compress video itself, with no server and no WebAssembly FFmpeg. I asked it for the same 4 seconds of 720p animation in every codec it offers, at the same 2 Mbps target, then decoded each result back with VideoDecoder and measured how close it came to the original frames (PSNR). Short answer: in Chrome 159 on a Windows laptop, AV1 gave the sharpest picture (35.0 dB) in 18% fewer bytes than H.264 (33.2 dB). VP9 by default used only 73% of the bitrate it was given, and needed bitrateMode: 'constant' to use the rest. HEVC wasn't supported at all, and Chrome reported no hardware encoder for any codec on this laptop.</p>
+<p>VideoEncoder.isConfigSupported() at 1920x1080, 4 Mbps, 30 fps (the 720p encodes below also all worked):.</p>
+<p>Industry observers note that the laptop's GPU can encode H.264 and HEVC in FFmpeg, but Chrome didn't offer either through WebCodecs. So a page can't assume a hardware encoder exists, and should check with isConfigSupported() rather than ask for prefer-hardware and fail.</p>
+<p id="sec-mid-2266">(At 2 Mbps for 4 s the budget is 1,000 kB.).</p>
+<p>This is the loop I tested, with the keyframe every 60 frames added (my runs asked only for frame 0). WebCodecs gives you compressed chunks, not a file. To get a playable MP4 or WebM you still need a muxer.</p>
+<p>Limits: one laptop, one browser version, 4 seconds of synthetic animation, PSNR only. Other GPUs and drivers may offer hardware encoders and give different results. Real camera footage compresses differently from canvas drawings.</p>
+<p id="sec-end-2266">For converting video files in the browser without writing code, AI Video GT has a free video converter, plus other free video tools, on AI Video GT. Note: I work on AI Video GT.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="mrbeasts-squid-game-video-earned-him-370-per-1000-views-1839.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">MrBeast’s Squid Game video earned him $3.70 per 1,000 views</a></li><li><a href="nearly-100-baskin-robbins-locations-have-closed-as-fans-question--2245.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Nearly 100 Baskin-Robbins Locations Have Closed As Fans Question Prices &amp;amp; Quality</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/aivideogt/video-encoding-in-the-browser-with-webcodecs-av1-won-on-quality-per-byte-vp9-used-73-of-its-5585" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="a-refund-you-cant-prove-is-not-a-refund-failing-closed-on-a-gatew-2264.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2264. A refund you can&#x27;t prove is not a refund: failing close</a></div>
+        <div><a href="tech-report-modelling-a-water-purifierbidet-visit-care-firm-in-pl-2267.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2267. Tech Report: Modelling a water purifier·bidet visit-car &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="mrbeasts-squid-game-video-earned-him-370-per-1000-views-1839.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1839. MrBeast’s Squid Game video earned him $3.70 per 1,000 views
+        </a>
+        
+        <a href="a-refund-you-cant-prove-is-not-a-refund-failing-closed-on-a-gatew-2264.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2264. A refund you can't prove is not a refund: failing closed on a gateway reply, and a retry that won't pay twice
+        </a>
+        
+        <a href="pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-vid-2262.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2262. Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]
+        </a>
+        
+        <a href="nearly-100-baskin-robbins-locations-have-closed-as-fans-question--2245.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2245. Nearly 100 Baskin-Robbins Locations Have Closed As Fans Question Prices &amp; Quality
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-fewer-bets-deeper-conviction-lessons-learned-from-managi-2277.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2277. Breaking: Fewer Bets, Deeper Conviction: Lessons Learned From Managing Three Venture Funds</a></li><li style="margin-bottom:5px;"><a href="francesca-eastwood-shares-final-photo-she-took-of-her-dad-clint-e-2209.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2209. Francesca Eastwood Shares Final Photo She Took Of Her Dad Clint Eastwood Before His Death</a></li><li style="margin-bottom:5px;"><a href="industry-news-webb-captures-the-remarkable-transformation-of-a-dy-2243.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2243. Industry News: Webb captures the remarkable transformation of a dying star</a></li><li style="margin-bottom:5px;"><a href="three-step-cloud-config-audit-2257.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2257. Three-Step Cloud Config Audit</a></li><li style="margin-bottom:5px;"><a href="tech-report-96-less-gpu-energy-and-all-the-evidence-still-there-m-2258.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2258. Tech Report: 96% less GPU energy, and all the evidence still there: measuring agent memory with an energy counter</a></li><li style="margin-bottom:5px;"><a href="the-6-lip-and-cheek-tint-elle-editors-love-2247.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2247. The $6 Lip and Cheek Tint ELLE Editors Love</a></li><li style="margin-bottom:5px;"><a href="another-ml-researcher-fine-tuned-qwen25-coder-15b-on-megabit-the--2259.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2259. Another ML Researcher Fine-Tuned Qwen2.5-Coder-1.5B On MegaBit. The Fix Was Two Token Rows.</a></li><li style="margin-bottom:5px;"><a href="we-checked-1713-corporate-domains-for-llmstxt-mcp-cards-robotstxt-2260.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2260. We Checked 1,713 Corporate Domains for /llms.txt, MCP Cards, robots.txt, and DNS SPF: Here Is What Changed</a></li><li style="margin-bottom:5px;"><a href="industry-news-til-getting-the-real-error-behind-androids-generic--2261.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2261. Industry News: TIL: Getting the Real Error Behind Android&#x27;s Generic &quot;App Not Installed&quot; Dialog</a></li><li style="margin-bottom:5px;"><a href="i-measured-the-ai-fashion-show-trend-frame-by-frame-with-ffmpeg-2263.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2263. I Measured the AI Fashion Show Trend Frame by Frame With ffmpeg</a></li><li style="margin-bottom:5px;"><a href="industry-news-everton-vs-man-city-prediction-visitors-to-keep-a-c-2180.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2180. Industry News: Everton vs Man City prediction: Visitors to keep a clean sheet after team news revision</a></li><li style="margin-bottom:5px;"><a href="a-refund-you-cant-prove-is-not-a-refund-failing-closed-on-a-gatew-2264.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2264. A refund you can&#x27;t prove is not a refund: failing closed on a gateway reply, and a retry that won&#x27;t pay twice</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
