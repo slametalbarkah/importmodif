@@ -5,9 +5,58 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:33:29 +0700</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 08:33:29 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:10:51 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 16:10:51 +0700</pubDate>
     
+            <item>
+                <title>AI Finds an Opening in Healthcare’s Waiting Room</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/ai-finds-an-opening-in-healthcares-waiting-room-1944.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/ai-finds-an-opening-in-healthcares-waiting-room-1944.html</guid>
+                <pubDate>Tue, 29 Dec 2026 16:01:33 +0700</pubDate>
+                <description>Long waits and high costs are prompting patients to turn to AI for medical answers before contacting a doctor. Consumers value AI’s speed and convenience, but clinical accuracy and privacy remain concerns. Providers and insurers could use AI to simplify scheduling, explain medica...</description>
+            </item>
+            <item>
+                <title>Industry News: Which Model Actually Answered? The Silent Downgrade That Ships With Claude Opus 5.6</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-which-model-actually-answered-the-silent-downgrade--1928.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-which-model-actually-answered-the-silent-downgrade--1928.html</guid>
+                <pubDate>Tue, 29 Dec 2026 16:00:56 +0700</pubDate>
+                <description>Anthropic shipped Claude Opus 5.6 and Claude Sonnet 5.6 this month, at the same per-token prices as their predecessors. The launch page reads like a capability story — better coding, better vision, better at dense documents. Buried in the safeguards section is a sentence that mat...</description>
+            </item>
+            <item>
+                <title>Teaching a Local 24B LLM to Play RimWorld on an RTX 3090: Sockets, Bugs, and Macro Control</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/teaching-a-local-24b-llm-to-play-rimworld-on-an-rtx-3090-sockets--1930.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/teaching-a-local-24b-llm-to-play-rimworld-on-an-rtx-3090-sockets--1930.html</guid>
+                <pubDate>Tue, 29 Dec 2026 16:00:49 +0700</pubDate>
+                <description>In a recent development, can a local LLM play a hardcore colony simulator like RimWorld 1.6 in real time—with zero cloud APIs, a live stream HUD, and sharing a single RTX 3090 (24 GB VRAM) with the game itself? In one day of intense iteration, RimWorldLancAIMod grew to 6,589 line...</description>
+            </item>
+            <item>
+                <title>How to Connect AI Agents to APIs Safely With n8n</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-connect-ai-agents-to-apis-safely-with-n8n-1931.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-connect-ai-agents-to-apis-safely-with-n8n-1931.html</guid>
+                <pubDate>Tue, 29 Dec 2026 16:00:48 +0700</pubDate>
+                <description>In a recent development, key takeaway: Letting an AI agent click through web dashboards with a headless browser is fragile, hard to audit, and increasingly banned by major platforms—including Google's January 2027 ban on unauthorized AI agents on Ad Manager platforms. Routing you...</description>
+            </item>
+            <item>
+                <title>We built a $1M software firm with two developers. Can we build a $100M one now?</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/we-built-a-1m-software-firm-with-two-developers-can-we-build-a-10-1934.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/we-built-a-1m-software-firm-with-two-developers-can-we-build-a-10-1934.html</guid>
+                <pubDate>Tue, 29 Dec 2026 16:00:19 +0700</pubDate>
+                <description>Ten years ago, I thought building a million-dollar software company with two developers was ambitious. Today, I wonder if we're thinking too small. I've spent most of my professional life building bootstrapped software companies. One of them, Froala, was acquired by Idera in 2018...</description>
+            </item>
+            <item>
+                <title>Breaking: I Built a Zero-Dependency Rust Compiler for AI Agent Security (and My Own Test Suite Broke It)</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-i-built-a-zero-dependency-rust-compiler-for-ai-agent-sec-1937.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-i-built-a-zero-dependency-rust-compiler-for-ai-agent-sec-1937.html</guid>
+                <pubDate>Tue, 29 Dec 2026 16:00:00 +0700</pubDate>
+                <description>Most AI agent "security" today are crazy, it is just a system prompt asking an LLM to behave, or a second LLM judging the first one. Probabilistic defenses fail against probabilistic attacks. If an agent touches live APIs, databases, or money, an attacker only needs one indirect ...</description>
+            </item>
+            <item>
+                <title>Marbles On Stream Defends AI Use As Steam Reviews Hit Overwhelmingly Negative</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/marbles-on-stream-defends-ai-use-as-steam-reviews-hit-overwhelmin-1910.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/marbles-on-stream-defends-ai-use-as-steam-reviews-hit-overwhelmin-1910.html</guid>
+                <pubDate>Tue, 29 Dec 2026 15:49:59 +0700</pubDate>
+                <description>In a recent development, if you frequent Twitch and watch streamers who actively engage with their audience, then you have almost certainly seen them use a game called Marbles on Stream. You might not see them use it anymore, though, as the game is being review-bombed and boycott...</description>
+            </item>
             <item>
                 <title>Latest Update: Routing agent prompts to Ollama with pre-token cloud fallback</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-routing-agent-prompts-to-ollama-with-pre-token-clou-1843.html</link>
@@ -63,55 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/stop-parsing-llm-prose-in-c-structured-outputs-the-production-way-1781.html</guid>
                 <pubDate>Tue, 29 Dec 2026 07:18:06 +0700</pubDate>
                 <description>In a recent development, if your C# code is splitting an LLM reply on newlines, hunting for colons, or hoping the model remembered to put the price before the summary, you do not have an AI feature yet. You have a fragile parser attached to a probabilistic text generator. Structu...</description>
-            </item>
-            <item>
-                <title>I spent one day cleaning up my AI projects for recruiters — and found 3 hilarious bugs</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/i-spent-one-day-cleaning-up-my-ai-projects-for-recruiters-and-fou-1782.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/i-spent-one-day-cleaning-up-my-ai-projects-for-recruiters-and-fou-1782.html</guid>
-                <pubDate>Tue, 29 Dec 2026 07:17:45 +0700</pubDate>
-                <description>Recent findings suggest that hi DEV! I'm Osmar (@henzen3d) — an Applied AI &amp; Automation Engineer based in Brazil (UTC-3), building self-hosted LLM platforms, MCP servers, and local-first tools. Recent findings suggest that today I finally sat down to polish my GitHub profile for ...</description>
-            </item>
-            <item>
-                <title>Container vs microVM vs Zero Trust sandbox for AI agents</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/container-vs-microvm-vs-zero-trust-sandbox-for-ai-agents-1783.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/container-vs-microvm-vs-zero-trust-sandbox-for-ai-agents-1783.html</guid>
-                <pubDate>Tue, 29 Dec 2026 07:17:03 +0700</pubDate>
-                <description>A container, a microVM and a Zero Trust sandbox are three different answers to "where should my AI agent's code run?". A container shares the host's kernel. A microVM gives the agent its own kernel behind a hypervisor. A Zero Trust sandbox is a microVM plus the controls that deci...</description>
-            </item>
-            <item>
-                <title>Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-th-1739.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-th-1739.html</guid>
-                <pubDate>Tue, 29 Dec 2026 07:01:02 +0700</pubDate>
-                <description>By Lee Bailey – Dec 28, 2026 at 7:01PM EST. 10 stocks we like better than Amazon ›. Most of the buzz around AI has centered on Nvidia's (NVDA +0.01%) graphics processing units (GPUs). They can perform many calculations simultaneously, which is useful for training an AI model and ...</description>
-            </item>
-            <item>
-                <title>Financial Conduct Authority warns consumers not to hand over control to AI agents</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/financial-conduct-authority-warns-consumers-not-to-hand-over-cont-1788.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/financial-conduct-authority-warns-consumers-not-to-hand-over-cont-1788.html</guid>
-                <pubDate>Tue, 29 Dec 2026 07:01:00 +0700</pubDate>
-                <description>The City watchdog has urged consumers to “stay in control” of their financial decisions as more Brits debate allowing AI agents to act on their behalf. One in eight UK adults said they would be comfortable allowing a personal AI agent to invest for them without approving every tr...</description>
-            </item>
-            <item>
-                <title>Donut Robotics to show off a humanoid robot customers control with their brain waves</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/donut-robotics-to-show-off-a-humanoid-robot-customers-control-wit-1767.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/donut-robotics-to-show-off-a-humanoid-robot-customers-control-wit-1767.html</guid>
-                <pubDate>Tue, 29 Dec 2026 06:38:24 +0700</pubDate>
-                <description>UPDATED 18:38 EST / DECEMBER 28 2026. Japanese humanoid robot developer Donut Robotics Co. Ltd. today confirmed that it will demonstrate a version of its cinnamon 2 humanoid that consumers can control with their brain waves at CES 2027 in Las Vegas next week. With the demonstrati...</description>
-            </item>
-            <item>
-                <title>Latest Update: AWS and OpenAI Launch Managed Agents Service</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-aws-and-openai-launch-managed-agents-service-1790.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-aws-and-openai-launch-managed-agents-service-1790.html</guid>
-                <pubDate>Tue, 29 Dec 2026 06:33:44 +0700</pubDate>
-                <description>Sources indicate that amazon Web Services (AWS) has introduced Amazon Bedrock Managed Agents for OpenAI (BMA) in preview, saying in a Monday (Dec. 28) blog post that this enables customers to build agents with OpenAI models, keep the inference and session state on Amazon Bedrock ...</description>
-            </item>
-            <item>
-                <title>Goldman sees no US recession if AI spending slumps, but stocks are the weak link</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-1796.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-1796.html</guid>
-                <pubDate>Tue, 29 Dec 2026 06:33:33 +0700</pubDate>
-                <description>Market impact: A disorderly AI selloff would probably lift expectations for Fed cuts, supporting short-dated Treasuries and weighing on the dollar, although demand for safety could blur the currency move. Technology shares and chip suppliers would be most exposed, with Asian mark...</description>
             </item>
 </channel>
 </rss>
