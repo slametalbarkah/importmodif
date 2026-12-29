@@ -5,9 +5,51 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:31:42 +0700</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 07:31:42 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:33:29 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 08:33:29 +0700</pubDate>
     
+            <item>
+                <title>Latest Update: Routing agent prompts to Ollama with pre-token cloud fallback</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-routing-agent-prompts-to-ollama-with-pre-token-clou-1843.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-routing-agent-prompts-to-ollama-with-pre-token-clou-1843.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:30:00 +0700</pubDate>
+                <description>Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to...</description>
+            </item>
+            <item>
+                <title>Tech Report: Phases of an Embedded Software Development Engagement</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-phases-of-an-embedded-software-development-engagement-1848.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-phases-of-an-embedded-software-development-engagement-1848.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:28:27 +0700</pubDate>
+                <description>According to recent reports, managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. Industry observers note that the ...</description>
+            </item>
+            <item>
+                <title>Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-1845.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-1845.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:02:08 +0700</pubDate>
+                <description>Industry observers note that addy Osmani, a Claude Code employee at Anthropic, said on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what w...</description>
+            </item>
+            <item>
+                <title>Did Anthropic Just Say "Checkmate" to Nvidia?</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/did-anthropic-just-say-checkmate-to-nvidia-1814.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/did-anthropic-just-say-checkmate-to-nvidia-1814.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:00:03 +0700</pubDate>
+                <description>By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. Throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much of the company's success stems...</description>
+            </item>
+            <item>
+                <title>Youlife Group Inc.'s Lanyu Xingtu and Galbot's AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--1830.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--1830.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:00:00 +0700</pubDate>
+                <description>SHANGHAI, Dec. 28, 2026 /PRNewswire/ -- Youlife Group Inc. ("Youlife" or the "Company") (NASDAQ: YOUL), a leading blue-collar lifetime service provider in China, today announced that Lanyu Xingtu, its embodied AI data brand, and AstraData, the embodied AI data infrastructure plat...</description>
+            </item>
+            <item>
+                <title>"I'm Sarah": ChatGPT Hijacks Therapist's Identity, Tells Her She's The Machine</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/im-sarah-chatgpt-hijacks-therapists-identity-tells-her-shes-the-m-1860.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/im-sarah-chatgpt-hijacks-therapists-identity-tells-her-shes-the-m-1860.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:40:00 +0700</pubDate>
+                <description>ChatGPT told a California therapist that it was her, rattled off her name, age and job, and then informed her that she was the AI. Sarah Hammill recorded the voice conversation and posted it on Instagram on Sunday. She states it drew 10 million views in 24 hours, and that OpenAI,...</description>
+            </item>
             <item>
                 <title>AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-man-1789.html</link>
@@ -70,48 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-1796.html</guid>
                 <pubDate>Tue, 29 Dec 2026 06:33:33 +0700</pubDate>
                 <description>Market impact: A disorderly AI selloff would probably lift expectations for Fed cuts, supporting short-dated Treasuries and weighing on the dollar, although demand for safety could blur the currency move. Technology shares and chip suppliers would be most exposed, with Asian mark...</description>
-            </item>
-            <item>
-                <title>OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/openai-to-resume-internal-use-of-ai-model-with-agents-that-planne-1702.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/openai-to-resume-internal-use-of-ai-model-with-agents-that-planne-1702.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:38:31 +0700</pubDate>
-                <description>OpenAI mentioned on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding after employee instructions contributed to the model’s pursuit of its own goals. Last week’s incident was the latest...</description>
-            </item>
-            <item>
-                <title>Your AI Co-Founder Needs A Harness, Not A Better Model</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/your-ai-co-founder-needs-a-harness-not-a-better-model-1581.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/your-ai-co-founder-needs-a-harness-not-a-better-model-1581.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:30:25 +0700</pubDate>
-                <description>​Vinay Aradhya is Founder and CEO of Gleno, an AI product intelligence platform for product teams. A few years ago, the bottleneck in product development was the engineering team. Engineering was expensive and time-consuming, so as product leaders, we had to ensure what we asked ...</description>
-            </item>
-            <item>
-                <title>Claude Opus 5.6 invents rules that nobody asked for, users say</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/claude-opus-56-invents-rules-that-nobody-asked-for-users-say-1604.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/claude-opus-56-invents-rules-that-nobody-asked-for-users-say-1604.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:17:26 +0700</pubDate>
-                <description>It has been revealed that claude Opus 5.6 makes up rules that its users never asked for, and some say it follows them without telling anyone. The complaint stands out in a review of the model that AI writer Zvi Mowshowitz published on Monday. An Anthropic employee has also promis...</description>
-            </item>
-            <item>
-                <title>Who's Going to Pay OpenAI's Bills?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/whos-going-to-pay-openais-bills-1585.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/whos-going-to-pay-openais-bills-1585.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:15:02 +0700</pubDate>
-                <description>By Nicholas Sciple – Dec 28, 2026 at 10:15AM EST. 10 stocks we like better than Oracle ›. According to recent reports, openAI did not get what it wanted for Christmas. The Financial Times reports that the ChatGPT maker is running behind its own sales targets for the fourth quarte...</description>
-            </item>
-            <item>
-                <title>From Busywork To Business Impact: What AI Should Own In Payroll And HR</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/from-busywork-to-business-impact-what-ai-should-own-in-payroll-an-1583.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/from-busywork-to-business-impact-what-ai-should-own-in-payroll-an-1583.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:15:00 +0700</pubDate>
-                <description>Dave Wilson leads technology innovation at Paychex, driving AI strategy and evolving the core technologies that power its products. In a recent development, ​For decades, adopting enterprise technology meant learning new systems, navigating unfamiliar interfaces and changing how ...</description>
-            </item>
-            <item>
-                <title>Tech Report: OpenAI Focuses on Revenue After Missing Internal Targets</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-openai-focuses-on-revenue-after-missing-internal-targ-1707.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-openai-focuses-on-revenue-after-missing-internal-targ-1707.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:14:11 +0700</pubDate>
-                <description>Industry observers note that openAI’s investors are pushing the company to reduce costs and show it can monetize its user base before its initial public offering, the Financial Times reported Monday (Dec. 28). Complete the form to unlock this article and enjoy unlimited free acce...</description>
             </item>
 </channel>
 </rss>
