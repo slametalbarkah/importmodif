@@ -5,9 +5,79 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:37:35 +0700</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 03:37:35 +0700</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:21:01 +0700</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 06:21:01 +0700</pubDate>
     
+            <item>
+                <title>Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html</guid>
+                <pubDate>Thu, 31 Dec 2026 06:18:15 +0700</pubDate>
+                <description>Twenty-three posts on agents, in one place. Read this when you’ve forgotten which post had which rule, or before an interview. Control flow, permissions and stop rules live in code. The model fills in the blanks. Sources indicate that honest note: this is a recap, so there’s no u...</description>
+            </item>
+            <item>
+                <title>How to Secure AI Agents in Production: IBM's Six-Phase Framework</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-secure-ai-agents-in-production-ibms-six-phase-framework-2826.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-secure-ai-agents-in-production-ibms-six-phase-framework-2826.html</guid>
+                <pubDate>Thu, 31 Dec 2026 06:17:54 +0700</pubDate>
+                <description>According to recent reports, the enforcement layer that gives an agent a hard ceiling (Vault, Sentinel, the rest) I covered already. This is the other half: the methodology in IBM's guide, verified by Anthropic, that wraps around it. I read the whole guide. Here it is, phase by p...</description>
+            </item>
+            <item>
+                <title>Give AI a Spec, Not a Wish: A Prompt Checklist for Developers</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/give-ai-a-spec-not-a-wish-a-prompt-checklist-for-developers-2828.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/give-ai-a-spec-not-a-wish-a-prompt-checklist-for-developers-2828.html</guid>
+                <pubDate>Thu, 31 Dec 2026 06:16:38 +0700</pubDate>
+                <description>When a prompt returns weak code, the problem is often not the model. The request was too vague to test. It asked for help but gave no clear job, no limits and no way to judge success. Developers already know how to fix that kind of brief. We write a small spec, add a case that sh...</description>
+            </item>
+            <item>
+                <title>The path to AI FDE #81: Evaluating agents: answers and trajectories</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-2829.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-2829.html</guid>
+                <pubDate>Thu, 31 Dec 2026 06:16:31 +0700</pubDate>
+                <description>In a recent development, #52 asked “how do you know your LLM app works?” Agents add a second question: how did it get there? An agent can give the right answer by luck, by wasting steps, or by calling a tool it shouldn’t. Grading only the final message misses all three. Judge the...</description>
+            </item>
+            <item>
+                <title>NSA names encryption at risk from AI, and much of the web relies on it</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/nsa-names-encryption-at-risk-from-ai-and-much-of-the-web-relies-o-2777.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/nsa-names-encryption-at-risk-from-ai-and-much-of-the-web-relies-o-2777.html</guid>
+                <pubDate>Thu, 31 Dec 2026 06:10:43 +0700</pubDate>
+                <description>The National Security Agency’s headquarters in Fort Meade, Maryland. It has been revealed that the US government has named the types of encryption that recent AI discoveries put at risk. One of them, P-256, is in wide use across the web. Companies should replace all of them faste...</description>
+            </item>
+            <item>
+                <title>Hackers also tried to break into Anthropic and failed, Reuters reports</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/hackers-also-tried-to-break-into-anthropic-and-failed-reuters-rep-2779.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/hackers-also-tried-to-break-into-anthropic-and-failed-reuters-rep-2779.html</guid>
+                <pubDate>Thu, 31 Dec 2026 06:03:00 +0700</pubDate>
+                <description>Anthropic logo, Guilherand-Granges, France, March 2025. Hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed source. The firm has seen no s...</description>
+            </item>
+            <item>
+                <title>Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up-2766.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up-2766.html</guid>
+                <pubDate>Thu, 31 Dec 2026 06:00:02 +0700</pubDate>
+                <description>By Keithen Drury – Dec 30, 2026 at 6:00PM EST. 10 stocks we like better than Microsoft ›. It has been revealed that microsoft (MSFT +0.07%) hasn't had the greatest 2026. It's down around 4% this year, trailing the S&amp;P 500 (^GSPC -0.84%), which has risen around 10%. Several stocks...</description>
+            </item>
+            <item>
+                <title>Latest Update: Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-stock-market-today-dec-30-opendoor-slides-as-rate-c-2771.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-stock-market-today-dec-30-opendoor-slides-as-rate-c-2771.html</guid>
+                <pubDate>Thu, 31 Dec 2026 05:39:35 +0700</pubDate>
+                <description>By Robert Izquierdo – Dec 30, 2026 at 5:39PM EST. NASDAQ · As of 4:00 PM ET 12/30/26. Opendoor Technologies (OPEN -0.87%), a digital home buying, selling and real-estate transaction platform, closed at $1.14, down 0.87%. Shares fell following the release of the Federal Reserve's ...</description>
+            </item>
+            <item>
+                <title>Microsoft AI CEOs predictions for 2027 are straight out of science fiction (and that should frighten you)</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/microsoft-ai-ceos-predictions-for-2027-are-straight-out-of-scienc-2717.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/microsoft-ai-ceos-predictions-for-2027-are-straight-out-of-scienc-2717.html</guid>
+                <pubDate>Thu, 31 Dec 2026 05:33:25 +0700</pubDate>
+                <description>Microsoft's AI CEO Mustafa Suleyman penned a upcoming X essay on Dec. 29 titled "15 Predictions for AI in 2027," and some of them sound like they were ripped straight from the pages of science fiction. (FWIW, Pangram claims the entire essay is 100 percent human-generated.). In a ...</description>
+            </item>
+            <item>
+                <title>Anthropic reportedly fends off intrusion attempts after Google model theft</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/anthropic-reportedly-fends-off-intrusion-attempts-after-google-mo-2810.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/anthropic-reportedly-fends-off-intrusion-attempts-after-google-mo-2810.html</guid>
+                <pubDate>Thu, 31 Dec 2026 05:24:59 +0700</pubDate>
+                <description>UPDATED 17:24 EST / DECEMBER 30 2026. Anthropic PBC reportedly detected and blocked attempts to break into its systems that were similar to a model code theft disclosed by Google LLC on Tuesday. Citing a person familiar with the matter, a Reuters report today mentioned Anthropic ...</description>
+            </item>
             <item>
                 <title>How to Run 24/7 Multi-Project Automations on One Auto-Stopping Fly.io Worker With 4-Tier AI Routing and Hard Spend Caps</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-run-247-multi-project-automations-on-one-auto-stopping-fly-2691.html</link>
@@ -42,76 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/halifax-entrepreneurs-bet-on-ai-to-take-the-guesswork-out-of-home-2715.html</guid>
                 <pubDate>Thu, 31 Dec 2026 03:12:55 +0700</pubDate>
                 <description>Recent findings suggest that saint Mary’s University graduate students Jesse Xu, left, and Chico Rashaydeh, who have developed an AI-powered matchmaking service for homeowners and contractors, pose on campus in Halifax on Friday, Dec. 18, 2026. THE CANADIAN PRESS/Darren Calabrese...</description>
-            </item>
-            <item>
-                <title>Latest Update: Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-elon-musk-sam-altman-and-mark-zuckerberg-are-headed-2591.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-elon-musk-sam-altman-and-mark-zuckerberg-are-headed-2591.html</guid>
-                <pubDate>Thu, 31 Dec 2026 03:09:10 +0700</pubDate>
-                <description>Some of the most powerful people in artificial intelligence have a date with Congress. It has been revealed that elon Musk, OpenAI CEO Sam Altman, Meta CEO Mark Zuckerberg, Anthropic CEO Dario Amodei, and Google and Alphabet CEO Sundar Pichai are all scheduled to testify before t...</description>
-            </item>
-            <item>
-                <title>Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/prediction-a-5000-investment-in-anthropic-made-now-will-be-worth--2624.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/prediction-a-5000-investment-in-anthropic-made-now-will-be-worth--2624.html</guid>
-                <pubDate>Thu, 31 Dec 2026 03:00:02 +0700</pubDate>
-                <description>By Geoffrey Seiler – Dec 30, 2026 at 3:00PM EST. 10 stocks we like better than Anthropic ›. Sources indicate that anthropic (ANT +2.00%) was one of the most anticipated IPOs of 2026, and the stock didn't disappoint, finishing the year strong. However, if things fall into place, 2...</description>
-            </item>
-            <item>
-                <title>AI: The elephant in the classroom</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/ai-the-elephant-in-the-classroom-2713.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/ai-the-elephant-in-the-classroom-2713.html</guid>
-                <pubDate>Thu, 31 Dec 2026 02:56:35 +0700</pubDate>
-                <description>Industry observers note that students walk on the McGill University campus. Schools have a responsibility to prepare students to use AI ethically and effectively, Jake Ross writes.Christopher Katsarov/The Canadian Press. Jake Ross is a journalist and graduate student at Toronto M...</description>
-            </item>
-            <item>
-                <title>Europe’s AI champions are scaling without going public</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/europes-ai-champions-are-scaling-without-going-public-2637.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/europes-ai-champions-are-scaling-without-going-public-2637.html</guid>
-                <pubDate>Thu, 31 Dec 2026 02:50:47 +0700</pubDate>
-                <description>For years, the European tech debate has followed a familiar script. Startups here grow up, run out of local capital, then either sell to an American acquirer or list too late, too small or not at all. Policymakers fret, and founders complain about shallow markets. In a recent dev...</description>
-            </item>
-            <item>
-                <title>SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/sk-hynixs-7-billion-asml-deal-raises-the-stakes-for-micron-as-ai--2629.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/sk-hynixs-7-billion-asml-deal-raises-the-stakes-for-micron-as-ai--2629.html</guid>
-                <pubDate>Thu, 31 Dec 2026 02:39:34 +0700</pubDate>
-                <description>By Isac Simon – Dec 30, 2026 at 2:39PM EST. 10 stocks we like better than SK Hynix ›. The semiconductor industry's unprecedented investment cycle marches on, fueled by the artificial intelligence boom that demonstrates no signs of slowing. But for investors, the bigger question i...</description>
-            </item>
-            <item>
-                <title>Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/googles-gemini-ai-code-was-stolen-wall-street-still-doesnt-know-h-2707.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/googles-gemini-ai-code-was-stolen-wall-street-still-doesnt-know-h-2707.html</guid>
-                <pubDate>Thu, 31 Dec 2026 02:39:29 +0700</pubDate>
-                <description>It has been revealed that alphabet faces a upcoming source of uncertainty following a Christmas cyberattack. Whether hackers obtained software code or the underlying AI model weights could make an enormous difference, not just for Google, but for the entire AI industry. It has be...</description>
-            </item>
-            <item>
-                <title>Tech Report: I Ran the Same AI Code Review Three Times. 39% of the Problems Showed Up Only Once</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-i-ran-the-same-ai-code-review-three-times-39-of-the-p-2558.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-i-ran-the-same-ai-code-review-three-times-39-of-the-p-2558.html</guid>
-                <pubDate>Wed, 30 Dec 2026 20:39:57 +0700</pubDate>
-                <description>Claude Code does most of the development on karasu, the architecture-diagram tool I build, and it also verifies the code it writes. I handed verification over because running the app and checking every change myself took a lot of time, and honestly, it was a grind. Sources indica...</description>
-            </item>
-            <item>
-                <title>Google expects to match Nvidia on AI chip volume in 2027, Reuters reports</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/google-expects-to-match-nvidia-on-ai-chip-volume-in-2027-reuters--2474.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/google-expects-to-match-nvidia-on-ai-chip-volume-in-2027-reuters--2474.html</guid>
-                <pubDate>Wed, 30 Dec 2026 20:38:49 +0700</pubDate>
-                <description>Google’s headquarters in Mountain View, California. It has been revealed that google expects contract chipmakers such as TSMC to make about as many AI chips for it in 2027 as they make for Nvidia, Reuters reported on Tuesday. The news agency cited two unnamed people who know Goog...</description>
-            </item>
-            <item>
-                <title>Your Cloud Commitments Are Financial Obligations, So Govern Them Like It</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/your-cloud-commitments-are-financial-obligations-so-govern-them-l-2579.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/your-cloud-commitments-are-financial-obligations-so-govern-them-l-2579.html</guid>
-                <pubDate>Wed, 30 Dec 2026 20:30:00 +0700</pubDate>
-                <description>Deepak Mittal is the CEO of CloudKeeper, a company delivering outcome-driven AI and cloud cost optimization for businesses worldwide. It has been revealed that A cloud commitment is a promise to pay, usually for years, made against a forecast nobody can guarantee. The discount ge...</description>
-            </item>
-            <item>
-                <title>Sharon AI Aims Post-Close Albury Orders With Roughly $330M Placement</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/sharon-ai-aims-post-close-albury-orders-with-roughly-330m-placeme-2556.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/sharon-ai-aims-post-close-albury-orders-with-roughly-330m-placeme-2556.html</guid>
-                <pubDate>Wed, 30 Dec 2026 20:29:01 +0700</pubDate>
-                <description>Recent findings suggest that sharon AI has agreed to a private placement of approximately $330 million to help buy long-lead compute and networking equipment for the first 80 megawatts (MW) at Albury Technology Park, and separately signed a 4.75-year GPU compute agreement coverin...</description>
             </item>
 </channel>
 </rss>

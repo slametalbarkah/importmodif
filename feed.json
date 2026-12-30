@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "2650",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-original-doctor-doom-actor-calls-for-release-and-rest-2650.html",
-      "title": "Tech Report: Original Doctor Doom Actor Calls for Release and Restoration of Shelved 1994 ‘Fantastic Four’ Film",
-      "content_text": "Joseph Culp, the first live action actor to portray Doctor Doom, is calling for the release of Roger Corman’s shelved 1994 Fantastic Four film. Culp, who makes a brief cameo in Avengers: Doomsday and attended the December premiere in support of the upcoming movie, took to Instagram to share a petition to have the “underground cult classic” restored and released. “Now, as we celebrate the tremendous success of the new film, let’s bring another piece of Marvel history into the light. DOOM HEREBY D",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2309952896-H-2026.jpg?w=1296&h=730&crop=1",
-      "date_published": "2026-12-31T03:34:29+07:00",
+      "id": "2834",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/kiwi-startup-vessev-unveils-42-seat-electric-ferry-for-hobart-and-2834.html",
+      "title": "Kiwi startup Vessev unveils 42-seat electric ferry for Hobart and Sydney",
+      "content_text": "If you like this article, share it with your friends. Blackbird-backed Kiwi startup Vessev has found room for another dozen passengers on the electric hydrofoil ferries it’s designing for Hobart and Sydney. The Auckland boat designer unveiled looks for the 12-metre VS–12, seating 42 passengers, up from the 30 flagged when Vessev announced the Australian deals earlier this year. New Zealand’s largest ferry operator, Fullers360, has also signed on for the larger ferry. Industry observers note that",
+      "image": "https://assets.startupdaily.net/wp-content/uploads/sites/7/2026/12/Vessev-VS–12-42-seat.jpg?quality=70&w=1312",
+      "date_published": "2026-12-31T06:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "2825",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html",
+      "title": "Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet",
+      "content_text": "Twenty-three posts on agents, in one place. Read this when you’ve forgotten which post had which rule, or before an interview. Control flow, permissions and stop rules live in code. The model fills in the blanks. Sources indicate that honest note: this is a recap, so there’s no upcoming experiment. Every number comes from the post it’s labelled with, and each was measured on a toy cafe with a small model (Qwen3-1.7B on CPU) or a plain-code lab. They show how a technique behaves, not how your sys",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frqjy0zr5ezudlwhm6toq.png",
+      "date_published": "2026-12-31T06:18:15+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2827",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/my-tracker-counted-42-rugby-players-only-30-can-play-2827.html",
+      "title": "My tracker counted 42 rugby players. Only 30 can play.",
+      "content_text": "Industry observers note that I'm building Film to Playbook, a project that turns a sports clip into a top-down play diagram. One camera, no sensors, just the video. It worked well enough on a volleyball clip. Then I tried rugby, and by the end of a short clip my code said it had seen 42 different players. A rugby field holds 30. Industry observers note that on the volleyball clip I mapped the court from 6 points, then checked a line I hadn't used. My map put it at 11.97 m. It's really at 12.00 m",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffvzw6fcec3cf08xiyrny.png",
+      "date_published": "2026-12-31T06:17:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2641",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-scarlett-johansson-set-for-return-to-major-sci-fi-f-2641.html",
-      "title": "Latest Update: Scarlett Johansson Set for Return to Major Sci-Fi Franchise",
-      "content_text": "Recent findings suggest that scarlett Johansson is one of the highest-grossing actors of all times, with roles in major franchises like the MCU, Transformers, and Matt Reeves' Batman films. Last year, she starred in a science fiction thriller that added another $872 million USD to studio coffers, and she's headed back for a second adventure. However, there's much to be done before the movie hits the big screen. Industry observers note that jurassic World Rebirth starred Johansson as Zora Bennett",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/scarlett-johansson.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T03:33:33+07:00",
+      "id": "2826",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-secure-ai-agents-in-production-ibms-six-phase-framework-2826.html",
+      "title": "How to Secure AI Agents in Production: IBM's Six-Phase Framework",
+      "content_text": "According to recent reports, the enforcement layer that gives an agent a hard ceiling (Vault, Sentinel, the rest) I covered already. This is the other half: the methodology in IBM's guide, verified by Anthropic, that wraps around it. I read the whole guide. Here it is, phase by phase. I keep meeting platform teams losing the same fight. They write careful system prompts. They add a stern \"never do X\" section. They version their tools. Then one Friday evening an agent reads the rule, agrees with ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdevops.pink%2Fimages%2Fposts%2Fhow-to-secure-ai-agents-production-framework.webp",
+      "date_published": "2026-12-31T06:17:54+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2828",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/give-ai-a-spec-not-a-wish-a-prompt-checklist-for-developers-2828.html",
+      "title": "Give AI a Spec, Not a Wish: A Prompt Checklist for Developers",
+      "content_text": "When a prompt returns weak code, the problem is often not the model. The request was too vague to test. It asked for help but gave no clear job, no limits and no way to judge success. Developers already know how to fix that kind of brief. We write a small spec, add a case that should pass, and review the result against both. The same habit works well when you prompt an AI tool for code, tests or an explanation. In a recent development, say what the finished work must do in one plain sentence. Na",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9nb6ixlmzsuzz0mnaom3.png",
+      "date_published": "2026-12-31T06:16:38+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2818",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/top-50-most-viewed-youtube-channels-worldwide-week-of-12272026-2818.html",
+      "title": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/27/2026",
+      "content_text": "Recent findings suggest that [Editor’s Note: Tubefilter Charts is a weekly rankings column from Tubefilter with data provided by GospelStats. It’s exactly what it sounds like; a top number ranking of YouTube channels based on statistics collected within a given time frame. Check out all of our Tubefilter Charts with newly introduced installments every week right here.]. Sources indicate that scroll down for this week’s Tubefilter Chart. 👇. Two very similar channels are brand-new to our Top 50 th",
+      "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/views.jpeg",
+      "date_published": "2026-12-31T06:16:33+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2621",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/apple-tv-to-face-fresh-brazilian-content-requirements-starting-in-2621.html",
-      "title": "Apple TV to face fresh Brazilian content requirements starting in 2027",
-      "content_text": "Recent findings suggest that brazil’s President Luiz Inácio Lula da Silva signed a newly introduced law that will require streaming services such as Apple TV to dedicate a minimum share of their catalogs in the country to Brazilian productions, among other changes. Here are the details. In that same interview, Cue commented on why Apple had yet to fund any films or series in Brazil, pointing to the time it takes to get new productions off the ground (translation ours):. In a recent development, ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-tv-logo-black.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-31T03:32:01+07:00",
+      "id": "2829",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-2829.html",
+      "title": "The path to AI FDE #81: Evaluating agents: answers and trajectories",
+      "content_text": "In a recent development, #52 asked “how do you know your LLM app works?” Agents add a second question: how did it get there? An agent can give the right answer by luck, by wasting steps, or by calling a tool it shouldn’t. Grading only the final message misses all three. Judge the path, not just the destination. Honest note: the four “real” runs are the ones saved in #70 (Qwen3-1.7B on CPU, greedy). They all passed, which states little about the model. Four cases is a smoke test. The other four t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F58lhvlagsrbkibjsb3q4.png",
+      "date_published": "2026-12-31T06:16:31+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2797",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real--2797.html",
+      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+      "content_text": "You don't even need to know the name of the mod that's taking over World of Warcraft: Forever to understand what real-world service it's emulating: For a small gold fee, players can book \"rides\" to have groups of warlocks summon them to locations across the world without having to flag people down in general chat. The mod is called Wuber, and it was recently caught bending the rules behind-the-scenes to benefit users who've donated real money to the developers on Ko-fi. It has been revealed that",
+      "image": "https://cdn.mos.cms.futurecdn.net/DRAvip4buV4DMD7biWSmJ6-1920-80.jpg",
+      "date_published": "2026-12-31T06:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2780",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/disney-officially-has-every-jumanji-movie-on-streaming-charts-exc-2780.html",
+      "title": "Disney+ Officially Has Every Jumanji Movie on Streaming Charts Except Two",
+      "content_text": "According to recent reports, erielle Sudario is a Collider News and Feature Author from Australia and has worked in the journalism industry since 2018. She has a passion for entertainment and pop culture news and has interviewed YouTubers, voice actors, film directors, and musicians throughout her career. When she's not writing, you can see Erielle building keyboards, reading a good book, playing video games, and creating content on social media. Sources indicate that the final installment of th",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/dwayne-johnson-european-premiere-for-jumanji-welcome-to-the-jungle.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-31T06:15:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2831",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-why-scheduled-texts-dont-send-on-android-and-what-i-t-2831.html",
+      "title": "Tech Report: Why scheduled texts don't send on Android (and what I tell users to change)",
+      "content_text": "I'm a solo Android dev and I build AutoSMS, a small app that schedules text messages, including recurring ones (free recurring SMS from your own number, no ads, no account). It sounds like the simplest app in the world. Pick a contact, type a message, pick a time, done. It has been revealed that the hard part isn't any of that. The hard part is the phone deciding, at 7:59am, that your app doesn't really need to wake up at 8:00. This post is about that problem from the user side. No code, just wh",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh788cvo23x2wmlbu53fx.png",
+      "date_published": "2026-12-31T06:13:52+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "2691",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-run-247-multi-project-automations-on-one-auto-stopping-fly-2691.html",
-      "title": "How to Run 24/7 Multi-Project Automations on One Auto-Stopping Fly.io Worker With 4-Tier AI Routing and Hard Spend Caps",
-      "content_text": "One auto-stopping Fly.io worker reading declarative JSON configs from each repository lets you run 24/7 background checks across multiple projects for pennies, without burning GitHub Actions minutes or colliding with local edits. According to recent reports, if you run more than two indie projects at once, background jobs turn messy fast. Some checks live on your laptop and stop the moment you close the lid. Others run inside private GitHub Actions and quietly burn through your entire monthly fr",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.vladz.ai%2Farticles%2Fdeclarative-multi-project-fly-worker-4-tier-ai-routing%2Fhero.png",
-      "date_published": "2026-12-31T03:31:19+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "2692",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-your-contact-form-is-silently-losing-customers-5-fa-2692.html",
-      "title": "Industry News: Your Contact Form Is Silently Losing Customers: 5 Failures Nobody Tests",
-      "content_text": "Recent findings suggest that ad — This post contains one referral link. If you buy through it, I may earn a commission at no extra cost to you. Recent findings suggest that \"Website se ek bhi enquiry nahi aayi.\" The shop owner mentioned it like a complaint about customers. It was not a customer problem. His contact form had been swallowing messages for weeks — and showing \"Thank you\" every single time. This is an example story, but the failure is real: a form that looks successful is the most da",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmerbz9dmj47127tlujed.jpg",
-      "date_published": "2026-12-31T03:31:08+07:00",
+      "id": "2830",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-building-my-second-brain-part-4-making-a-15b-model-an-2830.html",
+      "title": "Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes",
+      "content_text": "Phase 4 retrieves the right passages. Phase 5 is the part where a language model reads them and answers. Goal: ask \"who designed Galaxy Trucker?\" and get \"Vlaada Chvátil [1]\" with a link to the note, not a guess. The design from the start was one rule: the model only answers from the excerpts it is given, and the code checks that it did. The bot is still a capture tool first. Everything else is a thin client over brain-core, which holds all the search and generation logic. After the last three p",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zqv134cx8wmj1cx5bsh.png",
+      "date_published": "2026-12-31T06:13:52+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2693",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/debugging-1-gbe-prefill-cliffs-windows-ecoqos-tokio-stalls-and-mu-2693.html",
-      "title": "Debugging 1 GbE Prefill Cliffs, Windows EcoQoS Tokio Stalls, and Mutual-TLS QUIC GPU Pooling in Pure Rust",
-      "content_text": "Home and lab AI rigs usually end up stranded as isolated machines: an RTX 4090 on a Windows workstation, an older RTX 3090 in another room, a Linux box, and an Apple Silicon Mac on the desk. Single machine tools assume one host, datacenter engines assume uniform Linux racks, and running raw llama-server --rpc exposes unauthenticated TCP sockets across your network. Over the past few weeks I built RustMesh (Apache 2.0, pure Rust, zero Python): a single-binary runtime and native egui desktop app t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9j8xshm4irtapkjzzlcw.png",
-      "date_published": "2026-12-31T03:30:48+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "2664",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-bitcoin-etf-promising-full-downside-protection-needs-a-725-rebo-2664.html",
-      "title": "A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains",
-      "content_text": "A 50% rally in Bitcoin ETF benchmarks from Dec. 30 levels would still leave two funds on track for their lowest targeted returns at January expiration, according to calculations using data from First Trust and Calamos. First Trust’s BFJA, which aims to limit losses to 15% before expenses, would need its benchmark to rise 57.9% before full-period investors start recovering losses. A return to the benchmark’s starting level would require an 85.8% gain. Sources indicate that calamos’ CBOJ aims to p",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-rebound-floors.webp",
-      "date_published": "2026-12-31T03:30:25+07:00",
+      "id": "2832",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-building-my-second-brain-part-3-find-the-note-you-h-2832.html",
+      "title": "Industry News: Building My Second Brain (Part 3): Find the Note You Half Remember",
+      "content_text": "Sources indicate that phase 3 gave me ranked keyword search over the whole vault, in one disposable SQLite file, inside brain-core. It works well as long as I remember a word that is actually in the note. Often I don't. I remember what the note was about: \"the game where you place workers to block the others\". The note states worker placement, and FTS5 requires every term of my sentence to match, so it returns nothing. Goal: find the note you can only half remember, by describing it. This is als",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4e4t3zezrd3dfjxpmdnf.jpg",
+      "date_published": "2026-12-31T06:13:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2640",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-the-rookie-season-9-confirms-return-of-nolan-family-2640.html",
-      "title": "Industry News: The Rookie Season 9 Confirms Return Of Nolan Family Member After 5-Season Absence",
-      "content_text": "When The Rookie returns for its ninth season in 2027, a member of John Nolan's family will finally make a return appearance. The Rookie season 8 ended on a cliffhanger when Lucy Chen and Tim Bradford (aka Chenford) were kidnapped right after getting engaged, with the order coming directly from Heath Everett. The upcoming season will see the members of the Los Angeles Police Department work overtime to get two of their own back to safety before time runs out. Some new cast members are joining The",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/john-nolan-in-the-rookie-4.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T03:30:24+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2706",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/want-to-start-investing-the-vgs-etf-could-be-a-great-choice-2706.html",
-      "title": "Want to start investing? The VGS ETF could be a great choice",
-      "content_text": "Exchange-traded funds (ETFs) like Vanguard MSCI Index International Shares ETF (ASX: VGS) can make it incredibly easy for new investors to begin investing in the share market. ETFs are funds that investors can find on a stock exchange, such as the ASX. Plenty of funds track a diversified index of shares, whether that's ASX shares, US shares, European shares, global shares, and so on. There are also sector-specific ETFs. Investing in shares is a great way for anyone to build their wealth. You don",
-      "image": "https://www.fool.com.au/wp-content/uploads/2021/01/cheap-shares-1200x675.jpg",
-      "date_published": "2026-12-31T03:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2668",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/antarctic-water-rises-more-than-a-mile-through-a-crack-in-the-atl-2668.html",
-      "title": "Antarctic water rises more than a mile through a crack in the Atlantic’s undersea mountains",
-      "content_text": "A gas released in 1996 revealed a shortcut for Antarctic bottom water, one that lifts carbon and nutrients faster than scientists expected. Cold, dense water sinks near Antarctica and flows north along the floor of the Atlantic. A fresh study shows that some of it rises more than a mile through the Rio de Janeiro Fracture Zone, a gap in an undersea mountain range. Two researchers found the route by following a gas that was released about 2.5 miles down in 1996. Water samples collected over the n",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29023805/6164-iceberg-dark-sky.jpg",
-      "date_published": "2026-12-31T03:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2657",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-8-best-game-boy-racing-games-that-still-hold-up-tod-2657.html",
-      "title": "Latest Update: 8 Best Game Boy Racing Games That Still Hold Up Today",
-      "content_text": "It has been revealed that in terms of the best racing games for the original Game Boy, there is quite a selection, but not many still hold up today. Racing games as a whole are a pretty varied bunch, as we can see with the unique Galactic Racer. It has been revealed that since there are so many different types of racing games, it stands to reason that it can be a bit hard to compare them. Despite that, we’ve curated the best racing games from the Game Boy era that we could. Each one brought some",
-      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/9e1dbef23a992140-gameboy-racing-games-feature-image.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T03:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2638",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-how-john-cho-pulled-off-his-dangerous-role-in-your--2638.html",
-      "title": "Latest Update: How John Cho Pulled Off His ‘Dangerous’ Role in ‘Your Mother Your Mother Your Mother’",
-      "content_text": "“How are we going to pull this off, Cho?”. That was the question ringing around actor John Cho‘s head the first time he read the screenplay for “Your Mother Your Mother Your Mother.” He had been blown away by writer/director Bassam Tariq’s script about a Muslim hitman named Latif, played by two-time Oscar winner Mahershala Ali, who comes into conflict with Christian extremists while on a quest for breast milk to feed his newborn. “Having been a upcoming father and remembering that time, I was ve",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/YMX3_03452_R_rgb.jpg?w=650",
-      "date_published": "2026-12-31T03:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2694",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/california-apple-account-age-confirmation-7-checks-before-an-18-a-2694.html",
-      "title": "California Apple Account Age Confirmation: 7 Checks Before an 18+ App Blocks You",
-      "content_text": "Upcoming California Apple Accounts now hit an age gate at the App Store. Graphic: Tech Frontline, data: Apple Support. According to recent reports, contents: 1. Who this affects · 2. The two dates: Dec. 29 and Jan. 1 · 3. The 7 checks · 4. Save this checklist · 5. Which method keeps the least data · 6. What this means for you · 7. FAQ. Recent findings suggest that if you just created an Apple Account in California and an 18+ app will not download, this is why — and you do not need to hand over m",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0wbggpnu5azt2feqc8t9.png",
-      "date_published": "2026-12-31T03:28:49+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "2695",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/what-i-learned-building-a-math-game-for-kids-with-ai-2695.html",
-      "title": "What I learned building a math game for kids with AI",
-      "content_text": "Sources indicate that I'm a software developer and DevOps engineer, and I've been experimenting with AI-assisted development in my spare time. One of the projects I've been working on lately is Sumshine Valley, a browser-based math adventure game for primary school children aged 6–10. Most of my professional experience involves backend development, infrastructure and automation, so designing an application for young children was an interesting change of pace. It has been revealed that I wanted t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhca0e4vmua4vh64vzwk1.png",
-      "date_published": "2026-12-31T03:27:33+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "2678",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-best-perfume-trends-to-keep-on-your-radar-in-2027-2678.html",
-      "title": "The Best Perfume Trends to Keep on Your Radar in 2027",
-      "content_text": "As we count down to the final days of this year, Harper’s Bazaar editors couldn’t be more excited to usher in a newly introduced batch of memories. In addition to planning our manicure styles for New Year’s Eve and reminiscing on the top reader-approved scents over the last 12 months, we’re also looking ahead to prophesize the best 2027 perfume trends. According to recent reports, “In 2027, I think we’ll see fragrance continue to push the boundaries of familiar scent families,” states Marc Galla",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/43843fe0-0d6a-4ba3-aba2-ba2b46facb59.jpg?crop=1xw:0.889xh;0xw,0.036xh&resize=1200:*",
-      "date_published": "2026-12-31T03:25:44+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2696",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/2026-the-year-i-stopped-being-just-a-student-2696.html",
-      "title": "2026: The Year I Stopped Being Just a Student",
-      "content_text": "DEV Upcoming Year Challenge Build Submission 🎉. At the beginning of 2026, I was closing a chapter that had shaped the previous few years of my life: engineering at Thapar Institute of Engineering and Technology. I had spent years learning programming, building projects, solving problems and imagining what working as an engineer would actually feel like. Then life moved from classrooms and college projects to the professional world. In September 2026, I joined Infosys as a Digital Specialist Engi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5aktgqagtf5xjv2lxa8.png",
-      "date_published": "2026-12-31T03:25:31+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2697",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-tiny-google-ads-budget-calculator-in-javascript-and-the-2x-304--2697.html",
-      "title": "A Tiny Google Ads Budget Calculator in JavaScript (and the 2x / 30.4 Rules Behind It)",
-      "content_text": "Small businesses often ask a developer or marketer \"what should we put in the Google Ads budget box?\" The answer is mostly arithmetic, plus two rules from Google's own documentation that surprise people the first time they see their bill. From Google Ads Help (\"About spending limits\"), for most campaigns:. So the number you type in is an average, not a daily cap. If someone needs a hard monthly figure, convert it first. According to recent reports, the example numbers are illustrative inputs, no",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgv38uv5ajt0mk6efeffz.png",
-      "date_published": "2026-12-31T03:24:33+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "2686",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/irving-normans-tragically-timeless-mfi-complex-graces-the-cover-o-2686.html",
-      "title": "Irving Norman’s Tragically Timeless M.F.I. Complex Graces the Cover of Our Latest Issue",
-      "content_text": "In a recent development, irving Norman’s 8-foot painting M.F.I. Complex (1981) graces the cover of this concern of Art in America, and is also on view at the San Jose Museum of Art, where Talia Heiman has curated a focused survey of the late artist’s work. Below, Heiman details the painting—which is also reproduced here in full. Industry observers note that irving Norman had an incredible life. He was born in 1906 in what is now Vilnius, Lithuania, during a period of enormous political turmoil. ",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/12/irving-norman-horizontal-white-margin.jpg?w=1024",
-      "date_published": "2026-12-31T03:24:28+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2647",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/james-camerons-titanic-is-no-longer-a-top-10-box-office-hit-thank-2647.html",
-      "title": "James Cameron’s ‘Titanic’ Is No Longer a Top 10 Box Office Hit Thanks to ‘Avengers: Doomsday’",
-      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/titanic-1997-3.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T03:24:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2698",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-key-startup-sales-benchmarks-for-saas-companies-2698.html",
-      "title": "Tech Report: Key Startup Sales Benchmarks for SaaS Companies",
-      "content_text": "A founder can have a full sales calendar, plenty of product demonstrations and a growing list of leads, yet still struggle to generate predictable revenue. I've always believed that sales performance should be judged by what a business actually earns, not simply by how busy its sales team looks. For early-stage SaaS companies, this distinction matters. Every sales hire, advertising campaign, software subscription and customer acquisition decision uses resources that could be spent elsewhere. Acc",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqjg9yj5f96eypcw834zx.png",
-      "date_published": "2026-12-31T03:23:51+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2597",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/diane-von-furstenberg-shares-bathing-suit-selfies-before-80th-bir-2597.html",
-      "title": "Diane von Furstenberg Shares Bathing Suit Selfies Before 80th Birthday",
-      "content_text": "Diane von Furstenberg is preparing to strut into a latest decade. In a recent development, and she’s doing it in style. Ahead of the fashion designer’s 80th birthday on Dec. 31, she reflected on all life has brought her way so far, expressing her perspective alongside a pair of mirror selfies of her in a bathing suit. In a recent development, “Out of the water selfie … 80 years old tomorrow !!” von Furstenberg captioned the Dec. 30 Instagram post. “Grateful… for the life , the love, the family, ",
-      "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261230/1a04270d-53a3-4ed1-850a-c44840134adc_1798658869.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-      "date_published": "2026-12-31T03:23:22+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2627",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/byrum-brown-accounts-for-5-tds-383-yards-from-scrimmage-in-auburn-2627.html",
-      "title": "Byrum Brown accounts for 5 TDs, 383 yards from scrimmage in Auburn's blowout Gator Bowl win over Louisville",
-      "content_text": "Quarterback Byrum Brown rushed for 193 yards and 2 touchdowns, adding another 3 TDs and 162 yards passing in Auburn's 61-17 victory over Louisville in the Gator Bowl on Wednesday. Sources indicate that the Cardinals took a 7-3 lead late in the first quarter on a 20-yard touchdown pass from Briggs Cherry to TreyShun Hurry, finishing off a 7-play, 76-yard drive. But Auburn answered two possessions later with an 80-yard drive ending with a 2-yard scoring run by Brown. It has been revealed that afte",
-      "image": "https://s.yimg.com/lo/mysterio/api/8528fc7aa5e0c348b4caedae4b367d068707f910e86139bff90f84f791d49a2b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F687593c7-8735-4958-a017-f7ccc640986b",
-      "date_published": "2026-12-31T03:22:48+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2602",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-israel-strikes-northern-lebanon-over-alleged-hezbollah-w-2602.html",
-      "title": "Breaking: Israel strikes northern Lebanon over alleged Hezbollah weapons",
-      "content_text": "The Israeli military mentioned on Wednesday it had struck a Hezbollah weapons shipment in the Tripoli area of northern Lebanon, as Israel intensified its military operations against the Iran-backed militant group. \"The shipment was being transferred using a civilian vehicle. This serves as further evidence of the Hezbollah terrorist organization's use of civilian assets to advance terrorist activity,\" the Israeli military mentioned in a statement. Lebanon's state-run National News Agency (NNA) r",
-      "image": "https://static.dw.com/image/80322658_6.jpg",
-      "date_published": "2026-12-31T03:22:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2593",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/2026-nasa-engineering-safety-center-honor-awards-2593.html",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "content_text": "Recent findings suggest that janelle L. Coutts\nIn recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas\nIn recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin\nIn recognition of outstanding leadership, innovation, and collaboration that advan",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg",
-      "date_published": "2026-12-31T03:20:27+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2630",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/nick-sirianni-declines-to-answer-question-about-his-job-security--2630.html",
-      "title": "Nick Sirianni declines to answer question about his job security with Eagles sitting at 4-11",
-      "content_text": "The Philadelphia Eagles have been extremely successful under Nick Sirianni, but the bottom may have fallen out this season. With the team sitting at 4-11, there are real questions about Sirianni's job security as the team prepares for the final two games of the regular season. If that's a concern for the head coach, he's not interested in addressing it at this time. Sirianni was asked whether team owner Jeffrey Lurie has informed the coach he'll be back next season. Instead of answering the ques",
-      "image": "https://s.yimg.com/lo/mysterio/api/c4e10e7f9c8b30a8739b1d351e0703ddc1dbbaef0d7fb691e18fd9abf8fc1273/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F863d585e-6aab-4edf-891b-b001ea9affd3",
-      "date_published": "2026-12-31T03:20:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2609",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-premier-league-brighton-takes-2nd-place-tottenham-and-2609.html",
-      "title": "Tech Report: Premier League: Brighton takes 2nd place, Tottenham and Sunderland ensure",
-      "content_text": "Industry observers note that after Aston Villa’s success against Leeds (2-0), Boxing Day continued this Saturday in the Premier League with four matches at 4 p.m. Traveling to Fulham, Brighton cruised to Craven Cottage (0-4), with a double from English midfielder Jack Hinshelwood (6th, 50th). With this great success, Fabian Hürzeler’s Seagulls temporarily take second place in the English championship standings, pending the clash between Newcastle and Manchester City (9 p.m.). Opposite, Fulham (1",
-      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
-      "date_published": "2026-12-31T03:20:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2648",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/3-best-fantasy-audiobooks-to-listen-to-right-now-2648.html",
-      "title": "3 Best Fantasy Audiobooks To Listen to Right Now",
-      "content_text": "Audiobooks are one of the best ways to experience your favorite stories. After all, while there's an undeniable magic to reading a book on the page, audiobooks provide deeper, more immersive and captivating alternatives that make you feel directly in the action. Not to mention, they're extremely convenient for those whose lifestyles don't always lend themselves to sitting down and opening a book. In a recent development, of all the genres that thrive in audiobook form, fantasy is perhaps unmatch",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-chronicles-of-narnia-complete-audio-collection.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T03:20:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2683",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/trade-school-or-college-weigh-the-total-cost-against-the-pay-each-2683.html",
-      "title": "Trade School or College? Weigh the Total Cost Against the Pay Each Path Brings",
-      "content_text": "If you want a skilled trade, trade school can beat college on cost and time, but the pay depends on the trade. Look up what your trade pays, weigh it against the program’s full price, and enroll only at an accredited school that shares its graduation and job placement rates. In a recent development, in-state tuition and fees at a public four-year college average $12,290 for 2026-27, the College Board says, or about $49,000 for four years. A year at a community college, where many trades are taug",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/trade-school-vs-college-hard-hat-mortarboard-seesaw.webp",
-      "date_published": "2026-12-31T03:20:00+07:00",
+      "id": "2798",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-china-just-rolled-out-a-massive-25-mw-offshore-wind-turb-2798.html",
+      "title": "Breaking: China just rolled out a massive 25 MW offshore wind turbine",
+      "content_text": "China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. The massive wind turbine was manufactured at Shanghai Electric Wind Power’s factory in Shantou, in southeastern China’s Guangdong province. To give you an idea of just how quickly offshore wind turbines are growing in size, that same factory rolled out an 8 MW prototype in 2019. Seven years later, it’s more than tripl",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Shanghai-Electric-25-MW-wind-turbine.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2026-12-31T06:13:41+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "2613",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-todays-top-games-to-watch-best-bets-odds-miami-vs-u-2613.html",
-      "title": "Latest Update: Today's top games to watch, best bets, odds: Miami vs. Utah CFP Quarterfinal, Knicks vs. Jazz and more",
-      "content_text": "Industry observers note that the Miami Hurricanes made their first appearance in the College Football Playoff last year and came within 41 yards on their final possession of winning the national championship. Seventh-seeded Miami attempts to take another step toward returning to the CFP Championship Game when they take on the No. 2 Utah Utes in the quarterfinals at 7:30 p.m. ET in the 2026 Fiesta Bowl at State Farm Stadium in Glendale, Ariz. Wager $5+ on Miami-Utah and more with the DraftKings p",
-      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/04/9e7c487c-61b8-48e0-8a68-b6a7de27d3a3/thumbnail/1200x675/f0b2a45c3023e280f53639dd48da27ca/darian-mensah-miami-hurricanes-imagn-images.jpg",
-      "date_published": "2026-12-31T03:19:48+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "2615",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-chewy-vs-gamestop-heres-what-revenue-trends-reveal--2615.html",
-      "title": "Latest Update: Chewy vs. GameStop: Here's What Revenue Trends Reveal to Investors About These Retail Stocks",
-      "content_text": "By Robert Izquierdo – Dec 30, 2026 at 3:19PM EST. 10 stocks we like better than Chewy ›. Chewy (CHWY -0.81%) sells pet food, supplies, and health goods to buyers online. Its revenue has exhibited consistent year-over-year growth across the past eight quarters. The firm started its fifth yearly festive drive to give gifts to pets on Nov. 2, and partnered with Welltayl to launch pet skin care goods on the Chewy retail site on Dec. 9. GameStop (GME -1.82%) sells video games, game systems, toys, and",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fcharts%2Fproduction%2Fprocessed%2Fchwy-gme%2Fquarter%2Frevenue%2Fbar%2Fprimary%2Fstandard%2Flimit-8%2Flatest%2Fchwy-gme_quarter_revenue_bar_primary_standard_limit8.png&w=1200&op=resize",
-      "date_published": "2026-12-31T03:19:37+07:00",
+      "id": "2833",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-building-my-second-brain-part-2-search-that-fits-in-2833.html",
+      "title": "Latest Update: Building My Second Brain (Part 2): Search That Fits in One SQLite File",
+      "content_text": "Sources indicate that the vault lives on the Pi, syncs to every device, and I can capture notes by voice from Telegram. What I can't do is find anything across the whole vault. Obsidian search is fine on the desktop, but it is not the same as ranked results from my phone on cellular. Industry observers note that phase 3 fixes that, on purpose with the boring tool first. BM25 over your own notes is more useful than expected, and it de-risks everything semantic that comes later. Goal: find anythin",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqq1ag4or81vc0g4ymx60.png",
+      "date_published": "2026-12-31T06:13:36+07:00",
       "language": "en",
       "tags": [
         "General"
+      ]
+    },
+    {
+      "id": "2817",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/scientists-discover-a-natural-compound-that-destroys-cancers-surv-2817.html",
+      "title": "Scientists Discover a Natural Compound That Destroys Cancer’s “Survival Switch”",
+      "content_text": "A naturally occurring compound found in the medicinal plant Centipeda minima could offer a newly introduced way to target a protein that helps breast cancer cells survive and has long resisted conventional drug development. Researchers from Hubei University of Medicine discovered that Brevilin A (BrA) exploits the cell’s own protein disposal machinery to disrupt cancer cell metabolism and suppress tumor growth. Their findings were published in the Chinese Journal of Natural Medicines. Krüppel-li",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T06:13:23+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2854",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/this-tiny-asian-country-is-set-to-be-the-first-to-fly-tourists-in-2854.html",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "content_text": "BEIJING — Sri Lanka, which just broke its own tourism record, is set to become the first country to allow sightseeing in autonomous air taxis. The island-nation off the coast of India on Wednesday gave Chinese company Ehang an air operator certificate — the first outside of China, according to Sri Lanka's aviation authority and Ehang. Sri Lanka had been testing the vehicles, and undertook a pilotless flight with government officials last month. By the end of June, around six Ehang air taxis will",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&w=1920&h=1080",
+      "date_published": "2026-12-31T06:13:14+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2778",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-avengers-doomsday-dethrones-james-camerons-2b-movie-2778.html",
+      "title": "Industry News: Avengers: Doomsday Dethrones James Cameron’s $2B Movie From All-Time Domestic Box Office Top 10",
+      "content_text": "Avengers: Doomsday now sits on the box office throne previously occupied by a James Cameron movie. It has been revealed that despite a divisive reception to the newest Marvel Cinematic Universe film, the Avengers: Doomsday box office has proven to be a massive, record-breaking success. It earned $975 million worldwide and $365 million domestically during the opening weekend. The latter number is the best-performing opening weekend of all time at the domestic box office, while the former is the s",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/doctor-dooom-walking-over-to-magneto-in-avengers-doomsday.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:12:27+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2781",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-hugh-jackman-finally-breaks-silence-on-wolverines-ave-2781.html",
+      "title": "Tech Report: Hugh Jackman Finally Breaks Silence On Wolverine’s Avengers: Doomsday Appearance",
+      "content_text": "Hugh Jackman has finally commented publicly on Wolverine’s appearance in Avengers: Doomsday. Sources indicate that although numerous actors from Fox’s X-Men film series were officially declared to be part of Avengers: Doomsday’s cast in early 2025, Jackman was not among them. Instead, following unconfirmed reports and rumors, his version of Wolverine, Ryan Reynolds’ Deadpool, and Tobey Maguire’s Spider-Man were saved as a surprise for the beginning of Doomsday. Nearly two weeks after the Marvel ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/deadpool-wolverine_gla2sy-8a81a23882e5a0a83072ba90f3410d31.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:11:26+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2760",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/you-little-legend-jermaine-pennant-lauds-four-liverpool-players-a-2760.html",
+      "title": "‘You little legend’ – Jermaine Pennant lauds four Liverpool players after dramatic comeback",
+      "content_text": "Jermaine Pennant singled out a few Liverpool players for praise after the Reds recovered from 2-0 down to triumph 5-2 away to Aston Villa on Wednesday night. Andoni Iraola’s side seemed to be in big trouble after half an hour, but a deserved red card for Tyrone Mings in the 40th minute ultimately proved to be a major turning point. It has been revealed that trey Nyoni halved the deficit on the stroke of half-time before Alexis Mac Allister equalised and Federico Chiesa came off the bench to scor",
+      "image": "https://cdn.empireofthekop.com/2026/12/liverpool-players-pennant.jpg",
+      "date_published": "2026-12-31T06:11:04+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2777",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/nsa-names-encryption-at-risk-from-ai-and-much-of-the-web-relies-o-2777.html",
+      "title": "NSA names encryption at risk from AI, and much of the web relies on it",
+      "content_text": "The National Security Agency’s headquarters in Fort Meade, Maryland. It has been revealed that the US government has named the types of encryption that recent AI discoveries put at risk. One of them, P-256, is in wide use across the web. Companies should replace all of them faster than planned, the National Security Agency and four other agencies said in a joint statement on Wednesday. It has been revealed that computers use these methods to agree on a secret key, or to prove who they are. The f",
+      "image": "https://media.thenextweb.com/2026/12/nsa-headquarters-fort-meade-night.jpg",
+      "date_published": "2026-12-31T06:10:43+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2836",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-much-dividend-income-could-i-make-from-coles-shares-in-10-yea-2836.html",
+      "title": "How much dividend income could I make from Coles shares in 10 years?",
+      "content_text": "With Australians spending billions of dollars on groceries each year, it isn't hard to see why income investors might be drawn to Coles Group Ltd (ASX: COL) shares. But how much passive income could investors generate by owning a slice of the supermarket giant over the next decade? Let's see what a $10,000 investment could deliver. With the Coles share price trading at around $24.90 on Upcoming Year's Eve, a $10,000 investment would allow me to purchase 401 shares. CommSec consensus forecasts sh",
+      "image": "https://www.fool.com.au/wp-content/uploads/2022/05/macquarie-1200x675.jpg",
+      "date_published": "2026-12-31T06:10:09+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2768",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-mozilla-indicates-europes-dma-helped-firefox-gain-8-mill-2768.html",
+      "title": "Breaking: Mozilla indicates Europe’s DMA helped Firefox gain 8 million consumers",
+      "content_text": "In an interview with Fortune, Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million people. Here are the details. Over the past few years, there’s been no shortage of back-and-forth between Apple and the European Commission when it comes to the company’s compliance with the DMA’s rules. That includes multiple rounds of discussions over whether Apple’s proposed compliance measures meet the European Commission’s requirements,",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2026-12-31T06:09:50+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "2803",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-refresh-your-home-with-soft-goods-according-to-ad100-desig-2803.html",
+      "title": "How to Refresh Your Home With Soft Goods, According to AD100 Designers",
+      "content_text": "Recent findings suggest that few things in your home get as much skin-to-skin contact as your textiles. Between the sheets that cocoon you as you sleep, the towels that dry you, and the rugs you walk across barefoot, some of the most rewarding home upgrades are those you can appreciate with your eyes closed. That’s not to discount their visual appeal, though. A vintage fabric can transform a sofa you’ve had for years into an entirely different piece of furniture, and the right floor covering can",
+      "image": "https://media.architecturaldigest.com/photos/6b22b112694072e626ceb203/16:9/w_1280,c_limit/AD100_textiles.jpg",
+      "date_published": "2026-12-31T06:08:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2729",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/liverpools-mentality-monsters-return-with-chaotic-comeback-at-10--2729.html",
+      "title": "Liverpool’s mentality monsters return with chaotic comeback at 10-man Aston Villa",
+      "content_text": "It has been revealed that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Liverpool ran riot in the second half as they came from 2-0 down to beat 10-man Aston Villa 5-2 in a Villa Park thriller. Federico Chiesa, Lewis Koumas and Florian Wirtz all fired late goals after Trey Nyoni and Alexis Mac Allister had wiped out Villa’s lead either side of half-time. The scoreline was not a true reflection, though, as the game change",
+      "image": "https://static.independent.co.uk/2026/12/30/22/7ecfa252c8c66bbe48a7687349b8d622Y29udGVudHNlYXJjaGFwaSwxNzk4NzU1ODA1-2.86962357.jpg?width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T06:07:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2835",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/bittensor-hackers-178m-mistake-reveals-ties-to-six-defi-hacks-2835.html",
+      "title": "Bittensor Hacker’s $1.78M Mistake Reveals Ties to Six DeFi Hacks",
+      "content_text": "Sources indicate that an apparent mistake by the Bittensor hacker has helped blockchain analytics firm Chainalysis uncover links to at least six recent decentralized finance (DeFi) hacks. A $1.78 million cryptocurrency transfer provided the first direct connection between the Bittensor attack and the December 21 SynFutures exploit. Recent findings suggest that further investigations revealed coordinated fund movements across six cryptocurrency wallets on two separate occasions. In a December 31 ",
+      "image": "https://blockonomi.com/wp-content/uploads/2023/12/hack-1.jpg",
+      "date_published": "2026-12-31T06:06:52+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2725",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/joao-pedro-and-estevao-victims-of-xabi-alonso8217s-puzzling-chels-2725.html",
+      "title": "Joao Pedro and Estevao victims of Xabi Alonso&#8217;s puzzling Chelsea decisions",
+      "content_text": "The gulf in class at Portman Road was perhaps most evident when Chelsea popped it round the Ipswich players in midfield before Morgan Rogers cut inside and curled a dipping shot into the top corner. But it won’t be Rogers’ stunning strike or the similarly brilliant volley from the irrepressible Moises Caicedo that draws the attention after this win, nor a rare clean sheet, but the puzzling decisions of manager Xabi Alonso. Caicedo got the ball rolling with a deflected header before smashing Roge",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/30225621/3GE54H6-2.jpg",
+      "date_published": "2026-12-31T06:06:26+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2750",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-matthias-jaissle-brutally-honest-after-newcastle-2-notti-2750.html",
+      "title": "Breaking: Matthias Jaissle brutally honest after Newcastle 2 Nottingham Forest 2",
+      "content_text": "Matthias Jaissle watched as his Newcastle United side raced into a 2-0 lead against Nottingham Forest. Two Harvey Barnes goals inside the opening 20 minutes. United failed to finish the visitors off, Jacob Murphy with the clearest of the other first half chances. Should have headed home from close in but gave the keeper a chance to save. Matthias Jaissle then seeing a very different game after the break…. Industry observers note that matthias Jaissle: “We played a fantastic first half. We emphas",
+      "image": "https://www.themag.co.uk/assets/matthias-jaissle-looking-across-newcastle-united-nufc.jpg",
+      "date_published": "2026-12-31T06:06:06+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2782",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/all-gang-hideout-locations-in-gta-6-2782.html",
+      "title": "All gang hideout locations in GTA 6",
+      "content_text": "Sources indicate that gang hideouts in Grand Theft Auto 6 are your tickets to massive paydays and a fair few rare weapons and cars. There are over two dozen gang hideouts scattered across Leonida, and while Vice City, unsurprisingly, is home to most of them, you'll find a few as far afield as Bonanza and Frogswater. GTA 6 often gives you clues about where to look — overheard conversations, for example, or suspicious happenings (or gunshots) nearby, and even tip-offs from locals fed up with gang ",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-gang-hideout-locations-f48ca2e7b1d4c99ba62a16283a66d46e.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:04:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2783",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-10-best-thriller-books-of-2026-ranked-2783.html",
+      "title": "Breaking: 10 Best Thriller Books of 2026, Ranked",
+      "content_text": "There's no shortage of thriller books on shelves in 2026, and readers have plenty of reasons to keep turning the pages. High-stakes stories are gripping, particularly when a protagonist faces a clear and immediate threat. Even when the subject matter is difficult to stomach, a well-placed twist can make a book hard to put down. Recent findings suggest that this year's standout titles range from latest releases by fan-favorite authors to sequels that build on already gripping stories. Whether you",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/my-husband-s-wife-dfd8a2d0be4331e307ede29717dc329e.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:03:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2779",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/hackers-also-tried-to-break-into-anthropic-and-failed-reuters-rep-2779.html",
+      "title": "Hackers also tried to break into Anthropic and failed, Reuters reports",
+      "content_text": "Anthropic logo, Guilherand-Granges, France, March 2025. Hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed source. The firm has seen no sign that anything was stolen, the source said. It has been revealed that the source mentioned that the attempts did not affect Anthropic’s source code, its models, or the data of customers and staff. Nor did they affect ",
+      "image": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.jpg",
+      "date_published": "2026-12-31T06:03:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
       ]
     }
   ]

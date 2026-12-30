@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet</title>
+    <meta name="description" content="Twenty-three posts on agents, in one place. Read this when you’ve forgotten which post had which rule, or before an interview. Control flow, permissions an">
+    <meta name="keywords" content="tech, path, recap, agents, cheat, sheet">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet">
+    <meta property="og:description" content="Twenty-three posts on agents, in one place. Read this when you’ve forgotten which post had which rule, or before an interview. Control flow, permissions an">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frqjy0zr5ezudlwhm6toq.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T06:19:33+07:00">
+    <meta name="pubdate" content="2026-12-31T06:18:15+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frqjy0zr5ezudlwhm6toq.png"], "datePublished": "2026-12-31T06:18:15+07:00", "dateModified": "2026-12-31T06:19:33+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/importmodif/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet", "item": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet?", "acceptedAnswer": {"@type": "Answer", "text": "Twenty-three posts on agents, in one place. Read this when you’ve forgotten which post had which rule, or before an interview."}}, {"@type": "Question", "name": "What are the key details about Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet?", "acceptedAnswer": {"@type": "Answer", "text": "Control flow, permissions and stop rules live in code. The model fills in the blanks."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-31T06:18:15+07:00">
+    <meta property="article:modified_time" content="2026-12-31T06:19:33+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet">
+    <meta name="twitter:description" content="Twenty-three posts on agents, in one place. Read this when you’ve forgotten which post had which rule, or before an interview. Control flow, permissions an">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frqjy0zr5ezudlwhm6toq.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-31T06:18:15+07:00">31 Dec 2026, 06:18 (2 mins ago)</time> &bull; ⏱️ 4 min read (745 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet%20https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet&url=https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Twenty-three posts on agents, in one place.</li><li style='margin-bottom:6px;'>Control flow, permissions and stop rules live in code.</li><li style='margin-bottom:6px;'>Sources indicate that honest note: this is a recap, so there’s no upcoming experiment.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2825"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2825"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2825"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frqjy0zr5ezudlwhm6toq.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2825">Twenty-three posts on agents, in one place. Read this when you’ve forgotten which post had which rule, or before an interview.</p>
+<p>Control flow, permissions and stop rules live in code. The model fills in the blanks.</p>
+<p>Sources indicate that honest note: this is a recap, so there’s no upcoming experiment. Every number comes from the post it’s labelled with, and each was measured on a toy cafe with a small model (Qwen3-1.7B on CPU) or a plain-code lab. They show how a technique behaves, not how your system will. The only new code is a short script that checks that each headline phrase on this page appears in its source post (15 of 15 did). That checks my transcription, not the experiments. No paid API, no key, $0.</p>
+<p>1. Workflow or agent (#59–#61). An agent is a model, tools, a loop and a stop rule. Before building one, climb the autonomy ladder only as far as the task needs: single call, chain, router, tool-using workflow, agent, multi-agent. On my cafe tasks the highest rung did worst (#60). Five workflow patterns cover most “agentic” apps (#61).</p>
+<p>2. Tools (#62–#64). The model asks; your code validates and runs. Clear names, descriptions and enums took tool choice from 1 to 7 out of 10 (#63). A “run any SQL” tool is a risk, not a feature. MCP standardises the plug between apps and tool servers, not the trust (#64).</p>
+<p>3. The loop and the harness (#65, #66, #70). Keep key facts in code: that took my guessing game from 3/5 to 5/5, while asking for a blueprint alone made it worse (#65). A harness is everything except the model, and a permission gate alone stopped every write (#66). In LangGraph the loop is a model node, a tools node and one condition (#70).</p>
+<p>According to recent reports, 4. LangGraph (#67–#74). State, nodes and edges (#67). Reducers merge partial updates (#68). Conditional edges route, and loops need an exit in code (#69). A checkpointer gives threads, resume and time travel (#71). Short-term memory is the thread, long-term is a store (#72). Subgraphs nest, and streaming needs subgraphs=True to see inside (#73). Plain code dispatches many runs, with a cap, retries and a score (#74).</p>
+<p>Sources indicate that 5. Humans in the loop (#75–#78). Review what can’t be undone or leaves the building (#75). interrupt() plus Command(resume=...) on the same thread_id (#76). The node re-runs from its first line on resume, so side effects go after the pause or behind a key, and permissions are rechecked (#77). Offer approve, edit and reject, put the interrupt inside the tool, and check who answered (#78).</p>
+<p id="sec-mid-2825">Industry observers note that 6. Limits, permissions and evals (#79–#81). Cap steps, errors, time and tokens, and record why every run stopped (#79). Offer the fewest tools, with the least privilege, and enforce it in code (#80). Grade the answer and the path: my hand-written failures passed 3 of 4 on answers and only 1 of 4 on paths (#81).</p>
+<p>Self-quiz. Cover the answers and say them out loud:.</p>
+<p>It has been revealed that answers: (1) When the steps are known in advance, a workflow is cheaper, faster and easier to test. (2) Your code. The model only asks. (3) The pause is a saved checkpoint, and without one there’s nothing to resume. (4) It runs again on resume, so side effects can happen twice. (5) For example steps, errors, time, tokens. Pick from your own latency and cost data. (6) Not necessarily: it may have got there by luck, by waste, or through a call it shouldn’t have made, which only a path check reveals.</p>
+<p>Sources indicate that start with the simplest thing that works. Put control flow, permissions and stop rules in code. Make pauses durable and side effects safe to repeat. Grade the path, not just the answer.</p>
+<p>Where this fits in my roadmap: end of section 16 (recap #3). The Milestone 4 / Checkpoint 2 items for this section are not claimed here. Next: section 17, the Forward Deployed Engineer role, starting with the delivery lifecycle (#83).</p>
+<p>Over to you: which rule on this page would have saved you the most pain, and which did you learn the hard way?</p>
+<p>The only fresh code, a phrase-check script, ran on Dec 6, 2026 on Python 3.13 (15 of 15 found). All other results come from the labs in the numbered posts.</p>
+<p id="sec-end-2825">Free: the 5-page roadmap from Novice to AI FDE.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-2829.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The path to AI FDE #81: Evaluating agents: answers and trajectories</a></li><li><a href="how-to-secure-ai-agents-in-production-ibms-six-phase-framework-2826.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">How to Secure AI Agents in Production: IBM&#x27;s Six-Phase Framework</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-47eh" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="kiwi-startup-vessev-unveils-42-seat-electric-ferry-for-hobart-and-2834.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2834. Kiwi startup Vessev unveils 42-seat electric ferry for </a></div>
+        <div><a href="my-tracker-counted-42-rugby-players-only-30-can-play-2827.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2827. My tracker counted 42 rugby players. Only 30 can play. &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-2829.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2829. The path to AI FDE #81: Evaluating agents: answers and trajectories
+        </a>
+        
+        <a href="tech-report-servicenow-now-faces-securities-class-action-amid-sur-2847.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2847. Tech Report: ServiceNow (NOW) Faces Securities Class Action Amid Surprise cRPO Sequential Growth Slowdown, $42 Billion Market Value Erased - Hagens Berman
+        </a>
+        
+        <a href="tech-report-why-scheduled-texts-dont-send-on-android-and-what-i-t-2831.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2831. Tech Report: Why scheduled texts don't send on Android (and what I tell users to change)
+        </a>
+        
+        <a href="tech-report-building-my-second-brain-part-4-making-a-15b-model-an-2830.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2830. Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="kiwi-startup-vessev-unveils-42-seat-electric-ferry-for-hobart-and-2834.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2834. Kiwi startup Vessev unveils 42-seat electric ferry for Hobart and Sydney</a></li><li style="margin-bottom:5px;"><a href="tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2825. Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet</a></li><li style="margin-bottom:5px;"><a href="my-tracker-counted-42-rugby-players-only-30-can-play-2827.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2827. My tracker counted 42 rugby players. Only 30 can play.</a></li><li style="margin-bottom:5px;"><a href="how-to-secure-ai-agents-in-production-ibms-six-phase-framework-2826.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2826. How to Secure AI Agents in Production: IBM&#x27;s Six-Phase Framework</a></li><li style="margin-bottom:5px;"><a href="give-ai-a-spec-not-a-wish-a-prompt-checklist-for-developers-2828.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2828. Give AI a Spec, Not a Wish: A Prompt Checklist for Developers</a></li><li style="margin-bottom:5px;"><a href="top-50-most-viewed-youtube-channels-worldwide-week-of-12272026-2818.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2818. Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/27/2026</a></li><li style="margin-bottom:5px;"><a href="the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-2829.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2829. The path to AI FDE #81: Evaluating agents: answers and trajectories</a></li><li style="margin-bottom:5px;"><a href="wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real--2797.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2797. WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters</a></li><li style="margin-bottom:5px;"><a href="disney-officially-has-every-jumanji-movie-on-streaming-charts-exc-2780.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2780. Disney+ Officially Has Every Jumanji Movie on Streaming Charts Except Two</a></li><li style="margin-bottom:5px;"><a href="tech-report-why-scheduled-texts-dont-send-on-android-and-what-i-t-2831.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2831. Tech Report: Why scheduled texts don&#x27;t send on Android (and what I tell users to change)</a></li><li style="margin-bottom:5px;"><a href="tech-report-building-my-second-brain-part-4-making-a-15b-model-an-2830.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2830. Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes</a></li><li style="margin-bottom:5px;"><a href="industry-news-building-my-second-brain-part-3-find-the-note-you-h-2832.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2832. Industry News: Building My Second Brain (Part 3): Find the Note You Half Remember</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

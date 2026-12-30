@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes</title>
+    <meta name="description" content="Phase 4 retrieves the right passages. Phase 5 is the part where a language model reads them and answers. Goal: ask &quot;who designed Galaxy Trucker?&quot; and get &quot;">
+    <meta name="keywords" content="tech, building, second, brain, part, making">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-building-my-second-brain-part-4-making-a-15b-model-an-2830.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes">
+    <meta property="og:description" content="Phase 4 retrieves the right passages. Phase 5 is the part where a language model reads them and answers. Goal: ask &quot;who designed Galaxy Trucker?&quot; and get &quot;">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zqv134cx8wmj1cx5bsh.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/tech-report-building-my-second-brain-part-4-making-a-15b-model-an-2830.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T06:19:35+07:00">
+    <meta name="pubdate" content="2026-12-31T06:13:52+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zqv134cx8wmj1cx5bsh.png"], "datePublished": "2026-12-31T06:13:52+07:00", "dateModified": "2026-12-31T06:19:35+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-building-my-second-brain-part-4-making-a-15b-model-an-2830.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes", "item": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-building-my-second-brain-part-4-making-a-15b-model-an-2830.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From ?", "acceptedAnswer": {"@type": "Answer", "text": "Phase 4 retrieves the right passages. Phase 5 is the part where a language model reads them and answers."}}, {"@type": "Question", "name": "What are the key details about Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From ?", "acceptedAnswer": {"@type": "Answer", "text": "Goal: ask \"who designed Galaxy Trucker?\" and get \"Vlaada Chvátil [1]\" with a link to the note, not a guess."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-31T06:13:52+07:00">
+    <meta property="article:modified_time" content="2026-12-31T06:19:35+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes">
+    <meta name="twitter:description" content="Phase 4 retrieves the right passages. Phase 5 is the part where a language model reads them and answers. Goal: ask &quot;who designed Galaxy Trucker?&quot; and get &quot;">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zqv134cx8wmj1cx5bsh.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-31T06:13:52+07:00">31 Dec 2026, 06:13 (7 mins ago)</time> &bull; ⏱️ 6 min read (1283 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes%20https://slametalbarkah.github.io/importmodif/artikel/tech-report-building-my-second-brain-part-4-making-a-15b-model-an-2830.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes&url=https://slametalbarkah.github.io/importmodif/artikel/tech-report-building-my-second-brain-part-4-making-a-15b-model-an-2830.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Phase 4 retrieves the right passages.</li><li style='margin-bottom:6px;'>Goal: ask "who designed Galaxy Trucker?" and get "Vlaada Chvátil [1]" with a link to the note, not a guess.</li><li style='margin-bottom:6px;'>The design from the start was one rule: the model only answers from the excerpts it is given, and the code checks that it did.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2830"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2830"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2830"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zqv134cx8wmj1cx5bsh.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2830">Phase 4 retrieves the right passages. Phase 5 is the part where a language model reads them and answers.</p>
+<p>Goal: ask "who designed Galaxy Trucker?" and get "Vlaada Chvátil [1]" with a link to the note, not a guess.</p>
+<p>The design from the start was one rule: the model only answers from the excerpts it is given, and the code checks that it did.</p>
+<p>The bot is still a capture tool first. Everything else is a thin client over brain-core, which holds all the search and generation logic. After the last three phases it answers these commands:.</p>
+<p>Two details on how /ask behaves in chat:.</p>
+<p>Recent findings suggest that /last and /undo are local to the bot and only know notes saved since it started. /undo refuses if the note was edited after capture, or if the file is outside NOTES_DIR.</p>
+<p>Degrade, never crash. Without BRAIN_API_TOKEN, every command that needs the core answers that search is not configured. If brain-core is down or restarting, the bot states so and capture keeps working, because the bot is a separate process on purpose. A voice note sent at that moment is still saved.</p>
+<p>I deployed to the Pi and the first /ask returned:.</p>
+<p>The Hailo runtime was installed, through apt. But hailo_platform lives in the system Python, and the service runs in a venv created without system packages. So the import failed, and brain-core reported it faithfully.</p>
+<p>I could have fixed the venv. I did not, because there is a second route already installed: hailo-ollama serves the same accelerator behind the Ollama HTTP API. My backend for that was already written for the desktop, so the whole fix was configuration:.</p>
+<p>No wheel, no bindings, and the model is a normal HTTP dependency. I never ran the native Python route on real hardware, so I can't say how it compares.</p>
+<p>Industry observers note that hailo-ollama lists what it can run on the 10H: two Qwen 2.5 variants, Qwen 2, a DeepSeek-R1 distill, and Llama 3.2 3B. All but one are 1.5B.</p>
+<p>Industry observers note that I tried the 3B. It was twice as slow (93 s for one question), and it stated "Not in the vault" to a question the vault answers. Bigger was not better here, and the 2048-token context is the same either way. I went back to Qwen 2.5 1.5B.</p>
+<p>Recent findings suggest that one thing about the server surprised me: it handles one request at a time, and a request whose client has already timed out keeps running. Two timeouts in a row left a queue that made the next real question time out as well. When answers stall, restart hailo-ollama first.</p>
+<p>Industry observers note that the first question after a quiet period was slow. I measured instead of guessing:.</p>
+<p>In a recent development, the server unloads an idle model after about 5 minutes, as stock Ollama does. Two small changes:.</p>
+<p>Industry observers note that the warm-up loads the embedder and sends a one-token request, in a background thread so startup does not wait. Check: after 7 minutes idle, a question took 5.2 s, the same as a warm one. Without keep_alive, a request sent to the server after 6 idle minutes took 11 s for a one-word reply.</p>
+<p id="sec-mid-2830">My first test set was eight questions and scored 4/8. Then I fixed the obvious things and it scored 8/8, which meant my test was too easy: five of the eight questions were about the same note.</p>
+<p>So I wrote a bigger one, 20 questions, and made it judge what matters:.</p>
+<p>According to recent reports, it also has a mode with no model: does the context handed to the model contain the fact? That separates "retrieval failed" from "the model failed", and it turned out to be the most useful switch.</p>
+<p>Every one of these is fixed in code, not by asking the model nicely.</p>
+<p>(They live in brain-core if you want to read the real implementation rather than my sketches.).</p>
+<p>Industry observers note that 1. If the question names a note, read that note. The opening passage of any note named in the question is always included, and the context is limited to that note. A neighbour's facts can no longer leak into the answer. Titles of one common word must be written like the title ("Ranking", not "ranking"), or a note about ranking would hijack every question that contains the word.</p>
+<p>2. Flatten the markdown. A fact box reaches the model as &gt; **Giocatori:** 2-4 · **Durata:** 60 min. I turn it into plain lines:.</p>
+<p>3. Don't call the model about things that are not there. If a capitalised name in the question appears in none of the retrieved passages, the answer is "Not in the vault." and the model is never asked. "Who designed Catan?" now returns in 0.02 s.</p>
+<p>4. Check every sentence of the answer, in code:.</p>
+<p>This is lexical, so it catches invented content, but a sentence can reuse the excerpt's words and still say something false. It does not make the model correct. It makes the failures visible or absent instead of confident.</p>
+<p>Industry observers note that 5. When the model fails, quote. If it refuses, or nothing it wrote survives the check, the lines of the passages that best match the question are returned verbatim, with citations, and the answer is marked extractive: true. It cannot invent anything. It stays silent unless a line shares at least half of the question's words, so an absent topic still gets "Not in the vault.".</p>
+<p>After these, context recall was 14/14 (the fact is always in front of the model) and the score was 16/20.</p>
+<p>In a recent development, the one change I did not measure one at a time. I decided to improve Italian answers, and I made five changes together: an Italian prompt, an Italian refusal, a filter for words that appear nowhere in the vault, a check against sentences that just repeat the question, and an off-topic gate. The score fell from 26/35 to 20/35. With an Italian prompt the model refused far more often: "Non è nel vault." for questions it had been answering. I reverted all five, re-ran the eval to confirm the 26, and left Italian as open work.</p>
+<p>In a recent development, the lesson is the one the earlier parts keep repeating: change one thing, then measure. I knew it and bundled five changes anyway, because they felt like one idea.</p>
+<p>Another smaller one: I added a rule that quotes a line for "how many / how long" questions. It quoted a URL line for "what year is Heat" because the line had digits and matched the game's name. Matching on the title words was the flaw: every line about a note repeats its name, so the name tells you nothing about which line answers. I removed the rule and made the quoting ignore title words instead.</p>
+<p>enrich was not built. The nightly job that suggests titles and tags only touches inbox notes tagged meta/inbox. The Pi's inbox had 2 items and none were tagged. Together with the doubt the design note already had (a far stronger model does this job when I run it by hand), I put my time into /ask.</p>
+<p>It has been revealed that /ask is deployed on the Pi and works on the 1.5B model. The score on my 35 questions, English and Italian, is 26/35. What still fails:.</p>
+<p id="sec-end-2830">It has been revealed that nothing is streamed, so a long answer is a wait of up to half a minute. That, and Italian, are the next things to look at, along with cpu and cloud backends for when the accelerator is busy.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-building-my-second-brain-part-3-find-the-note-you-h-2832.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Building My Second Brain (Part 3): Find the Note You Half Remember</a></li><li><a href="latest-update-building-my-second-brain-part-2-search-that-fits-in-2833.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Building My Second Brain (Part 2): Search That Fits in One SQLite File</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/bebetos92/building-my-second-brain-part-4-making-a-15b-model-answer-from-your-notes-3fh8" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-why-scheduled-texts-dont-send-on-android-and-what-i-t-2831.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2831. Tech Report: Why scheduled texts don&#x27;t send on Android </a></div>
+        <div><a href="industry-news-building-my-second-brain-part-3-find-the-note-you-h-2832.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2832. Industry News: Building My Second Brain (Part 3): Find  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-building-my-second-brain-part-2-search-that-fits-in-2833.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2833. Latest Update: Building My Second Brain (Part 2): Search That Fits in One SQLite File
+        </a>
+        
+        <a href="industry-news-building-my-second-brain-part-3-find-the-note-you-h-2832.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2832. Industry News: Building My Second Brain (Part 3): Find the Note You Half Remember
+        </a>
+        
+        <a href="tech-report-why-was-mj-crying-while-frozen-in-spider-man-brand-ne-2486.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2486. Tech Report: Why Was MJ Crying While Frozen In Spider-Man: Brand New Day? There's 1 Likely Answer
+        </a>
+        
+        <a href="tech-report-servicenow-now-faces-securities-class-action-amid-sur-2847.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2847. Tech Report: ServiceNow (NOW) Faces Securities Class Action Amid Surprise cRPO Sequential Growth Slowdown, $42 Billion Market Value Erased - Hagens Berman
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="kiwi-startup-vessev-unveils-42-seat-electric-ferry-for-hobart-and-2834.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2834. Kiwi startup Vessev unveils 42-seat electric ferry for Hobart and Sydney</a></li><li style="margin-bottom:5px;"><a href="tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2825. Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet</a></li><li style="margin-bottom:5px;"><a href="my-tracker-counted-42-rugby-players-only-30-can-play-2827.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2827. My tracker counted 42 rugby players. Only 30 can play.</a></li><li style="margin-bottom:5px;"><a href="how-to-secure-ai-agents-in-production-ibms-six-phase-framework-2826.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2826. How to Secure AI Agents in Production: IBM&#x27;s Six-Phase Framework</a></li><li style="margin-bottom:5px;"><a href="give-ai-a-spec-not-a-wish-a-prompt-checklist-for-developers-2828.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2828. Give AI a Spec, Not a Wish: A Prompt Checklist for Developers</a></li><li style="margin-bottom:5px;"><a href="top-50-most-viewed-youtube-channels-worldwide-week-of-12272026-2818.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2818. Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/27/2026</a></li><li style="margin-bottom:5px;"><a href="the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-2829.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2829. The path to AI FDE #81: Evaluating agents: answers and trajectories</a></li><li style="margin-bottom:5px;"><a href="wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real--2797.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2797. WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters</a></li><li style="margin-bottom:5px;"><a href="disney-officially-has-every-jumanji-movie-on-streaming-charts-exc-2780.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2780. Disney+ Officially Has Every Jumanji Movie on Streaming Charts Except Two</a></li><li style="margin-bottom:5px;"><a href="tech-report-why-scheduled-texts-dont-send-on-android-and-what-i-t-2831.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2831. Tech Report: Why scheduled texts don&#x27;t send on Android (and what I tell users to change)</a></li><li style="margin-bottom:5px;"><a href="tech-report-building-my-second-brain-part-4-making-a-15b-model-an-2830.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2830. Tech Report: Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes</a></li><li style="margin-bottom:5px;"><a href="industry-news-building-my-second-brain-part-3-find-the-note-you-h-2832.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2832. Industry News: Building My Second Brain (Part 3): Find the Note You Half Remember</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
