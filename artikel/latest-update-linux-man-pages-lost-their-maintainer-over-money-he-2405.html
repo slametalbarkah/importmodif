@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Update: Linux man pages lost their maintainer over money. Here's how I check who's behind a package.</title>
+    <meta name="description" content="If you've ever typed man on a Linux machine, you may have read Alejandro Colomar's work. Colomar has been looking after the Linux man-pages project, the re">
+    <meta name="keywords" content="linux, pages, lost, their, maintainer, money">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-linux-man-pages-lost-their-maintainer-over-money-he-2405.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Latest Update: Linux man pages lost their maintainer over money. Here's how I check who's behind a package.">
+    <meta property="og:description" content="If you've ever typed man on a Linux machine, you may have read Alejandro Colomar's work. Colomar has been looking after the Linux man-pages project, the re">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmanthanbhatt.dev%2Fimages%2Fblog%2Fwho-maintains-your-packages.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/latest-update-linux-man-pages-lost-their-maintainer-over-money-he-2405.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T12:06:08+07:00">
+    <meta name="pubdate" content="2026-12-30T12:00:31+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Latest Update: Linux man pages lost their maintainer over money. Here's how I check who's behind a package.", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmanthanbhatt.dev%2Fimages%2Fblog%2Fwho-maintains-your-packages.jpg"], "datePublished": "2026-12-30T12:00:31+07:00", "dateModified": "2026-12-30T12:06:08+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-linux-man-pages-lost-their-maintainer-over-money-he-2405.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Latest Update: Linux man pages lost their maintainer over money. Here's how I check who's behind a package.", "item": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-linux-man-pages-lost-their-maintainer-over-money-he-2405.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Latest Update: Linux man pages lost their maintainer over money. Here's how I ch?", "acceptedAnswer": {"@type": "Answer", "text": "If you've ever typed man on a Linux machine, you may have read Alejandro Colomar's work. Colomar has been looking after the Linux man-pages project, the reference that explains how the system's calls and libraries behave."}}, {"@type": "Question", "name": "What are the key details about Latest Update: Linux man pages lost their maintainer over money. Here's how I ch?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that on December 25, a message from Colomar told the project's mailing list that the work is stopping. \"I'm sorry, but I cannot sustain this work economically any more,\" it stated."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T12:00:31+07:00">
+    <meta property="article:modified_time" content="2026-12-30T12:06:08+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Latest Update: Linux man pages lost their maintainer over money. Here's how I check who's behind a package.">
+    <meta name="twitter:description" content="If you've ever typed man on a Linux machine, you may have read Alejandro Colomar's work. Colomar has been looking after the Linux man-pages project, the re">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmanthanbhatt.dev%2Fimages%2Fblog%2Fwho-maintains-your-packages.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Latest Update: Linux man pages lost their maintainer over money. Here's how I check who's behind a package.</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T12:00:31+07:00">30 Dec 2026, 12:00 (7 mins ago)</time> &bull; ⏱️ 5 min read (1031 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Latest Update: Linux man pages lost their maintainer over money. Here's how I check who's behind a package.%20https://slametalbarkah.github.io/importmodif/artikel/latest-update-linux-man-pages-lost-their-maintainer-over-money-he-2405.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Latest Update: Linux man pages lost their maintainer over money. Here's how I check who's behind a package.&url=https://slametalbarkah.github.io/importmodif/artikel/latest-update-linux-man-pages-lost-their-maintainer-over-money-he-2405.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>If you've ever typed man on a Linux machine, you may have read Alejandro Colomar's work.</li><li style='margin-bottom:6px;'>It has been revealed that on December 25, a message from Colomar told the project's mailing list that the work is stopping.</li><li style='margin-bottom:6px;'>In a recent development, it isn't the first time.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2405"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2405"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2405"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Latest Update: Linux man pages lost their maintainer over money. Here's how I check who's behind a package." loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmanthanbhatt.dev%2Fimages%2Fblog%2Fwho-maintains-your-packages.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2405">If you've ever typed man on a Linux machine, you may have read Alejandro Colomar's work. Colomar has been looking after the Linux man-pages project, the reference that explains how the system's calls and libraries behave.</p>
+<p>It has been revealed that on December 25, a message from Colomar told the project's mailing list that the work is stopping. "I'm sorry, but I cannot sustain this work economically any more," it stated.</p>
+<p>In a recent development, it isn't the first time. Colomar worked on it unpaid for four years, stopped in September 2024, and came back that November when a group of companies agreed to pay. There were five sponsors then. For the second year there were three.</p>
+<p>The pages already on your machine aren't going anywhere. New ones are the problem, because someone has to write them.</p>
+<p>Now open your own package.json. How many of those names could you put a person to?</p>
+<p>Take a normal startup app. Login, payments, a date picker, PDF invoices, push notifications, image resizing. A developer picks a package for most of those, because writing them all from zero would be a silly use of your money.</p>
+<p>I do the same, and I'd do it again tomorrow. Using open source is a good decision.</p>
+<p>Industry observers note that but each package is also a small bet that someone will keep looking after it. They'll fix the security hole. They'll make it work when Apple or Google changes something. Nobody signed anything promising that, and usually nobody on your side is paying for it.</p>
+<p>When that person stops, nothing breaks on the day. That's what makes it easy to miss. It breaks eight months later, when you need to upgrade something else and this one package won't come along.</p>
+<p>This lists every package your app uses directly, when its latest version came out, how many npm accounts can publish it, and whether it's marked as deprecated. It needs Node 18 or newer and nothing else.</p>
+<p>Save it as who.mjs next to your package.json and run node who.mjs:.</p>
+<p>Sources indicate that one thing to know before you run it: it asks the public npm registry about every name in the file. If you have private packages with names you'd rather keep quiet, take those out first.</p>
+<p>I ran it today on four well-known packages:.</p>
+<p>request is the easy one. It was in a huge number of Node apps once, and it's been marked as deprecated for years. If it's in yours, strategy to replace it.</p>
+<p>Sources indicate that mysql2 is more interesting. It had a release two weeks ago, so it's clearly alive. But one npm account can publish it. That doesn't mean one person does all the work, and it doesn't make it a bad package. It means that if I build on it, I'd like to know what I'd do without it.</p>
+<p>Sources indicate that so treat the table as a list of questions. An old date can also mean the package is finished. A tiny one that does one job may not need a release for three years.</p>
+<p id="sec-mid-2405">It has been revealed that I wouldn't do this for every row. Sort the list, then pick the ones that touch money, login, customer data or the app stores. For each one:.</p>
+<p>Sources indicate that an hour gets you through the important ones. Write the answers in a file in the repo, because you'll have forgotten them by summer.</p>
+<p>Industry observers note that say your app makes PDF invoices. The quick way is to import the PDF package wherever you need one. Orders, refunds, the admin panel, the monthly email.</p>
+<p>Sources indicate that I'd rather have one file of our own with one function in it, createInvoicePdf(invoice). Only that file knows which package does the work. The rest of the app asks for an invoice and gets one.</p>
+<p>If the package dies, you rewrite one file and check that the invoices look right. It costs a few extra minutes on day one.</p>
+<p>I don't wrap everything. Wrapping React or Express would just give you a worse version of React or Express. I'd save it for things that do one clear job and could be swapped: PDFs, email, maps, payments, file storage.</p>
+<p>This one is easy to say and easy to put off.</p>
+<p>Sources indicate that npm fund prints which of your packages are asking for money and where to send it. Run it once. If your product earns anything, pick the one or two packages you'd be most stuck without and give them a small amount every month. Put it in the same budget line as hosting.</p>
+<p>Recent findings suggest that it won't buy you a guarantee. But if a package handles your checkout, a few dollars a month to the person who maintains it looks cheap next to a developer's week spent replacing it.</p>
+<p>According to recent reports, and if you can't pay, a clear bug report with steps to repeat it helps. So does fixing a wrong line in the docs.</p>
+<p>Sources indicate that you don't need to run any of this. Ask whoever builds your product: "Which three packages would hurt most if they stopped being updated, and what would we do?".</p>
+<p>A good developer will have an answer, or will come back with one tomorrow. If they've never thought about it, that's normal too. Now they will.</p>
+<p>If there's nobody to ask, because the person who built it has moved on, that's the kind of thing I help with. I'm at manthanbhatt.dev.</p>
+<p>Which package in your project would you least like to replace?</p>
+<p>Sources indicate that I build web, mobile and AI products for startup founders. See how I can help with building a first product.</p>
+<p id="sec-end-2405">In a recent development, mysql2 is the row that proves your point: released Dec 15, so it looks healthy, but one account can publish. The gap I'd close next is transitive dependencies — the script only reads direct ones, and the package that hurts you is often two levels down where nobody chose it. Would you extend who.mjs to the full lockfile, or does that make the list too noisy to act on?</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-how-to-file-taxes-when-you-earn-money-as-a-creator-1967.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: How To File Taxes When You Earn Money As A Creator</a></li><li><a href="when-social-security-and-ssi-recipients-get-the-36-raise-and-how--2237.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">When Social Security and SSI recipients get the 3.6% raise, and how to check it</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/manthanbhatt/linux-man-pages-lost-their-maintainer-over-money-heres-how-i-check-whos-behind-a-package-2f3p" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industry-2402.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2402. OpenAI and Google’s AI visibility tools cloud GEO cotta</a></div>
+        <div><a href="xbox-game-pass-is-losing-4-square-enix-jrpgs-on-december-31-2393.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2393. Xbox Game Pass Is Losing 4 Square Enix JRPGs On Decembe &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-strategys-12-dividend-stock-lost-investors-12-in-ju-2398.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2398. Latest Update: Strategy’s 12% dividend stock lost investors 12% in just four weeks
+        </a>
+        
+        <a href="tech-report-journeys-neal-schon-and-jonathan-cain-end-bitter-feud-2392.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2392. Tech Report: Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives
+        </a>
+        
+        <a href="paralyzed-ont-man-one-of-6-canadians-with-elon-musks-neuralink-br-2382.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2382. Paralyzed Ont. man one of 6 Canadians with Elon Musk’s Neuralink brain chip
+        </a>
+        
+        <a href="breaking-latest-details-reveal-deceptive-maneuvering-behind-trump-2363.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2363. Breaking: Latest Details Reveal Deceptive Maneuvering Behind Trump’s Demolition of East Wing and D.C. Remake
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="ai-receptionist-subscription-answering-service-or-custom-build-wh-2404.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2404. AI receptionist subscription, answering service or custom build: what a year costs at 500 minutes a month</a></li><li style="margin-bottom:5px;"><a href="in-2027-the-creator-economy-will-redraw-lines-around-ai-2403.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2403. In 2027, the creator economy will redraw lines around AI</a></li><li style="margin-bottom:5px;"><a href="openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industry-2402.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2402. OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future</a></li><li style="margin-bottom:5px;"><a href="latest-update-linux-man-pages-lost-their-maintainer-over-money-he-2405.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2405. Latest Update: Linux man pages lost their maintainer over money. Here&#x27;s how I check who&#x27;s behind a package.</a></li><li style="margin-bottom:5px;"><a href="xbox-game-pass-is-losing-4-square-enix-jrpgs-on-december-31-2393.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2393. Xbox Game Pass Is Losing 4 Square Enix JRPGs On December 31</a></li><li style="margin-bottom:5px;"><a href="tech-report-security-teams-rate-human-threat-hunters-above-llms-f-2417.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2417. Tech Report: Security teams rate human threat hunters above LLMs for catching new attacks</a></li><li style="margin-bottom:5px;"><a href="nats-apprenticeship-for-engineering-graduates-how-it-works-in-202-2406.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2406. NATS Apprenticeship for Engineering Graduates — How It Works in 2026–27</a></li><li style="margin-bottom:5px;"><a href="5-stocks-i-like-more-than-nvidia-for-2027-2388.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2388. 5 Stocks I Like More Than Nvidia for 2027</a></li><li style="margin-bottom:5px;"><a href="sadiq-khan-from-tour-de-france-to-marathon-2027-is-londons-year-o-2415.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2415. Sadiq Khan: From Tour de France to Marathon, 2027 is London’s year of sport</a></li><li style="margin-bottom:5px;"><a href="breaking-how-brokers-can-gain-an-edge-in-the-year-ahead-2413.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2413. Breaking: How brokers can gain an edge in the year ahead</a></li><li style="margin-bottom:5px;"><a href="industry-news-avvo-scraper-in-python-lawyer-ratings-reviews-and-p-2407.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2407. Industry News: Avvo Scraper in Python: Lawyer Ratings, Reviews and PRO Listings by City</a></li><li style="margin-bottom:5px;"><a href="breaking-tencent-cloud-ai-gateway-unveils-new-version-to-govern-a-2400.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2400. Breaking: Tencent Cloud AI Gateway Unveils New Version to Govern AI Calls Through a Single Entry Point</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
