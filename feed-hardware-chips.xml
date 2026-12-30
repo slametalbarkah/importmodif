@@ -5,9 +5,37 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:45:19 +0700</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 20:45:19 +0700</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:37:35 +0700</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 03:37:35 +0700</pubDate>
     
+            <item>
+                <title>Debugging 1 GbE Prefill Cliffs, Windows EcoQoS Tokio Stalls, and Mutual-TLS QUIC GPU Pooling in Pure Rust</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/debugging-1-gbe-prefill-cliffs-windows-ecoqos-tokio-stalls-and-mu-2693.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/debugging-1-gbe-prefill-cliffs-windows-ecoqos-tokio-stalls-and-mu-2693.html</guid>
+                <pubDate>Thu, 31 Dec 2026 03:30:48 +0700</pubDate>
+                <description>Home and lab AI rigs usually end up stranded as isolated machines: an RTX 4090 on a Windows workstation, an older RTX 3090 in another room, a Linux box, and an Apple Silicon Mac on the desk. Single machine tools assume one host, datacenter engines assume uniform Linux racks, and ...</description>
+            </item>
+            <item>
+                <title>Samsung is bringing a TV-sized OLED gaming monitor to CES</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces-2589.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces-2589.html</guid>
+                <pubDate>Thu, 31 Dec 2026 03:13:55 +0700</pubDate>
+                <description>For ultrawide fans, the manufacturer also has a new 57-inch model. Ahead of CES next week, Samsung has announced its Odyssey gaming monitor lineup for 2027. All told, the manufacturer plans to bring six different gaming models to the show. Looking at the list, the one that caught...</description>
+            </item>
+            <item>
+                <title>The S&amp;P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These.</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/the-sp-500-and-dow-are-flirting-with-a-correction-3-blue-chip-sto-2620.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/the-sp-500-and-dow-are-flirting-with-a-correction-3-blue-chip-sto-2620.html</guid>
+                <pubDate>Thu, 31 Dec 2026 03:00:02 +0700</pubDate>
+                <description>By Reuben Gregg Brewer – Dec 30, 2026 at 3:00PM EST. 10 stocks we like better than Hormel Foods ›. In a recent development, A correction is a 10% decline from a recent high, with a bear market defined as a 20% drawdown. Clearly, a price has to go through 10% to get to 20%, which ...</description>
+            </item>
+            <item>
+                <title>Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/nvidia-vs-spacex-my-prediction-is-that-a-10000-investment-in-this-2619.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/nvidia-vs-spacex-my-prediction-is-that-a-10000-investment-in-this-2619.html</guid>
+                <pubDate>Thu, 31 Dec 2026 03:00:02 +0700</pubDate>
+                <description>By Geoffrey Seiler – Dec 30, 2026 at 3:00PM EST. 10 stocks we like better than Nvidia ›. Going into 2027, Nvidia (NVDA -3.19%) and Space Exploration Technologies (SPCX -3.07%) have a very symbiotic relationship that should help fuel both of their stocks. While neither one was nam...</description>
+            </item>
             <item>
                 <title>Breaking: China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-chinas-innosilicon-demos-shipping-dram-on-logic-chip-wit-2560.html</link>
@@ -49,62 +77,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/paralyzed-ont-man-one-of-6-canadians-with-elon-musks-neuralink-br-2382.html</guid>
                 <pubDate>Wed, 30 Dec 2026 05:49:23 +0700</pubDate>
                 <description>Jackson Harding doesn’t remember the exact moment he opened his eyes in the ICU. For days, everything was a real ‘haze’. But somewhere along the way, as he listened to conversations happening around him and medical staff coming and going, he began to piece tidbits of information ...</description>
-            </item>
-            <item>
-                <title>Tech Report: 96% less GPU energy, and all the evidence still there: measuring agent memory with an energy counter</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-96-less-gpu-energy-and-all-the-evidence-still-there-m-2258.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-96-less-gpu-energy-and-all-the-evidence-still-there-m-2258.html</guid>
-                <pubDate>Wed, 30 Dec 2026 00:38:40 +0700</pubDate>
-                <description>According to recent reports, I build CAP-Shield alone, in Sweden. It is a memory layer for AI agents that never calls a language model itself: it stores what your agent remembers and, for each question, picks what the model should read within a token budget. Your agent and your m...</description>
-            </item>
-            <item>
-                <title>What is considered a mid-range CPU?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/what-is-considered-a-mid-range-cpu-2168.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/what-is-considered-a-mid-range-cpu-2168.html</guid>
-                <pubDate>Wed, 30 Dec 2026 00:15:00 +0700</pubDate>
-                <description>Labeling a CPU as mid-range can depend on how you initiative to use it, and manufacturer marketing can make it more confusing. When you're shopping for a latest PC, it's totally understandable to be baffled by a desktop or laptop's spec sheet, and this is especially true of the m...</description>
-            </item>
-            <item>
-                <title>Will the FTSE 100 ever have its own SpaceX or Nvidia?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/will-the-ftse-100-ever-have-its-own-spacex-or-nvidia-2274.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/will-the-ftse-100-ever-have-its-own-spacex-or-nvidia-2274.html</guid>
-                <pubDate>Wed, 30 Dec 2026 00:07:50 +0700</pubDate>
-                <description>In a recent development, you’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more,...</description>
-            </item>
-            <item>
-                <title>Latest Update: Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-nvidia-bull-vs-bear-what-has-to-go-right-or-wrong-f-2198.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-nvidia-bull-vs-bear-what-has-to-go-right-or-wrong-f-2198.html</guid>
-                <pubDate>Wed, 30 Dec 2026 00:07:01 +0700</pubDate>
-                <description>By Keith Noonan – Dec 29, 2026 at 12:07PM EST. 10 stocks we like better than Nvidia ›. Nvidia (NVDA -1.10%) is the world's leading provider of advanced processors to power artificial intelligence (AI) applications. The company's chips deliver performance advantages that make its ...</description>
-            </item>
-            <item>
-                <title>Breaking: Samsung’s speedy 32-inch Odyssey G7 gaming monitor is an incredible $400 off, an all-time low – upgrade to a dual mode 165/330Hz OLED display, only $599</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an--2265.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an--2265.html</guid>
-                <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
-                <description>In a recent development, if you’re looking to make the move to a premium 4K monitor, the 32-inch Samsung Odyssey OLED G7 G37SH 4K gaming monitor is on sale at Samsung for only $599 and is at an all-time low price. The dual-mode monitor is built for gaming, with a fast 165Hz refre...</description>
-            </item>
-            <item>
-                <title>Is AMD Stock a Buy for 2027?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/is-amd-stock-a-buy-for-2027-2016.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/is-amd-stock-a-buy-for-2027-2016.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:00:02 +0700</pubDate>
-                <description>By Keithen Drury – Dec 29, 2026 at 9:00AM EST. 10 stocks we like better than Advanced Micro Devices ›. Recent findings suggest that AMD (AMD +0.63%) was one of the best stocks of 2026, ranking as one of the 10 best-performing stocks in the S&amp;P 500 (^GSPC -0.16%) as of the time of...</description>
-            </item>
-            <item>
-                <title>Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-o-2035.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-o-2035.html</guid>
-                <pubDate>Tue, 29 Dec 2026 21:00:00 +0700</pubDate>
-                <description>According to recent reports, two fateful years ago, I did something that turned the winds of fate: I made a wish for 2025. Multiple wishes, in fact. And a string of them came true: Valve announced all three products I wished for during the year. According to recent reports, natur...</description>
-            </item>
-            <item>
-                <title>TUM and SimForge to Open-Source Munich Digital Twin and 10,000 Autonomous Driving Scenarios Built on NVIDIA Open Models and Libraries</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/tum-and-simforge-to-open-source-munich-digital-twin-and-10000-aut-2072.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/tum-and-simforge-to-open-source-munich-digital-twin-and-10000-aut-2072.html</guid>
-                <pubDate>Tue, 29 Dec 2026 20:58:00 +0700</pubDate>
-                <description>The release includes a 20-sq-km digital twin with hd map, 10,000 scenarios and NuRec datasets from TUM's EDGAR research vehicle. MUNICH, Dec. 29, 2026 /PRNewswire/ -- The Technical University of Munich (TUM) and SimForge, a member of the NVIDIA Inception program for startups, tod...</description>
             </item>
 </channel>
 </rss>
