@@ -3,216 +3,226 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/importmodif/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/importmodif/"/>
-  <updated>2026-12-31T19:41:03Z</updated>
+  <updated>2026-12-31T23:14:41Z</updated>
   <id>https://slametalbarkah.github.io/importmodif/</id>
   <entry>
-    <title>Pacific Link pipeline ramps up hiring ahead of final approval</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/pacific-link-pipeline-ramps-up-hiring-ahead-of-final-approval-3360.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/pacific-link-pipeline-ramps-up-hiring-ahead-of-final-approval-3360.html</id>
-    <updated>2026-12-31T19:40:51Z</updated>
-    <summary>Pacific Link is moving ahead with recruitment, even though the proposed oil pipeline has not yet received regulatory approval. The project, which would transport approximately one million barrels of oil a day from Alberta to the southwest coast of British Columbia, is filling key...</summary>
+    <title>95 days, zero orders: what I'm changing in 2027</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/95-days-zero-orders-what-im-changing-in-2027-3422.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/95-days-zero-orders-what-im-changing-in-2027-3422.html</id>
+    <updated>2026-12-31T23:13:17Z</updated>
+    <summary>On December 31 I closed the books on day 95 of my first business. In a recent development, one product, one price, one page. The page loads. The checkout opens. The price is $3.00, which is the floor this market charges for a card payment, so the number is not a mistake. The cove...</summary>
   </entry>
   <entry>
-    <title>Latest Update: ADÉLA Surprise Drops Song She ‘Used to Hate’ Along With Beyoncé-Inspired Music Video: Watch</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-adla-surprise-drops-song-she-used-to-hate-along-wit-3248.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-adla-surprise-drops-song-she-used-to-hate-along-wit-3248.html</id>
-    <updated>2026-12-31T19:36:38Z</updated>
-    <summary>ADÉLA isn’t done with 2026 just yet. With one day left until the latest year, the Slovakian pop star surprise released new song “Nasty Dirty Gross,” along with a music video inspired by Beyoncé. The hedonistic electro-pop track arrived Thursday (Dec. 31), one day after ADÉLA teas...</summary>
+    <title>Go Marketplace Email Templates — Four Checks for Explicit Seller Delivery State</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/go-marketplace-email-templates-four-checks-for-explicit-seller-de-3423.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/go-marketplace-email-templates-four-checks-for-explicit-seller-de-3423.html</id>
+    <updated>2026-12-31T23:13:18Z</updated>
+    <summary>Short answer: revision the template with PATCH /v1/email/template/update/{id}, validate the returned business fields, and poll delivery state in your backend; choose a single REST adapter when integration effort dominates, but keep a specialist provider for requirements this name...</summary>
   </entry>
   <entry>
-    <title>Modric taking future ‘day by day’</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/modric-taking-future-day-by-day-3264.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/modric-taking-future-day-by-day-3264.html</id>
-    <updated>2026-12-31T19:37:04Z</updated>
-    <summary>Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Luka Modric insists he has not made a decision about his future yet but has high hopes for what AC Milan can achieve this season. Modric joined Milan on a free deal before the 2025-26 se...</summary>
+    <title>My LLM benchmark stated 237,650 tokens per second</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/my-llm-benchmark-stated-237650-tokens-per-second-3424.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/my-llm-benchmark-stated-237650-tokens-per-second-3424.html</id>
+    <updated>2026-12-31T23:13:18Z</updated>
+    <summary>Industry observers note that I maintain llmrace, an open source tool that sends the same request to several LLMs at once and compares them. I raced six cloud models through OpenRouter, and it told me gpt-oss-120b had answered one prompt at 237,650 tokens per second. It hadn't. He...</summary>
   </entry>
   <entry>
-    <title>Sovereign AI faces a real-world test as enterprises confront gaps in control</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/sovereign-ai-faces-a-real-world-test-as-enterprises-confront-gaps-3312.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/sovereign-ai-faces-a-real-world-test-as-enterprises-confront-gaps-3312.html</id>
-    <updated>2026-12-31T19:37:54Z</updated>
-    <summary>UPDATED 14:33 EST / DECEMBER 31 2026. Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. Sourc...</summary>
+    <title>Property Video Support: How to Create a Meeting Room With Access Checks</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/property-video-support-how-to-create-a-meeting-room-with-access-c-3425.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/property-video-support-how-to-create-a-meeting-room-with-access-c-3425.html</id>
+    <updated>2026-12-31T23:13:18Z</updated>
+    <summary>In a recent development, TL;DR: create the video meeting room in your backend, then make membership and participant permissions separate decisions. For a property management editor where agents and building staff share collaborative cursors during a customer support call, use rtc...</summary>
   </entry>
   <entry>
-    <title>Show DEV: Build and share your agents securely with Semagentic</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/show-dev-build-and-share-your-agents-securely-with-semagentic-3343.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/show-dev-build-and-share-your-agents-securely-with-semagentic-3343.html</id>
-    <updated>2026-12-31T19:39:16Z</updated>
-    <summary>It has been revealed that as I poked around building my own agents, the idea of having someone else's code that can literally talk to me constantly looking, reading and running things on my computer scared the heck out of my daylight. As a system software engineer by trade (I spe...</summary>
+    <title>Tech Report: Lions RB Jahmyr Gibbs is reportedly 'day-to-day' with ankle injury ahead of clash with Bears for NFC North title</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-lions-rb-jahmyr-gibbs-is-reportedly-day-to-day-with-a-3374.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-lions-rb-jahmyr-gibbs-is-reportedly-day-to-day-with-a-3374.html</id>
+    <updated>2026-12-31T23:11:30Z</updated>
+    <summary>The Detroit Lions did not list star running back Jahmyr Gibbs on the team's estimated practice report on Wednesday. It has been revealed that gibbs appeared on Thursday's report and was listed as a non-practice participant due to an ankle injury. NFL Network's Ian Rapoport report...</summary>
   </entry>
   <entry>
-    <title>Why Your Soil Volume Calculator Fails After One Rain</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/why-your-soil-volume-calculator-fails-after-one-rain-3345.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/why-your-soil-volume-calculator-fails-after-one-rain-3345.html</id>
-    <updated>2026-12-31T19:39:16Z</updated>
-    <summary>It has been revealed that to calculate the volume of air in soil, subtract the solid mineral volume and the volumetric water content from the total bulk soil volume: V_air = V_total * (1 - (bulkDensity / particleDensity) - volumetricWater). In a typical garden loam with a bulk de...</summary>
+    <title>U.S. ban on Chinese vehicles won’t impact Canada, officials say</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/us-ban-on-chinese-vehicles-wont-impact-canada-officials-say-3436.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/us-ban-on-chinese-vehicles-wont-impact-canada-officials-say-3436.html</id>
+    <updated>2026-12-31T23:14:34Z</updated>
+    <summary>U.S. President Donald Trump has signed a bill that will ban Chinese vehicles from the country for at least 15 years. But Canadian officials say the move does not change Ottawa’s existing quota agreement with China and Canadians driving Chinese-made vehicles should still be allowe...</summary>
   </entry>
   <entry>
-    <title>Yes, It's Another DevKit Post. I Promise I Have Other Hobbies.</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/yes-its-another-devkit-post-i-promise-i-have-other-hobbies-3347.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/yes-its-another-devkit-post-i-promise-i-have-other-hobbies-3347.html</id>
-    <updated>2026-12-31T19:39:16Z</updated>
-    <summary>At this point, DevKit and I are probably spending more time together than I spend sleeping. I've been working on DevKit, a local-first developer diagnostics CLI written in Rust. And this time, I've got a small milestone: I've closed all the currently open concerns except the one ...</summary>
+    <title>PHP 8.2 is out of support, and with it 50.7% of WordPress sites. Who still patches yours?</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/php-82-is-out-of-support-and-with-it-507-of-wordpress-sites-who-s-3426.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/php-82-is-out-of-support-and-with-it-507-of-wordpress-sites-who-s-3426.html</id>
+    <updated>2026-12-31T23:13:18Z</updated>
+    <summary>According to recent reports, wordPress.org figures read on December 31, 2026, 23:04 UTC. They move a little every day. Dates and packages by distribution checked on December 31, 2026, at about 14:10 UTC. Short answer: December 31, 2026 is the last day of security support for PHP ...</summary>
   </entry>
   <entry>
-    <title>Why Your 3mm Finger Joint Box Fails Fit (And SVG Math)</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/why-your-3mm-finger-joint-box-fails-fit-and-svg-math-3348.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/why-your-3mm-finger-joint-box-fails-fit-and-svg-math-3348.html</id>
-    <updated>2026-12-31T19:39:17Z</updated>
-    <summary>In a recent development, in woodworking and laser-cut fabrication, a box joint uses symmetrical, uniformly spaced square fingers along the entire edge of two mating boards, whereas a finger joint (often called a comb joint or variable tab-and-slot joint) can use asymmetric, non-u...</summary>
+    <title>Breaking: Tesla Reveals Optimus Gen 3 With Autonomous Soccer and Object Handling</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-o-3420.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-o-3420.html</id>
+    <updated>2026-12-31T23:13:08Z</updated>
+    <summary>Industry observers note that tesla’s Optimus Gen 3 humanoid is shown playing soccer, dribbling and recovering from a failed grasp in a demonstration that the firm notes runs entirely on the robot’s cameras and onboard AI computing hardware, with no teleoperation. The December 31,...</summary>
   </entry>
   <entry>
-    <title>Opera Coats Are Fashion’s Most Dramatic New Layer</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/opera-coats-are-fashions-most-dramatic-new-layer-3322.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/opera-coats-are-fashions-most-dramatic-new-layer-3322.html</id>
-    <updated>2026-12-31T19:38:31Z</updated>
-    <summary>Recent findings suggest that every item on this page was chosen by an ELLE editor. We may earn commission on some of the items you choose to buy. By now, you’ve probably noticed the latest It girl trend: the opera coat. Although there are many iterations, the hallmarks are clear....</summary>
+    <title>Kiefer Sutherland Charged With Misdemeanor Assault and Battery for Alleged Uber Incident</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/kiefer-sutherland-charged-with-misdemeanor-assault-and-battery-fo-3385.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/kiefer-sutherland-charged-with-misdemeanor-assault-and-battery-fo-3385.html</id>
+    <updated>2026-12-31T23:11:35Z</updated>
+    <summary>Kiefer Sutherland was charged Wednesday with three misdemeanor counts of assault, battery, and making criminal threats after the Los Angeles County District Attorney’s Office declined to pursue felony charges stemming from the actor’s run-in with an Uber driver last January. Coun...</summary>
   </entry>
   <entry>
-    <title>Industry News: Andy Cohen Is Engaged to Kevin Sobieski</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-andy-cohen-is-engaged-to-kevin-sobieski-3247.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-andy-cohen-is-engaged-to-kevin-sobieski-3247.html</id>
-    <updated>2026-12-31T19:36:37Z</updated>
-    <summary>The Bravo boss announced Thursday that he popped the question to his fiancé Kevin Sobieski. “We’re engaged!” Cohen wrote on the social media post featuring a photo of himself on one knee proposing to Sobieski, with a breathtaking sunset in the background. Recent findings suggest ...</summary>
+    <title>How to use Docker Compose secrets when Node doesn't run as root</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-3427.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-3427.html</id>
+    <updated>2026-12-31T23:13:18Z</updated>
+    <summary>Sources indicate that docker Compose secrets put a value in a file at /run/secrets/, where a container can read it. Whether your app can read it depends on the file's mode and on the machine. Keep the files 0644 inside a 0700 folder and a non-root Node process can read them on Li...</summary>
   </entry>
   <entry>
-    <title>Pattern Scale Calculator: Linear vs Piecewise SVG Math</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/pattern-scale-calculator-linear-vs-piecewise-svg-math-3349.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/pattern-scale-calculator-linear-vs-piecewise-svg-math-3349.html</id>
-    <updated>2026-12-31T19:39:17Z</updated>
-    <summary>To convert a 10 point CGPA to a 4 point GPA, multiply your 10-point score by 0.4 (using (cgpa / 10) * 4) for a direct proportional scale, or apply a piecewise threshold table when your institution maps grades non-linearly. For example, an 8.5 CGPA converts to 3.40 on a strict lin...</summary>
+    <title>I’ve Seen Doomsday, And It Continues A Time-Honored Thor &amp; Spider-Man Tradition</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/ive-seen-doomsday-and-it-continues-a-time-honored-thor-spider-man-3391.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/ive-seen-doomsday-and-it-continues-a-time-honored-thor-spider-man-3391.html</id>
+    <updated>2026-12-31T23:11:36Z</updated>
+    <summary>SPOILERS AHEAD for Avengers: Doomsday, now playing in theaters. One of the most thrilling parts about watching an Avengers film is getting to see all our favorite Marvel heroes interact in unique ways. There were a ton of cool link ups in Avengers: Doomsday like Spidey and Wolver...</summary>
   </entry>
   <entry>
-    <title>Netflix's 18-Episode Fantasy Series Based On Norse Mythology Is The Perfect Binge</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/netflixs-18-episode-fantasy-series-based-on-norse-mythology-is-th-3289.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/netflixs-18-episode-fantasy-series-based-on-norse-mythology-is-th-3289.html</id>
-    <updated>2026-12-31T19:37:47Z</updated>
-    <summary>Among Netflix’s many original fantasy TV shows is one based on Norse mythology that is one of the platform’s best shows to binge-watch. The fantasy genre is one of the most versatile ones, as it can perfectly blend with other genres to bring more complete experiences to the audie...</summary>
+    <title>$500M at risk? Ethereum researcher warns privacy protocol users to ‘evacuate’</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/500m-at-risk-ethereum-researcher-warns-privacy-protocol-users-to--3403.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/500m-at-risk-ethereum-researcher-warns-privacy-protocol-users-to--3403.html</id>
+    <updated>2026-12-31T23:11:39Z</updated>
+    <summary>Industry observers note that ethereum Foundation researcher Justin Drake has issued a warning that cryptocurrency holdings of almost $500 million in privacy-focused protocols may be vulnerable. This, due to a possible flaw in the cryptographic technology securing these platforms....</summary>
   </entry>
   <entry>
-    <title>59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/59-years-later-captain-kirks-funniest-star-trek-episode-is-still--3288.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/59-years-later-captain-kirks-funniest-star-trek-episode-is-still--3288.html</id>
-    <updated>2026-12-31T19:37:47Z</updated>
-    <summary>It has been revealed that star Trek has spent nearly six decades tackling some of humanity's most complicated issues. From racial prejudice and religious intolerance to the ethics of artificial intelligence, the franchise has used science fiction as a vehicle to explore subjects ...</summary>
+    <title>Latest Update: Website Hosting Checklist for New Bloggers</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-website-hosting-checklist-for-new-bloggers-3428.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-website-hosting-checklist-for-new-bloggers-3428.html</id>
+    <updated>2026-12-31T23:13:19Z</updated>
+    <summary>Originally published on geekblender.com. In a recent development, A website hosting checklist helps you choose a reliable plan before you launch your first blog. Start with the service your site needs, not the biggest discount or the most expensive package. For practical search a...</summary>
   </entry>
   <entry>
-    <title>Marvel Confirms New Base For Classic Hero, All Details</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/marvel-confirms-new-base-for-classic-hero-all-details-3284.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/marvel-confirms-new-base-for-classic-hero-all-details-3284.html</id>
-    <updated>2026-12-31T19:37:46Z</updated>
-    <summary>According to recent reports, some Marvel superheroes have maintained bases/headquarters for most, if not the entirety of their existence. The Fantastic Four have the Baxter Building, the X-Men have the X-Mansion, Doctor Strange has his Sanctum Sanctorum, and the Avengers have Ave...</summary>
+    <title>No Gangster Series Does Visuals &amp; Style Like The BBC's 36-Episode Crime Epic</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/no-gangster-series-does-visuals-style-like-the-bbcs-36-episode-cr-3387.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/no-gangster-series-does-visuals-style-like-the-bbcs-36-episode-cr-3387.html</id>
+    <updated>2026-12-31T23:11:35Z</updated>
+    <summary>While a lot of gangster reveals are all style and no substance, one iconic BBC series managed to marry both in an incredible six-season run. Gangster shows can vary in tone, setting, and style from lavish period dramas like Boardwalk Empire to gritty, grounded, and pointedly un-g...</summary>
   </entry>
   <entry>
-    <title>Xbox Cloud Gaming latency: measure your connection</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/xbox-cloud-gaming-latency-measure-your-connection-3350.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/xbox-cloud-gaming-latency-measure-your-connection-3350.html</id>
-    <updated>2026-12-31T19:39:18Z</updated>
-    <summary>According to recent reports, xbox Cloud Gaming latency becomes a concrete topic: according to the announcement published on the Xbox blog on 3 September 2026, relayed by Jeu.video, cloud play time included in Game Pass will be capped from November 2026: 15 hours a month for Ultim...</summary>
+    <title>The 7 Oldest United States Air Force Bases &amp; Their Strategic Roles</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/the-7-oldest-united-states-air-force-bases-their-strategic-roles-3409.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/the-7-oldest-united-states-air-force-bases-their-strategic-roles-3409.html</id>
+    <updated>2026-12-31T23:12:22Z</updated>
+    <summary>The United States Air Force was only recently surpassed by the Space Force in 2019, making it the youngest of the Department of Defense's (DOD) service branches. Branching off from the US Army in 1947, it began as the US Army Air Corps in 1926. The Air Force has evolved over the ...</summary>
   </entry>
   <entry>
-    <title>Christina Ricci’s (Very) R-Rated 4-Part Thriller Is Officially Still a Paramount+ Hit</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/christina-riccis-very-r-rated-4-part-thriller-is-officially-still-3285.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/christina-riccis-very-r-rated-4-part-thriller-is-officially-still-3285.html</id>
-    <updated>2026-12-31T19:37:46Z</updated>
-    <summary>Recent findings suggest that hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exc...</summary>
+    <title>Latest Update: ‘Ted Lasso’ and ‘Silo’ Can’t Match Apple TV’s Near-Perfect 2026 Hit</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-ted-lasso-and-silo-cant-match-apple-tvs-near-perfec-3386.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-ted-lasso-and-silo-cant-match-apple-tvs-near-perfec-3386.html</id>
+    <updated>2026-12-31T23:11:35Z</updated>
+    <summary>2026 is coming to a close, and it was a fine year for Apple TV. The streaming service, which is still behind giants like HBO Max, Netflix, and Prime Video, is earning plaudits for its high-quality series, many of which made their way into the cultural zeitgeist this year. Streami...</summary>
   </entry>
   <entry>
-    <title>The refusal log is the differentiator</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/the-refusal-log-is-the-differentiator-3351.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/the-refusal-log-is-the-differentiator-3351.html</id>
-    <updated>2026-12-31T19:39:18Z</updated>
-    <summary>According to recent reports, everyone building AI for hardware is racing to show what the agents can do. That's the easy part, and honestly, it's the part I'm least excited about. What I think actually matters — the thing that decides whether an engineer will trust the output wit...</summary>
+    <title>Industry News: No Central Air? Cool One Room With a Window Unit – Skip the Portable AC</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-no-central-air-cool-one-room-with-a-window-unit-ski-3413.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-no-central-air-cool-one-room-with-a-window-unit-ski-3413.html</id>
+    <updated>2026-12-31T23:12:53Z</updated>
+    <summary>Industry observers note that to stay cool without central air, buy a window air conditioner sized to the room you use most. If you own your home, also price a mini-split, a quiet wall unit that heats too. Pass on a portable air conditioner with a hose, which costs more to buy and...</summary>
   </entry>
   <entry>
-    <title>Breaking: Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next.</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-millions-of-kids-just-got-2-free-shares-of-spacex-heres--3271.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-millions-of-kids-just-got-2-free-shares-of-spacex-heres--3271.html</id>
-    <updated>2026-12-31T19:37:41Z</updated>
-    <summary>By Neil Patel – Dec 31, 2026 at 2:30PM EST. 10 stocks we like better than Space Exploration Technologies ›. It has been revealed that trump Accounts were created by last year's One Big Beautiful Bill Act to give American children a head start on investing. The idea is simple: Ope...</summary>
+    <title>Chief justice’s year-end report warns against “intemperate criticism” of the judiciary</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/chief-justices-year-end-report-warns-against-intemperate-criticis-3412.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/chief-justices-year-end-report-warns-against-intemperate-criticis-3412.html</id>
+    <updated>2026-12-31T23:12:27Z</updated>
+    <summary>Following a year that saw President Donald Trump condemn some members of the Supreme Court as “a disgrace to our nation” and “very unpatriotic and disloyal to our Constitution,” and Sen. Richard Blumenthal – a Democrat from Connecticut – tell the justices that “there will be bloo...</summary>
   </entry>
   <entry>
-    <title>Airbnb vs. GameStop: Which Stock Is a Better Buy for 2027?</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/airbnb-vs-gamestop-which-stock-is-a-better-buy-for-2027-3270.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/airbnb-vs-gamestop-which-stock-is-a-better-buy-for-2027-3270.html</id>
-    <updated>2026-12-31T19:37:40Z</updated>
-    <summary>By Brendan Coffey – Updated Dec 31, 2026 at 2:30PM EST. 10 stocks we like better than Airbnb ›. One firm is expanding a global travel marketplace. The other is reshaping a shrinking retail business while sitting on a large cash cushion. So which is the better buy: Airbnb (ABNB -2...</summary>
+    <title>Industry News: Why dolphins keep getting stranded on Cape Cod, one of the world’s hotspots for mass strandings</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-why-dolphins-keep-getting-stranded-on-cape-cod-one--3410.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-why-dolphins-keep-getting-stranded-on-cape-cod-one--3410.html</id>
+    <updated>2026-12-31T23:12:23Z</updated>
+    <summary>Why does Cape Cod experience so many mass dolphin strandings? Discover how tides, coastal geography and social bonds put entire groups at risk. In a recent development, every year, rescuers on Cape Cod race across mudflats to reach dolphins left stranded by a falling tide. Someti...</summary>
   </entry>
   <entry>
-    <title>The 10 best ASX shares to buy in 2027 (including CSL)</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/the-10-best-asx-shares-to-buy-in-2027-including-csl-3358.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/the-10-best-asx-shares-to-buy-in-2027-including-csl-3358.html</id>
-    <updated>2026-12-31T19:40:23Z</updated>
-    <summary>With 2026 now behind us, I've been thinking about which ASX shares I would most like to have in my portfolio for the year ahead. While I have no idea where the S&amp;P/ASX 200 Index (ASX: XJO) will finish the year, I'm confident there are plenty of opportunities for investors to gene...</summary>
+    <title>‘Latest Year’s Eve Live with Anderson Cooper and Andy Cohen’ 2026: Here’s How to Watch Live Online Free</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-years-eve-live-with-anderson-cooper-and-andy-cohen-2026-he-3367.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-years-eve-live-with-anderson-cooper-and-andy-cohen-2026-he-3367.html</id>
+    <updated>2026-12-31T23:10:30Z</updated>
+    <summary>According to recent reports, all products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes. Ring in 2027 wi...</summary>
   </entry>
   <entry>
-    <title>Tech Report: My boolean column was lying: when false means "not applicable"</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-boolean-column-was-lying-when-false-means-not-appl-3353.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-my-boolean-column-was-lying-when-false-means-not-appl-3353.html</id>
-    <updated>2026-12-31T19:39:18Z</updated>
-    <summary>Recent findings suggest that in the 1980s, the UK government named certain house designs as defective, mostly precast concrete systems whose steel can rust from the inside. I turned the official lists into a small dataset. It has 37 rows and five columns. What could go wrong? Acc...</summary>
+    <title>Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes--3375.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes--3375.html</id>
+    <updated>2026-12-31T23:11:30Z</updated>
+    <summary>By Robert Izquierdo – Dec 31, 2026 at 5:59PM EST. NASDAQ · As of 4:00 PM ET 12/31/26. JetBlue Airways (JBLU -13.13%), a low-cost passenger airline, closed at $2.91, down 13.13%. JetBlue sold off as oil prices surged about 6%, lifting expected jet fuel costs and pressuring airline...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Balloon Mortgages Need a Sure Payoff Plan – Refinancing Later Isn’t One</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-balloon-mortgages-need-a-sure-payoff-plan-refinanci-3325.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-balloon-mortgages-need-a-sure-payoff-plan-refinanci-3325.html</id>
-    <updated>2026-12-31T19:39:00Z</updated>
-    <summary>Skip a balloon mortgage unless you know exactly how you’ll pay it off, such as with a home sale you’ve already planned. Your monthly payments may look normal, but most of the loan comes due in one payment, usually in five to 10 years. Don’t count on refinancing, since you may not...</summary>
+    <title>Datadog confirms leaked employee credentials gave hackers access to partner accounts</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/datadog-confirms-leaked-employee-credentials-gave-hackers-access--3407.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/datadog-confirms-leaked-employee-credentials-gave-hackers-access--3407.html</id>
+    <updated>2026-12-31T23:11:41Z</updated>
+    <summary>UPDATED 17:59 EST / DECEMBER 31 2026. According to recent reports, observability and security platform tech giant Datadog Inc. today confirmed that the leaked credentials of an employee gave hackers access to accounts belonging to a small number of its partners. Recent findings s...</summary>
   </entry>
   <entry>
-    <title>Chemists made a liquid that turns into plastic by soaking up carbon dioxide from the air</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/chemists-made-a-liquid-that-turns-into-plastic-by-soaking-up-carb-3319.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/chemists-made-a-liquid-that-turns-into-plastic-by-soaking-up-carb-3319.html</id>
-    <updated>2026-12-31T19:38:29Z</updated>
-    <summary>Can we make plastic out of thin air? Researchers created a room-temperature mixture that pulls CO2 from air to make recyclable, impact-hardening plastic. Industry observers note that most plastics today are made from fossil fuels, and both producing and burning plastic add carbon...</summary>
+    <title>Industry News: Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-shakira-thalia-chayanne-and-more-latin-artists-shar-3368.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-shakira-thalia-chayanne-and-more-latin-artists-shar-3368.html</id>
+    <updated>2026-12-31T23:10:30Z</updated>
+    <summary>In a recent development, with just hours left before 2026 comes to an end, multiple Latin artists have taken to social media to share their reflections on the year they experienced and their wishes for 2027. For many, 2026 was a year filled with tours, music releases and fresh pr...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Finance Guru reveals Man United's expected windfall from post-season tour</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-finance-guru-reveals-man-uniteds-expected-windfall--3265.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-finance-guru-reveals-man-uniteds-expected-windfall--3265.html</id>
-    <updated>2026-12-31T19:37:11Z</updated>
-    <summary>Manchester United's post-season tour of South Africa will not be nearly as "lucrative" as some supporters expect. That is according to former Manchester City financial adviser Stefan Borson, who exclusively told Football Insider that the windfall is likely to be far less than tha...</summary>
+    <title>Every Avengers vs X-Men Fight In Doomsday, Ranked</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/every-avengers-vs-x-men-fight-in-doomsday-ranked-3389.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/every-avengers-vs-x-men-fight-in-doomsday-ranked-3389.html</id>
+    <updated>2026-12-31T23:11:36Z</updated>
+    <summary>According to recent reports, warning! This post contains SPOILERS for Avengers: Doomsday. One of the most exciting parts of Avengers: Doomsday is the opportunity to finally see the MCU's Avengers collide with the X-Men of the Fox Universe. Although Marvel Studios has intends to d...</summary>
   </entry>
   <entry>
-    <title>OpenAI Disables Codex Analytics Feature After Git Diff Uploads</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/openai-disables-codex-analytics-feature-after-git-diff-uploads-3344.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/openai-disables-codex-analytics-feature-after-git-diff-uploads-3344.html</id>
-    <updated>2026-12-31T19:39:16Z</updated>
-    <summary>It has been revealed that openAI disabled a Codex desktop analytics feature on December 31, 2026 after researchers demonstrated that the app sent local Git changes to its servers even when analytics was turned off. The events could contain uncommitted code and untracked files, in...</summary>
+    <title>Industry News: We're Living Longer. Who Will Care for Our Aging Minds?</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-were-living-longer-who-will-care-for-our-aging-mind-3402.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-were-living-longer-who-will-care-for-our-aging-mind-3402.html</id>
+    <updated>2026-12-31T23:11:39Z</updated>
+    <summary>Posted December 31, 2026
+
+|
+
+
+Reviewed by Margaret Foley. When I began directing UCLA’s geriatric psychiatry fellowship program in 1988, I was excited about the future of my subspecialty. It was the heyday of the neuroscience of aging; research on Alzheimer’s disease was picking ...</summary>
   </entry>
   <entry>
-    <title>Tech Report: The Crispiest, Most Refreshing Sparkling Water Brands, According To A Seltzer-Obsessed Food Editor</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-crispiest-most-refreshing-sparkling-water-brands--3321.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-crispiest-most-refreshing-sparkling-water-brands--3321.html</id>
-    <updated>2026-12-31T19:38:30Z</updated>
-    <summary>Recent findings suggest that delish editors handpick every product we feature. We may earn commission from the links on this page. It has been revealed that if you ever catch me at my desk at Delish HQ, I guarantee you’ll find me drinking sparkling water. I’ll drink any bubbles p...</summary>
+    <title>5 Apple TV Thriller Reveals With No Bad Seasons, Ranked</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/5-apple-tv-thriller-reveals-with-no-bad-seasons-ranked-3388.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/5-apple-tv-thriller-reveals-with-no-bad-seasons-ranked-3388.html</id>
+    <updated>2026-12-31T23:11:36Z</updated>
+    <summary>Industry observers note that chris is a UK-based film and TV writer, editor and occasional filmmaker. For more than a decade, he has written news, reviews and features covering movies, television and pop culture. He has also made short films and worked in video production, giving...</summary>
   </entry>
   <entry>
-    <title>Teens fined for climbing Vancouver's Lions Gate Bridge</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/teens-fined-for-climbing-vancouvers-lions-gate-bridge-3363.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/teens-fined-for-climbing-vancouvers-lions-gate-bridge-3363.html</id>
-    <updated>2026-12-31T19:40:52Z</updated>
-    <summary>According to recent reports, the south support for the Lions Gate Bridge with Vancouver’s Stanley Park in the background as it appears Tuesday March 27, 2007. (CP PHOTO/Chuck Stoody) CANADA. VANCOUVER - Police say two teenagers have been fined after climbing the cables on a key M...</summary>
+    <title>Stellantis N.V. (STLA) Stock: Falls as Automaker Exits $812M Battery Venture</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/stellantis-nv-stla-stock-falls-as-automaker-exits-812m-battery-ve-3430.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/stellantis-nv-stla-stock-falls-as-automaker-exits-812m-battery-ve-3430.html</id>
+    <updated>2026-12-31T23:14:07Z</updated>
+    <summary>Industry observers note that stellantis N.V. (STLA) stock fell after the automaker agreed to exit a major American battery manufacturing venture. Shares dropped 0.99% to $3.00 before shedding another 0.41% to $2.9877 in after-hours trading. The $812 million deal supports a shift ...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Trail Runner’s Top 26 Photos of 2026</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-trail-runners-top-26-photos-of-2026-3324.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-trail-runners-top-26-photos-of-2026-3324.html</id>
-    <updated>2026-12-31T19:38:59Z</updated>
-    <summary>According to recent reports, every photo tells a story—and every photo has a story to be told. Take this shot above of Riley Brady. Photographer Jacob Zocherman had just driven 90 minutes across snaking one-lane roads and run 3.5 miles down a canyon (in sandals and holding a came...</summary>
+    <title>Latest Update: Use Dating Apps Free First – If You Pay, Buy One Month, Not Six</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-use-dating-apps-free-first-if-you-pay-buy-one-month-3414.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-use-dating-apps-free-first-if-you-pay-buy-one-month-3414.html</id>
+    <updated>2026-12-31T23:12:53Z</updated>
+    <summary>Recent findings suggest that don’t pay for a dating app until its free version indicates you which limit gets in your way. Then buy one month of the cheapest proposal that lifts it, on the one app that’s getting you dates. Turn off auto-renewal the same day, since you keep the pa...</summary>
   </entry>
   <entry>
-    <title>AI is coming up with math that even experts find strange</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/ai-is-coming-up-with-math-that-even-experts-find-strange-3244.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/ai-is-coming-up-with-math-that-even-experts-find-strange-3244.html</id>
-    <updated>2026-12-31T19:36:36Z</updated>
-    <summary>AI might actually be coming up with upcoming ideas now. In a recent development, as a fresh New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tens...</summary>
+    <title>XRP’s Multi-Year Triangle Signals $15 Target as Analyst Maps Buy Zone</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/xrps-multi-year-triangle-signals-15-target-as-analyst-maps-buy-zo-3432.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/xrps-multi-year-triangle-signals-15-target-as-analyst-maps-buy-zo-3432.html</id>
+    <updated>2026-12-31T23:14:09Z</updated>
+    <summary>Sources indicate that XRP is approaching a multi-year support zone that could determine its next major price move, crypto analyst Ali Charts mentioned on December 31. The analyst identified $0.60 to $0.75 as a potential long-term accumulation range, with a conditional upside targ...</summary>
   </entry>
   <entry>
-    <title>Five Governors Outline Policy Blueprint for AI Safety</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/five-governors-outline-policy-blueprint-for-ai-safety-3355.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/five-governors-outline-policy-blueprint-for-ai-safety-3355.html</id>
-    <updated>2026-12-31T19:40:05Z</updated>
-    <summary>Five governors are calling on governments to hold artificial intelligence developers liable for harm caused by their models, mandate independent safety testing and assert emergency authority to shut down dangerous systems. Complete the form to unlock this article and enjoy unlimi...</summary>
+    <title>Do You Fear the Upcoming Year?</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/do-you-fear-the-upcoming-year-3404.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/do-you-fear-the-upcoming-year-3404.html</id>
+    <updated>2026-12-31T23:11:39Z</updated>
+    <summary>Posted December 31, 2026
+
+|
+
+
+Reviewed by Tyler Woods. As a new year dawns, do you wonder whether you’ll survive it? Industry observers note that do you picture screaming ambulances, blood-soaked bandages, exploding bombs, and trains aflame? Seeing that new four-digit number ever...</summary>
   </entry>
 </feed>
