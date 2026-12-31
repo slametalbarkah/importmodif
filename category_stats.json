@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-31T09:13:34+07:00",
-  "total_articles": 531,
+  "generated_at": "2026-12-31T12:06:16+07:00",
+  "total_articles": 545,
   "by_category": {
-    "General": 407,
+    "General": 420,
     "AI & Tech": 46,
     "Business & Policy": 44,
+    "Hardware & Chips": 11,
     "EV & Auto": 10,
-    "Gadgets": 14,
-    "Hardware & Chips": 10
+    "Gadgets": 14
   },
   "top_sources": {
     "Dev": 46,
-    "Co": 38,
-    "Fool": 37,
+    "Fool": 40,
+    "Co": 40,
     "Screenrant": 28,
-    "Collider": 22,
+    "Collider": 24,
     "Prnewswire": 18,
     "Moneycrashers": 14,
-    "Com": 11,
     "Earth": 10,
     "Thenextweb": 10,
     "Footballinsider247": 10,
-    "Hollywoodreporter": 9,
+    "Com": 9,
+    "Variety": 8,
+    "Hollywoodreporter": 8,
     "Cosmopolitan": 8,
-    "Psychologytoday": 7,
-    "Football365": 7
+    "Yahoo": 7
   }
 }

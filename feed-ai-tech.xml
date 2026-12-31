@@ -5,9 +5,37 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:13:34 +0700</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 09:13:34 +0700</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:06:16 +0700</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 12:06:16 +0700</pubDate>
     
+            <item>
+                <title>Your AI agent just went rogue, and there’s probably no incident blueprint</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/your-ai-agent-just-went-rogue-and-theres-probably-no-incident-blu-2959.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/your-ai-agent-just-went-rogue-and-theres-probably-no-incident-blu-2959.html</guid>
+                <pubDate>Thu, 31 Dec 2026 12:00:21 +0700</pubDate>
+                <description>In a recent development, ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a proposal for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% we...</description>
+            </item>
+            <item>
+                <title>Fresh AI Job Roles in India — LLMOps, AI Governance, Forward Deployed Engineer</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/fresh-ai-job-roles-in-india-llmops-ai-governance-forward-deployed-2943.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/fresh-ai-job-roles-in-india-llmops-ai-governance-forward-deployed-2943.html</guid>
+                <pubDate>Thu, 31 Dec 2026 12:00:02 +0700</pubDate>
+                <description>Industry observers note that AI is not just creating "AI engineer" jobs. Job-ad studies published in December 2026 show new kinds of roles growing fast in India: LLMOps (running AI systems in production), AI governance (keeping AI safe and legal), AI evaluation (testing AI output...</description>
+            </item>
+            <item>
+                <title>Mortgage's AI moment: opportunity, disruption, and fresh risks</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/mortgages-ai-moment-opportunity-disruption-and-fresh-risks-2953.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/mortgages-ai-moment-opportunity-disruption-and-fresh-risks-2953.html</guid>
+                <pubDate>Thu, 31 Dec 2026 12:00:00 +0700</pubDate>
+                <description>From how borrowers find their broker to how fraudsters fake a loan estimate, AI is rewriting the rules at every stage of the mortgage process — and the industry is still catching up. It has been revealed that the mortgage industry has absorbed waves of technology before. But the ...</description>
+            </item>
+            <item>
+                <title>Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-2929.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-2929.html</guid>
+                <pubDate>Thu, 31 Dec 2026 11:08:02 +0700</pubDate>
+                <description>By Daniel Sparks – Dec 30, 2026 at 11:08PM EST. 10 stocks we like better than Alphabet ›. When Alphabet (GOOGL -1.23%)(GOOG -1.19%) subsidiary Google introduced Gemini 4 Carbon on Oct. 28, it was the company's most capable artificial intelligence (AI) model. Just three weeks late...</description>
+            </item>
             <item>
                 <title>Tech Report: How to diagnose duplicate RSS emails in Google Apps Script</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-how-to-diagnose-duplicate-rss-emails-in-google-apps-s-2894.html</link>
@@ -84,34 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/give-ai-a-spec-not-a-wish-a-prompt-checklist-for-developers-2828.html</guid>
                 <pubDate>Thu, 31 Dec 2026 06:16:38 +0700</pubDate>
                 <description>When a prompt returns weak code, the problem is often not the model. The request was too vague to test. It asked for help but gave no clear job, no limits and no way to judge success. Developers already know how to fix that kind of brief. We write a small spec, add a case that sh...</description>
-            </item>
-            <item>
-                <title>The path to AI FDE #81: Evaluating agents: answers and trajectories</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-2829.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-2829.html</guid>
-                <pubDate>Thu, 31 Dec 2026 06:16:31 +0700</pubDate>
-                <description>In a recent development, #52 asked “how do you know your LLM app works?” Agents add a second question: how did it get there? An agent can give the right answer by luck, by wasting steps, or by calling a tool it shouldn’t. Grading only the final message misses all three. Judge the...</description>
-            </item>
-            <item>
-                <title>NSA names encryption at risk from AI, and much of the web relies on it</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/nsa-names-encryption-at-risk-from-ai-and-much-of-the-web-relies-o-2777.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/nsa-names-encryption-at-risk-from-ai-and-much-of-the-web-relies-o-2777.html</guid>
-                <pubDate>Thu, 31 Dec 2026 06:10:43 +0700</pubDate>
-                <description>The National Security Agency’s headquarters in Fort Meade, Maryland. It has been revealed that the US government has named the types of encryption that recent AI discoveries put at risk. One of them, P-256, is in wide use across the web. Companies should replace all of them faste...</description>
-            </item>
-            <item>
-                <title>Hackers also tried to break into Anthropic and failed, Reuters reports</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/hackers-also-tried-to-break-into-anthropic-and-failed-reuters-rep-2779.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/hackers-also-tried-to-break-into-anthropic-and-failed-reuters-rep-2779.html</guid>
-                <pubDate>Thu, 31 Dec 2026 06:03:00 +0700</pubDate>
-                <description>Anthropic logo, Guilherand-Granges, France, March 2025. Hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed source. The firm has seen no s...</description>
-            </item>
-            <item>
-                <title>Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up-2766.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up-2766.html</guid>
-                <pubDate>Thu, 31 Dec 2026 06:00:02 +0700</pubDate>
-                <description>By Keithen Drury – Dec 30, 2026 at 6:00PM EST. 10 stocks we like better than Microsoft ›. It has been revealed that microsoft (MSFT +0.07%) hasn't had the greatest 2026. It's down around 4% this year, trailing the S&amp;P 500 (^GSPC -0.84%), which has risen around 10%. Several stocks...</description>
             </item>
 </channel>
 </rss>
