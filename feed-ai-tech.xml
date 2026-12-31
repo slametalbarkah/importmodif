@@ -5,9 +5,65 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:21:01 +0700</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 06:21:01 +0700</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:13:34 +0700</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 09:13:34 +0700</pubDate>
     
+            <item>
+                <title>Tech Report: How to diagnose duplicate RSS emails in Google Apps Script</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-how-to-diagnose-duplicate-rss-emails-in-google-apps-s-2894.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-how-to-diagnose-duplicate-rss-emails-in-google-apps-s-2894.html</guid>
+                <pubDate>Thu, 31 Dec 2026 09:04:37 +0700</pubDate>
+                <description>If an RSS alert keeps landing in your inbox, start by finding out when the duplicate first appears. It may be present twice in one batch, show up again the next time your script runs, or arrive under a second URL. Those three cases need different checks. In a dry run with email o...</description>
+            </item>
+            <item>
+                <title>How to check whether Claude Code needs computer use for a Mac app, tested on 66 apps and osFoundry</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-check-whether-claude-code-needs-computer-use-for-a-mac-app-2896.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-check-whether-claude-code-needs-computer-use-for-a-mac-app-2896.html</guid>
+                <pubDate>Thu, 31 Dec 2026 09:03:54 +0700</pubDate>
+                <description>That is every app in the system Applications folder of one Mac on macOS 27.2.1, plus Finder, sorted by whether it offers a documented way in that is not the screen. For 33 of the 66, Claude Code may not need computer use at all. For 20, a click is the only route the bundle admits...</description>
+            </item>
+            <item>
+                <title>Gemini in Docs has no close button, only detours</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/gemini-in-docs-has-no-close-button-only-detours-2897.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/gemini-in-docs-has-no-close-button-only-detours-2897.html</guid>
+                <pubDate>Thu, 31 Dec 2026 09:03:24 +0700</pubDate>
+                <description>It has been revealed that three clicks hide the Gemini box in Google Docs. Six steps in Gmail turn off the Workspace smart features behind it — and take your automatic flight-to-Calendar events with them. It has been revealed that that gap is the whole story in TechCrunch's Decem...</description>
+            </item>
+            <item>
+                <title>Tech Report: Structured Outputs for LLM APIs: JSON Mode, Schema Enforcement, and Cross-Provider Reality</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-structured-outputs-for-llm-apis-json-mode-schema-enfo-2901.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-structured-outputs-for-llm-apis-json-mode-schema-enfo-2901.html</guid>
+                <pubDate>Thu, 31 Dec 2026 09:02:22 +0700</pubDate>
+                <description>You shipped a feature that asks a model for a JSON object. In testing it returned clean, parseable JSON every time. In production, one request out of twenty came back wrapped in a Markdown code fence, prefixed with "Here's the JSON you asked for:", or truncated halfway through be...</description>
+            </item>
+            <item>
+                <title>Healey told tweak fiscal rules to ramp up borrowing for AI</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/healey-told-tweak-fiscal-rules-to-ramp-up-borrowing-for-ai-2903.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/healey-told-tweak-fiscal-rules-to-ramp-up-borrowing-for-ai-2903.html</guid>
+                <pubDate>Thu, 31 Dec 2026 09:02:00 +0700</pubDate>
+                <description>John Healey should ramp up borrowing to build the infrastructure needed to avoid missing out on the AI revolution, an influential think tank has stated. The Chancellor has been urged to borrow an extra £15bn a year to create electricity grids, transport links and clean energy to ...</description>
+            </item>
+            <item>
+                <title>France under 'unprecedented' wave of AI-powered cyberattacks — PM</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm-2858.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm-2858.html</guid>
+                <pubDate>Thu, 31 Dec 2026 08:31:39 +0700</pubDate>
+                <description>France is facing an "unprecedented wave of cyberattacks," Prime Minister Sebastien Lecornu said Wednesday. Lecornu's warning on X came after the website of France's parliament and a website focusing on parliamentary elections were hacked this week. "Artificial intelligence now en...</description>
+            </item>
+            <item>
+                <title>LG Electronics Looks CES Debut for Onspire AI Vehicle System</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/lg-electronics-looks-ces-debut-for-onspire-ai-vehicle-system-2893.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/lg-electronics-looks-ces-debut-for-onspire-ai-vehicle-system-2893.html</guid>
+                <pubDate>Thu, 31 Dec 2026 08:30:04 +0700</pubDate>
+                <description>LG Electronics will introduce LG Onspire at CES 2027, combining its automotive AI, hardware and software into one system intended to help automakers design vehicles around AI from the outset. The December 31, 2026 announcement sets out demonstrations exclusively for invited autom...</description>
+            </item>
+            <item>
+                <title>Industry News: AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-ai-assisted-hackers-abused-halopsa-ticket-api-weeks-2906.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-ai-assisted-hackers-abused-halopsa-ticket-api-weeks-2906.html</guid>
+                <pubDate>Thu, 31 Dec 2026 08:14:00 +0700</pubDate>
+                <description>An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to br...</description>
+            </item>
             <item>
                 <title>Tech Report: The path to AI FDE #82: Recap #3: the agents cheat sheet</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-2825.html</link>
@@ -56,62 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up-2766.html</guid>
                 <pubDate>Thu, 31 Dec 2026 06:00:02 +0700</pubDate>
                 <description>By Keithen Drury – Dec 30, 2026 at 6:00PM EST. 10 stocks we like better than Microsoft ›. It has been revealed that microsoft (MSFT +0.07%) hasn't had the greatest 2026. It's down around 4% this year, trailing the S&amp;P 500 (^GSPC -0.84%), which has risen around 10%. Several stocks...</description>
-            </item>
-            <item>
-                <title>Latest Update: Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-stock-market-today-dec-30-opendoor-slides-as-rate-c-2771.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-stock-market-today-dec-30-opendoor-slides-as-rate-c-2771.html</guid>
-                <pubDate>Thu, 31 Dec 2026 05:39:35 +0700</pubDate>
-                <description>By Robert Izquierdo – Dec 30, 2026 at 5:39PM EST. NASDAQ · As of 4:00 PM ET 12/30/26. Opendoor Technologies (OPEN -0.87%), a digital home buying, selling and real-estate transaction platform, closed at $1.14, down 0.87%. Shares fell following the release of the Federal Reserve's ...</description>
-            </item>
-            <item>
-                <title>Microsoft AI CEOs predictions for 2027 are straight out of science fiction (and that should frighten you)</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/microsoft-ai-ceos-predictions-for-2027-are-straight-out-of-scienc-2717.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/microsoft-ai-ceos-predictions-for-2027-are-straight-out-of-scienc-2717.html</guid>
-                <pubDate>Thu, 31 Dec 2026 05:33:25 +0700</pubDate>
-                <description>Microsoft's AI CEO Mustafa Suleyman penned a upcoming X essay on Dec. 29 titled "15 Predictions for AI in 2027," and some of them sound like they were ripped straight from the pages of science fiction. (FWIW, Pangram claims the entire essay is 100 percent human-generated.). In a ...</description>
-            </item>
-            <item>
-                <title>Anthropic reportedly fends off intrusion attempts after Google model theft</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/anthropic-reportedly-fends-off-intrusion-attempts-after-google-mo-2810.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/anthropic-reportedly-fends-off-intrusion-attempts-after-google-mo-2810.html</guid>
-                <pubDate>Thu, 31 Dec 2026 05:24:59 +0700</pubDate>
-                <description>UPDATED 17:24 EST / DECEMBER 30 2026. Anthropic PBC reportedly detected and blocked attempts to break into its systems that were similar to a model code theft disclosed by Google LLC on Tuesday. Citing a person familiar with the matter, a Reuters report today mentioned Anthropic ...</description>
-            </item>
-            <item>
-                <title>How to Run 24/7 Multi-Project Automations on One Auto-Stopping Fly.io Worker With 4-Tier AI Routing and Hard Spend Caps</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-run-247-multi-project-automations-on-one-auto-stopping-fly-2691.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-run-247-multi-project-automations-on-one-auto-stopping-fly-2691.html</guid>
-                <pubDate>Thu, 31 Dec 2026 03:31:19 +0700</pubDate>
-                <description>One auto-stopping Fly.io worker reading declarative JSON configs from each repository lets you run 24/7 background checks across multiple projects for pennies, without burning GitHub Actions minutes or colliding with local edits. According to recent reports, if you run more than ...</description>
-            </item>
-            <item>
-                <title>What I learned building a math game for kids with AI</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/what-i-learned-building-a-math-game-for-kids-with-ai-2695.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/what-i-learned-building-a-math-game-for-kids-with-ai-2695.html</guid>
-                <pubDate>Thu, 31 Dec 2026 03:27:33 +0700</pubDate>
-                <description>Sources indicate that I'm a software developer and DevOps engineer, and I've been experimenting with AI-assisted development in my spare time. One of the projects I've been working on lately is Sumshine Valley, a browser-based math adventure game for primary school children aged ...</description>
-            </item>
-            <item>
-                <title>A Tiny Google Ads Budget Calculator in JavaScript (and the 2x / 30.4 Rules Behind It)</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/a-tiny-google-ads-budget-calculator-in-javascript-and-the-2x-304--2697.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/a-tiny-google-ads-budget-calculator-in-javascript-and-the-2x-304--2697.html</guid>
-                <pubDate>Thu, 31 Dec 2026 03:24:33 +0700</pubDate>
-                <description>Small businesses often ask a developer or marketer "what should we put in the Google Ads budget box?" The answer is mostly arithmetic, plus two rules from Google's own documentation that surprise people the first time they see their bill. From Google Ads Help ("About spending lim...</description>
-            </item>
-            <item>
-                <title>Should You Forget Anthropic and Buy Nvidia Instead?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/should-you-forget-anthropic-and-buy-nvidia-instead-2616.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/should-you-forget-anthropic-and-buy-nvidia-instead-2616.html</guid>
-                <pubDate>Thu, 31 Dec 2026 03:14:02 +0700</pubDate>
-                <description>By Marc Guberti – Dec 30, 2026 at 3:14PM EST. 10 stocks we like better than Nvidia ›. Industry observers note that anthropic (ANT +2.00%) has been capturing headlines in the financial world after its incredible IPO in November and its subsequent rally. However, the post-IPO surge...</description>
-            </item>
-            <item>
-                <title>Halifax entrepreneurs bet on AI to take the guesswork out of home renovations</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/halifax-entrepreneurs-bet-on-ai-to-take-the-guesswork-out-of-home-2715.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/halifax-entrepreneurs-bet-on-ai-to-take-the-guesswork-out-of-home-2715.html</guid>
-                <pubDate>Thu, 31 Dec 2026 03:12:55 +0700</pubDate>
-                <description>Recent findings suggest that saint Mary’s University graduate students Jesse Xu, left, and Chico Rashaydeh, who have developed an AI-powered matchmaking service for homeowners and contractors, pose on campus in Halifax on Friday, Dec. 18, 2026. THE CANADIAN PRESS/Darren Calabrese...</description>
             </item>
 </channel>
 </rss>
