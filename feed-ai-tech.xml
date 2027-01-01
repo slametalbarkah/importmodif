@@ -5,9 +5,23 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:19:24 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 06:19:24 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:24:53 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 06:24:53 +0700</pubDate>
     
+            <item>
+                <title>Same prompt, 4 AI video models, first take: the prettiest runner ran into the sea</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/same-prompt-4-ai-video-models-first-take-the-prettiest-runner-ran-3903.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/same-prompt-4-ai-video-models-first-take-the-prettiest-runner-ran-3903.html</guid>
+                <pubDate>Sat, 02 Jan 2027 06:21:38 +0700</pubDate>
+                <description>Industry observers note that I gave the same five prompts to four AI video models and kept the first finished take from each. My first pass, by looks, gave four of the five scenes to Grok. Then I watched every clip again second by second, and those four winners changed. Seedance ...</description>
+            </item>
+            <item>
+                <title>Breaking: My 2027 Developer Goals: Scaling Open-Source Projects, Shipping Better UX, and Building with AI</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-my-2027-developer-goals-scaling-open-source-projects-shi-3908.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-my-2027-developer-goals-scaling-open-source-projects-shi-3908.html</guid>
+                <pubDate>Sat, 02 Jan 2027 06:17:32 +0700</pubDate>
+                <description>DEV New Year Challenge Writing Submission 🎉. This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027. As 2026 wraps up, I wanted to take a moment to look back at what I actually shipped this year and write down concrete, measurable goals for 2027. For...</description>
+            </item>
             <item>
                 <title>Claude Code and Codex notifications on a Mac, and four reasons yours never show up</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/claude-code-and-codex-notifications-on-a-mac-and-four-reasons-you-3880.html</link>
@@ -98,20 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/from-9-to-4-seconds-how-we-reworked-llm-fallback-3711.html</guid>
                 <pubDate>Fri, 01 Jan 2027 21:21:02 +0700</pubDate>
                 <description>At EasyRoute, we have several routes to AI models. If a route is slow or unavailable, we can try another one, or fall back to another model. Fairly standard stuff, until we ran into a rather odd situation. Imagine we've sent a request. Three seconds later, the attempt times out, ...</description>
-            </item>
-            <item>
-                <title>Latest Update: I Have 490 Passing Tests. I Still Pay to Test My AI SDK.</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-i-have-490-passing-tests-i-still-pay-to-test-my-ai--3713.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-i-have-490-passing-tests-i-still-pay-to-test-my-ai--3713.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:20:56 +0700</pubDate>
-                <description>Whenever I test a upcoming feature in my Python AI SDK against a real model, I have two other tabs open. Google AI Studio and the OpenAI Platform. I like to keep an eye on how much money I'm spending. I've been doing this for a few weeks now, and the amount of money involved is b...</description>
-            </item>
-            <item>
-                <title>LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-3707.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-3707.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
-                <description>It has been revealed that most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane li...</description>
             </item>
 </channel>
 </rss>

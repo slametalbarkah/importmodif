@@ -1,21 +1,21 @@
 {
-  "generated_at": "2027-01-02T06:19:24+07:00",
-  "total_articles": 459,
+  "generated_at": "2027-01-02T06:24:53+07:00",
+  "total_articles": 469,
   "by_category": {
-    "General": 371,
-    "AI & Tech": 32,
+    "General": 379,
+    "AI & Tech": 34,
     "Business & Policy": 27,
     "Gadgets": 18,
     "Hardware & Chips": 9,
     "EV & Auto": 2
   },
   "top_sources": {
-    "Dev": 57,
+    "Dev": 64,
     "Screenrant": 40,
     "Co": 36,
     "Fool": 29,
     "Moneycrashers": 23,
-    "Collider": 18,
+    "Collider": 19,
     "Footballinsider247": 9,
     "Rollingstone": 9,
     "Prnewswire": 8,
