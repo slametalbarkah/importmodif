@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "3459",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/harry-potters-new-snape-leads-one-of-the-most-overlooked-sci-fi-s-3459.html",
-      "title": "Harry Potter’s New Snape Leads One of the Most Overlooked Sci-Fi Series of the Decade",
-      "content_text": "Recent findings suggest that writer and creator Joe Barton's 2019 crime thriller Giri/Haji debuted in 2020 on Netflix to critical acclaim and earned a rare 100% on Rotten Tomatoes, while his stylish spy drama Black Doves, released in late 2024, presently holds an impressive 94% score. In between those hits, Barton made a mind-bending sci-fi series that quietly made its way to Netflix, quickly climbing to the Top 10 list. Although the show is no longer on the streamer in the U.S., The Lazarus Pro",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/harry-potter-paapa-essiedu-severus-snape-1.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T08:13:18+07:00",
+      "id": "3528",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-structured-record-for-monkeyai-model-visibility-triage-3528.html",
+      "title": "A Structured Record for MonkeyAI Model-Visibility Triage",
+      "content_text": "According to recent reports, A support ticket says a member cannot see a team model. An admin screenshot demonstrates the model's enabled state and grant lists, and an AI triage agent is asked to explain the gap. The risk is turning UI state into an access verdict. It has been revealed that for MonkeyAI's model editor, the relevant mapping sends authorization.group_ids to groupIds and authorization.user_ids to memberIds, substitutes an empty array for either missing list, and reads the model's e",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk1w7sb2d25h6yh96m88.png",
+      "date_published": "2027-01-01T12:23:41+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3462",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/10-elite-superhero-movies-that-defined-the-2010s-3462.html",
-      "title": "10 Elite Superhero Movies That Defined the 2010s",
-      "content_text": "Superhero movies have been all the rage for quite some time now, but there's yet to be an era that has been or done better than that of the 2010s. The space had major success and studios were ready to go all-in on the superhero landscape. So much happened and changed throughout the decade that it has gone down in history as genuinely groundbreaking. Audiences and fans got to see the completion of the Marvel Cinematic Universe's 11-year-long \"Infinity Saga,\" the birth and death of the \"Snydervers",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/captain-america-chris-evans-fighting-thanos-josh-brolin-avengers-endgame.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T08:12:19+07:00",
+      "id": "3529",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-resend-transactional-sms-messages-in-account-notifications-3529.html",
+      "title": "How to Resend Transactional SMS Messages in Account Notifications: Evidence First",
+      "content_text": "Short answer: treat a resend as a latest compliance decision, not a button that repeats an HTTP request. Check the recipient's opt-out state and the caller's authorization in your backend, then call the documented resend operation with the original message identifier. Record the returned state, vendor, segment count, cost, and timestamp. An accepted request is an intake result; it is not proof of delivery or proof that an OTP was verified. Sources indicate that this matters in a developer-tools ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkwrti2b2arwymdoumrue.png",
+      "date_published": "2027-01-01T12:23:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3485",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/what-would-a-database-look-like-if-we-designed-it-for-ai-agents-3485.html",
-      "title": "What Would a Database Look Like If We Designed It for AI Agents?",
-      "content_text": "I've been building SaaS applications for over 20 years. One of the most persistent problems I've encountered is keeping a business rule intact as an application grows. Industry observers note that consider a customer with $100 left in an annual budget. Two employees each submit an $80 expense for approval. Both see enough money available. If the application approves both requests, the customer has just exceeded a spending limit they were relying on us to enforce. The first version of the applica",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy5awb9y07s27znqhddai.png",
-      "date_published": "2027-01-01T08:12:09+07:00",
+      "id": "3531",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/my-yt-dlp-proxy-worked-and-youtube-still-blocked-the-server-3531.html",
+      "title": "My yt-dlp proxy worked and YouTube still blocked the server",
+      "content_text": "When yt-dlp starts getting 403s or \"Sign in to confirm you're not a bot\" on a server, adding a proxy is usually the next thing people try. Sometimes that fixes it. A lot of the time you're still blocked, just through a different IP, and it's not obvious whether the proxy is broken or the site is still refusing you. I've spent a lot of time with YouTube blocking datacenter IPs, so this is the order I check things in. One option sends all of yt-dlp's traffic through a proxy:. Industry observers no",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffe7xq0j0ix013z5d02zi.png",
+      "date_published": "2027-01-01T12:23:04+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3532",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-nodejs-interview-questions-for-mern-developers-2027-3532.html",
+      "title": "Industry News: Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling",
+      "content_text": "title: \"Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling\"\npublished: true\ndescription: \"20 Node.js interview questions with the answer to say out loud, predict-the-output puzzles, the traps interviewers set, and code you can run.\"\ntags: node, javascript, backend, interview. According to recent reports, most Node.js rounds in a MERN interview test one idea from five angles: what Node does while your code waits. If you can explain the event loop, ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkga7vmxpx1hwmuqmzqx6.png",
+      "date_published": "2027-01-01T12:22:11+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3533",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-part-9-thirty-days-in-airflow-3533.html",
+      "title": "Industry News: 🕒 Part 9 - Thirty Days in Airflow",
+      "content_text": "This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-9-thirty-days-in-airflow-d8326c. According to recent reports, say I give a friend access to my Airflow. Say we fall out. I open my shiny newly introduced identity system, press the button, and they're gone: no role, no account, no mercy. With Airflow's defaults, they could carry on using it for thirty days. Nobody hacks anything. Airflow just doesn't like to bring it up. Sin",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-9-thirty-days-in-airflow-d8326c.png",
+      "date_published": "2027-01-01T12:21:47+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3534",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-your-discord-bot-died-at-2-am-and-nobody-told-you-add-3534.html",
+      "title": "Tech Report: Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat",
+      "content_text": "By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Pawan | Portfolio: https://its2pawan.us.ci/\nAI disclosure: This post was drafted with AI assistance and reviewed before publishing. It has been revealed that every Discord bot developer learns this lesson the same way. You wake up, open your support server, and someone has already written \"bot offline since night\" three hours ago. Your process ma",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyrep866ahpywpyg0zy76.png",
+      "date_published": "2027-01-01T12:21:41+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3535",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/before-copying-a-monkeyai-model-grant-check-the-key-names-3535.html",
+      "title": "Before Copying a MonkeyAI Model Grant, Check the Key Names",
+      "content_text": "According to recent reports, A copied model record can look complete and still produce an editor state with no groups and no members. The likely cause is not an empty authorization list; it is a key-name mismatch. In MonkeyAI's model editor, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds; either missing list is replaced with [], while enabled is read separately (model editor mapping). The same source notes that these fields describe editor state, not the se",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjmy3vblwik61fl3vgutq.png",
+      "date_published": "2027-01-01T12:21:27+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3500",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-to-return-as-host-of-the-2027-grammys-3500.html",
+      "title": "Alicia Keys to Return as Host of the 2027 Grammys",
+      "content_text": "The Grammys are going back to the future with this year’s host. Alicia Keys is set to host the 2027 Grammys, returning to emceeing music’s biggest night after her turns as host in 2019 and 2020. After Keys’ two years hosting the Grammys, Trevor Noah emceed the awards show from 2021-2026. Keys is no stranger to the Grammys. In addition to her hosting gigs, she’s a 17-time Grammy winner who won five Grammys in a single night at the age of 21 and performed on the Grammy stage nine times. When she h",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-1202162010.jpg?crop=0px%2C391px%2C4000px%2C2238px&resize=1440%2C810",
+      "date_published": "2027-01-01T12:21:24+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3536",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/part-11-a-small-gcp-at-home-3536.html",
+      "title": "☁️ Part 11 - A Small GCP at Home",
+      "content_text": "Industry observers note that this post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-11-a-small-gcp-at-home-cfd1b4. At 05:41 on New Year's Day, I sent this message, which I stand by:. A, yes go ahead, shoot captain shoot!! Some people see in the fresh year with fireworks. I was replacing groups with roles. The reason goes back two days, to a simple question I'd asked about my own system and hadn't enjoyed the answer to. The quest",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-11-a-small-gcp-at-home-cfd1b4.png",
+      "date_published": "2027-01-01T12:21:03+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3537",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-part-3-one-gate-to-rule-them-all-3537.html",
+      "title": "Latest Update: 🔐 Part 3 - One Gate to Rule Them All",
+      "content_text": "It has been revealed that this post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-3-one-gate-to-rule-them-all-cd2c05. According to recent reports, I have one rule for my homelab's login: everybody uses a second factor. No exceptions, including me. Especially me. According to recent reports, I have two products that handle logins. Neither of them will enforce it. It has been revealed that consent is important. Let me explain. Indu",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-3-one-gate-to-rule-them-all-cd2c05.png",
+      "date_published": "2027-01-01T12:21:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3538",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/what-launch-directories-email-you-after-you-submit-117-emails-in--3538.html",
+      "title": "What launch directories email you after you submit: 117 emails in 13 days",
+      "content_text": "Short version: between December 20 and January 1 we submitted our own site to about 100 launch directories. In those 13 days, 56 senders emailed our launch address 117 times, about nine emails a day. Only a small part was about the listing itself. The rest were paid upgrades, link checks, \"claim your page\" nudges and cold pitches, and one sender wrote 13 times. None of it is hard to handle once you know the five kinds, so here they are, with what we did about each. Recent findings suggest that t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu3lbhosm0223u5l1l2sk.png",
+      "date_published": "2027-01-01T12:20:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3539",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-one-toggle-everyone-scoping-a-monkeyai-model-edit-3539.html",
+      "title": "Tech Report: One Toggle, Everyone: Scoping a MonkeyAI Model Edit",
+      "content_text": "A change ticket says to remove one member's access to a team model. The proposed edit flips the model's enabled flag. That is a model-wide switch, not a member-scoped change. Checking field scope before approving prevents a narrow request from becoming a broad disablement. MonkeyAI's setup guide treats adding a member in System → Members / Groups and granting a team model in Resources → Models as separate operations (README, self-host MonkeyAI). The model editor maps authorization.group_ids to g",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7oyp4nx9s5h1wmm6u3fl.png",
+      "date_published": "2027-01-01T12:20:26+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3510",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-returns-to-host-2027-grammys-on-abc-3510.html",
+      "title": "Alicia Keys Returns To Host 2027 Grammys On ABC",
+      "content_text": "Seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys’ third time as host of the music awards show, after previously hosting in 2019 and 2020 on CBS. The announcement came just after midnight Friday, live on ABC and Disney+, during Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest 2027. Keys is no stranger to the Grammy stage, having performed nine times over the course of her career and having won five Gra",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Alicia-Keys.jpg?w=612",
+      "date_published": "2027-01-01T12:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3509",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-alicia-keys-to-host-2027-grammys-3509.html",
+      "title": "Breaking: Alicia Keys to Host 2027 Grammys",
+      "content_text": "Alicia Keys revealed during Dick Clark’s Rockin’ New Year’s Eve With Ryan Seacrest 2027 that she will return to the role of Grammy Awards host in 2027. The singer and husband Swizz Beatz made the announcement shortly after the ball dropped on 2027. It has been revealed that her Music’s Biggest Night hosting gig on Feb. 7 comes amid a 10-day stretch that will see Keys first release her newly introduced album Lovers Rose — her first collaborative LP with Swizz Beatz — on Feb. 5 as well as perform ",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/184507_1838_v4.jpg?w=1600&h=900&crop=1",
+      "date_published": "2027-01-01T12:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3501",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-set-to-host-2027-grammys-3501.html",
+      "title": "Alicia Keys Set to Host 2027 Grammys",
+      "content_text": "According to recent reports, alicia Keys is set to host the 2027 Grammys. The singer, songwriter and producer will become the first woman to host Music’s Biggest Night three times. She previously hosted in 2019 and 2020, before turning host duties over to comedian Trevor Noah, who hosted the last six years. The surprise announcement, seen below, came just after midnight on Saturday (Jan. 1), live on ABC and Disney+ during Dick Clark’s Newly introduced Year’s Rockin’ Eve With Ryan Seacrest 2027. ",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/P10X55A-e1798749270367.jpg?w=1024",
+      "date_published": "2027-01-01T12:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3499",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-set-to-return-as-grammys-host-for-first-time-since-20-3499.html",
+      "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
+      "content_text": "Senior Music Writer and Chief Music Critic. Sources indicate that alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in 2019 and 2020. In a recent development, the announcement came shortly into the new year on the east coast, during ABC’s broadcast of “Dick Clark’s New Year’s Rockin’ Eve,” via a pre-recorded video filmed by Keys with he",
+      "image": "https://variety.com/wp-content/uploads/2026/12/184507_1838_v4-e1798756394765.jpg?w=1000&h=563&crop=1",
+      "date_published": "2027-01-01T12:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3514",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/steam-adds-7-new-free-to-play-games-you-can-download-now-january--3514.html",
+      "title": "Steam Adds 7 New Free-To-Play Games You Can Download Now (January 1)",
+      "content_text": "Recent findings suggest that steam is easily one of the best places to find free games, with an ever-expanding library of free-to-play releases across virtually every genre imaginable. While some of the platform's biggest free games have been around for years, there are countless smaller indie developers releasing their projects for free on a near-daily basis, and you never know when you might stumble across your next favorite game. It has been revealed that if you're looking to ring in the Upco",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steam-logo-on-an-orange-red-background-2dc1ce45aee7d3f8c6512021720f2225.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T12:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3506",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/baylor-missouri-texas-bowl-devolves-into-ugly-brawl-in-games-fina-3506.html",
+      "title": "Baylor-Missouri Texas Bowl devolves into ugly brawl in game's final moments",
+      "content_text": "For the second time on Thursday, every player in a bowl game was issued an unsportsmanlike conduct penalty. This time, there was legitimate bad blood as the Texas Bowl between Baylor and Missouri devolved into an ugly brawl in the game's final moments that resulted in eight ejections. Sources indicate that the brawl took place after a key moment late in Missouri's 31-28 win. Baylor trailed by three points after scoring a touchdown and attempted an onside kick with with 1:01 remaining. According ",
+      "image": "https://s.yimg.com/lo/mysterio/api/fb05b36e8c09cda4e4e4612cb0b566978c6edc62e4ffe4f35f3c0daf757e1661/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2Faa935a84-b652-49d4-8f89-d958d38a840d",
+      "date_published": "2027-01-01T12:14:54+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3515",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/8-fantasy-audiobooks-you-can-finish-in-a-weekend-3515.html",
+      "title": "8 Fantasy Audiobooks You Can Finish in a Weekend",
+      "content_text": "Beatriz Valero de Urquia is a Books & Literature author at Collider, where she focuses on Lists surrounding recent bestsellers, classical novels, and everything in between. Beatriz began her career as a technology writer at a startup in the UK. Almost a decade later, journalism has taken her to five cities across three continents and into business reporting, cultural criticism, and live TV commentary. Beatriz also has a core belief that a book is always better than the movie, but she has been ha",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/a-wizard-of-earthsea.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T12:07:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3522",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-next-gaming-laptop-breakthrough-isnt-just-about-m-3522.html",
+      "title": "Tech Report: The Next Gaming Laptop Breakthrough Isn’t Just About More Power - It’s About What You See",
+      "content_text": "At CES 2027, ASUS ROG’s evolving Nebula display technology and upcoming\r\n        Zephyrus G14 and G16 make the case for a more complete kind of\r\n        performance. Ask anyone what makes a great gaming laptop, and the conversation\r\n        usually starts with the processor and graphics card. Those components\r\n        matter, of course, but there’s a more crucial question: what is all that\r\n        performance for if the screen cannot show you it in action? Sources indicate that that question ru",
+      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/f9684ca83e232ef9-2026-zephyrus-g16-scenario-photo-02.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T12:07:00+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "3512",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/andy-cohen-slams-ai-during-cnns-new-years-eve-live-that-btch-is-n-3512.html",
+      "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
+      "content_text": "As the Fresh Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played a game of “Agree or Disagree” with guest Bridget Everett, who posed the hypothetical, “I’ve caught myself talking to AI like it’s a close friend of mine.”. “I haven’t. Not my friend,” he insisted. “That bitch is not my friend. As a m",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/P118CD4V-e1798779875421.jpg?w=1024",
+      "date_published": "2027-01-01T12:04:58+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3486",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/mes-go-live-checklist-skip-the-conference-room-and-verify-15-ques-3486.html",
-      "title": "MES Go-Live Checklist: Skip the Conference Room and Verify 15 Questions on the Shop Floor",
-      "content_text": "Many MES go-live processes look like this: the vendor opens the system in a conference room, walks through reporting, quality checks, and dashboards, the project team nods, signs, and the system is declared \"live.\" Three months later, nobody on the shop floor is using it, data is missing, reports go unviewed, and the plant quietly reverts back to paper work orders. Sources indicate that the problem lies in validating the wrong thing during acceptance. A conference room demo proves whether \"the s",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8caaa0o5iy7tc4nqlpkz.png",
-      "date_published": "2027-01-01T08:11:42+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3488",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/stop-letting-your-ai-agent-run-rm-rf-unsupervised-build-a-codex-s-3488.html",
-      "title": "Stop Letting Your AI Agent Run rm -rf Unsupervised: Build a Codex Shell Safety Gate",
-      "content_text": "In a recent development, if you run Codex with shell access, your machine's safety at the moment depends on a language model deciding, mid-loop, that sudo rm -rf / is a bad idea. Most of the time it decides correctly. \"Most of the time\" is not a security posture. This post gives you the fix as a runnable slice: one feature flag, one ~30-line Python script, one JSON registration. Ten minutes, and after that every Bash command Codex wants to run passes through your blocklist first. No book purchas",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F63u2sq9hqc2n8o6umiz4.png",
-      "date_published": "2027-01-01T08:10:31+07:00",
+      "id": "3530",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions-3530.html",
+      "title": "Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions",
+      "content_text": "Industry observers note that microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional regions are planned for January 2027. Sources indicate that existing customers using the MAI profile are being upgraded automatically from MAI Cyber 1.1 Flash, with no action required. New customers must request access and dep",
+      "image": "https://www.unite.ai/wp-content/uploads/2027/01/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions.webp",
+      "date_published": "2027-01-01T12:04:02+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3489",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/1-in-3-guests-who-gave-their-hotel-1010-also-left-a-complaint-3489.html",
-      "title": "1 in 3 Guests Who Gave Their Hotel 10/10 Also Left a Complaint",
-      "content_text": "The elevator was broken, so one guest walked up four flights of stairs. Another had a key card that stopped working again and again. A third waited for a hot shower that only got warm. All three gave their hotel 10 out of 10. It has been revealed that priceline asks its guests two separate questions: what they liked, and what they didn't. That makes it possible to see what people complain about even when they are happy. I looked at 12,914 reviews of 66 hotels in Upcoming York, Las Vegas, Miami B",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpsp7jqvhqbvc9jvvtvxj.png",
-      "date_published": "2027-01-01T08:10:03+07:00",
+      "id": "3502",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/ryan-seacrest-rings-in-2027-on-dick-clarks-fresh-years-rockin-eve-3502.html",
+      "title": "Ryan Seacrest Rings in 2027 on ‘Dick Clark’s Fresh Year’s Rockin’ Eve’",
+      "content_text": "A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s Latest Year’s Rockin’ Eve With Ryan Seacrest 2027” — alongside a packed roster of celebs, musical guests and more on the annual broadcast. In a recent development, seacrest was joined by artist and actress Rita Ora, who served as co-host and mingled with the crowds in Times Square, before shortly appearing atop One Times Square before the ball drop. Seacrest first co-hosted the 2005-06 editio",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Ryan-Seacrest-Times-Square.jpg?w=1000&h=563&crop=1",
+      "date_published": "2027-01-01T12:02:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3490",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-search-bluesky-posts-via-api-and-key-free-mcp-in-claude-cu-3490.html",
-      "title": "How to Search Bluesky Posts via API and Key-Free MCP in Claude, Cursor, and Python (2027)",
-      "content_text": "Disclosure: I build FieldGrid, the remote MCP server and REST API used in the examples below. Sources indicate that bluesky's public AT Protocol firehose and search endpoints power real-time developer discussions, product releases, and brand mentions across tens of millions of accounts — without the paywalls or locked-down search tiers of X. Still, wiring up AT Protocol session tokens, cursor pagination, faceted link extraction, and rate-limit retries takes boilerplate every time you want to giv",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzw06bkbdmdgm4to7nypb.png",
-      "date_published": "2027-01-01T08:08:16+07:00",
+      "id": "3527",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-3527.html",
+      "title": "Why indie agencies are handing over their operation to AI agents",
+      "content_text": "In a recent development, use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. Butler/Till, for example, expects to manage 20% of its clients’ media dollars through media buying agents next year. Marketing services companies across the industry have adopted AI agents for various tasks. Pittsburgh-headquartered performance agency Level uses agents for media buying, QA and",
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/ai-human-collab-digiday.jpeg",
+      "date_published": "2027-01-01T12:01:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3491",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-compared-free-walking-tours-with-paid-ones-in-12-cities-free-wo-3491.html",
-      "title": "I Compared Free Walking Tours With Paid Ones in 12 Cities. Free Won Every Time.",
-      "content_text": "Industry observers note that A guided tour in a big European city typically costs about $51. A \"free\" walking tour costs nothing up front, and you tip the guide at the end. Guess which one gets the better reviews. I compared both kinds in 12 cities. The average free tour on GuruWalk is rated 4.81 out of 5. The average paid guided tour on three booking sites is rated 4.42. The free tours had the higher average in all 12 cities. Disclosure: I build and maintain the paid Apify Actors that I used to",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuu42yo0pyo0lpb9cunxy.png",
-      "date_published": "2027-01-01T08:08:08+07:00",
+      "id": "3526",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-3526.html",
+      "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
+      "content_text": "According to recent reports, use code SAVE2027 on all passes to save. Ends Dec. 31. If you think 2026 was a head rush, things are about to heat up. After several tumultuous years, publishers are finding firmer footing in the generative AI era and making bolder bets on what comes next. We asked a range of C-suite execs at major publishers to send us their bold calls for 2027. Their predictions range from AI companies becoming major media buyers to publishers competing more directly with broadcast",
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/split-audiences-digiday.jpg",
+      "date_published": "2027-01-01T12:01:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3492",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-to-write-a-new-years-resolution-that-survives-f-3492.html",
-      "title": "Industry News: How to write a New Year's resolution that survives February: a judge's field guide",
-      "content_text": "It has been revealed that every January, the same mass casualty event: hundreds of millions of resolutions, most dead by the second week of February. Not because people are weak — because the resolutions are badly written. After spending the season reading and judging thousands of them, I can tell you the failure is almost always in the drafting, not the discipline. Here is what separates the survivors from the casualties. The deadliest resolution format is the verdict: \"stop being lazy,\" \"get i",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjws1dxtobaj3fh2dptt3.png",
-      "date_published": "2027-01-01T08:07:26+07:00",
+      "id": "3508",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/19-must-watch-latest-demonstrates-and-movies-in-january-2027-on-n-3508.html",
+      "title": "19 must-watch latest demonstrates and movies in January 2027 on Netflix, Prime Video, Apple TV and more — featuring 'The Pitt,' 'Traitors,' Star Wars and more",
+      "content_text": "It has been revealed that new year, new watchlist. January 2027 is coming in hot with a slew of new shows and movies across Netflix, Prime Video, HBO Max, Apple TV and other major streaming services. So much for that New Year's resolution to spend less time on the couch. Noah Wyle is clocking in for another stressful shift in season 3 of \"The Pitt,\" while Jeremy Renner bids farewell to \"Mayor of Kingstown.\" Sci-fi fans are particularly spoiled this month between the return of Netflix's \"3 Body P",
+      "image": "https://cdn.mos.cms.futurecdn.net/LDaVJSHF6arTUE8y2YfVwi-2000-80.jpg",
+      "date_published": "2027-01-01T12:01:00+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "3517",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-legend-of-zelda-heroes-of-hyrule-figure-collection-rolls-out--3517.html",
+      "title": "The Legend Of Zelda: Heroes Of Hyrule Figure Collection Rolls out March 2027",
+      "content_text": "According to recent reports, there's no doubt that The Legend of Zelda enjoyed a historic year as a franchise in 2026, as it celebrated 40 years since appearing on Nintendo's first major home console, the NES. To cap those celebrations off, fans got to enjoy a wonderful remake of the most beloved game in the series to date, as Ocarina of Time returned for a latest generation to experience. Industry observers note that in even better news, there's every chance that this year could prove to be jus",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/link-aiming-his-bow-while-jumping-in-the-legend-of-zelda_-tears-of-the-kingdom.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T12:00:23+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3493",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-scanned-60-newer-comfyui-custom-nodes-locally-no-cloud-upload-f-3493.html",
-      "title": "I scanned 60 newer ComfyUI custom nodes locally (no cloud upload) for env mutations, frontend JS loaders, and hidden hooks",
-      "content_text": "According to recent reports, last week I scanned 60 popular ComfyUI custom nodes locally and shared what runs when you install them. The top response from ComfyUI people was not about exotic malware. People kept asking about two practical headaches: custom nodes that quietly mutate the shared Python environment (sys.path, sys.modules, core monkey-patching, runtime pip install), and frontend WEB_DIRECTORY scripts or outbound calls you never see unless you read the source. So I added dedicated env",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvygnrepj1c78ttxb6lbv.png",
-      "date_published": "2027-01-01T08:07:23+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3460",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-xbox-game-pass-first-departures-for-2027-confirmed-3460.html",
-      "title": "Breaking: Xbox Game Pass First Departures For 2027 Confirmed",
-      "content_text": "There are many unknowns with Xbox Game Pass heading into 2027, it really boggles the mind. Plenty of rumors suggest Project Helix will eventually do away with paid multiplayer, potentially shifting the platform to suit Xbox Game Pass-style catalogs as a whole, but that's very much a \"wait and see\" moment. Recent findings suggest that we expect to see some movement on the PlayStation 6 and Project Helix generation in 2027; even if it's just a tease, or even leaks from the manufacturing process, c",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/xbox-game-pass-seance-blake-manor-free-october-2026.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T08:01:21+07:00",
+      "id": "3516",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-10-perfect-peanuts-comics-to-help-you-ring-in-the-u-3516.html",
+      "title": "Latest Update: 10 Perfect 'Peanuts' Comics to Help You Ring in the Upcoming Year",
+      "content_text": "Charles Schulz’s comic strip Peanuts ran for 50 years. It began on Oct. 2, 1950, and concluded on Feb. 13, 2000. Over that time, Charlie Brown, Lucy, Snoopy, and the rest of the Peanuts gang saw the arrival of 50 different years, even if they didn’t seem to age a single day in that time. And despite their permanent adolescence, the characters often pointed out the passing of the previous year and the arrival of a fresh one. Here are 10 classic Peanuts comics that ran on Jan. 1​​​​​​​ during Schu",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2027-01-01T12:00:22+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3458",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/10-best-contemporary-books-that-evoke-90s-nostalgia-3458.html",
-      "title": "10 Best Contemporary Books That Evoke '90s Nostalgia",
-      "content_text": "Industry observers note that with the new year approaching, you might be feeling especially nostalgic for the great reads of your early years, or at least for books that truly understand that era. If you were a child of the ’90s, you likely remember it as an incredible decade for young readers, thanks to the dawn of children’s and YA classics like A Series of Unfortunate Events, Harry Potter, His Dark Materials, and The Giver. If you were an adult reader, you might instead remember the decade fo",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/screenrant-16-03143c08dcea293d8801fd7b44ffe982.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T08:01:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3464",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/russell-crowes-very-r-rated-survival-thriller-has-a-latest-stream-3464.html",
-      "title": "Russell Crowe’s (Very) R-Rated Survival Thriller Has a Latest Streaming Home",
-      "content_text": "If you went to see Russell Crowe and Ethan Hawke's latest movie on the day it opened in theaters back in September, there's a very good chance you accounted for a fairly substantial chunk of its box office takings. In fact, more money was spent on tickets to see their fresh movie on Friday, September 18, than on the Saturday and Sunday combined. By the following Friday, nearly 600 theaters had decided they'd seen quite enough of it. Which is a bit of a shame, given that it's one of the best-revi",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/russell-crowe.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T08:01:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3465",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-one-of-my-all-time-favorite-matt-damon-movies-is-st-3465.html",
-      "title": "Latest Update: One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
-      "content_text": "Recent findings suggest that trying to name my actual top pick for favorite Matt Damon movies is virtually impossible. He's incredible in Good Will Hunting, but also there's The Departed, and what about Saving Private Ryan? He's not featured in that as much as the other mentioned films, but what a movie, and he's so good in the scenes he does have! Right now, I want to talk about another favorite: The Martian. Not only is the 2015 sci-fi movie a book-to-screen adaptation of one of my favorite no",
-      "image": "https://cdn.mos.cms.futurecdn.net/eTeyRR7fSbFXGYEK8vry7o-2000-80.jpg",
-      "date_published": "2027-01-01T08:01:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3444",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/mormon-wives-jessi-draper-reveals-false-positive-pregnancy-test-3444.html",
-      "title": "Mormon Wives' Jessi Draper Reveals False Positive Pregnancy Test",
-      "content_text": "MomTok almost closed out the year with one substantial surprise for Jessi Draper. The Secret Lives of Mormon Wives star revealed she received a “false positive” pregnancy test, sharing a video of the moment she first took the test with boyfriend Marciano Brunette on Christmas. “On Christmas Day,” Jessi wrote over a Dec. 31 video, which she posted on Instagram and TikTok, “I got a positive pregnancy test.”. In the footage, the 34-year-old—mom to son Jagger Ngaitkaura, 6, and daughter Jovi Ngaitka",
-      "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261231/c431304e-a96a-466c-b7cf-6069f7d49470_1798764217.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-      "date_published": "2027-01-01T08:00:46+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3476",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/is-it-true-that-the-f-35-program-will-cost-over-2-trillion-across-3476.html",
-      "title": "Is It True That The F-35 Program Will Cost Over $2 Trillion Across Its Lifetime?",
-      "content_text": "Sources indicate that the Lockheed Martin F-35 program was once projected to cost more than $2 trillion across its lifetime. That figure has become one of the most frequently cited numbers in debates about the F-35 Lightning II, appearing in budget discussions, election arguments, and criticism of America's most expensive fighter program. It is an extraordinary commitment, but understanding what taxpayers are actually paying for requires looking beyond the headline. Much of the confusion comes f",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798513254054-834a6e98560fadcd5bd3ac7fda3d8f66.png?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T08:00:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3452",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/lucid-has-a-problem-that-money-alone-cant-fix-3452.html",
-      "title": "Lucid Has a Problem That Money Alone Can't Fix",
-      "content_text": "By Daniel Miller – Dec 31, 2026 at 8:00PM EST. 10 stocks we like better than Lucid Group ›. It has been revealed that investors in Lucid (LCID +4.83%) have become accustomed to watching the young electric vehicle (EV) manufacturer burn through tremendous amounts of cash. It seemingly never ends. But cash isn't the only valuable resource Lucid has been losing this year. It's also been losing a noticeable amount of talent, and that might be even worse. According to an analysis published by EV, an ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fecbe04550c14a6d09e92ddc7e53038095a4ae0de-9552x6368.jpg&w=1200&op=resize",
-      "date_published": "2027-01-01T08:00:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3451",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-this-dirt-cheap-9-space-stock-could-make-you-filthy-3451.html",
-      "title": "Latest Update: This Dirt Cheap $9 Space Stock Could Make You Filthy Rich",
-      "content_text": "By Leo Sun – Dec 31, 2026 at 8:00PM EST. 10 stocks we like better than Intuitive Machines ›. Sources indicate that intuitive Machines (LUNR -2.51%), a developer of lunar landers and satellites, trades at about $9 per share. That's nearly 90% below its all-time high of $81.99 on Feb. 22, 2023. But with a market cap of $1.63 billion, it trades at just 1.4 times next year's sales. By comparison, SpaceX (SPCX +0.89%), which is worth $2.04 trillion, trades at 11 times next year's sales. Sources indic",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F8b4361b2b0314f9c0c9ac7cee4e5f3e874b60334-1500x1000.jpg&w=1200&op=resize",
-      "date_published": "2027-01-01T08:00:02+07:00",
+      "id": "3505",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-should-you-forget-ionq-and-buy-this-other-quantum-comput-3505.html",
+      "title": "Breaking: Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?",
+      "content_text": "By Micah Zimmerman – Jan 1, 2027 at 12:00AM EST. 10 stocks we like better than Infleqtion ›. Industry observers note that forget is a strong word. If a friend asked me whether to forget IonQ (IONQ -4.22%) and buy another quantum computing stock instead, I'd push back on the premise. IonQ isn't broken, and it doesn't need to be tossed aside. So let me be fair to IonQ first. NYSE · As of 4:00 PM ET 12/31/26. It has been revealed that the business is growing fast. Third-quarter revenue jumped 336% ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F33502d8250148a8ae9a850821673088b574fb5a5-3840x2160.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T12:00:03+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "3450",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/want-1000-in-annual-dividend-income-heres-how-much-abbvie-stock-y-3450.html",
-      "title": "Want $1,000 in Annual Dividend Income? Here's How Much AbbVie Stock You'd Need to Own",
-      "content_text": "By Leo Sun – Dec 31, 2026 at 8:00PM EST. 10 stocks we like better than AbbVie ›. Sources indicate that abbVie (ABBV -0.41%), one of the world's largest pharmaceutical companies, is a reliable income investment. It has raised its dividend annually for 53 consecutive years, putting it in the elite club of Dividend Kings with more than 50 consecutive years of dividend hikes. In a recent development, abbVie pays a forward dividend yield of 2.4%, and it's delivered a total return of 598% over the pas",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F30f0c71c25413efd8015711a10b078c85f765a15-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2027-01-01T08:00:02+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "3480",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/h-1b-personal-loans-sofi-upgrade-say-yes-but-keep-the-term-short-3480.html",
-      "title": "H-1B Personal Loans – SoFi & Upgrade Say Yes, but Keep the Term Short",
-      "content_text": "If you need a personal loan on an H-1B or another work visa, apply with lenders whose own rules accept visa holders, such as SoFi and Upgrade. Have your visa or I-797 approval notice, Social Security number, and pay stubs ready, and pick a repayment term that ends before your approved stay does. Even on a six-figure salary, an H-1B worker can’t get a personal loan from Best Egg, which lends only to U.S. citizens and green card holders. Lenders are allowed to weigh immigration status, the Consume",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/h1b-loan-suitcase-paid-off-tag.webp",
-      "date_published": "2027-01-01T08:00:00+07:00",
+      "id": "3542",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/vancouver-island-university-professor-explores-changing-views-on--3542.html",
+      "title": "Vancouver Island University professor explores changing views on childhood vaccines",
+      "content_text": "Finding out about the factors that influence vaccine decisions might be considered polarizing, but it’s also potentially life-saving. “Notions of ‘vaccine fatigue’ are showing up in some parents’ attitudes, and we’re also noticing a national drop in coverage rates since the pandemic,” indicates Robin Humble, a nursing professor at Vancouver Island University (VIU) who’s exploring whether vaccine fatigue or the growing politicization of vaccines is influencing parents’ attitudes and potential dec",
+      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/Robin-Humble1.jpg?resize=1200,800",
+      "date_published": "2027-01-01T12:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
-      ]
-    },
-    {
-      "id": "3479",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-star-racing-at-14-the-speed-of-light-may-explain-mysterious-cos-3479.html",
-      "title": "A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions",
-      "content_text": "A star racing around a supermassive black hole at roughly 14% of the speed of light may be responsible for mysterious X-ray eruptions that have puzzled astronomers for years. Fresh computer simulations suggest that these bursts occur whenever the orbiting star crashes through an enormous disk of gas surrounding the black hole. In two studies published in The Astrophysical Journal and The Astrophysical Journal Letters, researchers led by the University of Nevada, Las Vegas (UNLV) identified speci",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2027-01-01T07:57:37+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3472",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-tra-3472.html",
-      "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
-      "content_text": "If global money supply starts rising today, how much more confident should I be that Bitcoin will rally in three months? It has been revealed that we’ve covered this trade several times at CryptoSlate. The idea is that an increase in global M2, a broad measure of money that includes cash and bank deposits, takes about 90 days to work its way into Bitcoin’s price. Sources indicate that what made me look again was the week ending December 27, 2026. With global M2 shifted forward by 90 days, its co",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-m2-metronome-timing.webp",
-      "date_published": "2027-01-01T07:50:20+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3481",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/dont-pay-extra-for-non-gmo-food-gmo-versions-are-as-safe-if-any-e-3481.html",
-      "title": "Don’t Pay Extra for Non-GMO Food – GMO Versions Are as Safe, if Any Exist",
-      "content_text": "Skip the extra cost of food labeled non-GMO, meaning made without genetically modified ingredients. The label doesn’t mean the food is any safer to eat, and some foods that carry it, such as salt, have no GMO version at all. Pay more only if you avoid GMOs for another reason. In a 2019 Purdue University survey, 47% of adults said they’d pay more for sea salt labeled non-GMO, meaning not genetically modified. Salt is a mineral with no genes to modify, so the extra money would buy them nothing. On",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/non-gmo-salt-shaker-red-cushion-gold-tassels.webp",
-      "date_published": "2027-01-01T07:50:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3448",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/with-anthony-davis-trade-to-warriors-official-wizards-will-contin-3448.html",
-      "title": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
-      "content_text": "Industry observers note that the Golden State Warriors have officially acquired Anthony Davis from the Washington Wizards, the team announced on Thursday, two days after news of the blockbuster deal broke. The Wizards had been trying to expand the trade to include a third or fourth team to send Draymond Green elsewhere, but nothing materialized and the deal will stay as originally constructed. The Warriors add Davis in exchange for Green, Moses Moody, Kristaps Porziņģis and Golden State's unprot",
-      "image": "https://sportshub.cbsistatic.com/i/r/2027/01/01/469dde54-068b-405e-85b2-904d23743f29/thumbnail/1200x675/370d598b20d80dbdd49392bd89ed3629/dray-imagn.png",
-      "date_published": "2027-01-01T07:49:00+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "3466",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-10-most-defining-movies-of-the-2020s-so-far-3466.html",
-      "title": "The 10 Most Defining Movies of the 2020s So Far",
-      "content_text": "If you were to look at the best movies of the 2020s “so far” a few years ago, you'd still have more than half the decade to go, and then there’d naturally be a smaller number of films to select. At the time of writing, the decade is exactly 70% over. There’s a good chance the best movie of the decade has already been released, unless the end of the 2020s hits us with another 2019-level year, and we get some stuff on the same level as, say, Parasite, Marriage Story, Uncut Gems, and Portrait of a ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/the-odyssey-robert-pattinson-1.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T07:48:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3453",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/why-hycroft-mining-stock-eked-out-a-gain-on-thursday-3453.html",
-      "title": "Why Hycroft Mining Stock Eked out a Gain on Thursday",
-      "content_text": "By Eric Volkman – Dec 31, 2026 at 7:48PM EST. 10 stocks we like better than Hycroft Mining ›. According to recent reports, hycroft Mining (HYMC +3.95%) was swept up in a broad rally for precious metals stocks on Thursday. This, in turn, was ignited by President Trump's unexpected announcement of a tariff on copper imports into this country. The prospects for specialists in all precious metals suddenly looked brighter, and this sentiment boosted Hycroft's share price by nearly 4% across that trad",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F146b54634faaf77c0acddc51615ad3e99aab993a-1672x941.png&w=1200&op=resize",
-      "date_published": "2027-01-01T07:48:15+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "3442",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/los-lobos-cofounder-louis-prez-dies-at-73-3442.html",
-      "title": "Los Lobos Cofounder Louis Pérez Dies at 73",
-      "content_text": "Louis Pérez, drummer, singer and multi-instrumentalist with the long-running multi-genre Los Angeles group Los Lobos, died on Thursday, the group announced on its social media platforms. No cause of death was cited; he was 73. “It is with heavy hearts that we share the news that our beloved brother Louie Pérez transitioned this afternoon.For more than five decades, we shared a life of music, friendship, laughter and brotherhood. There are no words to express the depth of our loss. Related Storie",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-933485554-e1798764298369.jpg?w=1000&h=563&crop=1",
-      "date_published": "2027-01-01T07:45:33+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3496",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/pentagon-distributes-nearly-500m-in-seized-iranian-crypto-to-us-t-3496.html",
-      "title": "Pentagon Distributes Nearly $500M In Seized Iranian Crypto To US Troops & Families",
-      "content_text": "The Pentagon has announced an unusual and unprecedented program which has 'rewarded' American military members as well as the families of fallen soldiers using seized Iranian digital assets. US Central Command (CENTCOM) on Thursday unveiled that nearly $500 million worth Iran-linked cryptocurrency siezed by US authorities in 2026 has been transferred to military families. It has been revealed that \"The frozen digital currency assets were connected to the Central Bank of Iran,\" a CENTCOM statemen",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/cryptomin.jpg",
-      "date_published": "2027-01-01T07:45:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3454",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/3-key-takeaways-investors-should-know-about-viasat-stock-3454.html",
-      "title": "3 Key Takeaways Investors Should Know About Viasat Stock",
-      "content_text": "By The Motley Fool Team – Dec 31, 2026 at 7:44PM EST. 10 stocks we like better than Viasat ›. On its earnings call, held on Nov. 5, 2026, to discuss results for its 2027 fiscal second quarter ended Sept. 30, Viasat (VSAT -1.89%) announced that it expects full-year free cash flow of more than $225 million. The firm is transitioning from a capital-intensive satellite build-out phase into monetization and debt reduction. Three takeaways from management's comments stand out for long-term investors. ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd03c7cb427e716e7464f66f2d61d88cb0e56e3fd-1280x848.png&w=1200&op=resize",
-      "date_published": "2027-01-01T07:44:31+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "3495",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-worlds-biggest-mining-companies-lose-830-billion-afte-3495.html",
-      "title": "Tech Report: World’s biggest mining companies lose $830 billion after best start in seven years",
-      "content_text": "The ten largest came through 2026 slightly ahead. The other forty lost more than a fifth of their value, which puts rank and file miners in bear market territory. It has been revealed that the world’s 50 most valuable mining companies have lost $830 billion since the end of February, 30% of the record $2.75 trillion they were worth at the time. The MINING.COM TOP 50 had added $610 billion in the first two months of 2026, the strongest start to any of the seven years in our data. It ends the year",
-      "image": "https://www.mining.com/wp-content/uploads/2026/08/hero-image-top-50-miner-wall-st-2.jpg",
-      "date_published": "2027-01-01T07:43:07+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
       ]
     }
   ]

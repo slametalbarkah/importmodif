@@ -3,216 +3,222 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/importmodif/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/importmodif/"/>
-  <updated>2027-01-01T01:16:34Z</updated>
+  <updated>2027-01-01T05:30:00Z</updated>
   <id>https://slametalbarkah.github.io/importmodif/</id>
   <entry>
-    <title>Harry Potter’s New Snape Leads One of the Most Overlooked Sci-Fi Series of the Decade</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/harry-potters-new-snape-leads-one-of-the-most-overlooked-sci-fi-s-3459.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/harry-potters-new-snape-leads-one-of-the-most-overlooked-sci-fi-s-3459.html</id>
-    <updated>2027-01-01T01:13:35Z</updated>
-    <summary>Recent findings suggest that writer and creator Joe Barton's 2019 crime thriller Giri/Haji debuted in 2020 on Netflix to critical acclaim and earned a rare 100% on Rotten Tomatoes, while his stylish spy drama Black Doves, released in late 2024, presently holds an impressive 94% s...</summary>
+    <title>A Structured Record for MonkeyAI Model-Visibility Triage</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/a-structured-record-for-monkeyai-model-visibility-triage-3528.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/a-structured-record-for-monkeyai-model-visibility-triage-3528.html</id>
+    <updated>2027-01-01T05:28:19Z</updated>
+    <summary>According to recent reports, A support ticket says a member cannot see a team model. An admin screenshot demonstrates the model's enabled state and grant lists, and an AI triage agent is asked to explain the gap. The risk is turning UI state into an access verdict. It has been re...</summary>
   </entry>
   <entry>
-    <title>10 Elite Superhero Movies That Defined the 2010s</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/10-elite-superhero-movies-that-defined-the-2010s-3462.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/10-elite-superhero-movies-that-defined-the-2010s-3462.html</id>
-    <updated>2027-01-01T01:13:36Z</updated>
-    <summary>Superhero movies have been all the rage for quite some time now, but there's yet to be an era that has been or done better than that of the 2010s. The space had major success and studios were ready to go all-in on the superhero landscape. So much happened and changed throughout t...</summary>
+    <title>How to Resend Transactional SMS Messages in Account Notifications: Evidence First</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-to-resend-transactional-sms-messages-in-account-notifications-3529.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/how-to-resend-transactional-sms-messages-in-account-notifications-3529.html</id>
+    <updated>2027-01-01T05:28:20Z</updated>
+    <summary>Short answer: treat a resend as a latest compliance decision, not a button that repeats an HTTP request. Check the recipient's opt-out state and the caller's authorization in your backend, then call the documented resend operation with the original message identifier. Record the ...</summary>
   </entry>
   <entry>
-    <title>What Would a Database Look Like If We Designed It for AI Agents?</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/what-would-a-database-look-like-if-we-designed-it-for-ai-agents-3485.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/what-would-a-database-look-like-if-we-designed-it-for-ai-agents-3485.html</id>
-    <updated>2027-01-01T01:14:51Z</updated>
-    <summary>I've been building SaaS applications for over 20 years. One of the most persistent problems I've encountered is keeping a business rule intact as an application grows. Industry observers note that consider a customer with $100 left in an annual budget. Two employees each submit a...</summary>
+    <title>My yt-dlp proxy worked and YouTube still blocked the server</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/my-yt-dlp-proxy-worked-and-youtube-still-blocked-the-server-3531.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/my-yt-dlp-proxy-worked-and-youtube-still-blocked-the-server-3531.html</id>
+    <updated>2027-01-01T05:28:20Z</updated>
+    <summary>When yt-dlp starts getting 403s or "Sign in to confirm you're not a bot" on a server, adding a proxy is usually the next thing people try. Sometimes that fixes it. A lot of the time you're still blocked, just through a different IP, and it's not obvious whether the proxy is broke...</summary>
   </entry>
   <entry>
-    <title>MES Go-Live Checklist: Skip the Conference Room and Verify 15 Questions on the Shop Floor</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/mes-go-live-checklist-skip-the-conference-room-and-verify-15-ques-3486.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/mes-go-live-checklist-skip-the-conference-room-and-verify-15-ques-3486.html</id>
-    <updated>2027-01-01T01:14:51Z</updated>
-    <summary>Many MES go-live processes look like this: the vendor opens the system in a conference room, walks through reporting, quality checks, and dashboards, the project team nods, signs, and the system is declared "live." Three months later, nobody on the shop floor is using it, data is...</summary>
+    <title>Industry News: Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-nodejs-interview-questions-for-mern-developers-2027-3532.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-nodejs-interview-questions-for-mern-developers-2027-3532.html</id>
+    <updated>2027-01-01T05:28:20Z</updated>
+    <summary>title: "Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling"
+published: true
+description: "20 Node.js interview questions with the answer to say out loud, predict-the-output puzzles, the traps interviewers set, and code you can run....</summary>
   </entry>
   <entry>
-    <title>Stop Letting Your AI Agent Run rm -rf Unsupervised: Build a Codex Shell Safety Gate</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/stop-letting-your-ai-agent-run-rm-rf-unsupervised-build-a-codex-s-3488.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/stop-letting-your-ai-agent-run-rm-rf-unsupervised-build-a-codex-s-3488.html</id>
-    <updated>2027-01-01T01:14:52Z</updated>
-    <summary>In a recent development, if you run Codex with shell access, your machine's safety at the moment depends on a language model deciding, mid-loop, that sudo rm -rf / is a bad idea. Most of the time it decides correctly. "Most of the time" is not a security posture. This post gives ...</summary>
+    <title>Industry News: 🕒 Part 9 - Thirty Days in Airflow</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-part-9-thirty-days-in-airflow-3533.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-part-9-thirty-days-in-airflow-3533.html</id>
+    <updated>2027-01-01T05:28:20Z</updated>
+    <summary>This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-9-thirty-days-in-airflow-d8326c. According to recent reports, say I give a friend access to my Airflow. Say we fall out. I open my shiny newly introduced ide...</summary>
   </entry>
   <entry>
-    <title>1 in 3 Guests Who Gave Their Hotel 10/10 Also Left a Complaint</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/1-in-3-guests-who-gave-their-hotel-1010-also-left-a-complaint-3489.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/1-in-3-guests-who-gave-their-hotel-1010-also-left-a-complaint-3489.html</id>
-    <updated>2027-01-01T01:14:53Z</updated>
-    <summary>The elevator was broken, so one guest walked up four flights of stairs. Another had a key card that stopped working again and again. A third waited for a hot shower that only got warm. All three gave their hotel 10 out of 10. It has been revealed that priceline asks its guests tw...</summary>
+    <title>Tech Report: Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-your-discord-bot-died-at-2-am-and-nobody-told-you-add-3534.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-your-discord-bot-died-at-2-am-and-nobody-told-you-add-3534.html</id>
+    <updated>2027-01-01T05:28:21Z</updated>
+    <summary>By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Pawan | Portfolio: https://its2pawan.us.ci/
+AI disclosure: This post was drafted with AI assistance and reviewed before publishi...</summary>
   </entry>
   <entry>
-    <title>How to Search Bluesky Posts via API and Key-Free MCP in Claude, Cursor, and Python (2027)</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/how-to-search-bluesky-posts-via-api-and-key-free-mcp-in-claude-cu-3490.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/how-to-search-bluesky-posts-via-api-and-key-free-mcp-in-claude-cu-3490.html</id>
-    <updated>2027-01-01T01:14:53Z</updated>
-    <summary>Disclosure: I build FieldGrid, the remote MCP server and REST API used in the examples below. Sources indicate that bluesky's public AT Protocol firehose and search endpoints power real-time developer discussions, product releases, and brand mentions across tens of millions of ac...</summary>
+    <title>Before Copying a MonkeyAI Model Grant, Check the Key Names</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/before-copying-a-monkeyai-model-grant-check-the-key-names-3535.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/before-copying-a-monkeyai-model-grant-check-the-key-names-3535.html</id>
+    <updated>2027-01-01T05:28:21Z</updated>
+    <summary>According to recent reports, A copied model record can look complete and still produce an editor state with no groups and no members. The likely cause is not an empty authorization list; it is a key-name mismatch. In MonkeyAI's model editor, authorization.group_ids maps to groupI...</summary>
   </entry>
   <entry>
-    <title>I Compared Free Walking Tours With Paid Ones in 12 Cities. Free Won Every Time.</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/i-compared-free-walking-tours-with-paid-ones-in-12-cities-free-wo-3491.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/i-compared-free-walking-tours-with-paid-ones-in-12-cities-free-wo-3491.html</id>
-    <updated>2027-01-01T01:14:53Z</updated>
-    <summary>Industry observers note that A guided tour in a big European city typically costs about $51. A "free" walking tour costs nothing up front, and you tip the guide at the end. Guess which one gets the better reviews. I compared both kinds in 12 cities. The average free tour on GuruW...</summary>
+    <title>Alicia Keys to Return as Host of the 2027 Grammys</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-to-return-as-host-of-the-2027-grammys-3500.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-to-return-as-host-of-the-2027-grammys-3500.html</id>
+    <updated>2027-01-01T05:26:13Z</updated>
+    <summary>The Grammys are going back to the future with this year’s host. Alicia Keys is set to host the 2027 Grammys, returning to emceeing music’s biggest night after her turns as host in 2019 and 2020. After Keys’ two years hosting the Grammys, Trevor Noah emceed the awards show from 20...</summary>
   </entry>
   <entry>
-    <title>Industry News: How to write a New Year's resolution that survives February: a judge's field guide</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-to-write-a-new-years-resolution-that-survives-f-3492.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/industry-news-how-to-write-a-new-years-resolution-that-survives-f-3492.html</id>
-    <updated>2027-01-01T01:14:53Z</updated>
-    <summary>It has been revealed that every January, the same mass casualty event: hundreds of millions of resolutions, most dead by the second week of February. Not because people are weak — because the resolutions are badly written. After spending the season reading and judging thousands o...</summary>
+    <title>☁️ Part 11 - A Small GCP at Home</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/part-11-a-small-gcp-at-home-3536.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/part-11-a-small-gcp-at-home-3536.html</id>
+    <updated>2027-01-01T05:28:21Z</updated>
+    <summary>Industry observers note that this post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-11-a-small-gcp-at-home-cfd1b4. At 05:41 on New Year's Day, I sent this message, which I stand by:. A, yes go ahead, shoot captai...</summary>
   </entry>
   <entry>
-    <title>I scanned 60 newer ComfyUI custom nodes locally (no cloud upload) for env mutations, frontend JS loaders, and hidden hooks</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/i-scanned-60-newer-comfyui-custom-nodes-locally-no-cloud-upload-f-3493.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/i-scanned-60-newer-comfyui-custom-nodes-locally-no-cloud-upload-f-3493.html</id>
-    <updated>2027-01-01T01:14:53Z</updated>
-    <summary>According to recent reports, last week I scanned 60 popular ComfyUI custom nodes locally and shared what runs when you install them. The top response from ComfyUI people was not about exotic malware. People kept asking about two practical headaches: custom nodes that quietly muta...</summary>
+    <title>Latest Update: 🔐 Part 3 - One Gate to Rule Them All</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-part-3-one-gate-to-rule-them-all-3537.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-part-3-one-gate-to-rule-them-all-3537.html</id>
+    <updated>2027-01-01T05:28:21Z</updated>
+    <summary>It has been revealed that this post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-3-one-gate-to-rule-them-all-cd2c05. According to recent reports, I have one rule for my homelab's login: everybody uses a second fa...</summary>
   </entry>
   <entry>
-    <title>Breaking: Xbox Game Pass First Departures For 2027 Confirmed</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-xbox-game-pass-first-departures-for-2027-confirmed-3460.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-xbox-game-pass-first-departures-for-2027-confirmed-3460.html</id>
-    <updated>2027-01-01T01:13:35Z</updated>
-    <summary>There are many unknowns with Xbox Game Pass heading into 2027, it really boggles the mind. Plenty of rumors suggest Project Helix will eventually do away with paid multiplayer, potentially shifting the platform to suit Xbox Game Pass-style catalogs as a whole, but that's very muc...</summary>
+    <title>What launch directories email you after you submit: 117 emails in 13 days</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/what-launch-directories-email-you-after-you-submit-117-emails-in--3538.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/what-launch-directories-email-you-after-you-submit-117-emails-in--3538.html</id>
+    <updated>2027-01-01T05:28:21Z</updated>
+    <summary>Short version: between December 20 and January 1 we submitted our own site to about 100 launch directories. In those 13 days, 56 senders emailed our launch address 117 times, about nine emails a day. Only a small part was about the listing itself. The rest were paid upgrades, lin...</summary>
   </entry>
   <entry>
-    <title>10 Best Contemporary Books That Evoke '90s Nostalgia</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/10-best-contemporary-books-that-evoke-90s-nostalgia-3458.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/10-best-contemporary-books-that-evoke-90s-nostalgia-3458.html</id>
-    <updated>2027-01-01T01:13:34Z</updated>
-    <summary>Industry observers note that with the new year approaching, you might be feeling especially nostalgic for the great reads of your early years, or at least for books that truly understand that era. If you were a child of the ’90s, you likely remember it as an incredible decade for...</summary>
+    <title>Tech Report: One Toggle, Everyone: Scoping a MonkeyAI Model Edit</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-one-toggle-everyone-scoping-a-monkeyai-model-edit-3539.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-one-toggle-everyone-scoping-a-monkeyai-model-edit-3539.html</id>
+    <updated>2027-01-01T05:28:21Z</updated>
+    <summary>A change ticket says to remove one member's access to a team model. The proposed edit flips the model's enabled flag. That is a model-wide switch, not a member-scoped change. Checking field scope before approving prevents a narrow request from becoming a broad disablement. Monkey...</summary>
   </entry>
   <entry>
-    <title>Russell Crowe’s (Very) R-Rated Survival Thriller Has a Latest Streaming Home</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/russell-crowes-very-r-rated-survival-thriller-has-a-latest-stream-3464.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/russell-crowes-very-r-rated-survival-thriller-has-a-latest-stream-3464.html</id>
-    <updated>2027-01-01T01:13:37Z</updated>
-    <summary>If you went to see Russell Crowe and Ethan Hawke's latest movie on the day it opened in theaters back in September, there's a very good chance you accounted for a fairly substantial chunk of its box office takings. In fact, more money was spent on tickets to see their fresh movie...</summary>
+    <title>Alicia Keys Returns To Host 2027 Grammys On ABC</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-returns-to-host-2027-grammys-on-abc-3510.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-returns-to-host-2027-grammys-on-abc-3510.html</id>
+    <updated>2027-01-01T05:27:14Z</updated>
+    <summary>Seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys’ third time as host of the music awards show, after previously hosting in 2019 and 2020 on CBS. The announcement came just after midnight Fri...</summary>
   </entry>
   <entry>
-    <title>Latest Update: One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-one-of-my-all-time-favorite-matt-damon-movies-is-st-3465.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-one-of-my-all-time-favorite-matt-damon-movies-is-st-3465.html</id>
-    <updated>2027-01-01T01:13:38Z</updated>
-    <summary>Recent findings suggest that trying to name my actual top pick for favorite Matt Damon movies is virtually impossible. He's incredible in Good Will Hunting, but also there's The Departed, and what about Saving Private Ryan? He's not featured in that as much as the other mentioned...</summary>
+    <title>Breaking: Alicia Keys to Host 2027 Grammys</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-alicia-keys-to-host-2027-grammys-3509.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-alicia-keys-to-host-2027-grammys-3509.html</id>
+    <updated>2027-01-01T05:27:14Z</updated>
+    <summary>Alicia Keys revealed during Dick Clark’s Rockin’ New Year’s Eve With Ryan Seacrest 2027 that she will return to the role of Grammy Awards host in 2027. The singer and husband Swizz Beatz made the announcement shortly after the ball dropped on 2027. It has been revealed that her M...</summary>
   </entry>
   <entry>
-    <title>Mormon Wives' Jessi Draper Reveals False Positive Pregnancy Test</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/mormon-wives-jessi-draper-reveals-false-positive-pregnancy-test-3444.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/mormon-wives-jessi-draper-reveals-false-positive-pregnancy-test-3444.html</id>
-    <updated>2027-01-01T01:12:33Z</updated>
-    <summary>MomTok almost closed out the year with one substantial surprise for Jessi Draper. The Secret Lives of Mormon Wives star revealed she received a “false positive” pregnancy test, sharing a video of the moment she first took the test with boyfriend Marciano Brunette on Christmas. “O...</summary>
+    <title>Alicia Keys Set to Host 2027 Grammys</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-set-to-host-2027-grammys-3501.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-set-to-host-2027-grammys-3501.html</id>
+    <updated>2027-01-01T05:26:13Z</updated>
+    <summary>According to recent reports, alicia Keys is set to host the 2027 Grammys. The singer, songwriter and producer will become the first woman to host Music’s Biggest Night three times. She previously hosted in 2019 and 2020, before turning host duties over to comedian Trevor Noah, wh...</summary>
   </entry>
   <entry>
-    <title>Is It True That The F-35 Program Will Cost Over $2 Trillion Across Its Lifetime?</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/is-it-true-that-the-f-35-program-will-cost-over-2-trillion-across-3476.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/is-it-true-that-the-f-35-program-will-cost-over-2-trillion-across-3476.html</id>
-    <updated>2027-01-01T01:14:04Z</updated>
-    <summary>Sources indicate that the Lockheed Martin F-35 program was once projected to cost more than $2 trillion across its lifetime. That figure has become one of the most frequently cited numbers in debates about the F-35 Lightning II, appearing in budget discussions, election arguments...</summary>
+    <title>Alicia Keys Set to Return as Grammys Host for First Time Since 2020</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-set-to-return-as-grammys-host-for-first-time-since-20-3499.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-set-to-return-as-grammys-host-for-first-time-since-20-3499.html</id>
+    <updated>2027-01-01T05:26:13Z</updated>
+    <summary>Senior Music Writer and Chief Music Critic. Sources indicate that alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in...</summary>
   </entry>
   <entry>
-    <title>Lucid Has a Problem That Money Alone Can't Fix</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/lucid-has-a-problem-that-money-alone-cant-fix-3452.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/lucid-has-a-problem-that-money-alone-cant-fix-3452.html</id>
-    <updated>2027-01-01T01:13:29Z</updated>
-    <summary>By Daniel Miller – Dec 31, 2026 at 8:00PM EST. 10 stocks we like better than Lucid Group ›. It has been revealed that investors in Lucid (LCID +4.83%) have become accustomed to watching the young electric vehicle (EV) manufacturer burn through tremendous amounts of cash. It seemi...</summary>
+    <title>Steam Adds 7 New Free-To-Play Games You Can Download Now (January 1)</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/steam-adds-7-new-free-to-play-games-you-can-download-now-january--3514.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/steam-adds-7-new-free-to-play-games-you-can-download-now-january--3514.html</id>
+    <updated>2027-01-01T05:27:15Z</updated>
+    <summary>Recent findings suggest that steam is easily one of the best places to find free games, with an ever-expanding library of free-to-play releases across virtually every genre imaginable. While some of the platform's biggest free games have been around for years, there are countless...</summary>
   </entry>
   <entry>
-    <title>Latest Update: This Dirt Cheap $9 Space Stock Could Make You Filthy Rich</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-this-dirt-cheap-9-space-stock-could-make-you-filthy-3451.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-this-dirt-cheap-9-space-stock-could-make-you-filthy-3451.html</id>
-    <updated>2027-01-01T01:13:29Z</updated>
-    <summary>By Leo Sun – Dec 31, 2026 at 8:00PM EST. 10 stocks we like better than Intuitive Machines ›. Sources indicate that intuitive Machines (LUNR -2.51%), a developer of lunar landers and satellites, trades at about $9 per share. That's nearly 90% below its all-time high of $81.99 on F...</summary>
+    <title>Baylor-Missouri Texas Bowl devolves into ugly brawl in game's final moments</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/baylor-missouri-texas-bowl-devolves-into-ugly-brawl-in-games-fina-3506.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/baylor-missouri-texas-bowl-devolves-into-ugly-brawl-in-games-fina-3506.html</id>
+    <updated>2027-01-01T05:27:11Z</updated>
+    <summary>For the second time on Thursday, every player in a bowl game was issued an unsportsmanlike conduct penalty. This time, there was legitimate bad blood as the Texas Bowl between Baylor and Missouri devolved into an ugly brawl in the game's final moments that resulted in eight eject...</summary>
   </entry>
   <entry>
-    <title>Want $1,000 in Annual Dividend Income? Here's How Much AbbVie Stock You'd Need to Own</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/want-1000-in-annual-dividend-income-heres-how-much-abbvie-stock-y-3450.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/want-1000-in-annual-dividend-income-heres-how-much-abbvie-stock-y-3450.html</id>
-    <updated>2027-01-01T01:13:28Z</updated>
-    <summary>By Leo Sun – Dec 31, 2026 at 8:00PM EST. 10 stocks we like better than AbbVie ›. Sources indicate that abbVie (ABBV -0.41%), one of the world's largest pharmaceutical companies, is a reliable income investment. It has raised its dividend annually for 53 consecutive years, putting...</summary>
+    <title>8 Fantasy Audiobooks You Can Finish in a Weekend</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/8-fantasy-audiobooks-you-can-finish-in-a-weekend-3515.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/8-fantasy-audiobooks-you-can-finish-in-a-weekend-3515.html</id>
+    <updated>2027-01-01T05:27:16Z</updated>
+    <summary>Beatriz Valero de Urquia is a Books &amp; Literature author at Collider, where she focuses on Lists surrounding recent bestsellers, classical novels, and everything in between. Beatriz began her career as a technology writer at a startup in the UK. Almost a decade later, journalism h...</summary>
   </entry>
   <entry>
-    <title>H-1B Personal Loans – SoFi &amp; Upgrade Say Yes, but Keep the Term Short</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/h-1b-personal-loans-sofi-upgrade-say-yes-but-keep-the-term-short-3480.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/h-1b-personal-loans-sofi-upgrade-say-yes-but-keep-the-term-short-3480.html</id>
-    <updated>2027-01-01T01:14:35Z</updated>
-    <summary>If you need a personal loan on an H-1B or another work visa, apply with lenders whose own rules accept visa holders, such as SoFi and Upgrade. Have your visa or I-797 approval notice, Social Security number, and pay stubs ready, and pick a repayment term that ends before your app...</summary>
+    <title>Tech Report: The Next Gaming Laptop Breakthrough Isn’t Just About More Power - It’s About What You See</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-next-gaming-laptop-breakthrough-isnt-just-about-m-3522.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-next-gaming-laptop-breakthrough-isnt-just-about-m-3522.html</id>
+    <updated>2027-01-01T05:27:18Z</updated>
+    <summary>At CES 2027, ASUS ROG’s evolving Nebula display technology and upcoming
+        Zephyrus G14 and G16 make the case for a more complete kind of
+        performance. Ask anyone what makes a great gaming laptop, and the conversation
+        usually starts with the processor and g...</summary>
   </entry>
   <entry>
-    <title>A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/a-star-racing-at-14-the-speed-of-light-may-explain-mysterious-cos-3479.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/a-star-racing-at-14-the-speed-of-light-may-explain-mysterious-cos-3479.html</id>
-    <updated>2027-01-01T01:14:06Z</updated>
-    <summary>A star racing around a supermassive black hole at roughly 14% of the speed of light may be responsible for mysterious X-ray eruptions that have puzzled astronomers for years. Fresh computer simulations suggest that these bursts occur whenever the orbiting star crashes through an ...</summary>
+    <title>Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/andy-cohen-slams-ai-during-cnns-new-years-eve-live-that-btch-is-n-3512.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/andy-cohen-slams-ai-during-cnns-new-years-eve-live-that-btch-is-n-3512.html</id>
+    <updated>2027-01-01T05:27:15Z</updated>
+    <summary>As the Fresh Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played a game of “Ag...</summary>
   </entry>
   <entry>
-    <title>Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-tra-3472.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-tra-3472.html</id>
-    <updated>2027-01-01T01:13:41Z</updated>
-    <summary>If global money supply starts rising today, how much more confident should I be that Bitcoin will rally in three months? It has been revealed that we’ve covered this trade several times at CryptoSlate. The idea is that an increase in global M2, a broad measure of money that inclu...</summary>
+    <title>Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions-3530.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions-3530.html</id>
+    <updated>2027-01-01T05:28:20Z</updated>
+    <summary>Industry observers note that microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional region...</summary>
   </entry>
   <entry>
-    <title>Don’t Pay Extra for Non-GMO Food – GMO Versions Are as Safe, if Any Exist</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/dont-pay-extra-for-non-gmo-food-gmo-versions-are-as-safe-if-any-e-3481.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/dont-pay-extra-for-non-gmo-food-gmo-versions-are-as-safe-if-any-e-3481.html</id>
-    <updated>2027-01-01T01:14:35Z</updated>
-    <summary>Skip the extra cost of food labeled non-GMO, meaning made without genetically modified ingredients. The label doesn’t mean the food is any safer to eat, and some foods that carry it, such as salt, have no GMO version at all. Pay more only if you avoid GMOs for another reason. In ...</summary>
+    <title>Ryan Seacrest Rings in 2027 on ‘Dick Clark’s Fresh Year’s Rockin’ Eve’</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/ryan-seacrest-rings-in-2027-on-dick-clarks-fresh-years-rockin-eve-3502.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/ryan-seacrest-rings-in-2027-on-dick-clarks-fresh-years-rockin-eve-3502.html</id>
+    <updated>2027-01-01T05:26:13Z</updated>
+    <summary>A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s Latest Year’s Rockin’ Eve With Ryan Seacrest 2027” — alongside a packed roster of celebs, musical guests and more on the annual broadcast. In a recent development, seacrest wa...</summary>
   </entry>
   <entry>
-    <title>With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/with-anthony-davis-trade-to-warriors-official-wizards-will-contin-3448.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/with-anthony-davis-trade-to-warriors-official-wizards-will-contin-3448.html</id>
-    <updated>2027-01-01T01:13:27Z</updated>
-    <summary>Industry observers note that the Golden State Warriors have officially acquired Anthony Davis from the Washington Wizards, the team announced on Thursday, two days after news of the blockbuster deal broke. The Wizards had been trying to expand the trade to include a third or four...</summary>
+    <title>Why indie agencies are handing over their operation to AI agents</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-3527.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-3527.html</id>
+    <updated>2027-01-01T05:27:38Z</updated>
+    <summary>In a recent development, use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. Butler/Till, for example, expects to manage 20% of its clients’ media doll...</summary>
   </entry>
   <entry>
-    <title>The 10 Most Defining Movies of the 2020s So Far</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/the-10-most-defining-movies-of-the-2020s-so-far-3466.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/the-10-most-defining-movies-of-the-2020s-so-far-3466.html</id>
-    <updated>2027-01-01T01:13:38Z</updated>
-    <summary>If you were to look at the best movies of the 2020s “so far” a few years ago, you'd still have more than half the decade to go, and then there’d naturally be a smaller number of films to select. At the time of writing, the decade is exactly 70% over. There’s a good chance the bes...</summary>
+    <title>From agent ads to human loyalty: Publishers make their 2027 bold calls</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-3526.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-3526.html</id>
+    <updated>2027-01-01T05:27:38Z</updated>
+    <summary>According to recent reports, use code SAVE2027 on all passes to save. Ends Dec. 31. If you think 2026 was a head rush, things are about to heat up. After several tumultuous years, publishers are finding firmer footing in the generative AI era and making bolder bets on what comes ...</summary>
   </entry>
   <entry>
-    <title>Why Hycroft Mining Stock Eked out a Gain on Thursday</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/why-hycroft-mining-stock-eked-out-a-gain-on-thursday-3453.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/why-hycroft-mining-stock-eked-out-a-gain-on-thursday-3453.html</id>
-    <updated>2027-01-01T01:13:30Z</updated>
-    <summary>By Eric Volkman – Dec 31, 2026 at 7:48PM EST. 10 stocks we like better than Hycroft Mining ›. According to recent reports, hycroft Mining (HYMC +3.95%) was swept up in a broad rally for precious metals stocks on Thursday. This, in turn, was ignited by President Trump's unexpected...</summary>
+    <title>19 must-watch latest demonstrates and movies in January 2027 on Netflix, Prime Video, Apple TV and more — featuring 'The Pitt,' 'Traitors,' Star Wars and more</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/19-must-watch-latest-demonstrates-and-movies-in-january-2027-on-n-3508.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/19-must-watch-latest-demonstrates-and-movies-in-january-2027-on-n-3508.html</id>
+    <updated>2027-01-01T05:27:12Z</updated>
+    <summary>It has been revealed that new year, new watchlist. January 2027 is coming in hot with a slew of new shows and movies across Netflix, Prime Video, HBO Max, Apple TV and other major streaming services. So much for that New Year's resolution to spend less time on the couch. Noah Wyl...</summary>
   </entry>
   <entry>
-    <title>Los Lobos Cofounder Louis Pérez Dies at 73</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/los-lobos-cofounder-louis-prez-dies-at-73-3442.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/los-lobos-cofounder-louis-prez-dies-at-73-3442.html</id>
-    <updated>2027-01-01T01:12:32Z</updated>
-    <summary>Louis Pérez, drummer, singer and multi-instrumentalist with the long-running multi-genre Los Angeles group Los Lobos, died on Thursday, the group announced on its social media platforms. No cause of death was cited; he was 73. “It is with heavy hearts that we share the news that ...</summary>
+    <title>The Legend Of Zelda: Heroes Of Hyrule Figure Collection Rolls out March 2027</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/the-legend-of-zelda-heroes-of-hyrule-figure-collection-rolls-out--3517.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/the-legend-of-zelda-heroes-of-hyrule-figure-collection-rolls-out--3517.html</id>
+    <updated>2027-01-01T05:27:16Z</updated>
+    <summary>According to recent reports, there's no doubt that The Legend of Zelda enjoyed a historic year as a franchise in 2026, as it celebrated 40 years since appearing on Nintendo's first major home console, the NES. To cap those celebrations off, fans got to enjoy a wonderful remake of...</summary>
   </entry>
   <entry>
-    <title>Pentagon Distributes Nearly $500M In Seized Iranian Crypto To US Troops &amp; Families</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/pentagon-distributes-nearly-500m-in-seized-iranian-crypto-to-us-t-3496.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/pentagon-distributes-nearly-500m-in-seized-iranian-crypto-to-us-t-3496.html</id>
-    <updated>2027-01-01T01:16:11Z</updated>
-    <summary>The Pentagon has announced an unusual and unprecedented program which has 'rewarded' American military members as well as the families of fallen soldiers using seized Iranian digital assets. US Central Command (CENTCOM) on Thursday unveiled that nearly $500 million worth Iran-lin...</summary>
+    <title>Latest Update: 10 Perfect 'Peanuts' Comics to Help You Ring in the Upcoming Year</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/latest-update-10-perfect-peanuts-comics-to-help-you-ring-in-the-u-3516.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/latest-update-10-perfect-peanuts-comics-to-help-you-ring-in-the-u-3516.html</id>
+    <updated>2027-01-01T05:27:16Z</updated>
+    <summary>Charles Schulz’s comic strip Peanuts ran for 50 years. It began on Oct. 2, 1950, and concluded on Feb. 13, 2000. Over that time, Charlie Brown, Lucy, Snoopy, and the rest of the Peanuts gang saw the arrival of 50 different years, even if they didn’t seem to age a single day in th...</summary>
   </entry>
   <entry>
-    <title>3 Key Takeaways Investors Should Know About Viasat Stock</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/3-key-takeaways-investors-should-know-about-viasat-stock-3454.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/3-key-takeaways-investors-should-know-about-viasat-stock-3454.html</id>
-    <updated>2027-01-01T01:13:30Z</updated>
-    <summary>By The Motley Fool Team – Dec 31, 2026 at 7:44PM EST. 10 stocks we like better than Viasat ›. On its earnings call, held on Nov. 5, 2026, to discuss results for its 2027 fiscal second quarter ended Sept. 30, Viasat (VSAT -1.89%) announced that it expects full-year free cash flow ...</summary>
+    <title>Breaking: Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/breaking-should-you-forget-ionq-and-buy-this-other-quantum-comput-3505.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/breaking-should-you-forget-ionq-and-buy-this-other-quantum-comput-3505.html</id>
+    <updated>2027-01-01T05:27:11Z</updated>
+    <summary>By Micah Zimmerman – Jan 1, 2027 at 12:00AM EST. 10 stocks we like better than Infleqtion ›. Industry observers note that forget is a strong word. If a friend asked me whether to forget IonQ (IONQ -4.22%) and buy another quantum computing stock instead, I'd push back on the premi...</summary>
   </entry>
   <entry>
-    <title>Tech Report: World’s biggest mining companies lose $830 billion after best start in seven years</title>
-    <link href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-worlds-biggest-mining-companies-lose-830-billion-afte-3495.html"/>
-    <id>https://slametalbarkah.github.io/importmodif/artikel/tech-report-worlds-biggest-mining-companies-lose-830-billion-afte-3495.html</id>
-    <updated>2027-01-01T01:15:59Z</updated>
-    <summary>The ten largest came through 2026 slightly ahead. The other forty lost more than a fifth of their value, which puts rank and file miners in bear market territory. It has been revealed that the world’s 50 most valuable mining companies have lost $830 billion since the end of Febru...</summary>
+    <title>Vancouver Island University professor explores changing views on childhood vaccines</title>
+    <link href="https://slametalbarkah.github.io/importmodif/artikel/vancouver-island-university-professor-explores-changing-views-on--3542.html"/>
+    <id>https://slametalbarkah.github.io/importmodif/artikel/vancouver-island-university-professor-explores-changing-views-on--3542.html</id>
+    <updated>2027-01-01T05:29:49Z</updated>
+    <summary>Finding out about the factors that influence vaccine decisions might be considered polarizing, but it’s also potentially life-saving. “Notions of ‘vaccine fatigue’ are showing up in some parents’ attitudes, and we’re also noticing a national drop in coverage rates since the pande...</summary>
   </entry>
 </feed>
