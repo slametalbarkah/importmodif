@@ -5,9 +5,16 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:29:59 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 12:29:59 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:23:45 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 16:23:45 +0700</pubDate>
     
+            <item>
+                <title>Transactional SQLite Outbox Queues, Token-Bucket Pacing &amp; Headless Watchdogs for 8GB-GPU Python Agents</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/transactional-sqlite-outbox-queues-token-bucket-pacing-headless-w-3587.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/transactional-sqlite-outbox-queues-token-bucket-pacing-headless-w-3587.html</guid>
+                <pubDate>Fri, 01 Jan 2027 16:15:02 +0700</pubDate>
+                <description>Industry observers note that once a local 8GB-GPU Python agent finishes generating media or processing research, the hardest reliability problem begins: delivering outputs to external APIs without duplicating posts, hitting HTTP 429 rate limits, or spawning overlapping background...</description>
+            </item>
             <item>
                 <title>Tech Report: The Next Gaming Laptop Breakthrough Isn’t Just About More Power - It’s About What You See</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-next-gaming-laptop-breakthrough-isnt-just-about-m-3522.html</link>

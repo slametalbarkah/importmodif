@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "3528",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-structured-record-for-monkeyai-model-visibility-triage-3528.html",
-      "title": "A Structured Record for MonkeyAI Model-Visibility Triage",
-      "content_text": "According to recent reports, A support ticket says a member cannot see a team model. An admin screenshot demonstrates the model's enabled state and grant lists, and an AI triage agent is asked to explain the gap. The risk is turning UI state into an access verdict. It has been revealed that for MonkeyAI's model editor, the relevant mapping sends authorization.group_ids to groupIds and authorization.user_ids to memberIds, substitutes an empty array for either missing list, and reads the model's e",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk1w7sb2d25h6yh96m88.png",
-      "date_published": "2027-01-01T12:23:41+07:00",
+      "id": "3555",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/direct-calls-held-as-fabrizio-romano-names-potential-transfer-des-3555.html",
+      "title": "“Direct calls” held as Fabrizio Romano names potential transfer destinations for Chelsea misfit",
+      "content_text": "Chelsea winger Alejandro Garnacho reportedly looks set to leave Aston Villa after an unsuccessful loan spell with Unai Emery’s side so far this season. The Argentina international has barely featured for Villa since joining from Chelsea in the summer, playing only seven games in all competitions so far this term, and just four times in the Premier League. Garnacho also previously struggled at Chelsea last season, and at former club Manchester United before that, so it seems he’s facing serious u",
+      "image": "https://icdn.caughtoffside.com/2027/01/COS-Featured_Hero-Image-Templates-6.jpg",
+      "date_published": "2027-01-01T16:17:51+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3529",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-resend-transactional-sms-messages-in-account-notifications-3529.html",
-      "title": "How to Resend Transactional SMS Messages in Account Notifications: Evidence First",
-      "content_text": "Short answer: treat a resend as a latest compliance decision, not a button that repeats an HTTP request. Check the recipient's opt-out state and the caller's authorization in your backend, then call the documented resend operation with the original message identifier. Record the returned state, vendor, segment count, cost, and timestamp. An accepted request is an intake result; it is not proof of delivery or proof that an OTP was verified. Sources indicate that this matters in a developer-tools ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkwrti2b2arwymdoumrue.png",
-      "date_published": "2027-01-01T12:23:21+07:00",
+      "id": "3552",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-romano-man-utd-hold-talks-with-agent-of-david-raum-over--3552.html",
+      "title": "Breaking: Romano: Man Utd Hold Talks With Agent of David Raum Over January Move",
+      "content_text": "Manchester United have held talks over signing a Champions League captain for Mauricio Pochettino in the January transfer window, with transfer expert Fabrizio Romano issuing an update on the situation. United's situation has improved drastically in the last week, after they went from being bottom of the Premier League table at Christmas to 15th following successive 2-0 home wins against Nottingham Forest and Sunderland at Nottingham Forest. Still, those two victories don't mask what has been a ",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/11/manchester-united-manager-mauricio-pochettino-on-the-training-pitch.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T16:16:09+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3531",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/my-yt-dlp-proxy-worked-and-youtube-still-blocked-the-server-3531.html",
-      "title": "My yt-dlp proxy worked and YouTube still blocked the server",
-      "content_text": "When yt-dlp starts getting 403s or \"Sign in to confirm you're not a bot\" on a server, adding a proxy is usually the next thing people try. Sometimes that fixes it. A lot of the time you're still blocked, just through a different IP, and it's not obvious whether the proxy is broken or the site is still refusing you. I've spent a lot of time with YouTube blocking datacenter IPs, so this is the order I check things in. One option sends all of yt-dlp's traffic through a proxy:. Industry observers no",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffe7xq0j0ix013z5d02zi.png",
-      "date_published": "2027-01-01T12:23:04+07:00",
+      "id": "3585",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/google-play-download-count-get-a-number-not-a-bucket-3585.html",
+      "title": "Google Play download count: get a number, not a bucket",
+      "content_text": "Originally published on Extenify. Sources indicate that the Google Play download count you see on a listing is a bucket, not a number. If you build apps, research competitors or just want to know how fast something is growing, a label like \"500K+\" tells you very little. Here is what the badge really means, where a finer figure can be found, and how to turn it into a daily trend. In a recent development, google Play reveals downloads as buckets: 100K+, 500K+, 1M+, 5M+, 10M+ and so on. An app labe",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F75q4cdco75i69zeugzrw.png",
+      "date_published": "2027-01-01T16:15:13+07:00",
       "language": "en",
       "tags": [
-        "General"
+        "AI & Tech"
       ]
     },
     {
-      "id": "3532",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-nodejs-interview-questions-for-mern-developers-2027-3532.html",
-      "title": "Industry News: Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling",
-      "content_text": "title: \"Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling\"\npublished: true\ndescription: \"20 Node.js interview questions with the answer to say out loud, predict-the-output puzzles, the traps interviewers set, and code you can run.\"\ntags: node, javascript, backend, interview. According to recent reports, most Node.js rounds in a MERN interview test one idea from five angles: what Node does while your code waits. If you can explain the event loop, ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkga7vmxpx1hwmuqmzqx6.png",
-      "date_published": "2027-01-01T12:22:11+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3533",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-part-9-thirty-days-in-airflow-3533.html",
-      "title": "Industry News: 🕒 Part 9 - Thirty Days in Airflow",
-      "content_text": "This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-9-thirty-days-in-airflow-d8326c. According to recent reports, say I give a friend access to my Airflow. Say we fall out. I open my shiny newly introduced identity system, press the button, and they're gone: no role, no account, no mercy. With Airflow's defaults, they could carry on using it for thirty days. Nobody hacks anything. Airflow just doesn't like to bring it up. Sin",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-9-thirty-days-in-airflow-d8326c.png",
-      "date_published": "2027-01-01T12:21:47+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3534",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-your-discord-bot-died-at-2-am-and-nobody-told-you-add-3534.html",
-      "title": "Tech Report: Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat",
-      "content_text": "By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Pawan | Portfolio: https://its2pawan.us.ci/\nAI disclosure: This post was drafted with AI assistance and reviewed before publishing. It has been revealed that every Discord bot developer learns this lesson the same way. You wake up, open your support server, and someone has already written \"bot offline since night\" three hours ago. Your process ma",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyrep866ahpywpyg0zy76.png",
-      "date_published": "2027-01-01T12:21:41+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3535",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/before-copying-a-monkeyai-model-grant-check-the-key-names-3535.html",
-      "title": "Before Copying a MonkeyAI Model Grant, Check the Key Names",
-      "content_text": "According to recent reports, A copied model record can look complete and still produce an editor state with no groups and no members. The likely cause is not an empty authorization list; it is a key-name mismatch. In MonkeyAI's model editor, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds; either missing list is replaced with [], while enabled is read separately (model editor mapping). The same source notes that these fields describe editor state, not the se",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjmy3vblwik61fl3vgutq.png",
-      "date_published": "2027-01-01T12:21:27+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3500",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-to-return-as-host-of-the-2027-grammys-3500.html",
-      "title": "Alicia Keys to Return as Host of the 2027 Grammys",
-      "content_text": "The Grammys are going back to the future with this year’s host. Alicia Keys is set to host the 2027 Grammys, returning to emceeing music’s biggest night after her turns as host in 2019 and 2020. After Keys’ two years hosting the Grammys, Trevor Noah emceed the awards show from 2021-2026. Keys is no stranger to the Grammys. In addition to her hosting gigs, she’s a 17-time Grammy winner who won five Grammys in a single night at the age of 21 and performed on the Grammy stage nine times. When she h",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-1202162010.jpg?crop=0px%2C391px%2C4000px%2C2238px&resize=1440%2C810",
-      "date_published": "2027-01-01T12:21:24+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3536",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/part-11-a-small-gcp-at-home-3536.html",
-      "title": "☁️ Part 11 - A Small GCP at Home",
-      "content_text": "Industry observers note that this post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-11-a-small-gcp-at-home-cfd1b4. At 05:41 on New Year's Day, I sent this message, which I stand by:. A, yes go ahead, shoot captain shoot!! Some people see in the fresh year with fireworks. I was replacing groups with roles. The reason goes back two days, to a simple question I'd asked about my own system and hadn't enjoyed the answer to. The quest",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-11-a-small-gcp-at-home-cfd1b4.png",
-      "date_published": "2027-01-01T12:21:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3537",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-part-3-one-gate-to-rule-them-all-3537.html",
-      "title": "Latest Update: 🔐 Part 3 - One Gate to Rule Them All",
-      "content_text": "It has been revealed that this post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-3-one-gate-to-rule-them-all-cd2c05. According to recent reports, I have one rule for my homelab's login: everybody uses a second factor. No exceptions, including me. Especially me. According to recent reports, I have two products that handle logins. Neither of them will enforce it. It has been revealed that consent is important. Let me explain. Indu",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsanskararora.in%2Fog%2Fpart-3-one-gate-to-rule-them-all-cd2c05.png",
-      "date_published": "2027-01-01T12:21:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3538",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/what-launch-directories-email-you-after-you-submit-117-emails-in--3538.html",
-      "title": "What launch directories email you after you submit: 117 emails in 13 days",
-      "content_text": "Short version: between December 20 and January 1 we submitted our own site to about 100 launch directories. In those 13 days, 56 senders emailed our launch address 117 times, about nine emails a day. Only a small part was about the listing itself. The rest were paid upgrades, link checks, \"claim your page\" nudges and cold pitches, and one sender wrote 13 times. None of it is hard to handle once you know the five kinds, so here they are, with what we did about each. Recent findings suggest that t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu3lbhosm0223u5l1l2sk.png",
-      "date_published": "2027-01-01T12:20:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3539",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-one-toggle-everyone-scoping-a-monkeyai-model-edit-3539.html",
-      "title": "Tech Report: One Toggle, Everyone: Scoping a MonkeyAI Model Edit",
-      "content_text": "A change ticket says to remove one member's access to a team model. The proposed edit flips the model's enabled flag. That is a model-wide switch, not a member-scoped change. Checking field scope before approving prevents a narrow request from becoming a broad disablement. MonkeyAI's setup guide treats adding a member in System → Members / Groups and granting a team model in Resources → Models as separate operations (README, self-host MonkeyAI). The model editor maps authorization.group_ids to g",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7oyp4nx9s5h1wmm6u3fl.png",
-      "date_published": "2027-01-01T12:20:26+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3510",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-returns-to-host-2027-grammys-on-abc-3510.html",
-      "title": "Alicia Keys Returns To Host 2027 Grammys On ABC",
-      "content_text": "Seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys’ third time as host of the music awards show, after previously hosting in 2019 and 2020 on CBS. The announcement came just after midnight Friday, live on ABC and Disney+, during Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest 2027. Keys is no stranger to the Grammy stage, having performed nine times over the course of her career and having won five Gra",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Alicia-Keys.jpg?w=612",
-      "date_published": "2027-01-01T12:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3509",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-alicia-keys-to-host-2027-grammys-3509.html",
-      "title": "Breaking: Alicia Keys to Host 2027 Grammys",
-      "content_text": "Alicia Keys revealed during Dick Clark’s Rockin’ New Year’s Eve With Ryan Seacrest 2027 that she will return to the role of Grammy Awards host in 2027. The singer and husband Swizz Beatz made the announcement shortly after the ball dropped on 2027. It has been revealed that her Music’s Biggest Night hosting gig on Feb. 7 comes amid a 10-day stretch that will see Keys first release her newly introduced album Lovers Rose — her first collaborative LP with Swizz Beatz — on Feb. 5 as well as perform ",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/184507_1838_v4.jpg?w=1600&h=900&crop=1",
-      "date_published": "2027-01-01T12:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3501",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-set-to-host-2027-grammys-3501.html",
-      "title": "Alicia Keys Set to Host 2027 Grammys",
-      "content_text": "According to recent reports, alicia Keys is set to host the 2027 Grammys. The singer, songwriter and producer will become the first woman to host Music’s Biggest Night three times. She previously hosted in 2019 and 2020, before turning host duties over to comedian Trevor Noah, who hosted the last six years. The surprise announcement, seen below, came just after midnight on Saturday (Jan. 1), live on ABC and Disney+ during Dick Clark’s Newly introduced Year’s Rockin’ Eve With Ryan Seacrest 2027. ",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/12/P10X55A-e1798749270367.jpg?w=1024",
-      "date_published": "2027-01-01T12:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3499",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/alicia-keys-set-to-return-as-grammys-host-for-first-time-since-20-3499.html",
-      "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
-      "content_text": "Senior Music Writer and Chief Music Critic. Sources indicate that alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in 2019 and 2020. In a recent development, the announcement came shortly into the new year on the east coast, during ABC’s broadcast of “Dick Clark’s New Year’s Rockin’ Eve,” via a pre-recorded video filmed by Keys with he",
-      "image": "https://variety.com/wp-content/uploads/2026/12/184507_1838_v4-e1798756394765.jpg?w=1000&h=563&crop=1",
-      "date_published": "2027-01-01T12:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3514",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/steam-adds-7-new-free-to-play-games-you-can-download-now-january--3514.html",
-      "title": "Steam Adds 7 New Free-To-Play Games You Can Download Now (January 1)",
-      "content_text": "Recent findings suggest that steam is easily one of the best places to find free games, with an ever-expanding library of free-to-play releases across virtually every genre imaginable. While some of the platform's biggest free games have been around for years, there are countless smaller indie developers releasing their projects for free on a near-daily basis, and you never know when you might stumble across your next favorite game. It has been revealed that if you're looking to ring in the Upco",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steam-logo-on-an-orange-red-background-2dc1ce45aee7d3f8c6512021720f2225.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T12:15:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3506",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/baylor-missouri-texas-bowl-devolves-into-ugly-brawl-in-games-fina-3506.html",
-      "title": "Baylor-Missouri Texas Bowl devolves into ugly brawl in game's final moments",
-      "content_text": "For the second time on Thursday, every player in a bowl game was issued an unsportsmanlike conduct penalty. This time, there was legitimate bad blood as the Texas Bowl between Baylor and Missouri devolved into an ugly brawl in the game's final moments that resulted in eight ejections. Sources indicate that the brawl took place after a key moment late in Missouri's 31-28 win. Baylor trailed by three points after scoring a touchdown and attempted an onside kick with with 1:01 remaining. According ",
-      "image": "https://s.yimg.com/lo/mysterio/api/fb05b36e8c09cda4e4e4612cb0b566978c6edc62e4ffe4f35f3c0daf757e1661/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2Faa935a84-b652-49d4-8f89-d958d38a840d",
-      "date_published": "2027-01-01T12:14:54+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3515",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/8-fantasy-audiobooks-you-can-finish-in-a-weekend-3515.html",
-      "title": "8 Fantasy Audiobooks You Can Finish in a Weekend",
-      "content_text": "Beatriz Valero de Urquia is a Books & Literature author at Collider, where she focuses on Lists surrounding recent bestsellers, classical novels, and everything in between. Beatriz began her career as a technology writer at a startup in the UK. Almost a decade later, journalism has taken her to five cities across three continents and into business reporting, cultural criticism, and live TV commentary. Beatriz also has a core belief that a book is always better than the movie, but she has been ha",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/a-wizard-of-earthsea.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T12:07:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3522",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-the-next-gaming-laptop-breakthrough-isnt-just-about-m-3522.html",
-      "title": "Tech Report: The Next Gaming Laptop Breakthrough Isn’t Just About More Power - It’s About What You See",
-      "content_text": "At CES 2027, ASUS ROG’s evolving Nebula display technology and upcoming\r\n        Zephyrus G14 and G16 make the case for a more complete kind of\r\n        performance. Ask anyone what makes a great gaming laptop, and the conversation\r\n        usually starts with the processor and graphics card. Those components\r\n        matter, of course, but there’s a more crucial question: what is all that\r\n        performance for if the screen cannot show you it in action? Sources indicate that that question ru",
-      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/f9684ca83e232ef9-2026-zephyrus-g16-scenario-photo-02.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T12:07:00+07:00",
+      "id": "3587",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/transactional-sqlite-outbox-queues-token-bucket-pacing-headless-w-3587.html",
+      "title": "Transactional SQLite Outbox Queues, Token-Bucket Pacing & Headless Watchdogs for 8GB-GPU Python Agents",
+      "content_text": "Industry observers note that once a local 8GB-GPU Python agent finishes generating media or processing research, the hardest reliability problem begins: delivering outputs to external APIs without duplicating posts, hitting HTTP 429 rate limits, or spawning overlapping background workers after a Windows reboot. Pairing a transactional SQLite outbox table with a deterministic token-bucket pacer and strict headless watchdog rules eliminates silent duplicate publishes and scheduler storms. “Local a",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Flucaautomated.com%2Fwp-content%2Fuploads%2F2026%2F12%2Ftransactional_sqlite_outbox_token_bucket_pacing_8gb_gpu_.webp",
+      "date_published": "2027-01-01T16:15:02+07:00",
       "language": "en",
       "tags": [
         "Hardware & Chips"
       ]
     },
     {
-      "id": "3512",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/andy-cohen-slams-ai-during-cnns-new-years-eve-live-that-btch-is-n-3512.html",
-      "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
-      "content_text": "As the Fresh Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played a game of “Agree or Disagree” with guest Bridget Everett, who posed the hypothetical, “I’ve caught myself talking to AI like it’s a close friend of mine.”. “I haven’t. Not my friend,” he insisted. “That bitch is not my friend. As a m",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/P118CD4V-e1798779875421.jpg?w=1024",
-      "date_published": "2027-01-01T12:04:58+07:00",
+      "id": "3598",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/solar-yearbook-2026-mexico-revives-utility-scale-pv-development-3598.html",
+      "title": "Solar Yearbook 2026: Mexico revives utility-scale PV development",
+      "content_text": "It has been revealed that mexico made significant progress in reviving its utility-scale solar market in 2026, following several years of regulatory uncertainty and restrictions on private investment. The turning point came with the introduction of mixed-investment arrangements between state-owned utility Federal Electricity Commission (CFE) and private developers, establishing a upcoming framework for renewable energy development while preserving state control over electricity generation. Recen",
+      "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Plan-sonora.jpg",
+      "date_published": "2027-01-01T16:15:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3589",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-read-429-london-trading-job-adverts-with-python-and-four-of-the-3589.html",
+      "title": "I read 429 London trading job adverts with Python and four of them printed the pay",
+      "content_text": "I wanted to know what trading firms pay in London, and everything I found online came from recruiters. A lot of these firms use Greenhouse for their job boards and Greenhouse has a public API, so I thought I'd read the adverts myself and count. In a recent development, on 27 December 2026 I went through 26 firms and there were 429 adverts with London in the location. Four of them gave a figure in pounds. Here's a short version you can run, with three of the firms in it. It has been revealed that",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2of0cjwyjrgdr2ijt876.png",
+      "date_published": "2027-01-01T16:14:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3586",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-rise-of-the-alt-ai-accelerators-3586.html",
+      "title": "The rise of the alt AI accelerators",
+      "content_text": "Nothing like a GPU shortage to focus minds and open pockets. November's SC26 conference was chock full of Nvidia news, both from the tech giant and about it, which served to suck a lot of the rhetorical oxygen out of the Windy City. Primary rival AMD's messaging around its fresh CPUs and GPUs was a bit muted due to the onslaught of fast-moving Nvidia news. Tough town and sometimes you just can't catch a break. Recent findings suggest that but one thing I noticed was a bit higher profile for the ",
+      "image": "https://image.theregister.com/5313334.jpg?imageId=5313334&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "date_published": "2027-01-01T16:14:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3530",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions-3530.html",
-      "title": "Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions",
-      "content_text": "Industry observers note that microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional regions are planned for January 2027. Sources indicate that existing customers using the MAI profile are being upgraded automatically from MAI Cyber 1.1 Flash, with no action required. New customers must request access and dep",
-      "image": "https://www.unite.ai/wp-content/uploads/2027/01/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions.webp",
-      "date_published": "2027-01-01T12:04:02+07:00",
+      "id": "3590",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-what-is-prompt-injection-and-how-can-it-hijack-an-a-3590.html",
+      "title": "Latest Update: What is prompt injection — and how can it hijack an AI agent?",
+      "content_text": "According to recent reports, prompt injection is an attack that tries to trick an AI into following someone else’s instructions in place of its assigned task. An AI agent can use tools to act for you. If the agent can send email, a hidden instruction can change what leaves your inbox.[1]. Recent findings suggest that in a test by OpenAI, a user asked the ChatGPT Atlas agent to draft an out-of-office reply. The agent opened an unread email. It followed instructions inside and sent a resignation l",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsg8kyr43uojkblg2qv93.png",
+      "date_published": "2027-01-01T16:13:56+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3502",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/ryan-seacrest-rings-in-2027-on-dick-clarks-fresh-years-rockin-eve-3502.html",
-      "title": "Ryan Seacrest Rings in 2027 on ‘Dick Clark’s Fresh Year’s Rockin’ Eve’",
-      "content_text": "A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s Latest Year’s Rockin’ Eve With Ryan Seacrest 2027” — alongside a packed roster of celebs, musical guests and more on the annual broadcast. In a recent development, seacrest was joined by artist and actress Rita Ora, who served as co-host and mingled with the crowds in Times Square, before shortly appearing atop One Times Square before the ball drop. Seacrest first co-hosted the 2005-06 editio",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Ryan-Seacrest-Times-Square.jpg?w=1000&h=563&crop=1",
-      "date_published": "2027-01-01T12:02:00+07:00",
+      "id": "3591",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/stop-downloading-200gb-prod-dumps-local-first-db-subsetting-pii-a-3591.html",
+      "title": "Stop Downloading 200GB Prod Dumps: Local-First DB Subsetting & PII Anonymization in TypeScript",
+      "content_text": "Every backend and fullstack team hits the same three database headaches sooner or later:. I built GraftDB (MIT, open-source, v0.1.0 just released) to solve all three 100% locally — no superuser privileges, no cloud uploads, no brittle scripts. GraftDB connects to SQLite or PostgreSQL in strictly read-only mode, pulls a small, referentially intact subset, breaks circular foreign keys automatically, deterministically pseudonymizes PII (preserving cross-table joins and UNIQUE constraints), exports ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft1p0fiojmw2q2og7bt4h.png",
+      "date_published": "2027-01-01T16:12:55+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3527",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-3527.html",
-      "title": "Why indie agencies are handing over their operation to AI agents",
-      "content_text": "In a recent development, use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. Butler/Till, for example, expects to manage 20% of its clients’ media dollars through media buying agents next year. Marketing services companies across the industry have adopted AI agents for various tasks. Pittsburgh-headquartered performance agency Level uses agents for media buying, QA and",
-      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/ai-human-collab-digiday.jpeg",
-      "date_published": "2027-01-01T12:01:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3526",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-3526.html",
-      "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
-      "content_text": "According to recent reports, use code SAVE2027 on all passes to save. Ends Dec. 31. If you think 2026 was a head rush, things are about to heat up. After several tumultuous years, publishers are finding firmer footing in the generative AI era and making bolder bets on what comes next. We asked a range of C-suite execs at major publishers to send us their bold calls for 2027. Their predictions range from AI companies becoming major media buyers to publishers competing more directly with broadcast",
-      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/split-audiences-digiday.jpg",
-      "date_published": "2027-01-01T12:01:00+07:00",
+      "id": "3592",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-one-or-in-my-inbox-query-made-our-support-accounts-page--3592.html",
+      "title": "Breaking: One OR in my inbox query made our support account's page load take 500 ms instead of 0.1",
+      "content_text": "A messages table, and the query behind \"your latest conversations\": everything a user sent or received, newest first. Both sides have the \"right\" index:. For a typical user it takes half a millisecond. For one account it took 500 ms on every page load. I measured why. PostgreSQL 16, default work_mem (4 MB), parallel workers off. 5,000,000 messages between 100,000 owners, plus one heavy user: a support account with 198,106 messages sent and received (a typical user has about 100). Each query ran ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fres.cloudinary.com%2Fau85xk1z%2Fimage%2Fupload%2Fv1798794741%2Fbackendskills%2Fcovers%2Fdevto-cover-21.png",
+      "date_published": "2027-01-01T16:12:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3508",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/19-must-watch-latest-demonstrates-and-movies-in-january-2027-on-n-3508.html",
-      "title": "19 must-watch latest demonstrates and movies in January 2027 on Netflix, Prime Video, Apple TV and more — featuring 'The Pitt,' 'Traitors,' Star Wars and more",
-      "content_text": "It has been revealed that new year, new watchlist. January 2027 is coming in hot with a slew of new shows and movies across Netflix, Prime Video, HBO Max, Apple TV and other major streaming services. So much for that New Year's resolution to spend less time on the couch. Noah Wyle is clocking in for another stressful shift in season 3 of \"The Pitt,\" while Jeremy Renner bids farewell to \"Mayor of Kingstown.\" Sci-fi fans are particularly spoiled this month between the return of Netflix's \"3 Body P",
-      "image": "https://cdn.mos.cms.futurecdn.net/LDaVJSHF6arTUE8y2YfVwi-2000-80.jpg",
-      "date_published": "2027-01-01T12:01:00+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "3517",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-legend-of-zelda-heroes-of-hyrule-figure-collection-rolls-out--3517.html",
-      "title": "The Legend Of Zelda: Heroes Of Hyrule Figure Collection Rolls out March 2027",
-      "content_text": "According to recent reports, there's no doubt that The Legend of Zelda enjoyed a historic year as a franchise in 2026, as it celebrated 40 years since appearing on Nintendo's first major home console, the NES. To cap those celebrations off, fans got to enjoy a wonderful remake of the most beloved game in the series to date, as Ocarina of Time returned for a latest generation to experience. Industry observers note that in even better news, there's every chance that this year could prove to be jus",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/link-aiming-his-bow-while-jumping-in-the-legend-of-zelda_-tears-of-the-kingdom.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T12:00:23+07:00",
+      "id": "3560",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/an-unpopular-newcastle-united-opinion-3560.html",
+      "title": "An unpopular Newcastle United opinion",
+      "content_text": "An unpopular opinion on Newcastle United, yes, another one. I had something published on The Mag on Thursday an unpopular opinion on Dan Burn. In that article I explained why, in my opinion, the criticism was way over the top if you bothered looking at the TV replays of what actually happened with the Forest goals. I didn’t think Newcastle United were brilliant in that first half. According to recent reports, universal opinion appears to be that it was the best Matthias Jaissle’s side had played",
+      "image": "https://www.themag.co.uk/assets/pre-match-city-view-flag-nottingham-forest-december-2026-newcastle-united-nufc.jpg",
+      "date_published": "2027-01-01T16:10:47+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3516",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-10-perfect-peanuts-comics-to-help-you-ring-in-the-u-3516.html",
-      "title": "Latest Update: 10 Perfect 'Peanuts' Comics to Help You Ring in the Upcoming Year",
-      "content_text": "Charles Schulz’s comic strip Peanuts ran for 50 years. It began on Oct. 2, 1950, and concluded on Feb. 13, 2000. Over that time, Charlie Brown, Lucy, Snoopy, and the rest of the Peanuts gang saw the arrival of 50 different years, even if they didn’t seem to age a single day in that time. And despite their permanent adolescence, the characters often pointed out the passing of the previous year and the arrival of a fresh one. Here are 10 classic Peanuts comics that ran on Jan. 1​​​​​​​ during Schu",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2027-01-01T12:00:22+07:00",
+      "id": "3556",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-liverpool-hopes-of-lamine-camara-deal-revealed-as-monaco-3556.html",
+      "title": "Breaking: Liverpool hopes of Lamine Camara deal revealed as Monaco confirm transfer latest",
+      "content_text": "Liverpool’s chances of signing Lamine Camara have been hit, with Monaco revealing their stance on the midfielder leaving during the January transfer window. Camara, who was close to joining Chelsea in the summer window, has been heavily linked with a switch to Liverpool as Andoni Iraola seeks to bolster this midfield options. According to various reports, both clubs are in talks over a potential transfer, with the Reds also stated to have been in contact with the Senegal international’s entourag",
+      "image": "https://static.standard.co.uk/2026/08/28/13/56/laminecamara.jpeg?trim=55,0,145,0&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-01T16:08:50+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3505",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-should-you-forget-ionq-and-buy-this-other-quantum-comput-3505.html",
-      "title": "Breaking: Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?",
-      "content_text": "By Micah Zimmerman – Jan 1, 2027 at 12:00AM EST. 10 stocks we like better than Infleqtion ›. Industry observers note that forget is a strong word. If a friend asked me whether to forget IonQ (IONQ -4.22%) and buy another quantum computing stock instead, I'd push back on the premise. IonQ isn't broken, and it doesn't need to be tossed aside. So let me be fair to IonQ first. NYSE · As of 4:00 PM ET 12/31/26. It has been revealed that the business is growing fast. Third-quarter revenue jumped 336% ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F33502d8250148a8ae9a850821673088b574fb5a5-3840x2160.jpg&w=1200&op=resize",
-      "date_published": "2027-01-01T12:00:03+07:00",
+      "id": "3603",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/will-rolls-royce-shares-rise-285-in-2027-3603.html",
+      "title": "Will Rolls-Royce shares rise 28.5% in 2027?",
+      "content_text": "In a recent development, you’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy Now' stock!. At the start of 2026, I remember there being more than a few naysayers about Rolls-Royce (LSE: RR.) shares. Yes, the rise had been remarkable (went the prevailing sentiment of many ",
+      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg",
+      "date_published": "2027-01-01T16:07:54+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3605",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-is-bp-finally-becoming-a-stock-worth-getting-excited--3605.html",
+      "title": "Tech Report: Is BP finally becoming a stock worth getting excited about again?",
+      "content_text": "Sources indicate that you’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy Now' stock!. Industry observers note that BP (LSE: BP.) investors enjoyed a brilliant 2026, with its shares climbing 30% to become one of the FTSE 100’s best performers. So why did the oil giant un",
+      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Balancing-act-1200x800.jpg",
+      "date_published": "2027-01-01T16:07:00+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "3542",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/vancouver-island-university-professor-explores-changing-views-on--3542.html",
-      "title": "Vancouver Island University professor explores changing views on childhood vaccines",
-      "content_text": "Finding out about the factors that influence vaccine decisions might be considered polarizing, but it’s also potentially life-saving. “Notions of ‘vaccine fatigue’ are showing up in some parents’ attitudes, and we’re also noticing a national drop in coverage rates since the pandemic,” indicates Robin Humble, a nursing professor at Vancouver Island University (VIU) who’s exploring whether vaccine fatigue or the growing politicization of vaccines is influencing parents’ attitudes and potential dec",
-      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/Robin-Humble1.jpg?resize=1200,800",
-      "date_published": "2027-01-01T12:00:00+07:00",
+      "id": "3553",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/premier-league-striker-not-seen-since-before-christmas-3553.html",
+      "title": "Premier League Striker Not Seen Since Before Christmas",
+      "content_text": "The holiday season is normally a time when people come together, and for Premier League teams that is definitely no exception. With the calendar more stuffed than a Christmas stocking, squad rotation and avoiding injury is key to stacking up points in December. However, one Premier League team is dealing with an unexpected absence among the ranks. Newly-promoted Hull City have been a surprise package in the top flight this season, and December was another measure of that. Wins against Bournemout",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2027/01/mixcollage-01-jan-2027-08-08-am-6857-1a32c9d2f7ef6db9b875349537ee9b44.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T16:06:28+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3571",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/is-anthropic-stock-a-buy-below-170-3571.html",
+      "title": "Is Anthropic Stock a Buy Below 170?",
+      "content_text": "By Keith Speights – Jan 1, 2027 at 4:06AM EST. 10 stocks we like better than Anthropic ›. In a recent development, when Anthropic, PBC (ANT -5.65%) priced its historic initial public offering at $83 per share on Nov. 18, 2026, few expected it to nearly double before the year was out. Yet the AI powerhouse surged roughly 90%, earned accelerated entry into the Nasdaq-100, and claimed a market capitalization hovering around $2.1 trillion. Anthropic's shares haven't doubled -- yet. But with the stoc",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F73fbd05091fd99a4bb6d995f0e43a8782bf43b6f-1280x854.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T16:06:02+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "3547",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-ben-white-reaches-decision-on-joining-man-utd-from-ar-3547.html",
+      "title": "Tech Report: Ben White reaches decision on joining Man Utd from Arsenal in January",
+      "content_text": "Arsenal defender Ben White has made up his mind on whether or not he will join Manchester United and work under head coach Mauricio Pochettino, according to a report. On December 24, it emerged that Man Utd want to sign White from Arsenal in 2027. TEAMtalk reported that Man Utd are among the clubs that are keeping tabs on the England international right-back. Although White is an key player for Arsenal, he is not guaranteed a place in manager Mikel Arteta’s starting line-up. White has to compete",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2027/01/01084959/F365-Two-Badges-Ben-White-Arsenl-Manchester-United-1.jpg",
+      "date_published": "2027-01-01T16:04:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3593",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/businesses-look-to-turn-everyday-payments-into-latest-revenue-in--3593.html",
+      "title": "Businesses Look to Turn Everyday Payments Into Latest Revenue in 2027",
+      "content_text": "A software company looking to win a merchant’s business might start by asking how that merchant gets paid. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. According to data featured in PYMNTS’ 2026 Summer School series, 82% of businesses would consider switching software platforms for better payment capabilities. That gives the companies merchants rely on to book appointments, track inventory and send invoices a powe",
+      "image": "https://www.pymnts.com/wp-content/uploads/2027/01/pymnts-summer-school-xx1.jpeg",
+      "date_published": "2027-01-01T16:03:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3559",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/transfer-news-live-arsenal-get-nusa-enhancement-paz-interest-man--3559.html",
+      "title": "Transfer news LIVE: Arsenal get Nusa enhancement, Paz interest; Man Utd deal agreed; Chelsea, Liverpool latest",
+      "content_text": "The January window is officially open, meaning the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham can start to register newly introduced players in their respective squads. The Gunners are expected to sign a new attacker, and have been handed an upgrade on a deal for Antonio Nusa. Kenan Yildiz and Matias Soule are possible alternatives, while they have also been linked with Alex Scott. Recent findings suggest that man United are stated to be weighing up an ambitious move f",
+      "image": "https://static.standard.co.uk/2027/01/01/8/06/FotoJet.jpg?width=1200&auto=webp&quality=75",
+      "date_published": "2027-01-01T16:02:45+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3594",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/new-ai-tools-could-cut-bank-costs-and-speed-up-security-fixes-3594.html",
+      "title": "New AI Tools Could Cut Bank Costs and Speed Up Security Fixes",
+      "content_text": "OpenAI’s GPT-6.2 Cyber finds and patches vulnerabilities in finished software without the vendor’s source code, by OpenAI’s own account, and is available only to select security customers. Z.ai, Tencent and Ant Group released open-weight models during Christmas week, each reporting improvement on document handling and computer operation. Moonshot’s Kimi K3.2 Flash is built to run as a subagent on Chinese chips, with open weights promised within weeks. Industry observers note that in a relatively",
+      "image": "https://www.pymnts.com/wp-content/uploads/2027/01/SB1-AI-bank-security-tools-1.jpeg",
+      "date_published": "2027-01-01T16:02:38+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "3572",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/6-social-security-changes-that-take-effect-today-3572.html",
+      "title": "6 Social Security Changes That Take Effect Today",
+      "content_text": "By Sean Williams – Jan 1, 2027 at 4:02AM EST. According to recent reports, for most retirees, Social Security provides more than just a monthly check. According to a quarter-century of annual surveys from Gallup, between 80% and 90% of retirees rely on their Social Security income to cover at least some portion of their expenses. In a recent development, but this program isn't static. Updates are applied annually, ranging from how much beneficiaries receive each month to how much payroll tax lia",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F18ec40c8a5c5587e81113cf74ee4ab544413cece-2121x1414.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T16:02:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3602",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/autoflights-2-ton-class-evtol-sets-newly-introduced-world-range-r-3602.html",
+      "title": "AutoFlight's 2-Ton-Class eVTOL Sets Newly introduced World Range Record with 905.6 km Flight",
+      "content_text": "JINING, China, Jan. 1, 2027 /PRNewswire/ -- AutoFlight has set a newly introduced world range record for 2-ton-class eVTOLs, completing a continuous flight of 905.6 km with its V2000 hybrid aircraft in Jining, Shandong Province, China, on 30 December. The flight lasted 4 hours and 27 minutes, with an average airspeed of 206 km/h. It has been revealed that the V2000 hybrid aircraft is equipped with an aviation-grade range extender and a high-power hybrid battery system specially developed by CATL",
+      "image": "https://mmx.prnewswire.com/media/MS2059857/20261231232945EST_image_1.jpg?id=OA3147818&p=facebook",
+      "date_published": "2027-01-01T16:02:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3562",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/one-huge-question-facing-tottenham-in-2027-3562.html",
+      "title": "One huge question facing Tottenham in 2027",
+      "content_text": "Your weekly briefing on Tottenham, featuring team news and expert analysis from Sam Tabuteau. I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Tottenham are in transition, determined to leave their relegation worries in the past and prepared to continue to spend major to try and make that a reality. What is as yet unclear, though, heading into 2027, is just how much distance Spurs have managed to put between themselves and the last two se",
+      "image": "https://static.standard.co.uk/2026/12/28/21/2310834064..?trim=152,895,1188,1008&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-01T16:01:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3550",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/leeds-vs-everton-prediction-and-betting-tips-3550.html",
+      "title": "Leeds vs Everton: Prediction and betting tips",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Everton travel to Leeds United on Friday, looking to build on their impressive performance in Tuesday’s draw with Manchester City (kick-off 8pm, live on Sky Sports). David Moyes’ side battled to a goalless draw against City at the Hill Dickinson Stadium to end a run of three straight defeats, and the performance was a huge improvement on the one witnessed in the 2-0 home defe",
+      "image": "https://static.independent.co.uk/2026/12/30/14/2026-12-29T213151Z_1361507061_UP1EMCT1NT24D_RTRMADP_3_SOCCER-ENGLAND-HUL-LEE.JPG?trim=13,0,13,0&width=1200&height=800&crop=1200:800",
+      "date_published": "2027-01-01T16:00:56+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3595",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/cfos-put-customer-demand-ahead-of-internal-wish-lists-3595.html",
+      "title": "CFOs Put Customer Demand Ahead of Internal Wish Lists",
+      "content_text": "Chief financial officers are taking a harder look at what drives business investment, with customer demand and evidence of past returns increasingly guiding where companies put their money. That shift could also influence how finance leaders manage working capital as they balance growth opportunities against the need to preserve liquidity. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. The November 2026 PYMNTS Intel",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/data-brief-CFOs-12-30-26.jpg",
+      "date_published": "2027-01-01T16:00:55+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3580",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-us-jobless-claims-hit-188k-is-crypto-facing-a-longer--3580.html",
+      "title": "Tech Report: U.S jobless claims hit 188K — Is crypto facing a longer rate hike cycle?",
+      "content_text": "The U.S jobless claims data is affecting expectations regarding interest rates. For the past week, the probability of an interest rate increase was 85%. However, over the last 24 hours, this probability has increased to 89%, indicating that investors expect the Fed to increase rates in January. For context, the U.S initial jobless claims came in at 188K, lower than expected 190K, while jobless claims increased from 182K last week. Right now, the 4-week average is 186,250. Analysts indicate that ",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Ritika-22-e1798782750687.jpg",
+      "date_published": "2027-01-01T16:00:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3576",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-10-most-anticipated-rpgs-of-2027-3576.html",
+      "title": "Latest Update: 10 Most Anticipated RPGs Of 2027",
+      "content_text": "Sources indicate that 2026 has been a great year for RPGs, but the confirmed lineup for 2027 is looking even better by comparison, with several long-awaited titles and some innovative fresh releases on their way. Last year, we got many remarkable RPGs, and even some surprise arrivals, like the remaster of The Witcher 3, in anticipation of its third and final expansion, Songs of the Past, in 2027. The winner of the Best Roleplaying Game award at The Game Awards 2026, The Blood of Dawnwalker, was ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/final-fantasy-7-revelation-cloud-tifa-hardy-daytona.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T16:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3583",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/mcdonnell-douglas-built-over-2400-dc-9-family-jets-before-boeing--3583.html",
+      "title": "McDonnell Douglas Built Over 2,400 DC-9 Family Jets Before Boeing Took Over",
+      "content_text": "It has been revealed that in the 1950s, Boeing released the 707, and it was a massive success. It wasn't the first commercial jet airliner, but it represented enough of a leap forward over prior designs that it made jet travel the future. Even more remarkably, the 707 was Boeing's first commercial airliner since 1950, when the last 377 Stratocruiser was delivered. Following the success of the 707, Boeing released the smaller 727 for short-to-medium-range flights, once again to widespread success",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798128445990-bbdec0539c4ea71f9648750f59fd30a2.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T16:00:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3577",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/37-years-later-calvin-and-hobbes-still-has-the-perfect-response-t-3577.html",
+      "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to Upcoming Year’s Resolutions",
+      "content_text": "Industry observers note that calvin is a kid with a lot of opinions. Throughout the 10-year run of Calvin and Hobbes, cartoonist Bill Watterson often used his six-year-old character to deliver thoughtful rants about concerns such as the environment, human nature, fate, and even life and death. While it sometimes made Calvin sound older than his years, fans of the strip embraced these comics because they knew Calvin was always a deep thinker, as many kids are, and it gave Calvin a sense of depth ",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/calvin-and-hobbes.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T16:00:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3596",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/fintechs-like-credit-unions-more-than-their-onboarding-process-3596.html",
+      "title": "FinTechs Like Credit Unions More Than Their Onboarding Process",
+      "content_text": "According to recent reports, finTechs that once revealed little interest in selling to credit unions are now looking to the sector for growth. This shift gives credit unions a growing pool of potential technology partners as they look to expand their offerings to members. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. This finding comes from “Ready to Partner: How Credit Unions Can Capitalize on Growing FinTech Inte",
+      "image": "https://www.pymnts.com/wp-content/uploads/2027/01/SB4-partnership-Velera-Hero-Image-1-1.jpg",
+      "date_published": "2027-01-01T16:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
