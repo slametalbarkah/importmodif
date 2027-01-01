@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "3814",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/day-27-my-agent-is-free-i-built-a-spending-limit-anyway-3814.html",
-      "title": "Day 27: My agent is free. I built a spending limit anyway",
-      "content_text": "Since week one, my agent ends each run with a line like $0.0000. I never looked at how it knows. According to recent reports, it did not know. It multiplied the tokens by a price from a setting, and the setting was zero if nobody filled it in. With the most expensive model in the world, it would have printed the same line. All my runs so far used a free model, so nothing happened. But one wrong setting would have been enough. So I built a limit before I need one. While I was at it, I tried a sec",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft77vqdzt9nnextnloeo4.jpg",
-      "date_published": "2027-01-02T00:56:31+07:00",
+      "id": "3879",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/your-python-tests-pass-today-which-date-will-break-them-3879.html",
+      "title": "Your Python tests pass today. Which date will break them?",
+      "content_text": "It has been revealed that A green test suite is not necessarily a time-independent test suite. An expired token, a fixed calendar year, or an invalid leap-day construction can turn a passing test red without a code change. I built doomsdate, an MIT-licensed Python tool at Residual Labs, to investigate that question. In a recent development, on January 1, 2027, we examined Symx, an open-source repository maintained under the Sentry organization. At commit 2460956, tests/test_filters.py contains t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh0wynpzitikxynuqvf1o.png",
+      "date_published": "2027-01-02T06:15:57+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3769",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/every-mcu-character-replaced-by-a-variant-3769.html",
-      "title": "Every MCU Character Replaced By A Variant",
-      "content_text": "Recent findings suggest that warning: This article contains SPOILERS for Avengers: DoomsdayThey always say that comic book deaths don't count the same unless you're Uncle Ben. For the past 5 years or so, death in the MCU has operated with a massive asterisk, thanks to the multiverse. Even the most definitive-seeming deaths come with a caveat that another version of the character could step out of a portal at any time. Industry observers note that when major heroes or villains bite the dust, grie",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tom-hiddleston-in-loki.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T00:56:22+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3729",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-jojo-engaged-to-jazz-pianist-emmet-cohen-out-boyfri-3729.html",
-      "title": "Industry News: JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
-      "content_text": "JoJo ended the year on a high note by getting engaged to jazz pianist Emmet Cohen. Industry observers note that the singer-songwriter and actress, 36, shared the exciting news in a social media post Thursday (Dec. 31). Industry observers note that “Out: boyfriend. In: fiancé,” JoJo captioned a photo on Instagram of herself alongside Cohen. In the snapshot, the “Too Little Too Late” singer places her hand over Cohen’s smiling face, giving fans a glimpse of her engagement ring. The comments sectio",
-      "image": "https://www.billboard.com/wp-content/uploads/2027/01/jojo-mtv-vmas-2026-billboard-1800.jpg?w=1024",
-      "date_published": "2027-01-02T00:55:52+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3815",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/navigating-and-publishing-to-the-wordpress-plugin-shiv-parmar-3815.html",
-      "title": "Navigating and Publishing to the WordPress Plugin | Shiv Parmar",
-      "content_text": "It has been revealed that publishing an extension to the official repository is one of the most transformative milestones a web developer can achieve. Powering more than 40% of all websites on the internet, WordPress represents an unmatched software ecosystem. While building a custom solution for an individual client solves an isolated problem, releasing a product onto the centralized repository unlocks instantaneous global distribution, community recognition, and validation from peers across th",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnne3jbc0g9eiylzh9z1z.png",
-      "date_published": "2027-01-02T00:55:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3816",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/before-you-bulk-check-warranties-clean-your-hardware-inventory-wi-3816.html",
-      "title": "Before you bulk-check warranties: clean your hardware inventory without losing leading zeros",
-      "content_text": "For IT admins, MSPs and refurbishment teams preparing a batch of 100–500 devices, the first problem is often the spreadsheet rather than the manufacturer's lookup. Imagine an intake sheet with these illustrative rows (not real serial numbers):. There are five asset records. But there aren't five unique, usable hardware serials. Don't delete the entire duplicate row in the master inventory. Two asset records may refer to one physical device, or there may be a recording error. Keep the stable asse",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffpagordbpd1t7r3226a0.png",
-      "date_published": "2027-01-02T00:55:06+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3817",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/deduplicating-javascript-objects-decide-what-makes-two-records-th-3817.html",
-      "title": "Deduplicating JavaScript objects: decide what makes two records the same",
-      "content_text": "A Set removes duplicate values, but two separate objects with matching fields are still different values by identity. According to recent reports, that distinction becomes important when merging API pages or combining results from several sources. If two records share an ID, an application may want to keep one record. A Set of the objects themselves does not express that rule. Before choosing an implementation, decide:. Those choices affect behaviour. They are not formatting details. The followi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3a4nbjh5iuewf68wfj5u.png",
-      "date_published": "2027-01-02T00:55:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3818",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/postgresql-vs-mysql-vs-sql-server-ddl-6-real-schema-gotchas-with--3818.html",
-      "title": "PostgreSQL vs MySQL vs SQL Server DDL: 6 Real Schema Gotchas (With Side-by-Side SQL)",
-      "content_text": "Recent findings suggest that porting a database schema between PostgreSQL, MySQL, and SQL Server (T-SQL) rarely fails on CREATE TABLE. It fails on the subtle dialect defaults that either silently do nothing (MySQL ignoring inline REFERENCES) or break scripts on the first run (SERIAL vs AUTO_INCREMENT vs IDENTITY(1,1)). Here are the 6 practical DDL differences that trip teams up most often—with exact side-by-side SQL for all three engines. Take a minimal customers + orders schema and compare the ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F47dnn8rgw39c691kv2a1.png",
-      "date_published": "2027-01-02T00:54:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3820",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-spec-driven-development-a-practical-guide-with-exampl-3820.html",
-      "title": "Tech Report: Spec-Driven Development: A Practical Guide with Examples",
-      "content_text": "Originally published on emmanuelakbi.com. Spec-driven development is a way of building software where you write down what a\nfeature must do, how it will work and the order to build it before any code exists, then\nbuild and check the code against what you wrote. The written spec is usually three short\ndocuments: requirements, design and tasks. With an AI coding agent, the agent drafts all\nthree, and your job is to check each draft and make the decisions it cannot make for you. This guide covers w",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Femmanuelakbi.com%2Fblog%2Fcovers%2Fspec-driven-development.webp",
-      "date_published": "2027-01-02T00:53:43+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3821",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-turning-10-cent-1000-usc-into-2058-on-xauusd-m5-witho-3821.html",
-      "title": "Tech Report: Turning $10 Cent (1,000 USC) Into $2,058 on XAUUSD M5 Without Grid or Martingale: MT5 Real-Tick Audit of Our All-In-One Hybrid EA",
-      "content_text": "Most \"$10 to $1,000\" Gold EA posts online hide one of two things: an un-disclosed Martingale/Grid blow-up waiting on the next one-way CPI candle, or a synthetic \"Every Tick\" backtest with zero execution delay. We tested the opposite approach on KVB Prime XAUUSD M5 using MT5 Strategy Tester Model=4 (Real Ticks, 100ms execution delay, 1:1000 leverage, strictly 0 Grid and 0 Martingale) starting from 1,000 USC ($10.00 Cent). Instead of curve-fitting new indicators, we combined two previously verifie",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq9m479iie7acbdpszrga.png",
-      "date_published": "2027-01-02T00:53:30+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3822",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-pypi-voidx-helper100-an-install-script-that-decodes-3822.html",
-      "title": "Latest Update: PyPI voidx-helper@1.0.0: an install script that decodes a hidden Telegram bot token and uploads host data",
-      "content_text": "A PyPI package named voidx-helper, version 1.0.0, ships an install time exfiltration payload. Its setup.py decodes a hidden Telegram bot token and destination chat id from base64 literals, sweeps the host for credential material and Python sources, and uploads both to the Telegram Bot API, with nothing in the package describing it. This post walks through what the code does, what was verified and what is not, and how to check and clean up an affected environment. The full evidence set is on the ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxwkk5x5hmdq4a9w0v1or.png",
-      "date_published": "2027-01-02T00:52:44+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3792",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-jetblue-trueblue-mosaic-elite-status-how-to-earn-it-3792.html",
-      "title": "Industry News: JetBlue TrueBlue Mosaic Elite Status: How To Earn It, Benefits, Is It Worth It?",
-      "content_text": "How do you earn Mosaic status, what are the perks, and is it worth it? This is especially worth looking at in light of recent changes, given that JetBlue is progressively installing a first class cabin throughout its fleet, and complimentary upgrades are an elite benefit. In a recent development, status with JetBlue TrueBlue is earned based on your activity over the course of a calendar year. Once earned, status is valid for the remainder of the current year, the entire following year, and throu",
-      "image": "https://cdn.onemileatatime.com/wp-content/uploads/2021/08/JetBlue-A321LR-Cabin-1.jpeg",
-      "date_published": "2027-01-02T00:52:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3823",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-day-26-observability-tracing-a-run-you-can-actually-d-3823.html",
-      "title": "Tech Report: Day 26: Observability: tracing a run you can actually debug",
-      "content_text": "Sources indicate that on Day 20, one scan of a library used 2,836,001 tokens in 20 requests. On Day 23, a scan of the same library used 133,493 in 11. Sources indicate that I have the logs of both. They list every tool call, line by line. They do not tell me what made the first one so big. It has been revealed that so I wrote down one question: which single tool result put the most text into my requests, and which step used the most tokens? Then I added tracing, and ran one more scan to answer i",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdwze4lbhtmj6g5qrcqqk.jpg",
-      "date_published": "2027-01-02T00:51:58+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3824",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/what-i-learned-building-a-terminal-tool-with-claude-code-3824.html",
-      "title": "What I learned building a terminal tool with Claude Code",
-      "content_text": "According to recent reports, I use Claude Code, Codex and Antigravity. The annoying part was moving between them. I had to explain the task again in the next tool, and when I came back to Claude, I had to tell it what had changed. Recent findings suggest that so I built agentglide, which runs the three in one terminal tab and passes the work from one to the next. Claude Code wrote the code, about 14,000 lines of Go and 145 tests. I decided how it should behave, used it myself and told Claude wha",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8vmljxma298xcpja9y76.png",
-      "date_published": "2027-01-02T00:51:57+07:00",
+      "id": "3880",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/claude-code-and-codex-notifications-on-a-mac-and-four-reasons-you-3880.html",
+      "title": "Claude Code and Codex notifications on a Mac, and four reasons yours never show up",
+      "content_text": "Recent findings suggest that you start an agent, switch to another window, and come back twenty minutes later to find it has been waiting for a yes since the first minute. Both Claude Code and Codex can tap you on the shoulder instead. The setup is short. The trouble is that when it's wrong, nothing tells you. Sources indicate that I make a paid Mac app in this area. You don't need it for any of this, so I'm not linking it. This post was written with AI, from the official docs linked at the end.",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ttzroznkcnpuym4yo4o.png",
+      "date_published": "2027-01-02T06:15:47+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3780",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/its-happening-skyblivion-finally-has-a-release-date-3780.html",
-      "title": "It's happening! Skyblivion finally has a release date",
-      "content_text": "It's been one heck of a long ride but the unmistakable spire of the Imperial City is now visible just over the next hill. Recent findings suggest that the mod that began remaking The Elder Scrolls 4: Oblivion in the Skyrim engine way back in 2012 finally, finally has a release date. Skyblivion will be released on March 20, 2027. And this being Skyblivion, of course there's over a half hour of fresh footage to gawk at in the final developer diary for one of the most ambitious mod projects in hist",
-      "image": "https://cdn.mos.cms.futurecdn.net/faqUvjRi9B8N4ZNshXGQ7o-2560-80.jpg",
-      "date_published": "2027-01-02T00:50:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3801",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/seven-years-together-wont-make-you-common-law-married-protect-eac-3801.html",
-      "title": "Seven Years Together Won’t Make You Common Law Married – Protect Each Other in Writing",
-      "content_text": "Industry observers note that don’t count on common law marriage, however long you’ve lived together. Only a few states still allow a marriage without a license, and only when you both agree you’re married. Protect each other with wills, powers of attorney, beneficiary forms, and a written agreement on who owns what, even if you think you’re already married. Picture a couple who’ve shared a home for 12 years, unmarried, with the house and savings in one partner’s name. If that partner dies withou",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/common-law-marriage-toothbrush-bride-and-groom.webp",
-      "date_published": "2027-01-02T00:50:00+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "3765",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/she-helped-build-national-parks-in-patagonia-now-ai-is-eyeing-it--3765.html",
-      "title": "She helped build national parks in Patagonia, now AI is eyeing it too",
-      "content_text": "Valle Hermoso in Patagonia National Park, Chile, in March 2019. Kris Tompkins has spent more than 30 years protecting wild land in Chile and Argentina. Now AI companies are looking at Patagonia too, and she does not know if the national parks that she helped create will last. “No one knows,” Tompkins told The Guardian. “It’s a real worry.”. According to recent reports, tompkins is 76 and used to run Patagonia, the clothing tech giant. She and her husband Doug, who founded The North Face and died",
-      "image": "https://media.thenextweb.com/2027/01/patagonia-national-park-chile-valle-hermoso-autumn.jpg",
-      "date_published": "2027-01-02T00:45:58+07:00",
+      "id": "3881",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/can-chatgpt-make-a-phone-call-in-italy-how-we-wired-a-real-phone--3881.html",
+      "title": "Can ChatGPT make a phone call in Italy? How we wired a real phone line into a chat",
+      "content_text": "Recent findings suggest that on its own, ChatGPT does not make phone calls. It can write the script for one, but the dialling is still yours. I run a small manufacturer in Modena, Italy, RUDI S.R.L.S., and we built LOCIFRA Call to close that gap. With our connector added, you write in the chat who to call and what to ask. You check the plan, and after your yes a real call is placed. The answer comes back in the same chat. LOCIFRA Call is an independent service, not made by or endorsed by OpenAI.",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmkxnpndttwpooaw1ra22.png",
+      "date_published": "2027-01-02T06:15:09+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3732",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-brazilian-footballer-arthur-sales-dies-after-sustaining--3732.html",
-      "title": "Breaking: Brazilian footballer Arthur Sales dies after sustaining head injury in training",
-      "content_text": "Industry observers note that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Brazilian footballer Arthur Sales has died, two weeks after sustaining a serious head injury in a training session, his club Mamelodi Sundowns have said. Recent findings suggest that the South African club confirmed that Sales, 24, died on Friday. He is the second Mamelodi Sundowns player to die in six months, following the passing of Jayden Adams",
-      "image": "https://static.independent.co.uk/2027/01/01/16/53/GettyImages-2221726448.jpeg?trim=7,0,1969,10&width=1200&height=800&crop=1200:800",
-      "date_published": "2027-01-02T00:45:46+07:00",
+      "id": "3846",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/football-301-on-nfc-north-showdown-heres-what-will-ultimately-dec-3846.html",
+      "title": "Football 301 on NFC North showdown: Here's what will ultimately decide Lions-Bears",
+      "content_text": "The Detroit Lions and Chicago Bears each come into Sunday's game riding impressive 12-win campaigns, setting the stage for a fierce contest that will crown the NFC North champion and likely determine the conference's coveted No. 2 seed. Yahoo Sports' Nate Tice and Matt Harmon of the \"Football 301\" podcast highlighted the keys to this matchup and what to expect in this game. This showdown promises hard-nosed, playoff-caliber football — and could offer a preview of January's postseason atmosphere.",
+      "image": "https://s.yimg.com/lo/mysterio/api/8926ad4afe91cf61cbe6c2e2644fa0697b7700aff945a8bef3047dd803a1d178/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2Ff442a6df-ecf2-47bb-add0-6439b932a373",
+      "date_published": "2027-01-02T06:14:37+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3754",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/worried-that-the-market-is-overvalued-history-says-this-is-the-sm-3754.html",
-      "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
-      "content_text": "By Ben Gran – Jan 1, 2027 at 12:45PM EST. 10 stocks we like better than SPDR S&P 500 ETF Trust ›. It might sound like a good problem to have, but it's still a problem that investors sometimes wrestle with: What if the stock market has already gone up \"too much\"? It has been revealed that the S&P 500 index (^GSPC -0.90%) reached a record high on Oct. 6 and has declined by about 5.4% since then (as of Dec. 29). But even with that recent decline, over the past 10 years, the S&P 500 has delivered a ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7233426c190d64daf95862cb085feb2633feefaa-2122x1415.jpg&w=1200&op=resize",
-      "date_published": "2027-01-02T00:45:02+07:00",
+      "id": "3882",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tagged-values-and-runtime-type-specialization-in-nevaarize-progra-3882.html",
+      "title": "Tagged Values and Runtime Type Specialization in Nevaarize Programming Language",
+      "content_text": "Every dynamic language eventually runs straight into one fundamental representation question. How should a single runtime variable store an integer, a floating-point number, a boolean, null, a string, an array, a map, a struct, or an async task handle cleanly without losing track of what it holds? Some runtimes reach for NaN-boxing, packing type tags into unused upper bits of IEEE-754 doubles to fit inside 64 bits. NaN-boxing is clever and saves memory on massive heaps, yet it adds subtle pointe",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png",
+      "date_published": "2027-01-02T06:14:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3883",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-zero-copy-lexing-and-clear-diagnostics-inside-nevaa-3883.html",
+      "title": "Industry News: Zero-Copy Lexing and Clear Diagnostics Inside Nevaarize Programming Language",
+      "content_text": "A lexer rarely gets much glory when people talk about programming languages. Yet the lexer touches every single byte of every single script you ever run, before the parser, type checker, or JIT compiler even sees a token. If your lexer allocates a brand fresh heap string for every identifier, number, keyword, and operator, startup time quietly pays that tax on every invocation. In Nevaarize, early commit 459f72d built the lexer around zero-copy tokenization straight from the source buffer and ba",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png",
+      "date_published": "2027-01-02T06:14:07+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3884",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-dynamic-beads-in-practice-the-nested-run-pack-measured-i-3884.html",
+      "title": "Breaking: Dynamic Beads in Practice: The Nested Run Pack Measured Inside the vLLM Serving Engine",
+      "content_text": "What per-token layer skipping saves, what it keeps exact and what it does not yet deliver, once it runs inside a production serving engine on one GPU. Benny Goldstein · Benny Labs Foundation, Upcoming York · b@bennylabs.org\nWorking paper, December 2026 · Results measured October 28 to 31, 2026 · The results are shown here; the full method is open for licensing. Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduct",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7a2sfx3pnujsoxwihsg.png",
+      "date_published": "2027-01-02T06:13:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3885",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-building-skybreaker-a-60-second-esports-duel-with-zero-b-3885.html",
+      "title": "Breaking: Building SKYBREAKER: A 60-Second Esports Duel With Zero Backend, Pure-JS QR Rematches, and a Real Mobile Bug Caught by Screenshot QA",
+      "content_text": "Most event booth mini-games fail in one of two ways: either they take two minutes to explain, or the match ends in a forgettable score screen with no reason for the next person in line to step up. Industry observers note that for the Cloud9 × JetBrains: Sky's The Limit Hackathon, we built SKYBREAKER — a zero-install, zero-dependency, 60-second tug-of-war duel on a collapsing 5-sector sky-bridge. Three moves (STRIKE, PARRY, FEINT), hitstop freeze-frames (48–115 ms), Overdrive Surge (2× knockback)",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fr7ai.xyz%2Fskybreaker%2Fassets%2Fhero-arena.jpg",
+      "date_published": "2027-01-02T06:12:36+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3855",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-harry-potter-season-1-review-removed-from-rotten-toma-3855.html",
+      "title": "Tech Report: Harry Potter Season 1 Review Removed From Rotten Tomatoes After Major Critic Controversy",
+      "content_text": "A Vanishing Spell was placed in a negative review for HBO's Harry Potter remake. It has been revealed that attitudes toward the Wizarding World franchise have been complicated since J.K. Rowling's negative views on the trans community came to light. While several cast members from the movie era, including Daniel Radcliffe and Emma Watson, have publicly condemned the author's stance on transgender rights, the controversy prompted boycotts of new Harry Potter projects, including HBO's new televisi",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/harry-looks-a-little-stunned-after-reading-the-paper-in-harry-potter-season-1-1bd76e6b44eee5986efb0ed614fe4ca4.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:11:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3886",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-what-if-you-could-program-how-an-ai-agent-learns-re-3886.html",
+      "title": "Industry News: What If You Could Program How an AI Agent Learns, Reasons, and Aims — Not Just What It Does?",
+      "content_text": "Most AI development focuses on programming what an intelligent system should do. But what if we could program the mechanisms through which it learns, reasons, explores, adapts, and makes decisions? That is the direction behind IX-AGI-Lang, an open-source cognitive programming language designed for constructing intelligent agents with programmable cognitive capabilities. Rather than treating intelligence as an inaccessible black box, IX-AGI-Lang gives developers an executable environment in which",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnk67z56tupqg96lznxo8.png",
+      "date_published": "2027-01-02T06:11:08+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "3887",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-do-you-rerun-only-failed-github-actions-jobs-without-rerunnin-3887.html",
+      "title": "How do you rerun only failed GitHub Actions jobs without rerunning the whole workflow?",
+      "content_text": "A workflow run can fail for one job while the rest of the pipeline already proved useful work. Rerunning the whole workflow repeats the successful jobs and makes it harder to see which failure still matters. This runbook indicates when to rerun the whole run, when to rerun only the failed jobs, and when to rerun a single job. The examples use GitHub's documented rerun commands and a local Node fixture that proves the command selection without talking to GitHub. Recent findings suggest that gitHu",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fojofbckfasftdhrthabs.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fsite-media%2Fassets%2Fblog%2Farticles%2Frerun-failed-github-actions-jobs%2Fcover.webp",
+      "date_published": "2027-01-02T06:10:07+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3888",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-seven-question-marks-broke-a-windows-checkout-how-do-you-3888.html",
+      "title": "Breaking: Seven question marks broke a Windows checkout. How do you spot them before cloning?",
+      "content_text": "PowerShell states a file doesn't exist. Git can read its first line. Both are right. Industry observers note that here's a small experiment you can run in PowerShell with Git installed. Start somewhere you don't already have a folder called lesson. On Windows, at revision c2f1bb5, the last two commands printed:. PowerShell looked for a file in the working directory. Git looked up a path in the snapshot named by HEAD and read the contents from its object database. We deliberately skipped checkout",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuc9ibwpyjjrr6fjjntrf.png",
+      "date_published": "2027-01-02T06:09:59+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3889",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-how-to-record-user-consent-preferences-in-saas-sett-3889.html",
+      "title": "Latest Update: How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained",
+      "content_text": "It has been revealed that short answer: the bill for a consent system is driven by retention and review work, not by the boolean that says whether a player opted in. Keep a small current snapshot for the settings screen, append an immutable decision record for each change, and retain only the evidence your policy and legal requirements justify. During a move away from a managed identity provider, Google and GitHub should identify a principal; your server must still resolve that principal to an a",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70j7p4vr39rtzm80in3v.png",
+      "date_published": "2027-01-02T06:08:04+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3845",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/radiant-logistics-adjusted-ebitda-jumps-79-3845.html",
+      "title": "Radiant Logistics' Adjusted EBITDA Jumps 79%",
+      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 6:06PM EST. 10 stocks we like better than Radiant Logistics ›. Sources indicate that on its first quarter of fiscal 2027 earnings call, held on Nov. 9, 2026, Radiant Logistics (RLGT -0.21%) reported adjusted EBITDA, a measure of core operating profit before interest and taxes, of $12.2 million, up 79.4% year over year. Revenue grew 23.4% to $279.8 million, and net income rose to $6.1 million from $1.3 million a year earlier. Three takeaways from managemen",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4c8b3347d8c19535ba0a9be023ab18fed04f0382-1672x941.jpg&w=1200&op=resize",
+      "date_published": "2027-01-02T06:06:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3847",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/3-key-takeaways-investors-should-know-about-nexstar-stock-3847.html",
+      "title": "3 Key Takeaways Investors Should Know About Nexstar Stock",
+      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 6:04PM EST. 10 stocks we like better than Nexstar Media Group ›. On its third-quarter 2026 earnings call, held on Nov. 5, Nexstar (NXST -0.55%) reported record net revenue of $2.13 billion. Free cash flow reached $433 million during the period. It has been revealed that debt paydown velocity and network profitability will determine how much value shareholders capture over the next several years. Three key takeaways from management's remarks explain where ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6702d00658dbe3b7731d2345cd5cae2659e23b8d-1599x1020.jpg&w=1200&op=resize",
+      "date_published": "2027-01-02T06:04:58+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "3755",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/why-arqit-quantum-stock-surged-21-this-week-3755.html",
-      "title": "Why Arqit Quantum Stock Surged 21% This Week",
-      "content_text": "By Howard Smith – Jan 1, 2027 at 12:45PM EST. 10 stocks we like better than Arqit Quantum ›. Sources indicate that quantum stocks had a wild holiday week, and Arqit Quantum (ARQQ +2.90%) was in the middle of it. Shares closed at $23.39 on Dec. 31, up about 21% from the $19.27 close on Dec. 24. If you are tempted to chase that move, it helps to know what drove it. Across those trading sessions, the S&P 500 (^GSPC -0.90%) fell 2.2%, the Nasdaq-100 was down 2.6%, and the Technology Select Sector (X",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F046d03e236306a091697d786e7d11cb4e0767012-4000x2101.jpg&w=1200&op=resize",
-      "date_published": "2027-01-02T00:45:01+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "3753",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-nfl-saturday-week-17-preview-chiefs-try-to-keep-sli-3753.html",
-      "title": "Latest Update: NFL Saturday Week 17 preview: Chiefs try to keep slim AFC West title hopes alive vs. Chargers",
-      "content_text": "The Kansas City Chiefs aren't sure what they'll get out of their offense from week to week, but they know their defense is good enough to make a playoff run. In a recent development, the metamorphosis of the Chiefs from the early years of the Patrick Mahomes era has been fascinating. When Mahomes took over, the Chiefs became the most exciting offense in the NFL. The past few years the Chiefs have kept their dynasty going with a fantastic defense and an offense that usually does just enough to ge",
-      "image": "https://s.yimg.com/lo/mysterio/api/a14554696c6417e14b14fe69a589c263119dada46a2a50e06ab020b974e45d39/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F921f2c3c-511c-4e6c-a0cf-2b2878459d6c",
-      "date_published": "2027-01-02T00:44:51+07:00",
+      "id": "3857",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/wagners-high-potential-season-3-exit-comes-with-another-abc-formu-3857.html",
+      "title": "Wagner’s High Potential Season 3 Exit Comes With Another ABC Formula Change",
+      "content_text": "In a recent development, rachel Schneider is a news writer at ScreenRant with a background in entertainment journalism, breaking news, and digital media. She earned dual bachelor's degrees in Professional Writing and English from Michigan State University before beginning her career as a copy editor and freelance writer, building experience across editorial, lifestyle, and news content. It has been revealed that her work has also appeared in Men's Journal and Business Insider, and has been featu",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steve-howey-in-high-potential-s2-b182a8f55b14ac2bd7b834b0374f96cb.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:04:34+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3734",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/turki-alalshikh-in-attendance-at-derby-amid-prospective-takeover-3734.html",
-      "title": "Turki Alalshikh in attendance at Derby amid prospective takeover",
-      "content_text": "Sources indicate that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Derby’s prospective new owner Turki Alalshikh was in attendance as the Rams fought back to earn a 1-1 draw with Blackburn in the Championship. Blackburn led through Todd Cantwell’s first-half penalty but it was Turki’s delight when Eiran Cashin netted an equaliser after the visitors wasted several good chances to put the game to bed. It still needed a go",
-      "image": "https://static.independent.co.uk/2027/01/01/17/2312499233..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-      "date_published": "2027-01-02T00:43:21+07:00",
+      "id": "3859",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/ahsoka-season-2-is-repairing-season-1s-biggest-rebels-complaint-3859.html",
+      "title": "Ahsoka Season 2 Is Repairing Season 1’s Biggest Rebels Complaint",
+      "content_text": "When Ahsoka season 2 premieres, it will restore a Star Wars Rebels element that was absent in season 1. Following her guest appearances in The Mandalorian season 2 and The Book of Boba Fett, Rosario Dawson’s Ahsoka Tano was given her spinoff series to shine in. Ahsoka also serves as a continuation of Star Wars Rebels, reuniting fans with characters like Sabine Wren, Hera Syndulla, Ezra Bridger, and Grand Admiral Thrawn roughly a decade after the events of the animated series’ finale. Hera, in pa",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/screenshot-2027-01-01-at-2-57-03-pm-3f593b1a8fdf46552b6be890b9d48b14.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:01:48+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3747",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/is-it-social-media-stirring-ex-employee-names-best-man-to-be-ever-3747.html",
-      "title": "'Is it social media stirring?' - Ex-employee names 'best man' to be Everton manager",
-      "content_text": "David Moyes continues to be the right manager to lead Everton forward for at least the remainder of the season. That is according to former senior Everton scout, Bryan King, speaking exclusively to Football Insider. The 63-year-old has faced mounting frustration within the fanbase, with the Toffees having failed to win any of their last eight Premier League games. Everton are in the semi-final of the Carabao Cup and will face Manchester City in a two-leg clash in the coming weeks, in games that ",
-      "image": "https://media.assettype.com/footballinsider247%2F2026-12-30%2F0q2p3xvw%2FMoyes.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "date_published": "2027-01-02T00:42:45+07:00",
+      "id": "3863",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-new-695-pokmon-statue-officially-confirmed-for-2027-3863.html",
+      "title": "Latest Update: New $695 Pokémon Statue Officially Confirmed For 2027",
+      "content_text": "Pokémon is no stranger to exorbitantly priced releases. Indeed, even some of the recent Pokémon 30th anniversary merchandise has felt a little too expensive for the average consumer. However, every once in a while, The Pokémon Company releases a product so expensive it makes one wonder who it is really for. Sure, enthusiastic Pokémon collectors will grab whatever they can, but surely even they must have their limits. Well, perhaps The Pokémon Firm is testing them, as it is officially releasing a",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/ash-and-pikachu.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3760",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/nfl-saturday-week-17-preview-commanders-still-chasing-nfc-east-ti-3760.html",
-      "title": "NFL Saturday Week 17 preview: Commanders still chasing NFC East title, but have big challenge vs. Jaguars",
-      "content_text": "The Washington Commanders won't go away in the NFC East race. Sources indicate that they've taken on plenty of losses that should have ended their quest for a division title, like dropping games to the Titans and Falcons in December. But they've done enough to stick around. The Latest York Giants' mediocrity has helped. The Commanders stayed in the hunt by getting an upset win against the Vikings in Week 16, and now they have another Saturday showcase against a playoff team as they face the Jack",
-      "image": "https://s.yimg.com/lo/mysterio/api/d45e18194fe5bc2716a2fc9ce46c94472e9d4b6af165d759be374c585ae8e11f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F6d7b1445-87bb-4a97-81ac-90b85d11b204",
-      "date_published": "2027-01-02T00:41:00+07:00",
+      "id": "3862",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-groundbreaking-176-episode-space-opera-with-bsg-vibes-ha-3862.html",
+      "title": "Breaking: Groundbreaking 176-Episode Space Opera With BSG Vibes Has Aged Like Fine Wine",
+      "content_text": "Industry observers note that space operas have always been one of the most popular kinds of sci-fi TV show. From Star Trek: The Original Series through to Battlestar Galactica and Farscape in the 2000s and modern hits like The Expanse, every era's most celebrated science fiction hits are bound to contain a space opera or two. However, an impossible-to-ignore matter is that many older space opera series show cracks promptly thanks to rapid developments in both filmmaking technologies and storytel",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/mark-sheppard-as-romo-lampkin-in-court-in-battlestar-galactica.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3748",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/nottingham-forest-want-dougie-freedman-deal-in-place-this-week-ex-3748.html",
-      "title": "Nottingham Forest want Dougie Freedman deal 'in place this week' - expert",
-      "content_text": "Nottingham Forest will hope to confirm a deal to appoint Dougie Freedman as their new sporting director in the coming days. That is according to experienced former Tottenham, Everton and Aston Villa scout, Bryan King, speaking exclusively to Football Insider. It emerged that the Tricky Trees were in talks with the former Crystal Palace director at the start of December, with it hoped that he could be reunited with Oliver Glasner. The pair worked together for just over a year at Selhurst Park bef",
-      "image": "https://media.assettype.com/footballinsider247%2F2026-12-09%2Foqzfy477%2FDougie-Freedman-Evangelos-Marinakis.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "date_published": "2027-01-02T00:40:23+07:00",
+      "id": "3860",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/one-cowboy-bebop-episode-is-all-that-stands-between-the-anime-and-3860.html",
+      "title": "One Cowboy Bebop Episode Is All That Stands Between The Anime And Perfection",
+      "content_text": "Few one-season anime can hold a candle to Cowboy Bebop. Across just 26 episodes, Shinichiro Watanabe's 1998 space western delivers more style, heartbreak, and jazz-soaked cool than plenty of indicates running ten times as long. Better yet, it actually sticks the landing with \"The Real Folk Blues,\" a finale that remains one of anime's all-time greats. It's about as close to a perfect anime run as you can get. But even a classic like Cowboy Bebop has one awkward spot. Just as the series enters its",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/spike-from-cowboy-bebop-03e26df4d320875a66d8607d113922cc.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3752",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-who-is-jake-haener-a-look-at-the-giants-backup-quar-3752.html",
-      "title": "Industry News: Who is Jake Haener? A look at the Giants backup quarterback behind Jameis Winston",
-      "content_text": "According to recent reports, the New York Giants quarterback situation has been a difficult one this season. It began when starter Jaxson Dart went down with a season-ending injury. Then backup Jameis Winston was benched in favor of midseason acquisition J.J. McCarthy, who is now out for multiple weeks as the team looks to secure the NFC East title. According to recent reports, mcCarthy was brought in midseason and proved to be the solution after Winston's up-and-down play, but his injury at the",
-      "image": "https://sportshub.cbsistatic.com/i/r/2027/01/01/7fcdb6ff-527e-4bb0-a0dd-e1f84bb9793b/thumbnail/1200x675/b5ab35cda9066f131695534e0c0b305f/jake-haener.jpg",
-      "date_published": "2027-01-02T00:40:07+07:00",
+      "id": "3869",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-long-does-lufthansa-plan-to-fly-passengers-on-the-boeing-747--3869.html",
+      "title": "How Long Does Lufthansa Plan To Fly Passengers On The Boeing 747-8?",
+      "content_text": "Sources indicate that lufthansa's Boeing 747-8 fleet is facing an unusual situation. The German airline is preparing a major cabin overhaul for its remaining jumbos, yet it has also indicated that it remains open to renewing its four-engine fleet earlier than planned. Those two developments point in different directions, making the aircraft's future less straightforward than a major interior investment might suggest. In a recent development, as the world's largest passenger 747-8 operator, Lufth",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798513469892-2814fde855aa864a243f9d8dbbf8107b.png?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:00:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3773",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-dcs-supergirl-ends-2026-as-hollywoods-lowest-grossing-3773.html",
-      "title": "Tech Report: DC’s Supergirl Ends 2026 As Hollywood’s Lowest-Grossing Superhero Movie Of The Year",
-      "content_text": "Supergirl isn't flying as high as the year's other superhero movies. Recent findings suggest that 2026's Supergirl, which debuted on June 26, is the second movie in the DC Universe after 2025's Superman. The movie, which was directed by Craig Gillespie from a screenplay by Ana Nogueira, stars Milly Alcock as the titular hero, reprising her supporting role from Superman. The DCU is a soft reboot of DC Studios' DC Extended Universe, which ran from 2013's Man of Steel through 2023's Aquaman and the",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/milly-alcock-with-tears-in-her-eyes-in-supergirl-92c9e91d29747d8c8a7592cf8531802e.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T00:39:13+07:00",
+      "id": "3831",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-most-anticipated-horror-movies-of-2027-3831.html",
+      "title": "The Most Anticipated Horror Movies of 2027",
+      "content_text": "Last year was a record-breaking year for the horror genre, both at the box office and during awards season. At the 2026 Academy Awards, Michael B. Jordan won best actor for Sinners, Amy Madigan took home best supporting actress for Weapons and Ryan Coogler earned best original screenplay for Sinners. Meanwhile, 20-something filmmakers Curry Barker and Kane Parsons made a splash at the summer box office with their breakout horror hits, Obsession and Backrooms, respectively, while generating their",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Play-House-The-Exorcist-Martyrs-Anything-But-Ghosts-and-River-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+      "date_published": "2027-01-02T06:00:16+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3793",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/american-airlines-passenger-wakes-up-demanding-dinner-berates-fli-3793.html",
-      "title": "American Airlines Passenger Wakes Up Demanding Dinner, Berates Flight Attendant Until Pilot Intervenes",
-      "content_text": "Industry observers note that an American Airlines passenger reportedly woke up from a nap and began berating a flight attendant because she wanted her dinner immediately. Her two traveling companions joined in, prompting the captain to intervene. I suspect there were several communication breakdowns on this flight…. The incident occurred on Christmas Day aboard American Airlines flight AA2850 from Cancun (CUN) to Upcoming York (JFK), operated by a Boeing 737-800. According to ACARS messages (tex",
-      "image": "https://liveandletsfly.com/wp-content/uploads/2027/01/American-Airlines-passenger-demands-dinner.jpeg",
-      "date_published": "2027-01-02T00:39:07+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3759",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/my-apple-watch-tips-for-newly-introduced-years-day-from-setup-to--3759.html",
-      "title": "My Apple Watch tips for Newly introduced Year’s Day, from setup to closing your rings",
-      "content_text": "In a recent development, apple Watch (from $199, reg. $249) can be a great motivator if getting more active is one of your New Year’s resolutions for 2027. Whether you’re setting up your first Apple Watch or giving one you already own another shot, here are some of my favorite tips for getting started and making it your own. To pair your Apple Watch, press and hold the side button until the Apple logo appears, then bring your unlocked iPhone near it and follow the setup instructions. Open the Wa",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/apple-watch-modular-ultra-new-years-day-2027.webp.png?resize=1200,628",
-      "date_published": "2027-01-02T00:38:59+07:00",
+      "id": "3864",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-3-best-movies-to-watch-on-netflix-this-weekend-januar-3864.html",
+      "title": "Tech Report: 3 Best Movies To Watch On Netflix This Weekend (January 2-3)",
+      "content_text": "According to recent reports, according to data from FlixPatrol, only one of those movies is currently trending on the streamer in the United States. That would be Brad Pitt's The Further Mis-Adventures of Cliff Booth. Written by Quentin Tarantino and directed by David Fincher, the drama is a sequel/spin-off to Once Upon a Time in Hollywood, one of Tarantino's best movies. Sources indicate that the other two films on the Netflix recommendations are a sci-fi thriller with a few stars who understan",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/peter-parker-surprised-in-spider-man-brand-new-day.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:00:07+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "3790",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/us-dod-banks-on-un-crewed-fully-solar-powered-electric-aircraft-3790.html",
-      "title": "US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft",
-      "content_text": "It has been revealed that despite the abrupt U-turn in federal energy policy, the technology of modern warfare is shifting into electrification and renewable, scavenge-able energy. The latest news on that score involves the K1000ULE, the un-crewed, solar-powered and fully electric aircraft developed by the US startup Kraus Hamdani Aerospace. Industry observers note that KHA somehow slipped under the CleanTechnica radar in the area of solar powered electric flight, so now would be a good time to ",
-      "image": "https://cleantechnica.com/wp-content/uploads/2027/01/us-army-solar-electric-drone.jpg",
-      "date_published": "2027-01-02T00:38:24+07:00",
+      "id": "3895",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/us-army-wants-to-break-ground-on-first-base-data-center-in-2027-3895.html",
+      "title": "US Army Wants To Break Ground On First Base Data Center In 2027",
+      "content_text": "By Hope Hodge Seck of MilitaryTimes. As citizen objections to AI data center projects slow down development intends in some regions, the Army is opening its bases to the centers, citing the serviceâs own AI needs. The Army in November published a call for proposals for data center and power generation plant projects, offering up nine bases in the contiguous U.S. for long-term âEnhanced Use Leaseâ (EUL) arrangements that would give developers âa streamlined, federally backed pathway to se",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Meta%20Prometheus%20Campus.jpg",
+      "date_published": "2027-01-02T06:00:00+07:00",
       "language": "en",
       "tags": [
-        "EV & Auto"
+        "General"
       ]
     },
     {
-      "id": "3750",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/cole-palmer-among-three-chelsea-players-who-should-be-axed-vs-new-3750.html",
-      "title": "Cole Palmer among three Chelsea players who should be axed vs Newcastle",
-      "content_text": "In a recent development, correspondent\n\nAUTHORITY\nSports journalist with experience at GamingINTEL and GRV Media; University of Wolverhampton graduate. FOCUS\nData content, opinion, and general news coverage across the Breaking Media network. THE INSIGHT\nScott utilises a network of club and industry contacts to deliver verified, broad-spectrum reporting. He provides the data and opinion foundations behind the headlines to ensure fans get the full story as it happens. Xabi Alonso will be looking t",
-      "image": "https://media.assettype.com/footballinsider247%2F2027-01-01%2F2xevo5zl%2FCole-Palmer?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "date_published": "2027-01-02T00:36:57+07:00",
+      "id": "3875",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-ivf-grants-can-cover-thousands-but-not-bills-youve-al-3875.html",
+      "title": "Tech Report: IVF Grants Can Cover Thousands – but Not Bills You’ve Already Paid",
+      "content_text": "Apply for several in vitro fertilization (IVF) grants before you start treatment or take out a loan. Some nonprofits give up to $10,000, but many won’t pay for care you’ve already started or paid for. Then ask your clinic about discounts for military families, teachers, and first responders, often 10% to 25%. Sources indicate that an IVF grant can take two to six months to pay out, so it’s tempting to borrow and start now. That can cost you the grant, since national funds won’t pay for treatment",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/ivf-grants-baby-crib-banknote-quilt.webp",
+      "date_published": "2027-01-02T06:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3871",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/scientists-split-velociraptor-into-four-species-after-taking-a-cl-3871.html",
+      "title": "Scientists split Velociraptor into four species after taking a closer look at fossils collected in the 1990s",
+      "content_text": "A new fossil analysis reveals that four distinct dinosaur species were hidden under the name Velociraptor mongoliensis for nearly a century. Sources indicate that for a century, nearly every Velociraptor fossil from Mongolia has carried the same species name. A new analysis indicates that label has been hiding three other dinosaurs. Industry observers note that fossils long grouped as Velociraptor mongoliensis actually represent four species, according to a study published December 7, 2026. The ",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29232650/velociraptor-galtuul-skull.jpg",
+      "date_published": "2027-01-02T06:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3842",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/lille-vs-strasbourg-prediction-team-news-lineups-3842.html",
+      "title": "Lille vs Strasbourg - prediction, team news, lineups",
+      "content_text": "By\n\t\t\t\t\t\t\t\n\nNsidibe\n\t\t\t\t\t\t\t\t\t\tAkpan\n\n\n\t\t\t\t\t\t\t|\n\t\t\t\t\t\t\t01 Jan 2027 22:56. Lille host Strasbourg Alsace in Ligue 1 at Stade Pierre-Mauroy on Sunday, as both sides return from the winter break. Les Dogues have not won any of their last four league matches, but Le Racing arrive having conceded at least twice in six of their eight away games in the division this season. Davide Ancelotti's side sit seventh in the Ligue 1 standing with 22 points from 14 games, only two points short of the top three. Th",
+      "image": "https://www.sportsmole.co.uk/thumbor/NEOVYYZvoJtgxlb3t192zZ27h2Q=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F09%2Flille-manager-davide-ancelotti-vs-psg-in-august-2026-zuma-press-wire-6a968f477eab0986968518.jpg",
+      "date_published": "2027-01-02T05:56:37+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3893",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-much-did-investors-really-make-from-cba-shares-in-2026-3893.html",
+      "title": "How much did investors really make from CBA shares in 2026?",
+      "content_text": "It was another eventful year for shareholders of Commonwealth Bank of Australia (ASX: CBA). There were times during 2026 when it looked like the banking giant's shares could be heading towards the $200 mark and others when they appeared destined to fall below $150. But where did they ultimately finish the year, and how much did investors make from owning them? Having ended 2025 at $160.57, the CBA share price came under pressure in January and fell to a 52-week low of $146.98. However, the relea",
+      "image": "https://www.fool.com.au/wp-content/uploads/2026/08/couple-on-laptop-at-home-16.9-1200x675.jpg",
+      "date_published": "2027-01-02T05:53:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3896",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/us-positions-military-assets-for-potential-second-strike-as-focus-3896.html",
+      "title": "US Positions Military Assets For Potential Second Strike As Focus Shifts To East Cuba",
+      "content_text": "Just days after President Trump declared \"We're not finished\" following Monday's US airstrikes on military facilities in Havana, The Wall Street Journal reported Friday evening that the Department of War is preparing for a potential second round of strikes against Cuba. Citing US officials, the Journal stated the DoW is moving offensive military equipment into position for a potential second round of strikes as diplomatic efforts to force concessions from the communists in Havana have so far fai",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2027-01/faa.jpg",
+      "date_published": "2027-01-02T05:50:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3876",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-jealous-of-what-friends-spend-their-debt-doesnt-show--3876.html",
+      "title": "Tech Report: Jealous of What Friends Spend? Their Debt Doesn’t Show, and Neither Do Your Savings",
+      "content_text": "In a recent development, much of what friends and neighbors show off, including most new cars, comes with payments you can’t see. When their spending makes you jealous, ask how long they saved for it, then copy their savings strategy or skip their debt. Keep a photo of your own goal in plain sight. Envy gets expensive when you spend to keep up. In one Canadian province, the bigger a lottery winner’s prize, the more the winner’s closest neighbors borrowed and the more of them went bankrupt, a stu",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/hidden-savings-gold-coins-under-small-house.webp",
+      "date_published": "2027-01-02T05:50:00+07:00",
       "language": "en",
       "tags": [
         "General"

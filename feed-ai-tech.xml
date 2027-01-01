@@ -5,9 +5,44 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:00:36 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 01:00:36 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:19:24 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 06:19:24 +0700</pubDate>
     
+            <item>
+                <title>Claude Code and Codex notifications on a Mac, and four reasons yours never show up</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/claude-code-and-codex-notifications-on-a-mac-and-four-reasons-you-3880.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/claude-code-and-codex-notifications-on-a-mac-and-four-reasons-you-3880.html</guid>
+                <pubDate>Sat, 02 Jan 2027 06:15:47 +0700</pubDate>
+                <description>Recent findings suggest that you start an agent, switch to another window, and come back twenty minutes later to find it has been waiting for a yes since the first minute. Both Claude Code and Codex can tap you on the shoulder instead. The setup is short. The trouble is that when...</description>
+            </item>
+            <item>
+                <title>Can ChatGPT make a phone call in Italy? How we wired a real phone line into a chat</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/can-chatgpt-make-a-phone-call-in-italy-how-we-wired-a-real-phone--3881.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/can-chatgpt-make-a-phone-call-in-italy-how-we-wired-a-real-phone--3881.html</guid>
+                <pubDate>Sat, 02 Jan 2027 06:15:09 +0700</pubDate>
+                <description>Recent findings suggest that on its own, ChatGPT does not make phone calls. It can write the script for one, but the dialling is still yours. I run a small manufacturer in Modena, Italy, RUDI S.R.L.S., and we built LOCIFRA Call to close that gap. With our connector added, you wri...</description>
+            </item>
+            <item>
+                <title>Industry News: What If You Could Program How an AI Agent Learns, Reasons, and Aims — Not Just What It Does?</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-what-if-you-could-program-how-an-ai-agent-learns-re-3886.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-what-if-you-could-program-how-an-ai-agent-learns-re-3886.html</guid>
+                <pubDate>Sat, 02 Jan 2027 06:11:08 +0700</pubDate>
+                <description>Most AI development focuses on programming what an intelligent system should do. But what if we could program the mechanisms through which it learns, reasons, explores, adapts, and makes decisions? That is the direction behind IX-AGI-Lang, an open-source cognitive programming lan...</description>
+            </item>
+            <item>
+                <title>Anthropic notes some Claude user data was 'unintentionally' sent to a fraud detection vendor</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/anthropic-notes-some-claude-user-data-was-unintentionally-sent-to-3830.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/anthropic-notes-some-claude-user-data-was-unintentionally-sent-to-3830.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:36:00 +0700</pubDate>
+                <description>The data includes chat titles, page addresses and device locations. Industry observers note that just days after Anthropic removed device fingerprinting code from Claude apps, the tech giant has revealed another privacy problem. In a Claude support article, Anthropic said it "rec...</description>
+            </item>
+            <item>
+                <title>US startups raised a record $618.5B in 2026, and AI took 80% of it</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/us-startups-raised-a-record-6185b-in-2026-and-ai-took-80-of-it-3854.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/us-startups-raised-a-record-6185b-in-2026-and-ai-took-80-of-it-3854.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:29:24 +0700</pubDate>
+                <description>Amazon founder Jeff Bezos at Blue Origin in Cape Canaveral, Florida, in February 2026. Industry observers note that US startups raised a record $618.5 billion in 2026, almost twice as much as the year before. Four of every five dollars went to AI companies. But the boom was narro...</description>
+            </item>
             <item>
                 <title>What I learned building a terminal tool with Claude Code</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/what-i-learned-building-a-terminal-tool-with-claude-code-3824.html</link>
@@ -77,41 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-3707.html</guid>
                 <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
                 <description>It has been revealed that most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane li...</description>
-            </item>
-            <item>
-                <title>Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstructi-3709.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstructi-3709.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
-                <description>Industry observers note that apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards...</description>
-            </item>
-            <item>
-                <title>Google Play download count: get a number, not a bucket</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/google-play-download-count-get-a-number-not-a-bucket-3585.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/google-play-download-count-get-a-number-not-a-bucket-3585.html</guid>
-                <pubDate>Fri, 01 Jan 2027 16:15:13 +0700</pubDate>
-                <description>Originally published on Extenify. Sources indicate that the Google Play download count you see on a listing is a bucket, not a number. If you build apps, research competitors or just want to know how fast something is growing, a label like "500K+" tells you very little. Here is w...</description>
-            </item>
-            <item>
-                <title>The rise of the alt AI accelerators</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/the-rise-of-the-alt-ai-accelerators-3586.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/the-rise-of-the-alt-ai-accelerators-3586.html</guid>
-                <pubDate>Fri, 01 Jan 2027 16:14:00 +0700</pubDate>
-                <description>Nothing like a GPU shortage to focus minds and open pockets. November's SC26 conference was chock full of Nvidia news, both from the tech giant and about it, which served to suck a lot of the rhetorical oxygen out of the Windy City. Primary rival AMD's messaging around its fresh ...</description>
-            </item>
-            <item>
-                <title>Latest Update: What is prompt injection — and how can it hijack an AI agent?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-what-is-prompt-injection-and-how-can-it-hijack-an-a-3590.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-what-is-prompt-injection-and-how-can-it-hijack-an-a-3590.html</guid>
-                <pubDate>Fri, 01 Jan 2027 16:13:56 +0700</pubDate>
-                <description>According to recent reports, prompt injection is an attack that tries to trick an AI into following someone else’s instructions in place of its assigned task. An AI agent can use tools to act for you. If the agent can send email, a hidden instruction can change what leaves your i...</description>
-            </item>
-            <item>
-                <title>Is Anthropic Stock a Buy Below 170?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/is-anthropic-stock-a-buy-below-170-3571.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/is-anthropic-stock-a-buy-below-170-3571.html</guid>
-                <pubDate>Fri, 01 Jan 2027 16:06:02 +0700</pubDate>
-                <description>By Keith Speights – Jan 1, 2027 at 4:06AM EST. 10 stocks we like better than Anthropic ›. In a recent development, when Anthropic, PBC (ANT -5.65%) priced its historic initial public offering at $83 per share on Nov. 18, 2026, few expected it to nearly double before the year was ...</description>
             </item>
 </channel>
 </rss>
