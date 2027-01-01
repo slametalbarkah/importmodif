@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Spec-Driven Development: A Practical Guide with Examples</title>
+    <meta name="description" content="Originally published on emmanuelakbi.com. Spec-driven development is a way of building software where you write down what a feature must do, how it will wo">
+    <meta name="keywords" content="tech, spec, driven, development, practical, guide">
+    <link rel="canonical" href="https://slametalbarkah.github.io/importmodif/artikel/tech-report-spec-driven-development-a-practical-guide-with-exampl-3820.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: Spec-Driven Development: A Practical Guide with Examples">
+    <meta property="og:description" content="Originally published on emmanuelakbi.com. Spec-driven development is a way of building software where you write down what a feature must do, how it will wo">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Femmanuelakbi.com%2Fblog%2Fcovers%2Fspec-driven-development.webp">
+    <meta property="og:url" content="https://slametalbarkah.github.io/importmodif/artikel/tech-report-spec-driven-development-a-practical-guide-with-exampl-3820.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T00:58:49+07:00">
+    <meta name="pubdate" content="2027-01-02T00:53:43+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Spec-Driven Development: A Practical Guide with Examples", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Femmanuelakbi.com%2Fblog%2Fcovers%2Fspec-driven-development.webp"], "datePublished": "2027-01-02T00:53:43+07:00", "dateModified": "2027-01-02T00:58:49+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/importmodif/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-spec-driven-development-a-practical-guide-with-exampl-3820.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/importmodif/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/importmodif/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Spec-Driven Development: A Practical Guide with Examples", "item": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-spec-driven-development-a-practical-guide-with-exampl-3820.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Spec-Driven Development: A Practical Guide with Examples?", "acceptedAnswer": {"@type": "Answer", "text": "Spec-driven development is a way of building software where you write down what a\nfeature must do, how it will work and the order to build it before any code exists, then\nbuild and check the code against what you wrote. The written spec is usually three short\ndocuments: requirements, design and task"}}, {"@type": "Question", "name": "What are the key details about Tech Report: Spec-Driven Development: A Practical Guide with Examples?", "acceptedAnswer": {"@type": "Answer", "text": "This guide covers why that matters more now that agents write the code, the process step\nby step, one worked example in Kiro and GitHub's Spec Kit, and when not to bother."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-02T00:53:43+07:00">
+    <meta property="article:modified_time" content="2027-01-02T00:58:49+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Spec-Driven Development: A Practical Guide with Examples">
+    <meta name="twitter:description" content="Originally published on emmanuelakbi.com. Spec-driven development is a way of building software where you write down what a feature must do, how it will wo">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Femmanuelakbi.com%2Fblog%2Fcovers%2Fspec-driven-development.webp">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Spec-Driven Development: A Practical Guide with Examples</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-02T00:53:43+07:00">02 Jan 2027, 00:53 (6 mins ago)</time> &bull; ⏱️ 10 min read (1907 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Spec-Driven Development: A Practical Guide with Examples%20https://slametalbarkah.github.io/importmodif/artikel/tech-report-spec-driven-development-a-practical-guide-with-exampl-3820.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Spec-Driven Development: A Practical Guide with Examples&url=https://slametalbarkah.github.io/importmodif/artikel/tech-report-spec-driven-development-a-practical-guide-with-exampl-3820.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Spec-driven development is a way of building software where you write down what a
+feature must do, how it will work and the order to build it before any code exists, then
+build and check the code against what you wrote.</li><li style='margin-bottom:6px;'>This guide covers why that matters more now that agents write the code, the process step
+by step, one worked example in Kiro and GitHub's Spec Kit, and when not to bother.</li><li style='margin-bottom:6px;'>Sources indicate that coding agents made writing code cheap.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3820"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3820"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3820"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Spec-Driven Development: A Practical Guide with Examples" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Femmanuelakbi.com%2Fblog%2Fcovers%2Fspec-driven-development.webp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3820">Originally published on emmanuelakbi.com.</p>
+<p>Spec-driven development is a way of building software where you write down what a
+feature must do, how it will work and the order to build it before any code exists, then
+build and check the code against what you wrote. The written spec is usually three short
+documents: requirements, design and tasks. With an AI coding agent, the agent drafts all
+three, and your job is to check each draft and make the decisions it cannot make for you.</p>
+<p>This guide covers why that matters more now that agents write the code, the process step
+by step, one worked example in Kiro and GitHub's Spec Kit, and when not to bother.</p>
+<p>Sources indicate that coding agents made writing code cheap. That did not make software easier. It moved the
+hard part upstream: the bottleneck is no longer typing, it is deciding precisely what to
+build.</p>
+<p>Industry observers note that an agent will build whatever you describe, rapidly and confidently. Where the description
+has a gap, it fills the gap with a plausible guess and does not mention it. A colleague
+reading "send them a receipt" would come and ask what should happen if the email fails. An
+agent decides. I wrote up a case of exactly that, a payment with no receipt and a decision
+nobody knew had been made, in
+writing requirements an AI coding agent can build from.</p>
+<p>The spec is where those decisions get made on purpose, by you, before the code exists. A
+clear target is worth more than a clever prompt.</p>
+<p>Three documents, each answering one question:.</p>
+<p>Industry observers note that alongside them sit project rules: the conventions the agent should follow in every
+task, such as the language version, how money is stored and which folders it must not
+touch. Kiro calls these steering. Spec Kit calls them the constitution.</p>
+<p>Both tools use the same three documents. Only the file names differ:.</p>
+<p>A spec does not need to be long. It needs to be precise.</p>
+<p>Every document goes through the same loop: draft, save, check, decide, approve. The
+agent drafts. You commit the draft as it came, so you can see later what you changed. You
+check it against a few questions. You give your decisions back in plain words, never "make
+it better". Only then do you approve it and move on to the next document.</p>
+<p>Describe the feature in a sentence or two and let the agent draft the requirements. Then
+check every line with three questions:.</p>
+<p>The second question is where most of the value is. Retries, partial success, two requests
+at once and a dependency that is down are the cases a first draft almost never covers.</p>
+<p>Industry observers note that hold the approved requirements next to the design and ask where each one is handled. Three
+checks catch most problems:.</p>
+<p>Designing a feature an AI coding agent cannot improvise
+goes through this on a refund feature, including the order of writes that once left an
+order marked as refunded with no money moved.</p>
+<p>In a recent development, agents usually slice work by layer: database, then service, then screen. Re-slice it so
+each task delivers one piece of behaviour from end to end, names the requirement it
+satisfies, and includes its own tests. A task should be small enough to review in one
+sitting and leave the build passing when it lands. Sizing tasks an AI coding agent can finish covers
+how to judge that.</p>
+<p>It has been revealed that let the agent take one task at a time, with the tests running after each one. Read each
+diff against the task and its requirement, not against your memory of a conversation. If
+the agent makes a choice that is not in the spec, that is not a bug to patch quietly. It is
+a missing decision, and it goes back into the requirements or the design.</p>
+<p>Recent findings suggest that at the end, check the feature against the acceptance criteria rather than a gut feeling:
+every requirement has a test, every test passes, and every failure has been tried at least
+once. If reality disagrees with the spec, fix the spec first and go again. The spec stays
+the shared source of truth for you, your teammates and any agent that touches the feature
+later.</p>
+<p>Here is the whole loop on one feature. The shop is an illustration, a small online store
+that takes payment in naira, not a client project. The prompts and files are shortened.</p>
+<p>The request, typed the way you would message a colleague:.</p>
+<p>In Kiro: start a Spec session rather than a Vibe chat, choose requirements first, and
+paste the request. In Spec Kit: type /speckit-specify followed by the same request.</p>
+<p>The first draft looks complete:.</p>
+<p>Recent findings suggest that commit it, then ask the three questions. "Valid" and "an error message" are not defined, so
+nobody could test them. Nothing covers an expired code, a code already used, or two codes on
+one order. And the draft never says whether the discount applies to delivery or how amounts
+are rounded, so the agent will settle both on its own while it codes.</p>
+<p>So you give it your decisions, exactly:.</p>
+<p>Industry observers note that in Spec Kit, /speckit-clarify will also ask you up to five questions about the spec; answer
+them with the same decisions. Read the rewritten file once more, check nothing changed that
+you did not ask for, and approve. In Kiro that means saying yes when it asks whether the
+requirements look good. Spec Kit has no approve button, so committing is your approval.</p>
+<p>It has been revealed that in Kiro, approving the requirements moves on to design.md. In Spec Kit, run
+/speckit-plan with the tools to use, for example the existing database and no newly introduced
+packages.</p>
+<p id="sec-mid-3820">Two of the checks fail. Nothing records who has used which code, so the rule that a code
+already used on an account is rejected cannot work. And value is a decimal, which drifts
+by fractions of a kobo that stop adding up across thousands of orders. The decisions: add a
+redemption record holding the code, the account, the order and the time, and store every
+amount as a whole number of kobo, like the rest of the shop. Commit the draft, give the
+decisions, read the change, approve.</p>
+<p>In Kiro the task list follows from the approved design. In Spec Kit run
+/speckit-tasks, then /speckit-analyze to check that the spec, strategy and tasks agree with
+each other.</p>
+<p>After re-slicing, the list looks something like this:.</p>
+<p>Each task is one behaviour, end to end, with its tests inside it rather than in a testing
+phase at the end.</p>
+<p>In a recent development, set the tests to run after every task before anything is built. In Kiro, an agent hook
+can run them each time a task finishes. In Spec Kit, a git pre-commit hook that runs the
+test command does the same job. Break one test on purpose to see the hook fail once. A hook
+you have never seen fail is one you are only hoping works.</p>
+<p>Sources indicate that then build one task at a time: Start task next to task 1 in Kiro's tasks.md, or
+/speckit-implement limited to the first task in Spec Kit. After each one, check the tests
+passed, read the diff against the task, and look for anything the spec did not ask for.</p>
+<p>Recent findings suggest that suppose the agent stops a customer from removing a code once it is applied. Nobody decided
+that. It goes back into the requirements as a decision, then into a task, rather than being
+patched straight into the diff.</p>
+<p>In a recent development, when the last task lands, walk the requirements one by one. Each should have a named test,
+and each failure should have been tried by hand once: an expired code, a used code, a second
+code. That is the definition of done, and it was written before the first line of code.</p>
+<p>Writing requirements this way adds ten or fifteen minutes per feature at the start. It
+removes more than that from review and rework, because you stop discovering decisions in a
+diff that should have been made before the diff existed. The design and task checks add a
+little more on features that touch money or data you cannot recreate, and those are the
+features where a wrong guess costs the most.</p>
+<p>According to recent reports, A one line change, a prototype you will delete, or an afternoon learning a latest package does
+not need three documents. The useful question is how long the code has to survive and who
+else depends on it. Vibe coding vs spec-driven development
+compares the two on the same feature through the git log each one leaves behind, and covers
+when each is the right call.</p>
+<p>Write a spec when the task is ambiguous, involves several steps, handles money or logins,
+or is handed to an agent that needs the full context to get it right.</p>
+<p>Each step above has its own longer post:.</p>
+<p>In a recent development, if you want to practise the whole loop on two features, discount codes and refunds, in Kiro
+or Spec Kit, that is what my course
+Spec-Driven Development with AI Coding Agents teaches. It is in development and
+the waitlist is open.</p>
+<p>What is spec-driven development?</p>
+<p>Sources indicate that it is writing down what a feature must do, how it will work and the order to build it before any code is written, then building and checking the code against that written spec. The spec is usually three short documents: requirements, design and tasks. It works the same whether a person or an AI agent writes the code.</p>
+<p>How is it different from test-driven development?</p>
+<p>Test-driven development starts from tests that pin behaviour. Spec-driven development starts from a written description of intent and acceptance criteria, which then produce both the tests and the implementation. The two fit together: each requirement in the spec becomes at least one test.</p>
+<p>Does the AI agent write the spec, or do I?</p>
+<p>According to recent reports, in Kiro and Spec Kit the agent drafts all three documents in seconds. Your job is to check each draft, make the decisions it guessed at, and approve it before moving on. The typing moves to the agent and the decisions stay with you.</p>
+<p>Which tools support spec-driven development?</p>
+<p>Kiro has spec sessions built in and writes requirements.md, design.md and tasks.md for each feature. GitHub's Spec Kit adds commands such as /speckit-specify, /speckit-blueprint and /speckit-tasks to several coding agents. You can also do it by hand with three Markdown files and any agent.</p>
+<p>Is spec-driven development the same as waterfall?</p>
+<p>No. A spec covers one feature, not a whole project, and it changes whenever the build highlights it was wrong. Waterfall fixes all the requirements up front. Here, when reality disagrees with the spec, you fix the spec and carry on.</p>
+<p>Do I need a spec for small tasks?</p>
+<p>According to recent reports, no. A one line change does not need a document. Specs pay off when a task is ambiguous, involves several steps, handles money or logins, or is handed to an agent that needs the full context.</p>
+<p id="sec-end-3820">I write about building software with AI agents at emmanuelakbi.com. The original of this post, with any updates, is at https://emmanuelakbi.com/blog/spec-driven-development.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="solar-yearbook-2026-mexico-revives-utility-scale-pv-development-3598.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Solar Yearbook 2026: Mexico revives utility-scale PV development</a></li><li><a href="guide-to-pain-free-riding-hands-wrists-and-ankles-3698.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Guide to Pain-Free Riding: Hands, Wrists, and Ankles</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/emmanuelakbi/spec-driven-development-a-practical-guide-with-examples-1oli" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="postgresql-vs-mysql-vs-sql-server-ddl-6-real-schema-gotchas-with--3818.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3818. PostgreSQL vs MySQL vs SQL Server DDL: 6 Real Schema Go</a></div>
+        <div><a href="tech-report-turning-10-cent-1000-usc-into-2058-on-xauusd-m5-witho-3821.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3821. Tech Report: Turning $10 Cent (1,000 USC) Into $2,058 o &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-day-26-observability-tracing-a-run-you-can-actually-d-3823.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3823. Tech Report: Day 26: Observability: tracing a run you can actually debug
+        </a>
+        
+        <a href="tech-report-turning-10-cent-1000-usc-into-2058-on-xauusd-m5-witho-3821.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3821. Tech Report: Turning $10 Cent (1,000 USC) Into $2,058 on XAUUSD M5 Without Grid or Martingale: MT5 Real-Tick Audit of Our All-In-One Hybrid EA
+        </a>
+        
+        <a href="tech-report-jake-gyllenhaals-very-r-rated-action-thriller-remake--3774.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3774. Tech Report: Jake Gyllenhaal’s (Very) R-Rated Action Thriller Remake Officially Hits Free Streaming Today
+        </a>
+        
+        <a href="tech-report-dcs-supergirl-ends-2026-as-hollywoods-lowest-grossing-3773.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3773. Tech Report: DC’s Supergirl Ends 2026 As Hollywood’s Lowest-Grossing Superhero Movie Of The Year
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="day-27-my-agent-is-free-i-built-a-spending-limit-anyway-3814.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3814. Day 27: My agent is free. I built a spending limit anyway</a></li><li style="margin-bottom:5px;"><a href="every-mcu-character-replaced-by-a-variant-3769.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3769. Every MCU Character Replaced By A Variant</a></li><li style="margin-bottom:5px;"><a href="industry-news-jojo-engaged-to-jazz-pianist-emmet-cohen-out-boyfri-3729.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3729. Industry News: JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’</a></li><li style="margin-bottom:5px;"><a href="navigating-and-publishing-to-the-wordpress-plugin-shiv-parmar-3815.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3815. Navigating and Publishing to the WordPress Plugin | Shiv Parmar</a></li><li style="margin-bottom:5px;"><a href="before-you-bulk-check-warranties-clean-your-hardware-inventory-wi-3816.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3816. Before you bulk-check warranties: clean your hardware inventory without losing leading zeros</a></li><li style="margin-bottom:5px;"><a href="deduplicating-javascript-objects-decide-what-makes-two-records-th-3817.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3817. Deduplicating JavaScript objects: decide what makes two records the same</a></li><li style="margin-bottom:5px;"><a href="postgresql-vs-mysql-vs-sql-server-ddl-6-real-schema-gotchas-with--3818.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3818. PostgreSQL vs MySQL vs SQL Server DDL: 6 Real Schema Gotchas (With Side-by-Side SQL)</a></li><li style="margin-bottom:5px;"><a href="tech-report-spec-driven-development-a-practical-guide-with-exampl-3820.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3820. Tech Report: Spec-Driven Development: A Practical Guide with Examples</a></li><li style="margin-bottom:5px;"><a href="tech-report-turning-10-cent-1000-usc-into-2058-on-xauusd-m5-witho-3821.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3821. Tech Report: Turning $10 Cent (1,000 USC) Into $2,058 on XAUUSD M5 Without Grid or Martingale: MT5 Real-Tick Audit of Our All-In-One Hybrid EA</a></li><li style="margin-bottom:5px;"><a href="latest-update-pypi-voidx-helper100-an-install-script-that-decodes-3822.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3822. Latest Update: PyPI voidx-helper@1.0.0: an install script that decodes a hidden Telegram bot token and uploads host data</a></li><li style="margin-bottom:5px;"><a href="industry-news-jetblue-trueblue-mosaic-elite-status-how-to-earn-it-3792.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3792. Industry News: JetBlue TrueBlue Mosaic Elite Status: How To Earn It, Benefits, Is It Worth It?</a></li><li style="margin-bottom:5px;"><a href="tech-report-day-26-observability-tracing-a-run-you-can-actually-d-3823.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3823. Tech Report: Day 26: Observability: tracing a run you can actually debug</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
