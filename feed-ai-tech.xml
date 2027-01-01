@@ -5,9 +5,51 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:23:45 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 16:23:45 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:34:43 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 21:34:43 +0700</pubDate>
     
+            <item>
+                <title>Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-3703.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-3703.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:26:33 +0700</pubDate>
+                <description>Industry observers note that if you compare AI agent sandboxes by their hourly rate, December 2026 was a quiet month. If you rely on a free tier, it was not. In a recent development, we check the pricing pages of every sandbox provider we list, every day: code sandboxes, dev boxe...</description>
+            </item>
+            <item>
+                <title>148,003 Coding Agent Trials Across 29 Harnesses: Same LLM Weights, 39.8-Point Accuracy Swing, and an 11.7x Cost Gap</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/148003-coding-agent-trials-across-29-harnesses-same-llm-weights-3-3706.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/148003-coding-agent-trials-across-29-harnesses-same-llm-weights-3-3706.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:22:13 +0700</pubDate>
+                <description>In a recent development, most engineering debates about AI coding assistants still treat the CLI or agent loop as thin plumbing around model weights. Pick the strongest open or frontier checkpoint, point any OpenAI-compatible agent at the endpoint, and you should get roughly the ...</description>
+            </item>
+            <item>
+                <title>From 9 to 4 seconds: how we reworked LLM fallback</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/from-9-to-4-seconds-how-we-reworked-llm-fallback-3711.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/from-9-to-4-seconds-how-we-reworked-llm-fallback-3711.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:21:02 +0700</pubDate>
+                <description>At EasyRoute, we have several routes to AI models. If a route is slow or unavailable, we can try another one, or fall back to another model. Fairly standard stuff, until we ran into a rather odd situation. Imagine we've sent a request. Three seconds later, the attempt times out, ...</description>
+            </item>
+            <item>
+                <title>Latest Update: I Have 490 Passing Tests. I Still Pay to Test My AI SDK.</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-i-have-490-passing-tests-i-still-pay-to-test-my-ai--3713.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-i-have-490-passing-tests-i-still-pay-to-test-my-ai--3713.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:20:56 +0700</pubDate>
+                <description>Whenever I test a upcoming feature in my Python AI SDK against a real model, I have two other tabs open. Google AI Studio and the OpenAI Platform. I like to keep an eye on how much money I'm spending. I've been doing this for a few weeks now, and the amount of money involved is b...</description>
+            </item>
+            <item>
+                <title>LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-3707.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-3707.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
+                <description>It has been revealed that most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane li...</description>
+            </item>
+            <item>
+                <title>Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstructi-3709.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstructi-3709.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
+                <description>Industry observers note that apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards...</description>
+            </item>
             <item>
                 <title>Google Play download count: get a number, not a bucket</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/google-play-download-count-get-a-number-not-a-bucket-3585.html</link>
@@ -70,48 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/andy-cohen-slams-ai-during-cnns-new-years-eve-live-that-btch-is-n-3512.html</guid>
                 <pubDate>Fri, 01 Jan 2027 12:04:58 +0700</pubDate>
                 <description>As the Fresh Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played a game of “Ag...</description>
-            </item>
-            <item>
-                <title>Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions-3530.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions-3530.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:04:02 +0700</pubDate>
-                <description>Industry observers note that microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional region...</description>
-            </item>
-            <item>
-                <title>Why indie agencies are handing over their operation to AI agents</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-3527.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-3527.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
-                <description>In a recent development, use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. Butler/Till, for example, expects to manage 20% of its clients’ media doll...</description>
-            </item>
-            <item>
-                <title>What Would a Database Look Like If We Designed It for AI Agents?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/what-would-a-database-look-like-if-we-designed-it-for-ai-agents-3485.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/what-would-a-database-look-like-if-we-designed-it-for-ai-agents-3485.html</guid>
-                <pubDate>Fri, 01 Jan 2027 08:12:09 +0700</pubDate>
-                <description>I've been building SaaS applications for over 20 years. One of the most persistent problems I've encountered is keeping a business rule intact as an application grows. Industry observers note that consider a customer with $100 left in an annual budget. Two employees each submit a...</description>
-            </item>
-            <item>
-                <title>Stop Letting Your AI Agent Run rm -rf Unsupervised: Build a Codex Shell Safety Gate</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/stop-letting-your-ai-agent-run-rm-rf-unsupervised-build-a-codex-s-3488.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/stop-letting-your-ai-agent-run-rm-rf-unsupervised-build-a-codex-s-3488.html</guid>
-                <pubDate>Fri, 01 Jan 2027 08:10:31 +0700</pubDate>
-                <description>In a recent development, if you run Codex with shell access, your machine's safety at the moment depends on a language model deciding, mid-loop, that sudo rm -rf / is a bad idea. Most of the time it decides correctly. "Most of the time" is not a security posture. This post gives ...</description>
-            </item>
-            <item>
-                <title>How to Search Bluesky Posts via API and Key-Free MCP in Claude, Cursor, and Python (2027)</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-search-bluesky-posts-via-api-and-key-free-mcp-in-claude-cu-3490.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-search-bluesky-posts-via-api-and-key-free-mcp-in-claude-cu-3490.html</guid>
-                <pubDate>Fri, 01 Jan 2027 08:08:16 +0700</pubDate>
-                <description>Disclosure: I build FieldGrid, the remote MCP server and REST API used in the examples below. Sources indicate that bluesky's public AT Protocol firehose and search endpoints power real-time developer discussions, product releases, and brand mentions across tens of millions of ac...</description>
-            </item>
-            <item>
-                <title>I scanned 60 newer ComfyUI custom nodes locally (no cloud upload) for env mutations, frontend JS loaders, and hidden hooks</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/i-scanned-60-newer-comfyui-custom-nodes-locally-no-cloud-upload-f-3493.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/i-scanned-60-newer-comfyui-custom-nodes-locally-no-cloud-upload-f-3493.html</guid>
-                <pubDate>Fri, 01 Jan 2027 08:07:23 +0700</pubDate>
-                <description>According to recent reports, last week I scanned 60 popular ComfyUI custom nodes locally and shared what runs when you install them. The top response from ComfyUI people was not about exotic malware. People kept asking about two practical headaches: custom nodes that quietly muta...</description>
             </item>
 </channel>
 </rss>
