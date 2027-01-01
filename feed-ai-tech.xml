@@ -5,9 +5,44 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:14:41 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 06:14:41 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:16:32 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 08:16:32 +0700</pubDate>
     
+            <item>
+                <title>What Would a Database Look Like If We Designed It for AI Agents?</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/what-would-a-database-look-like-if-we-designed-it-for-ai-agents-3485.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/what-would-a-database-look-like-if-we-designed-it-for-ai-agents-3485.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:12:09 +0700</pubDate>
+                <description>I've been building SaaS applications for over 20 years. One of the most persistent problems I've encountered is keeping a business rule intact as an application grows. Industry observers note that consider a customer with $100 left in an annual budget. Two employees each submit a...</description>
+            </item>
+            <item>
+                <title>Stop Letting Your AI Agent Run rm -rf Unsupervised: Build a Codex Shell Safety Gate</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/stop-letting-your-ai-agent-run-rm-rf-unsupervised-build-a-codex-s-3488.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/stop-letting-your-ai-agent-run-rm-rf-unsupervised-build-a-codex-s-3488.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:10:31 +0700</pubDate>
+                <description>In a recent development, if you run Codex with shell access, your machine's safety at the moment depends on a language model deciding, mid-loop, that sudo rm -rf / is a bad idea. Most of the time it decides correctly. "Most of the time" is not a security posture. This post gives ...</description>
+            </item>
+            <item>
+                <title>How to Search Bluesky Posts via API and Key-Free MCP in Claude, Cursor, and Python (2027)</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/how-to-search-bluesky-posts-via-api-and-key-free-mcp-in-claude-cu-3490.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/how-to-search-bluesky-posts-via-api-and-key-free-mcp-in-claude-cu-3490.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:08:16 +0700</pubDate>
+                <description>Disclosure: I build FieldGrid, the remote MCP server and REST API used in the examples below. Sources indicate that bluesky's public AT Protocol firehose and search endpoints power real-time developer discussions, product releases, and brand mentions across tens of millions of ac...</description>
+            </item>
+            <item>
+                <title>I scanned 60 newer ComfyUI custom nodes locally (no cloud upload) for env mutations, frontend JS loaders, and hidden hooks</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/i-scanned-60-newer-comfyui-custom-nodes-locally-no-cloud-upload-f-3493.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/i-scanned-60-newer-comfyui-custom-nodes-locally-no-cloud-upload-f-3493.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:07:23 +0700</pubDate>
+                <description>According to recent reports, last week I scanned 60 popular ComfyUI custom nodes locally and shared what runs when you install them. The top response from ComfyUI people was not about exotic malware. People kept asking about two practical headaches: custom nodes that quietly muta...</description>
+            </item>
+            <item>
+                <title>Breaking: River AI releases cutting-edge River-1-Base model developed in 60 days</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-river-ai-releases-cutting-edge-river-1-base-model-develo-3473.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/breaking-river-ai-releases-cutting-edge-river-1-base-model-develo-3473.html</guid>
+                <pubDate>Fri, 01 Jan 2027 07:25:14 +0700</pubDate>
+                <description>UPDATED 19:25 EST / DECEMBER 31 2026. River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. According to recent reports, palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 bil...</description>
+            </item>
             <item>
                 <title>My LLM benchmark stated 237,650 tokens per second</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/my-llm-benchmark-stated-237650-tokens-per-second-3424.html</link>
@@ -77,41 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/five-governors-outline-policy-blueprint-for-ai-safety-3355.html</guid>
                 <pubDate>Fri, 01 Jan 2027 02:27:21 +0700</pubDate>
                 <description>Five governors are calling on governments to hold artificial intelligence developers liable for harm caused by their models, mandate independent safety testing and assert emergency authority to shut down dangerous systems. Complete the form to unlock this article and enjoy unlimi...</description>
-            </item>
-            <item>
-                <title>Meta: Too Much CapEx, Too Little Monetization (Downgrade)</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/meta-too-much-capex-too-little-monetization-downgrade-3327.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/meta-too-much-capex-too-little-monetization-downgrade-3327.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:20:06 +0700</pubDate>
-                <description>Feverpitched/iStock via Getty Images. Feverpitched/iStock via Getty Images. Apparently, the best way to save money this Christmas was to stay as far away from AI shopping agents as possible. I'm saying that because, according to Salesforce, shoppers who interacted with a retailer...</description>
-            </item>
-            <item>
-                <title>River AI Notes Four-Person Team Built River-1-Base in Roughly 60 Days</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/river-ai-notes-four-person-team-built-river-1-base-in-roughly-60--3346.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/river-ai-notes-four-person-team-built-river-1-base-in-roughly-60--3346.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:18:04 +0700</pubDate>
-                <description>River AI released River-1-Base on December 31, 2026, giving researchers and companies access to a 2.66-trillion-parameter open-weight model with 52.8 billion parameters active per token and a native 1M-token context window. It is a pretrained base checkpoint for further specializ...</description>
-            </item>
-            <item>
-                <title>Latest Update: Sans AI Type Face Is AI Resistant</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/latest-update-sans-ai-type-face-is-ai-resistant-3314.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/latest-update-sans-ai-type-face-is-ai-resistant-3314.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:08:05 +0700</pubDate>
-                <description>Recent findings suggest that AI is eating our brains — and everything else that makes humans the strange and mysterious creatures we are! As you read this, the US National Security Agency is warning everyone who will listen that artificial intelligence will soon be able to break ...</description>
-            </item>
-            <item>
-                <title>Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/metas-ai-chief-apologizes-for-calling-humans-so-stupid-and-saying-3352.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/metas-ai-chief-apologizes-for-calling-humans-so-stupid-and-saying-3352.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:07:12 +0700</pubDate>
-                <description>At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI. "We're such re***ds," he said. "Humans are so stupid. AI is definitely going to be better at building businesses than humans." The Upcoming York Times obtained lea...</description>
-            </item>
-            <item>
-                <title>Wyoming, Virginia declare state of emergency following AI cyberattacks</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/wyoming-virginia-declare-state-of-emergency-following-ai-cyberatt-3245.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/wyoming-virginia-declare-state-of-emergency-following-ai-cyberatt-3245.html</guid>
-                <pubDate>Fri, 01 Jan 2027 01:54:52 +0700</pubDate>
-                <description>Two states declared a state of emergency this week in light of ongoing cyberattacks targeting state systems. Wyoming Governor Mark Gordon issued the executive order on Monday (Dec. 28), following a series of cyberattacks over the month of December that culminated in the activatio...</description>
             </item>
 </channel>
 </rss>
