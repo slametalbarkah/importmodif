@@ -5,9 +5,23 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 20:06:02 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 20:06:02 +0700</pubDate>
+    <lastBuildDate>Sun, 03 Jan 2027 02:18:05 +0700</lastBuildDate>
+    <pubDate>Sun, 03 Jan 2027 02:18:05 +0700</pubDate>
     
+            <item>
+                <title>Building Mutfak Sync, a one-way Google Drive backup tool in Rust and Tauri</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/building-mutfak-sync-a-one-way-google-drive-backup-tool-in-rust-a-4119.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/building-mutfak-sync-a-one-way-google-drive-backup-tool-in-rust-a-4119.html</guid>
+                <pubDate>Sun, 03 Jan 2027 02:10:50 +0700</pubDate>
+                <description>At Mutfak Ajans we had a simple annoyance with regular cloud sync clients. When someone cleans up an old project folder on their local drive to free space, a two-way mirror quietly deletes the cloud copy too. For PSDs, Illustrator files, and substantial asset folders that is a ba...</description>
+            </item>
+            <item>
+                <title>Automate Proposal Writing With AI: 3 Zones, 1 Locked Price Table</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/automate-proposal-writing-with-ai-3-zones-1-locked-price-table-4121.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/automate-proposal-writing-with-ai-3-zones-1-locked-price-table-4121.html</guid>
+                <pubDate>Sun, 03 Jan 2027 02:09:54 +0700</pubDate>
+                <description>The safest way to automate proposal writing with AI is to give the model only a small part of the document. Let it draft the client’s situation, goals and suggested approach from your discovery notes. Pull prices and terms from a fixed template the model cannot change. Then read ...</description>
+            </item>
             <item>
                 <title>Breaking: What 12 AI interview tools really cost in January 2027</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/breaking-what-12-ai-interview-tools-really-cost-in-january-2027-4015.html</link>
@@ -103,20 +117,6 @@ Reviewed by Gary Drevitch. According to recent reports, imagine you’re 22. You
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-altermagnetic-materials-kaists-two-ai-funnel-finds-8--3934.html</guid>
                 <pubDate>Sat, 02 Jan 2027 11:44:04 +0700</pubDate>
                 <description>Recent findings suggest that on December 20, 2026, KAIST in Daejeon announced that a team led by Professor Myung Joon Han had identified eight new candidates for altermagnetic materials, starting from 51,200 AI-generated crystal structures (KAIST release via EurekAlert). Neither ...</description>
-            </item>
-            <item>
-                <title>Calling the Microsoft Store purchase API from a Python desktop app (PySide6 / PyQt6) without losing your mind</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/calling-the-microsoft-store-purchase-api-from-a-python-desktop-ap-3935.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/calling-the-microsoft-store-purchase-api-from-a-python-desktop-ap-3935.html</guid>
-                <pubDate>Sat, 02 Jan 2027 11:43:11 +0700</pubDate>
-                <description>Most Store purchase samples are C#/UWP. If you ship a Win32 Python app with PySide6 or PyQt6, you are on your own. Here is the working shape, plus the three failure modes that do not raise anything. It has been revealed that if the app is not packaged, get_default() still works a...</description>
-            </item>
-            <item>
-                <title>Industry News: Claude Code 2.1.354 Makes Opus 5.6 Default: What Changes</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-claude-code-21354-makes-opus-56-default-what-change-3936.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-claude-code-21354-makes-opus-56-default-what-change-3936.html</guid>
-                <pubDate>Sat, 02 Jan 2027 11:43:03 +0700</pubDate>
-                <description>Industry observers note that claude Code 2.1.354 makes Claude Opus 5.6 the default Opus model and Claude Sonnet 5.6 the default Sonnet model on most aims and providers. The verdict for most individual and Team consumers: upgrade to 5.6, but re-set your effort level on the first r...</description>
             </item>
 </channel>
 </rss>

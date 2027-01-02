@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/importmodif/feed.json",
   "items": [
     {
-      "id": "4010",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/camthink-ek410-e-paper-sign-reports-refresh-completion-over-mqtt-4010.html",
-      "title": "CamThink EK410 E-Paper Sign Reports Refresh Completion Over MQTT",
-      "content_text": "The CamThink EK410 is a 7.09-inch wireless color e-paper sign for meeting rooms, counters and event tables. A full upgrade typically takes 25 to 35 seconds. Its MQTT interface reports when the panel finishes, so a booking system can distinguish a queued change from a displayed one. The CamThink EK410 needs time to wake, reconnect and refresh the entire panel if it was asleep when the booking changed. Even a one-line edit, such as a upcoming end time, triggers a full refresh. CamThink gives a bro",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.embedsbc.com%2F2027%2F01%2Fcamthink-ek410-epaper-display-main-1024x602.webp",
-      "date_published": "2027-01-02T20:04:01+07:00",
+      "id": "4115",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/n8n-http-request-retries-backoff-timeouts-and-a-dead-letter-queue-4115.html",
+      "title": "n8n HTTP Request Retries: Backoff, Timeouts, and a Dead-Letter Queue",
+      "content_text": "It has been revealed that when the n8n HTTP Request node gets a 429, 503, or a timeout, the node's built-in retry often retries immediately or with a fixed delay. That can hammer a rate-limited API and waste executions. A better pattern is to set a short timeout, add exponential backoff with jitter, and capture permanent failures in a dead-letter queue. This article was generated with the help of AI. Industry observers note that in the HTTP Request node, set the timeout to a concrete value such ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8u04g6qiamc30lh70oel.png",
+      "date_published": "2027-01-03T02:13:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4011",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/which-hyperos-pre-installed-apps-can-you-remove-a-safer-way-to-ju-4011.html",
-      "title": "Which HyperOS Pre-installed Apps Can You Remove? A Safer Way to Judge Before You Debloat",
-      "content_text": "Industry observers note that I build 轻机 PhoneTidy, and the question I hear most from Xiaomi owners is not \"how do I remove this app?\" It is \"what happens if I do?\" That is the right question. HyperOS ships with a long list of pre-installed system apps, some useful, some purely promotional, and many with names that tell you nothing. A generic debloat list copied from another phone, another region, or another HyperOS version can answer the first question while quietly breaking the second. Package ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyfpyyxparqmztseyh8p3.png",
-      "date_published": "2027-01-02T20:03:45+07:00",
+      "id": "4116",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-reality-check-machine-my-2026-in-evidence-4116.html",
+      "title": "The Reality Check Machine: My 2026 in Evidence",
+      "content_text": "DEV Upcoming Year Challenge Build Submission 🎉. This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. Recent findings suggest that A year in review can make everything look like a success. I wanted mine to make room for the things that did not go as planned, too. The Reality Check Machine is an interactive archive of eight records from my 2026: my COMSNETS research, updates to OrbitWall, Earn Your Screen and Gita AI, the review and closure of an OpenAI Python SDK con",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhqpfap2l1uivmz4g8qm9.png",
+      "date_published": "2027-01-03T02:12:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4012",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/commit-the-kafka-offset-after-the-work-not-after-the-read-4012.html",
-      "title": "Commit the Kafka offset after the work, not after the read",
-      "content_text": "Recent findings suggest that A consumer reads a message, writes a row, commits the offset. It runs for months without a problem. Then a deploy lands in the middle of a batch, and one order exists in Kafka and not in the database. No error, no alert, nothing in the logs. The offset notes the message was handled. The numbers here are illustrative. The mechanism is not. An offset is per partition. Committing 5 for a partition states the records at 0 through 4 are done, and the next fetch should sta",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fje2cdsc8c7phlhm5ut27.png",
-      "date_published": "2027-01-02T20:03:15+07:00",
+      "id": "4107",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/ta-tales-tararua-range-4107.html",
+      "title": "TA Tales: Tararua Range",
+      "content_text": "We set off from Whio Hut, and walked towards the range. The mountains towered over us, rather gorgeously, and we loved the idea of getting out there. Dedication rocks, post foothills heading into the range. As we skirted along the western edge of the northern Tararua Range we experienced reserves, mountain bike parks, huts, reservoirs, geo cashing, and sneak attack views. Entrance to Arapuke Mountain Bike Park. Halfway mark outside Moturinu Shelter. Boardwalks do not go on forever. Our proper tr",
+      "image": "https://photos.thetrek.co/wp-content/uploads/2027/01/02023535/IMG_4241-700x525.jpeg",
+      "date_published": "2027-01-03T02:12:35+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4013",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/avadhesh-singh-how-i-choose-which-problems-to-build-for-4013.html",
-      "title": "Avadhesh Singh: how I choose which problems to build for",
-      "content_text": "According to recent reports, I’m Avadhesh Singh, a B.Tech Computer Science student at JIET Jodhpur and founder of Oracticle. People who look at my work often ask the same thing: why so many different areas? I’ve built or am building products in learning, gaming, money, healthcare, public transport and video. From the outside it can look random. From the inside, it isn’t. Every one of them passed the same few questions before I started. I don’t start with a technology. I start with a person who i",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwhkfxsoekbly0jig3w4v.png",
-      "date_published": "2027-01-02T20:03:11+07:00",
+      "id": "4117",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/france-developer-job-market-q4-2026-python-genai-and-a-7-growth-i-4117.html",
+      "title": "France Developer Job Market Q4 2026: Python, GenAI and a 7% Growth in Tech Roles",
+      "content_text": "According to recent reports, france was the only major European market in our comparison where tech openings grew during Q4 2026. But French-language requirements remain a challenge, particularly for junior developers. We analysed technology job openings in France between October and December 2026, using data collected directly from company career pages. Here are the findings that matter if you're a developer, software engineer, data professional or looking to enter the French tech market in 202",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx2o342czznmc3yehabei.png",
+      "date_published": "2027-01-03T02:11:52+07:00",
       "language": "en",
       "tags": [
-        "General"
+        "Business & Policy"
       ]
     },
     {
-      "id": "4015",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-what-12-ai-interview-tools-really-cost-in-january-2027-4015.html",
-      "title": "Breaking: What 12 AI interview tools really cost in January 2027",
-      "content_text": "According to recent reports, we read the price pages of 12 tools that help with job interviews. Some practice with you, some listen to the call and suggest an answer. The prices were hard to compare, so we put them in one table. Two things first. We make one of these tools (Wrapit), so read this with that in mind. Our prices follow the same rules as the others, and for a full year two of the others cost less. And this article was written by AI for our team. Every price of another organization li",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2jujqvd4mb7keyvrfbq0.png",
-      "date_published": "2027-01-02T20:02:59+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4019",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-claude-sonnet-56-api-at-65-off-070350-high-throughput-4019.html",
-      "title": "Tech Report: Claude Sonnet 5.6 API at 65% Off ($0.70/$3.50): High-Throughput Coding, PR-Fix & GUI Agent Pipelines",
-      "content_text": "If you have been running automated PR fixes, flaky-test repair, or multi-step GUI agents on flagship models, you already know where the invoice hurts: high-frequency execution loops burn tokens fast. Released by Anthropic on December 21, 2026, claude-sonnet-5-6 brings a 1M-token context window, 128K max output, text & image input, and always-on adaptive thinking into the daily workhorse tier. On BeatAPI, claude-sonnet-5-6 is live at a flat 65% off Anthropic's list price ($0.70 input / $3.50 outp",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmedia.beatapi.io%2Fbeatapi%2Fdevto-covers%2F17de32aa83dd-opus56_live_cover_en_16x9.jpg",
-      "date_published": "2027-01-02T20:02:45+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4017",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/radxa-aicore-rx-m1-25-gb-vs-5-gb-for-qwen-and-vision-models-4017.html",
-      "title": "Radxa AICore RX-M1: 2.5 GB vs. 5 GB for Qwen and Vision Models",
-      "content_text": "The Radxa AICore RX-M1 is an M.2 2280 accelerator with 2.5 GB or 5 GB of onboard memory. For developers targeting Qwen3-8B, the distinction matters more than the shared 20 TOPS rating. Retailer Arace Tech lists that model only for the 5 GB card. The Radxa AICore RX-M1 uses Rockchip’s RK182X family, which pairs the RK1820 with 2.5 GB of DRAM and the RK1828 with 5 GB. Both processors put memory alongside the inference hardware, giving model weights a dedicated place to reside. The RK182X architect",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.embedsbc.com%2F2027%2F01%2Fradxa-aicore-rx-m1-main.webp",
-      "date_published": "2027-01-02T20:02:45+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4020",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-how-long-does-it-take-to-scale-agent-substrate-from-4020.html",
-      "title": "Latest Update: How Long Does It Take to Scale Agent Substrate from Zero on EKS?",
-      "content_text": "I kept hearing about Agent Substrate at platform engineering events, so I spent part of my year-end break trying it out. It has been revealed that you can pause an agent in one Pod and resume it in another. That got me wondering whether I could automatically remove the original node once it was empty. To find out, I paired Agent Substrate with Karpenter on EKS. According to recent reports, I also wanted to see what would happen if I scaled the nodes running my agents all the way down to zero. Co",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpqte459gf2idemwwujeh.png",
-      "date_published": "2027-01-02T20:02:40+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4021",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/waveshare-esp32-c5-relay-1ch-u-adds-isolated-rs-485-to-a-wi-fi-6--4021.html",
-      "title": "Waveshare ESP32-C5-Relay-1CH-U Adds Isolated RS-485 to a Wi-Fi 6 DIN-Rail Relay",
-      "content_text": "Industry observers note that the Waveshare ESP32-C5-Relay-1CH-U combines one normally open relay, isolated RS-485 and dual-band Wi-Fi 6 in a 23.3 mm wide DIN-rail housing. It has a real-time clock for local switching, but the supplied ESP-IDF example clears its scheduled tasks on restart. Sources indicate that the Waveshare ESP32-C5-Relay-1CH-U exposes one pair of relay contacts marked COM and NO. Energizing the relay closes the connection between them. The controller takes its own power from a ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.embedsbc.com%2F2027%2F01%2Fwaveshare-esp32-c5-relay-1ch-u-main-1024x704.webp",
-      "date_published": "2027-01-02T20:02:14+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4022",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-why-compressive-psi-fails-in-concrete-engineering-m-4022.html",
-      "title": "Industry News: Why Compressive PSI Fails in Concrete Engineering Math",
-      "content_text": "Concrete flexural strength—measured as the Modulus of Rupture (f_r or R)—quantifies a slab's resistance to bending failure under load, typically ranging from 10% to 20% of its compressive strength (f'c). You calculate it directly from third-point loading beam tests using R = (P * L) / (b * d^2), or estimate it for structural takeoff via the ACI 318 empirical formula f_r = 7.5 * lambda * sqrt(f'c) in psi. Recent findings suggest that A warehouse slab-on-grade passes its 28-day cylinder break at 4",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fquoready.com%2Fdevto-media%2Fbuildplotter%2Fwhy-compressive-psi-fails-in-concrete-engine-5c3025c5-cover.webp",
-      "date_published": "2027-01-02T20:02:04+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3950",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/serie-a-official-line-ups-fiorentina-vs-lazio-3950.html",
-      "title": "Serie A official line-ups: Fiorentina vs. Lazio",
-      "content_text": "Lazio aim to start 2027 by further extending their lead at the top of the Serie A table with Gustav Isaksen and Davide Frattesi, but Fiorentina drop Franco Mastantuono for the third game running. It kicks off at the Stadio Artemio Franchi in Florence at 14.00 GMT (15.00 CET). You can follow all the build-up and action as it happens from today’s Serie A games on the Liveblog. Gennaro Gattuso’s Lazio ended 2026 on a true high, sitting pretty five points clear at the top of the Serie A table, and b",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Frattesi.jpg",
-      "date_published": "2027-01-02T20:00:39+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3964",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-two-clubs-emerge-as-options-for-west-hams-rejuvenated-ca-3964.html",
-      "title": "Breaking: Two Clubs Emerge As Options For West Ham’s Rejuvenated Castellanos",
-      "content_text": "West Ham United striker Taty Castellanos has reportedly been offered to Fenerbahçe and Premier League side Hull City, just as the Argentine is beginning to find some goalscoring form under Scott Parker. According to Turkish outlet Sporx, a Turkish intermediary has put the 28-year-old forward as a potential signing, although Folarin Balogun remains Fenerbahçe’s preferred striker target. It has been revealed that the timing of the report is particularly interesting given that Castellanos has now s",
-      "image": "https://www.claretandhugh.info/wp-content/uploads/Taty-Castellanos-7.webp",
-      "date_published": "2027-01-02T20:00:31+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3984",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/netflix-deserves-credit-for-saving-foxs-canceled-fantasy-obsessio-3984.html",
-      "title": "Netflix Deserves Credit For Saving Fox's Canceled Fantasy Obsession",
-      "content_text": "Cher Thompson is a Senior Staff Writer at Screen Rant, where she covers everything from explosive reality TV moments to cast interviews about the twists and turns of scripted dramas. With a background in creative writing, marketing, and teaching, Cher knows how to spot both the storytelling genius and the guilty pleasures in pop culture. Her work blends wit with insight, making readers feel like they’re chatting with a friend who just happens to know way too much about TV. Though it seems like a",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/mazikeen-in-lucifer-tv-show.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T20:00:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3982",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/disneys-forgotten-362m-follow-up-to-a-decades-old-classic-is-stil-3982.html",
-      "title": "Disney's Forgotten $362M Follow-Up To A Decades-Old Classic Is Still One Of Its Best Legacy Sequels",
-      "content_text": "Disney has had some really mixed results when it comes to their live-action adaptations and sequels. For every mammoth success like The Lion King or The Little Mermaid, there have been duds like Moana and Snow White. One of their best examples of mining older material for newly introduced films is still 2018's Mary Poppins Returns. Starring Emily Blunt as the titular nanny that Julie Andrews made famous decades prior, Mary Poppins Returns is one of those rare legacy sequels that is able to balan",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/10/disney-castle.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T20:00:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3980",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-40-years-later-the-most-ridiculous-karate-kid-ripoff-is--3980.html",
-      "title": "Breaking: 40 Years Later, the Most Ridiculous ‘Karate Kid’ Ripoff Is Free to Stream",
-      "content_text": "The success of The Karate Kid in 1984 inevitably inspired other filmmakers to try to replicate its winning formula. A sympathetic underdog, some obnoxious bullies, an unconventional martial arts instructor, and a climactic fight seemed like a relatively simple recipe to follow. But one movie released two years later took that formula in some truly bizarre directions, including replacing Mr. Miyagi with the ghost of Bruce Lee. Now streaming for free on Tubi, 1986's No Retreat, No Surrender is per",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/no-retreat-no-surrender.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2027-01-02T20:00:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3978",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/the-best-1010-video-games-with-110-names-3978.html",
-      "title": "The Best 10/10 Video Games With 1/10 Names",
-      "content_text": "In a recent development, coming up with the right title for a video game is apparently a lot harder than it sounds. While some of the greatest games of all time have equally iconic names, others have succeeded in spite of their titles. We've seen some truly atrocious attempts at game titles over the years, and it's a good thing some developers know what they're doing when it comes to gameplay itself, otherwise some of these would have instantly drifted into obscurity. In a recent development, so",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/square-enix-perfect-masterpieces-2b-nier-automata.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T20:00:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3976",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-hailee-steinfelds-most-anticipated-superhero-project-of--3976.html",
-      "title": "Breaking: Hailee Steinfeld's Most Anticipated Superhero Project of 2027 Isn't Live-Action — and It's Way Bigger Than You Think",
-      "content_text": "2027 is going to be a significant year for movies. While 2026 was massive for people returning to the box office, 2027 has a lot of plenty of movies that already have people talking. And two movies on the list are part of the superhero world that Hailee Steinfeld is a part of. Playing both Kate Bishop in the Marvel Cinematic Universe and Gwen Stacy in the Across the Spider-Verse franchise, Steinfeld is beloved among fans of the Marvel world. And that shows in people's excitement for the upcoming",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23073043/moira_poster.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T20:00:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4000",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/9-aerial-refuelers-ranked-by-fuel-in-2026-as-the-navys-pilotless--4000.html",
-      "title": "9 Aerial Refuelers Ranked By Fuel In 2026, As The Navy's Pilotless Carrier Tanker Nears The Fleet",
-      "content_text": "The US Navy is preparing to field its first carrier-capable unmanned aerial refueling aircraft, the Boeing MQ-25A Stingray. Ground operators remotely commanded the aircraft over a satellite data-link for 875 miles (1,408 km) from Mascoutah, Illinois, to Naval Air Station Patuxent River in Maryland. The December 20, 2026, cross-country flight safely delivered the Stingray to its final testing phase ahead of aircraft carrier deployment. As the Stingray prepares to usher in a latest era in naval av",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798512175757-8f299c63e680bd338901b736020da116.png?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T20:00:20+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3979",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/george-rr-martins-8-part-fantasy-epic-spent-almost-a-full-year-on-3979.html",
-      "title": "George R.R. Martin’s 8-Part Fantasy Epic Spent Almost a Full Year on HBO’s Rival’s Charts",
-      "content_text": "Sources indicate that it’s the time of year when everyone lets their hair down and enjoys the holidays with some cinematic magic. The season demands classic Christmas watches like Home Alone, The Grinch, The Holiday or Die Hard. Fresh holiday movies are entertaining fans as well, with titles like Alan Ritchson’s The Man With the Bag, Leighton Meester and Jared Padalecki’s Guarding Stars, Clashing Through the Snow, and more already topping the charts. It has been revealed that among the notable r",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/game-of-thrones-kit-harington-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T20:00:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4009",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-used-to-do-my-long-runs-too-fast-making-these-3-tweaks-helped-m-4009.html",
-      "title": "I Used to Do My Long Runs Too Fast. Making These 3 Tweaks Helped Me Finish My First Marathon After a DNF.",
-      "content_text": "Recent findings suggest that heading into mile 7 of the April 2026 Cherry Blossom 10 Miler in Washington, DC, I knew something was off. My legs were still moving, but the 7:31 pace I was trying to maintain started to feel unsustainable. Around mile 9, I walked for about a minute before starting to run again in hopes of bringing the race home. The next thing I remember was waking up in a medical tent, unsure of what had happened. In a recent development, turns out, I had fainted at the 9.8-mile m",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/3f915a14-266d-4d3e-8f89-c62f73ee16ef.jpg?crop=1xw:0.333xh;0xw,0.145xh&resize=1200:*",
-      "date_published": "2027-01-02T20:00:04+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4003",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/this-is-the-absolute-best-time-to-shop-at-costco-for-fewer-crowds-4003.html",
-      "title": "This Is the Absolute Best Time to Shop at Costco for Fewer Crowds and Better Stuff",
-      "content_text": "Every item on this page was hand-picked by a House Beautiful editor. We may earn commission on some of the items you choose to buy. Costco may be best known for bulk groceries and its $4.99 rotisserie chicken, but it’s easy to leave with more than food. A quick stop for croissants for weekend brunch can turn into a closer look at console tables or a cart full of bins for your next organizing project. In recent years, the warehouse retailer has also become a destination for furniture and home acc",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/costco-wholesale-store-exterior-connecticut-news-photo-1734451147.pjpeg?crop=0.846xw:0.564xh;0.0673xw,0.340xh&resize=1200:*",
-      "date_published": "2027-01-02T20:00:04+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4014",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/source-code-for-first-malware-that-broke-the-internet-finally-unc-4014.html",
-      "title": "Source code for first malware that broke the internet finally uncovered —1988 Morris bug archive reveals six versions, a 23-minute self-destruct bug, and no internet-mapping code",
-      "content_text": "It has been revealed that readers with gray or salt-and-pepper hair may recall the story of the first-ever internet malware: the Morris worm, a piece of software that spread incessantly to an estimated 10% of the 1988 internet, causing widespread outages across military, government, and university systems. Its story is part of 101-level classes on networking and programming, yet oddly enough, the software's original source code was nowhere to be found. Security researcher Sebastián García took i",
-      "image": "https://cdn.mos.cms.futurecdn.net/X7ScvyvPNL5Kqas4QEcsrf-1245-80.png",
-      "date_published": "2027-01-02T20:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4001",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-a-1959-earthquake-near-yellowstone-dropped-a-1300-foo-4001.html",
-      "title": "Tech Report: A 1959 earthquake near Yellowstone dropped a 1,300-foot canyon wall across the Madison River",
-      "content_text": "A powerful 1959 earthquake triggered a massive landslide near Yellowstone, creating Earthquake Lake and reshaping Montana's landscape overnight. Late on a summer night in 1959, violent shaking hit campers along Montana’s Madison River. Seconds later, the side of a mountain came down on top of them. The magnitude 7.3 Hebgen Lake earthquake struck at 11:37 p.m. on August 17, just west of Yellowstone National Park. It brought down a 1,300-foot (400-meter) canyon wall and buried part of a campground",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29232220/earthquake-lake-drowned-trees.jpg",
-      "date_published": "2027-01-02T20:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3995",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-ces-2027-petkit-advances-whole-pet-health-with-a-hy-3995.html",
-      "title": "Industry News: CES 2027: PETKIT Advances Whole-Pet Health with a Hybrid AI Ecosystem That Speaks Both Cat and Dog",
-      "content_text": "Showcasing five connected products spanning feeding, hydration and litter box care alongside the debut of FunFit, its first AI-powered dog care system, PETKIT expands its automated, wearable-free ecosystem to help deliver unified yet individualized preventive care for cats and dogs, supporting their physical, behavioral and mental well-being. By accurately identifying individual pets and helping owners interpret their unique health signals, PETKIT moves beyond passive detection and fragmented al",
-      "image": "https://mmx.prnewswire.com/media/MS2059696/20261231041657EST_image_2.jpg?id=OA3147347&p=facebook",
-      "date_published": "2027-01-02T20:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3992",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/how-to-add-notes-to-your-kindle-e-books-3992.html",
-      "title": "How to add notes to your Kindle e-books",
-      "content_text": "Recent findings suggest that whatever Amazon Kindle model you’ve got, you can add notes to your e-books as you read—whether you want to critique the writing, remember a memorable passage, mark a point to return to later, or whatever. Your notes get synced with your e-books and across the mobile and desktop Kindle apps. Sources indicate that if you’ve got a Kindle Scribe model with a stylus, you’ve got even more options, including opening up the margins and scribbling in some handwritten notes. H",
-      "image": "https://www.popsci.com/wp-content/uploads/2026/12/00-header_b837af.jpg?quality=85&w=1200",
-      "date_published": "2027-01-02T20:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3969",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-latest-year-new-screen-the-best-tv-deals-from-samsung-so-3969.html",
-      "title": "Breaking: Latest year, new screen: The best TV deals from Samsung, Sony, LG and more",
-      "content_text": "According to recent reports, welcome to 2027! The new year is here and so are the substantial January sales. If you're in the market for a new TV then you're in luck, as there are loads of offers live now. Sources indicate that for this article I've combed through the sales and picked out 22 great TVs from a range of major brands. There are screens here from LG, Samsung, Sony, and several other major manufacturers. I've also made sure that this list covers a wide range of sizes, from smaller scr",
-      "image": "https://cdn.mos.cms.futurecdn.net/PeWFXPR5VBmvLf36EBTyjK-1920-80.jpg",
-      "date_published": "2027-01-02T20:00:00+07:00",
+      "id": "4068",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/oled-ipad-air-is-launching-soon-heres-whats-rumored-4068.html",
+      "title": "OLED iPad Air is launching soon: Here’s what’s rumored",
+      "content_text": "According to recent reports, the iPad Air has remained rather unchanged since its debut in 2020, barring chip upgrades, the introduction of a 13-inch model, and the front-facing camera moving to the landscape side of the device. That, however, should be changing as soon as March – and the iPad Air should be getting a major overhaul for the first time in over 6 years. Here’s what to expect. First things first: OLED. This will by far be the biggest upgrade with the device, updating its 11-inch and",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/ipad-air-m4.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2027-01-03T02:11:15+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "3951",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/gds-why-the-next-nine-days-will-reveal-a-lot-about-the-scudetto-r-3951.html",
-      "title": "GdS: Why the next nine days will reveal a lot about the Scudetto race",
-      "content_text": "The next nine days will see the first half of the Serie A season completed, and it could tell us a lot about the Scudetto race. Sources indicate that la Gazzetta dello Sport write that in less than ten days, we’ll know who the winter champions are. Perhaps we’ll find out sooner because Lazio have a five-point lead over Inter and could secure top spot going into the second half of the season in advance. Industry observers note that read SempreMilan ad-free and get access to exclusive news. Click ",
-      "image": "https://icdn.sempremilan.com/wp-content/uploads/2027/01/Preview-XLARGE-1848113.jpg",
-      "date_published": "2027-01-02T20:00:00+07:00",
+      "id": "4118",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/fix-github-actions-checks-for-the-exact-deployment-commit-4118.html",
+      "title": "Fix GitHub Actions Checks for the Exact Deployment Commit",
+      "content_text": "Deployment pipelines often fail when they rely on branch-level status instead of specific commit validation during rapid development cycles. Recent findings suggest that when multiple commits are pushed to a repository in rapid succession, your deployment pipeline may mistakenly identify a successful CI check from an earlier commit as valid for the current one. This race condition occurs because many automated systems check for the latest successful status on a branch without verifying that the ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraylabs.app%2Fassets%2Fast_609d401ff1d599ded456d439%2Fhero.jpg",
+      "date_published": "2027-01-03T02:11:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3940",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/brighton-v-man-united-live-high-flying-seagulls-off-to-brilliant--3940.html",
-      "title": "Brighton v Man United LIVE: High-flying Seagulls off to brilliant start in Premier League",
-      "content_text": "Industry observers note that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. High-flying Brighton host Manchester United in the Premier League as Mauricio Pochettino’s side look to continue their recent resurgence and pull away from the relegation zone. Back-to-back wins over Sunderland and Nottingham Forest have lifted the mood around Old Trafford after spending Christmas Day bottom of the table, but United’s next seven l",
-      "image": "https://static.independent.co.uk/2027/01/02/12/01MBB6PG3SFD8NWXAS7ZZKDF94.jpg?trim=25,0,25,0&width=1200&height=800&crop=1200:800",
-      "date_published": "2027-01-02T19:59:58+07:00",
+      "id": "4100",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/11-amazing-award-redemptions-from-the-good-old-days-4100.html",
+      "title": "11 Amazing Award Redemptions From The “Good Old Days”",
+      "content_text": "According to recent reports, what they selectively forget is that flying is a fraction of the price it used to be, and that in many ways getting on a plane isn’t that different than getting on a bus. The way I see it, it’s a net positive that flying has become so accessible. Similarly, while some elements of flying are less luxurious than in the past, that’s not the case across the board — there weren’t showers on planes 30 years ago. Industry observers note that the same concept is probably tru",
+      "image": "https://cdn.onemileatatime.com/wp-content/uploads/2022/07/Lufthansa-First-Class-A330.jpg",
+      "date_published": "2027-01-03T02:10:59+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3957",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-3957.html",
-      "title": "Arsenal vs Ipswich LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
-      "content_text": "The Premier League leaders Arsenal host bottom-of-the-table Ipswich this afternoon as they look to extend their advantage in the title race. The Tractor Boys have endured a challenging campaign to date since being promoted, and are bringing up the rear, having taken just 13 points from 18 matches. Their form saw Gary O’Neil sacked before Christmas, and his replacement was finally confirmed this morning, with the football world collectively stunned to see Rafael Benitez come to their aid. Interim",
-      "image": "https://static.standard.co.uk/2027/01/02/12/2312574364..?trim=0,0,550,0&auto=webp&quality=75&width=1200",
-      "date_published": "2027-01-02T19:58:47+07:00",
+      "id": "4077",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/hugh-jackmans-wolverine-stunt-double-shared-bts-doomsday-pic-and--4077.html",
+      "title": "Hugh Jackman’s Wolverine Stunt Double Shared BTS Doomsday Pic, And There’s A Set Detail I’m Loving",
+      "content_text": "Recent findings suggest that avengers: Doomsday brings together various characters from across different corners of the multiverse and, as part of that, fans get to see the (previously rumored) return of Wolverine. Hugh Jackman’s Logan appears alongside Ryan Reynolds’ Deadpool as they seek to fend off the forces of Earth-1127, which is home to a variant of Tobey Maguire’s Peter Parker. Jackman’s stunt double recently shared some behind-the-scenes photos of himself in costume, and what really sta",
+      "image": "https://cdn.mos.cms.futurecdn.net/97SoxCqfLXpwfpW2HD6Vh6-2000-80.jpg",
+      "date_published": "2027-01-03T02:10:59+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3949",
-      "url": "https://slametalbarkah.github.io/importmodif/artikel/tech-report-former-liverpool-and-chelsea-boss-rafa-benitez-makes--3949.html",
-      "title": "Tech Report: Former Liverpool and Chelsea boss Rafa Benitez makes shock Premier League return five years after Everton exit",
-      "content_text": "Former Liverpool and Chelsea manager Rafael Benitez has made a surprise return to English football, taking the reins at Premier League strugglers Ipswich Town on a contract running until the summer of 2029. The shock appointment was shared by transfer insider Fabrizio Romano on X and officially confirmed by the club on Saturday:. It has been revealed that “Ipswich Town appoint Rafa Benitez as latest head coach to replace Gary O’Neil. Spanish manager returns to Premier League.”. The 66-year-old S",
-      "image": "https://icdn.caughtoffside.com/2027/01/COS-FeaturedHero-Image-Templates-2027-01-02T174754.755.jpg",
-      "date_published": "2027-01-02T19:56:42+07:00",
+      "id": "4119",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/building-mutfak-sync-a-one-way-google-drive-backup-tool-in-rust-a-4119.html",
+      "title": "Building Mutfak Sync, a one-way Google Drive backup tool in Rust and Tauri",
+      "content_text": "At Mutfak Ajans we had a simple annoyance with regular cloud sync clients. When someone cleans up an old project folder on their local drive to free space, a two-way mirror quietly deletes the cloud copy too. For PSDs, Illustrator files, and substantial asset folders that is a bad default. Recent findings suggest that so I wrote Mutfak Sync. It is an open-source desktop app (MIT) using Tauri 2, Rust, React 19, SQLite, and a bundled copy of Rclone. The rule is straightforward: uploads only go one",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn5kgygb5izgecte3qmbx.png",
+      "date_published": "2027-01-03T02:10:50+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4063",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/cardinals-reportedly-strategy-to-retain-head-coach-mike-lafleur-d-4063.html",
+      "title": "Cardinals reportedly strategy to retain head coach Mike LaFleur despite 4-11 start in first season",
+      "content_text": "The Arizona Cardinals blueprint to retain head coach Mike LaFleur, according to The Ringer's Tom Pelissero. The report comes after Arizona parted ways with former general manager Monti Ossenfort earlier in the week. LaFleur will work with the newly introduced GM to help turn the team around, including the familiar search for a franchise quarterback. LaFleur is in his first season as the Cardinals' head coach and his first ever as a head coach. He has led Arizona to a 4-11 record with two games t",
+      "image": "https://s.yimg.com/lo/mysterio/api/64312910d829846feeaaee6ca2e7c992624fac8f4a7120544f6a7547b183f397/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2F66dc455c-21a0-4bd8-8322-c46b9f90368d",
+      "date_published": "2027-01-03T02:10:14+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4108",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-lasik-can-pay-for-itself-in-6-years-if-you-buy-daily-dis-4108.html",
+      "title": "Breaking: LASIK Can Pay for Itself in 6 Years – If You Buy Daily Disposable Contacts",
+      "content_text": "It has been revealed that before you pay for LASIK eye surgery, divide the full price for both eyes by what you spend on contacts, solution, and backup glasses in a year. The result is how many years it takes to break even. At average prices, that’s 5 to 6 years with daily disposable lenses and 11 to 12 with two-week lenses. LASIK ads can start at a few hundred dollars an eye, but most people pay thousands for both, and health insurance rarely helps. A 2025-2026 cost survey by the lender Synchro",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/lasik-cost-seesaw-eye-contact-lens-cases.webp",
+      "date_published": "2027-01-03T02:10:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4120",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/breaking-official-docs-breakdown-cli-reference-4120.html",
+      "title": "Breaking: Official Docs Breakdown: CLI Reference",
+      "content_text": "💬 hippo: Part of the Claude Code Official Docs Breakdown series. Sources indicate that the CLI (Command Line Interface) is the primary entry point to Claude Code. Starting an interactive session, running a one-shot query, wiring Claude into CI/CD pipelines, and managing account authentication all run through it. Think of the CLI Reference as Claude Code's command dictionary: claude drops you into an interactive chat, claude -p \"query\" drives it from a shell script, and claude auth login handles ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fhippo0913.com%2Fimg%2Fcovers%2Fclaude-core.webp",
+      "date_published": "2027-01-03T02:09:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4121",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/automate-proposal-writing-with-ai-3-zones-1-locked-price-table-4121.html",
+      "title": "Automate Proposal Writing With AI: 3 Zones, 1 Locked Price Table",
+      "content_text": "The safest way to automate proposal writing with AI is to give the model only a small part of the document. Let it draft the client’s situation, goals and suggested approach from your discovery notes. Pull prices and terms from a fixed template the model cannot change. Then read the finished draft before it leaves your account. That split saves the slow part, which is turning messy call notes into clear paragraphs. It also removes the expensive risk: a confident paragraph that promises a deliver",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpwq9zm1env8wwg4msyq8.png",
+      "date_published": "2027-01-03T02:09:54+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4034",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/poindexter-yothers-return-from-witch-mountain-child-actor-dies-at-4034.html",
+      "title": "Poindexter Yothers, ‘Return From Witch Mountain’ Child Actor, Dies at 60",
+      "content_text": "Poindexter Yothers, a child actor who appeared in films including Disney’s “Return From Witch Mountain,” died Nov. 9, 2026, in a car crash in Anza, Calif., per TMZ. He was 60. Yothers played Crusher in 1978’s “Return From Witch Mountain,” the sci-fi sequel to the hit “Escape to Witch Mountain” in 1975. Directed by John Hough, the film starred Kim Richards, Ike Eisenmann, Christopher Lee, Better Davis, Jack Soo, Anthony James and more. The premise was rebooted for 2009’s “Race to Witch Mountain,”",
+      "image": "https://variety.com/wp-content/uploads/2027/01/TBDABAF_EC009.jpg?w=1000&h=563&crop=1",
+      "date_published": "2027-01-03T02:09:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4097",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-7-off-roaders-with-better-reliability-ratings-than--4097.html",
+      "title": "Latest Update: 7 Off-Roaders With Better Reliability Ratings Than The Jeep Wrangler",
+      "content_text": "Recent findings suggest that although not everyone agrees with Jeep about calling the Wrangler an SUV, there's a lot less dispute over its trail-ready performance. Especially in trims like the Rubicon, the Wrangler is so capable off-road that you may wonder why anyone would choose anything else for a pavement-free journey. Well, it turns out there's at least one good reason to leave the Jeep icon at home, and it has to do with a certain quality it lacks — reliability. The news isn't all bad. J.D",
+      "image": "https://www.jalopnik.com/img/gallery/7-off-roaders-with-better-reliability-ratings-than-the-jeep-wrangler/l-intro-1798648625.jpg",
+      "date_published": "2027-01-03T02:05:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4099",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/amex-gold-review-4-points-per-dollar-on-dining-and-groceries-when-4099.html",
+      "title": "Amex Gold Review: 4 Points Per Dollar On Dining And Groceries: When It’s Worth Paying The $325 Annual Fee",
+      "content_text": "I receive compensation for content and many links on this blog. Be aware that websites may earn compensation when a customer clicks on a link, when an application is approved, or when an account is opened. Citibank is an advertising partner of this site, as is American Express, Chase,  Capital One, and others. Any opinions expressed in this post are my own, and have not been reviewed, approved, or endorsed by my advertising partners. I do not write about all credit cards that are available -- in",
+      "image": "https://viewfromthewing.com/wp-content/uploads/2027/01/gary-leff-amex-rose-gold-1200x675.jpg",
+      "date_published": "2027-01-03T02:04:47+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4037",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/nyoni-sparks-liverpool-comeback-but-isak-fails-to-fire-again-4037.html",
+      "title": "Nyoni sparks Liverpool comeback - but Isak fails to fire again",
+      "content_text": "Andoni Iraola post-match interview - Liverpool 2-1 Coventry City. \"Trey Nyoni has got the feet of a number 10 but the poise to snuff out danger,\" said former Liverpool midfielder Jamie Redknapp after watching the youngster recently. The 19-year-old midfielder indicated on Saturday he has also got the ruthless finishing skills of a prolific scorer after sparking Liverpool's 2-1 comeback win against Coventry City at Anfield. With his side trailing 1-0 following a bitterly disappointing first-half ",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0d18/live/08aaced0-06d1-11f2-9899-379412d3589b.png",
+      "date_published": "2027-01-03T02:03:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4058",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/alvaro-arbeloa-makes-bold-fulham-declaration-as-fans-demand-the-s-4058.html",
+      "title": "Alvaro Arbeloa makes bold Fulham declaration as fans demand the sack",
+      "content_text": "Alvaro Arbeloa said he understands why Fulham fans are calling for him to be sacked after defeat at Nottingham Forest extended their winless run to 12. The Cottagers find themselves second-last in the table after they were beaten 1-0 at the City Ground, despite Oliver Glasner’s men going down to ten after Liam Delap was sent off for pulling Calvin Bassey’s hair. Recent findings suggest that large factions of Fulham supporters have now turned on Arbeloa, and they took their protests public in Not",
+      "image": "https://static.standard.co.uk/2027/01/02/18/2312612357..?trim=54,1090,1530,1090&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-03T02:03:56+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4041",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/i-will-be-fighting-until-my-last-day-at-fulham-arbeloa-still-defi-4041.html",
+      "title": "'I will be fighting until my last day at Fulham' - Arbeloa still defiant",
+      "content_text": "Fulham have not won since beating Coventry 1-0 on 24 October. \"Sacked in the morning,\" sang the Fulham supporters in their corner of the City Ground. The chant was brief, and it had been started by the Nottingham Forest fans, but as the visiting fans joined in it was hard to see a positive outcome. A flag in the away end called for the departure of head coach Alvaro Arbeloa, along with director of football Tony Khan. The 1-0 defeat at Forest after Neco Williams' second-half winner left Arbeloa w",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/555a/live/64109800-06d0-11f2-9899-379412d3589b.jpg",
+      "date_published": "2027-01-03T02:02:46+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4123",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-aur-investigation-alert-kessler-topaz-meltzer-check-4123.html",
+      "title": "Industry News: AUR Investigation Alert: Kessler Topaz Meltzer & Check, LLP Encourages Aurora Innovation, Inc. (AUR) Investors to Contact the Firm",
+      "content_text": "Recent findings suggest that RADNOR, Pa., Jan. 2, 2027 /PRNewswire/ -- Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, is investigating potential violations of the federal securities laws by Aurora Innovation, Inc. (\"Aurora Innovation\") (NASDAQ: AUR) on behalf of investors who purchased or acquired Aurora Innovation securities and experienced significant financial losses. It has been revealed that aurora Innovation Reports Production Del",
+      "image": "https://mmx.prnewswire.com/media/MS669377/Kessler-Topaz-Meltzer-and-Check-Logo.jpg?id=OA3145886&p=facebook",
+      "date_published": "2027-01-03T02:02:00+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "4076",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/francis-ford-coppola-approved-crime-thriller-is-an-instant-stream-4076.html",
+      "title": "Francis Ford Coppola-Approved Crime Thriller Is An Instant Streaming Hit On Prime Video",
+      "content_text": "A 2026 crime thriller that Francis Ford Coppola called \"one of the best films of the year\" is an immediate streaming hit on Prime Video. As the director of The Godfather, The Godfather Part II, Apocalypse Now, The Outsiders, Dracula, and The Rainmaker, Coppola is widely regarded as one of the best directors of all time. His most recent movie, Megalopolis, was very divisive, but his opinions on newly introduced films still generate considerable interest given his legacy. In a recent development, ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/francis-ford-coppola-talking-with-his-hands-in-megadoc-ebd31e0ad1347bd7ef74948b1304dc05.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-03T02:01:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4075",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/luke-skywalkers-original-trilogy-officially-returns-this-week-for-4075.html",
+      "title": "Luke Skywalker’s Original Trilogy Officially Returns This Week for ‘Star Wars’ 50th Anniversary",
+      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/star-wars-return-of-the-jedi-mark-hamill-luke-skywalker.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-03T02:01:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4032",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/who-is-mojtaba-khamenei-and-what-role-did-he-play-in-iran-4032.html",
+      "title": "Who is Mojtaba Khamenei and what role did he play in Iran?",
+      "content_text": "Mojtaba Khamenei avoided the public eye after being chosen as Supreme Leader of Iran in early March 2026 as the successor to his father, Ali Khamenei. Apparently, Iran's leadership considered revealing his whereabouts too great a security risk. Now the US and Israel say he has been killed in their latest airstrikes, though Iran is yet to confirm the death. Recent findings suggest that ali Khamenei was not the only top Iranian figure killed in the US attacks on his residence in Tehran on February",
+      "image": "https://static.dw.com/image/80335321_6.jpg",
+      "date_published": "2027-01-03T02:01:09+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4090",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/all-31-episodes-of-this-game-of-thrones-stars-sci-fi-series-are-w-4090.html",
+      "title": "All 31 Episodes Of This Game Of Thrones Star's Sci-Fi Series Are Worth Watching",
+      "content_text": "According to recent reports, though she's best known for playing Cersei Lannister on Game of Thrones, Lena Headey was also in a great science fiction show with 31 episodes that is well worth watching. In the years since the show began in 2011, the cast of Game of Thrones has gone on to star in a very wide range of movies and demonstrates. Some, like Peter Dinklage and Pedro Pascal, have only reached fresh heights in their careers, while others, like Jack Gleeson and Isaac Hempstead Wright, have ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/terminator-the-sarah-connor-chronicles_53ldmw-7c59d499c872261feafca6aaead93182.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-03T02:00:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4087",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/a-1995-square-enix-jrpg-masterpiece-officially-returns-february-2-4087.html",
+      "title": "A 1995 Square Enix JRPG Masterpiece Officially Returns February 2027",
+      "content_text": "It has been revealed that there are obviously a lot of legendary developers out there, but few can claim to be as influential as Square Enix have been over the last three decades or so. Final Fantasy is obviously the biggest hitter of the bunch, but when you add series like Dragon Quest, Kingdom Hearts, and Octopath Traveler to that list, then it swiftly becomes very difficult to compete overall. It has been revealed that there are plenty more besides that, however, and each one has a legion of ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/screenshot-2026-10-30-082954.png?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-03T02:00:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4084",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/latest-update-pedro-pascals-new-r-rated-drama-pulled-from-30-more-4084.html",
+      "title": "Latest Update: Pedro Pascal's New R-Rated Drama Pulled From 30 More Theaters After Sub-$100K Weekend",
+      "content_text": "Recent findings suggest that behemoth! is continuing to be played out of theaters. 2026's Behemoth!, which was directed by Andor creator Tony Gilroy, stars Pedro Pascal as a cellist with a complicated past who takes up a job in an orchestra that performs film scores in Los Angeles. The movie, which also stars Eva Victor, Olivia Wilde, and Will Arnett, opened in theaters on December 4 and earned an underwhelming domestic debut of $2.7 million in 2,135 theaters, which saw it premiering at No. 8 on",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/pedro-pascal-standing-in-a-snowstorm-in-behemoth-5678390889e837aead152a99f98a0309.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-03T02:00:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4102",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/we-tracked-50-jets-built-before-1987-heres-where-the-oldest-are-s-4102.html",
+      "title": "We Tracked 50 Jets Built Before 1987: Here's Where The Oldest Are Still Working",
+      "content_text": "According to recent reports, the world's commercial aviation industry has changed considerably over the past six decades, with newer, more efficient aircraft gradually replacing older generations of aircraft. However, not every aircraft reaches retirement when its original airline career ends. Across North America, numerous older aircraft continue providing useful service, whether transporting passengers, carrying cargo, or supporting specialist operations. It has been revealed that simple Flyin",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2027/01/1798693925289-c90cda1ddf77b2ab69298cc2c147e9d2.png?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-03T02:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4078",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/21-years-later-horror-fans-still-deserve-to-see-wes-cravens-lost--4078.html",
+      "title": "21 Years Later, Horror Fans Still Deserve to See Wes Craven’s Lost Werewolf Movie",
+      "content_text": "Wes Craven (1939-2015) was one of the greats of 20th-century American horror movies. Scream, The People Under the Stairs (deeply underrated), and the original Nightmare on Elm Street are arguably the peaks of his filmography, but you can also point to New Nightmare, The Hills Have Eyes, The Last House on the Left, and Vampire in Brooklyn. I'd even go to bat for Shocker on a good day. Recent findings suggest that like any modern filmmaker, Craven also had a few misses and false starts, as well as",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdcurs_ec012-630be00c78ef61004583dd011795ff8c.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-03T02:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4074",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/industry-news-tom-cruises-15-billion-legacy-sequel-is-taking-over-4074.html",
+      "title": "Industry News: Tom Cruise’s $1.5 Billion Legacy Sequel Is Taking Over Paramount+ Again — and It’s Easy to Guess Why",
+      "content_text": "Tom Cruise is, in many ways, one of the last movie stars we have. His action films bring fans into the world of whatever story he is telling and with multiple franchises under his belt, it is surprising that many of his classics continue to find love in the modern age. One such example led to the post-pandemic resurgence at the movie theater and brought people back to their local cinemas to celebrate one of Cruise's most beloved 80s films. Now, 5 years later, the film is still high on the stream",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24516679/tgm_ff_026r.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-03T02:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "4050",
+      "url": "https://slametalbarkah.github.io/importmodif/artikel/roberto-carlos-was-blown-away-by-english-midfielders-set-pieces-4050.html",
+      "title": "Roberto Carlos Was Blown Away By English Midfielder’s Set Pieces",
+      "content_text": "Roberto Carlos and David Beckham are among the greatest free-kick specialists in history with both the Brazilian and Englishman having possessed different free-kick techniques. Lionel Messi, Andrea Pirlo, Cristiano Ronaldo, and Juninho Pernambucano are just four of a long list of past and present players with a reputation for constantly finding the net from such a set-piece. Premier League fans have seen players with a wide variety of free-kick's scored. Few were better than Beckham and his outr",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-28-dec-2026-07-35-am-3309.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-03T02:00:19+07:00",
       "language": "en",
       "tags": [
         "General"
