@@ -5,9 +5,51 @@
     <link>https://slametalbarkah.github.io/importmodif/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:24:53 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 06:24:53 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:58:03 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 11:58:03 +0700</pubDate>
     
+            <item>
+                <title>Task Attic for macOS: 9.5 MB Native launchd Automation With AI Script Review</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/task-attic-for-macos-95-mb-native-launchd-automation-with-ai-scri-3928.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/task-attic-for-macos-95-mb-native-launchd-automation-with-ai-scri-3928.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:44:48 +0700</pubDate>
+                <description>According to recent reports, my Mac mini M4 is where I keep the automation I actually rely on. It runs a local API, stays reachable over Tailscale, and hosts the AI agents I test. Writing the scripts that look after it is easy. Keeping track of when each runs, with which argument...</description>
+            </item>
+            <item>
+                <title>FineRich 8B vs Gemini 3.6: Gemini Leads by 1.04 Points</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/finerich-8b-vs-gemini-36-gemini-leads-by-104-points-3929.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/finerich-8b-vs-gemini-36-gemini-leads-by-104-points-3929.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:44:44 +0700</pubDate>
+                <description>Gemini 3.6 still wins on document reading, but only just. On FRBench, the authors' own benchmark, Gemini 3.6 scores 72.75 and FineRich 8B scores 71.71, a gap of 1.04 points (arXiv 2612.11339, Table 1, self-reported). FineRich 8B is the strongest document reader you can download a...</description>
+            </item>
+            <item>
+                <title>Why Isn't My Software Showing Up in ChatGPT? 6 Causes and Fixes</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/why-isnt-my-software-showing-up-in-chatgpt-6-causes-and-fixes-3930.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/why-isnt-my-software-showing-up-in-chatgpt-6-causes-and-fixes-3930.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:44:32 +0700</pubDate>
+                <description>Industry observers note that chatGPT leaves your software out for one of six reasons. It can't open your site, it can't read your pages, or no page answers the question. Or it can't tell what you do, no one else mentions you, or the question is too broad. Work down the list in or...</description>
+            </item>
+            <item>
+                <title>Tech Report: Altermagnetic Materials: KAIST's Two-AI Funnel Finds 8 of 51,200</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/tech-report-altermagnetic-materials-kaists-two-ai-funnel-finds-8--3934.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/tech-report-altermagnetic-materials-kaists-two-ai-funnel-finds-8--3934.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:44:04 +0700</pubDate>
+                <description>Recent findings suggest that on December 20, 2026, KAIST in Daejeon announced that a team led by Professor Myung Joon Han had identified eight new candidates for altermagnetic materials, starting from 51,200 AI-generated crystal structures (KAIST release via EurekAlert). Neither ...</description>
+            </item>
+            <item>
+                <title>Calling the Microsoft Store purchase API from a Python desktop app (PySide6 / PyQt6) without losing your mind</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/calling-the-microsoft-store-purchase-api-from-a-python-desktop-ap-3935.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/calling-the-microsoft-store-purchase-api-from-a-python-desktop-ap-3935.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:43:11 +0700</pubDate>
+                <description>Most Store purchase samples are C#/UWP. If you ship a Win32 Python app with PySide6 or PyQt6, you are on your own. Here is the working shape, plus the three failure modes that do not raise anything. It has been revealed that if the app is not packaged, get_default() still works a...</description>
+            </item>
+            <item>
+                <title>Industry News: Claude Code 2.1.354 Makes Opus 5.6 Default: What Changes</title>
+                <link>https://slametalbarkah.github.io/importmodif/artikel/industry-news-claude-code-21354-makes-opus-56-default-what-change-3936.html</link>
+                <guid>https://slametalbarkah.github.io/importmodif/artikel/industry-news-claude-code-21354-makes-opus-56-default-what-change-3936.html</guid>
+                <pubDate>Sat, 02 Jan 2027 11:43:03 +0700</pubDate>
+                <description>Industry observers note that claude Code 2.1.354 makes Claude Opus 5.6 the default Opus model and Claude Sonnet 5.6 the default Sonnet model on most aims and providers. The verdict for most individual and Team consumers: upgrade to 5.6, but re-set your effort level on the first r...</description>
+            </item>
             <item>
                 <title>Same prompt, 4 AI video models, first take: the prettiest runner ran into the sea</title>
                 <link>https://slametalbarkah.github.io/importmodif/artikel/same-prompt-4-ai-video-models-first-take-the-prettiest-runner-ran-3903.html</link>
@@ -70,48 +112,6 @@
                 <guid>https://slametalbarkah.github.io/importmodif/artikel/she-helped-build-national-parks-in-patagonia-now-ai-is-eyeing-it--3765.html</guid>
                 <pubDate>Sat, 02 Jan 2027 00:45:58 +0700</pubDate>
                 <description>Valle Hermoso in Patagonia National Park, Chile, in March 2019. Kris Tompkins has spent more than 30 years protecting wild land in Chile and Argentina. Now AI companies are looking at Patagonia too, and she does not know if the national parks that she helped create will last. “No...</description>
-            </item>
-            <item>
-                <title>What does 2027 hold for the Anthropic share price?</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/what-does-2027-hold-for-the-anthropic-share-price-3828.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/what-does-2027-hold-for-the-anthropic-share-price-3828.html</guid>
-                <pubDate>Sat, 02 Jan 2027 00:16:00 +0700</pubDate>
-                <description>Industry observers note that you’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn m...</description>
-            </item>
-            <item>
-                <title>Musk notes Grok 5 isn’t limited for AI research, but its rules ban rivals</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/musk-notes-grok-5-isnt-limited-for-ai-research-but-its-rules-ban--3772.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/musk-notes-grok-5-isnt-limited-for-ai-research-but-its-rules-ban--3772.html</guid>
-                <pubDate>Sat, 02 Jan 2027 00:09:43 +0700</pubDate>
-                <description>Industry observers note that elon Musk says that SpaceX has not limited what Grok 5 can do for people who build AI. He wrote it on X on Thursday, less than two weeks after Anthropic started to block some of this work in Claude. But Grok’s own rules still ban people from using it ...</description>
-            </item>
-            <item>
-                <title>SPACs are back, and robot makers are lining up to use them</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/spacs-are-back-and-robot-makers-are-lining-up-to-use-them-3726.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/spacs-are-back-and-robot-makers-are-lining-up-to-use-them-3726.html</guid>
-                <pubDate>Sat, 02 Jan 2027 00:00:00 +0700</pubDate>
-                <description>Recent findings suggest that robot cars, drones, satellites – you name it. In 2026, robotics companies trying to apply their autonomous tech to the real world confronted the capital constraints of their ambitions. Public stock markets seemed to provide an answer. According to rec...</description>
-            </item>
-            <item>
-                <title>Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-3703.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-decemb-3703.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:26:33 +0700</pubDate>
-                <description>Industry observers note that if you compare AI agent sandboxes by their hourly rate, December 2026 was a quiet month. If you rely on a free tier, it was not. In a recent development, we check the pricing pages of every sandbox provider we list, every day: code sandboxes, dev boxe...</description>
-            </item>
-            <item>
-                <title>148,003 Coding Agent Trials Across 29 Harnesses: Same LLM Weights, 39.8-Point Accuracy Swing, and an 11.7x Cost Gap</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/148003-coding-agent-trials-across-29-harnesses-same-llm-weights-3-3706.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/148003-coding-agent-trials-across-29-harnesses-same-llm-weights-3-3706.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:22:13 +0700</pubDate>
-                <description>In a recent development, most engineering debates about AI coding assistants still treat the CLI or agent loop as thin plumbing around model weights. Pick the strongest open or frontier checkpoint, point any OpenAI-compatible agent at the endpoint, and you should get roughly the ...</description>
-            </item>
-            <item>
-                <title>From 9 to 4 seconds: how we reworked LLM fallback</title>
-                <link>https://slametalbarkah.github.io/importmodif/artikel/from-9-to-4-seconds-how-we-reworked-llm-fallback-3711.html</link>
-                <guid>https://slametalbarkah.github.io/importmodif/artikel/from-9-to-4-seconds-how-we-reworked-llm-fallback-3711.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:21:02 +0700</pubDate>
-                <description>At EasyRoute, we have several routes to AI models. If a route is slow or unavailable, we can try another one, or fall back to another model. Fairly standard stuff, until we ran into a rather odd situation. Imagine we've sent a request. Three seconds later, the attempt times out, ...</description>
             </item>
 </channel>
 </rss>
